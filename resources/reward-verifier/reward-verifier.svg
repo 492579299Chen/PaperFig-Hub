@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from He et al. · ACL 2026 · Fig. 1 · doi.org/10.18653/v1/2026.acl-long.820 · © ACL 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Yun He, Wenzhe Li, Hejia Zhang, Songlin Li, Karishma Mandyam, Sopan Khosla, Yuanhao Xiong, Nanshu Wang, Xiaoliang Peng, Beibin Li, Shengjie Bi, Shishir G Patil, Qi Qi, Shengyu Feng, Julian Katz-Samuels, Richard Yuanzhe Pang, Sujan Kumar Gonugondla, Hunter Lang, Yue Yu, Yundi Qian, Maryam Fazel-Zarandi, Licheng Yu, Amine Benhalloum, Hany Hassan Awadalla, Manaal Faruqui
+AdvancedIF: Rubric-Based Benchmarking and Reinforcement Learning for Advancing LLM Instruction Following
+Framework of RIFL.
+https://aclanthology.org/2026.acl-long.820/
+https://creativecommons.org/licenses/by/4.0/
+原图内的六条标准转为可编辑文本。只保留原图可见的奖励示例，调整卡片堆叠和间隔。底部无箭头曲线表示更新关系，两个编辑器的曲率略有差异。另加署名。
+提取回答、验证和奖励三组对象，合并奖励标题与卡片，省略特定样例的评分条件。</desc>
+<g id="edge-response-verifier">
+<path d="M142 123.0L134.0 126.76L134.0 119.24Z" fill="#253746"/>
+<polyline points="114,123.0 134.0,123.0" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-verifier-reward">
+<path d="M269 123.0L261.0 126.76L261.0 119.24Z" fill="#253746"/>
+<polyline points="241,123.0 261.0,123.0" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="response-back2">
+<rect x="23" y="50" width="77" height="102" rx="11.549999999999999" fill="#FFF2CC" stroke="#75848D" stroke-width="1.5"/>
+</g>
+<g id="response-back1">
+<rect x="16" y="61" width="91" height="102" rx="13.65" fill="#FFF2CC" stroke="#75848D" stroke-width="1.5"/>
+</g>
+<g id="response">
+<rect x="9" y="72" width="105" height="102" rx="15.299999999999999" fill="#FFF2CC" stroke="#253746" stroke-width="1.5"/>
+<text x="61.5" y="128.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Response</text>
+</g>
+<g id="reward-back2">
+<rect x="283" y="50" width="114" height="102" rx="15.299999999999999" fill="#EEEEEE" stroke="#75848D" stroke-width="1.5"/>
+</g>
+<g id="reward-back1">
+<rect x="276" y="61" width="128" height="102" rx="15.299999999999999" fill="#EEEEEE" stroke="#75848D" stroke-width="1.5"/>
+</g>
+<g id="reward">
+<rect x="269" y="72" width="142" height="102" rx="15.299999999999999" fill="#EEEEEE" stroke="#253746" stroke-width="1.5"/>
+<text x="340.0" y="119.475" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Reward Design</text>
+<text x="340.0" y="136.725" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">and Shaping</text>
+</g>
+<g id="verifier">
+<rect x="142" y="96" width="99" height="54" rx="8.1" fill="#EEEEEE" stroke="#253746" stroke-width="1.5"/>
+<text x="191.5" y="128.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Verifier</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from He et al. · ACL 2026 · Fig. 1 · CC BY 4.0</text>
+</g>
+</svg>

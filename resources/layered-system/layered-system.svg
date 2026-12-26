@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<g id="row-0">
+<rect x="20" y="20" width="860" height="98" rx="14.7" fill="#F4F7F9" stroke="#C5D2DC" stroke-width="1.8"/>
+</g>
+<g id="row-1">
+<rect x="20" y="160" width="860" height="98" rx="14.7" fill="#F4F7F9" stroke="#C5D2DC" stroke-width="1.8"/>
+</g>
+<g id="row-2">
+<rect x="20" y="300" width="860" height="98" rx="14.7" fill="#F4F7F9" stroke="#C5D2DC" stroke-width="1.8"/>
+</g>
+<g id="edge-item-1-0-item-0-0">
+<path d="M337.0 98L341.324 107.2L332.676 107.2Z" fill="#395467"/>
+<polyline points="337.0,180 337.0,107.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-item-1-1-item-0-1">
+<path d="M552.0 98L556.324 107.2L547.676 107.2Z" fill="#395467"/>
+<polyline points="552.0,180 552.0,107.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-item-1-2-item-0-2">
+<path d="M767.0 98L771.324 107.2L762.676 107.2Z" fill="#395467"/>
+<polyline points="767.0,180 767.0,107.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-item-2-0-item-1-0">
+<path d="M337.0 238L341.324 247.2L332.676 247.2Z" fill="#395467"/>
+<polyline points="337.0,320 337.0,247.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-item-2-1-item-1-1">
+<path d="M552.0 238L556.324 247.2L547.676 247.2Z" fill="#395467"/>
+<polyline points="552.0,320 552.0,247.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-item-2-2-item-1-2">
+<path d="M767.0 238L771.324 247.2L762.676 247.2Z" fill="#395467"/>
+<polyline points="767.0,320 767.0,247.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="key-0">
+<rect x="35" y="34" width="174" height="70" rx="10.5" fill="#D6CDF4" stroke="none" stroke-width="0"/>
+<text x="122.0" y="75.46000000000001" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Applications</text>
+</g>
+<g id="item-0-0">
+<rect x="251" y="40" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="337.0" y="75.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Client</text>
+</g>
+<g id="item-0-1">
+<rect x="466" y="40" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="552.0" y="75.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Dashboard</text>
+</g>
+<g id="item-0-2">
+<rect x="681" y="40" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="767.0" y="75.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">API</text>
+</g>
+<g id="key-1">
+<rect x="35" y="174" width="174" height="70" rx="10.5" fill="#A5E1D4" stroke="none" stroke-width="0"/>
+<text x="122.0" y="215.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Services</text>
+</g>
+<g id="item-1-0">
+<rect x="251" y="180" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="337.0" y="215.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Retrieval</text>
+</g>
+<g id="item-1-1">
+<rect x="466" y="180" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="552.0" y="215.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Processing</text>
+</g>
+<g id="item-1-2">
+<rect x="681" y="180" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="767.0" y="215.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Inference</text>
+</g>
+<g id="key-2">
+<rect x="35" y="314" width="174" height="70" rx="10.5" fill="#BBDCF6" stroke="none" stroke-width="0"/>
+<text x="122.0" y="355.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Data</text>
+</g>
+<g id="item-2-0">
+<rect x="251" y="320" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="337.0" y="355.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Source A</text>
+</g>
+<g id="item-2-1">
+<rect x="466" y="320" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="552.0" y="355.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Source B</text>
+</g>
+<g id="item-2-2">
+<rect x="681" y="320" width="172" height="58" rx="8.7" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="767.0" y="355.12" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Storage</text>
+</g>
+</svg>

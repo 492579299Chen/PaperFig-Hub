@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<g id="edge-in-buffer">
+<path d="M101 120.0L91.8 124.324L91.8 115.676Z" fill="#395467"/>
+<polyline points="67,120.0 91.8,120.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-buffer-out">
+<path d="M353 120.0L343.8 124.324L343.8 115.676Z" fill="#395467"/>
+<polyline points="319,120.0 343.8,120.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="in">
+<rect x="12" y="96" width="55" height="48" rx="7.199999999999999" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="39.5" y="125.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">In</text>
+</g>
+<g id="buffer">
+<rect x="101" y="72" width="218" height="96" rx="14.399999999999999" fill="#F4F7F9" stroke="#395467" stroke-width="1.7"/>
+</g>
+<g id="slot-0">
+<rect x="114" y="85" width="44" height="70" rx="0" fill="#A5E1D4" stroke="#395467" stroke-width="1.4"/>
+</g>
+<g id="slot-1">
+<rect x="163" y="85" width="44" height="70" rx="0" fill="#BBDCF6" stroke="#395467" stroke-width="1.4"/>
+</g>
+<g id="slot-2">
+<rect x="212" y="85" width="44" height="70" rx="0" fill="#BBDCF6" stroke="#395467" stroke-width="1.4"/>
+</g>
+<g id="slot-3">
+<rect x="261" y="85" width="44" height="70" rx="0" fill="#FFE0A0" stroke="#395467" stroke-width="1.4"/>
+</g>
+<g id="out">
+<rect x="353" y="96" width="55" height="48" rx="7.199999999999999" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="380.5" y="125.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Out</text>
+</g>
+</svg>

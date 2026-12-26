@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<g id="edge-v0-v1">
+<polyline points="77,115.0 112,50.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v0-v2">
+<polyline points="77,115.0 107,185.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v1-v3">
+<polyline points="158,50.0 196,110.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v2-v3">
+<polyline points="153,185.0 196,110.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v3-v4">
+<polyline points="242,110.0 261,42.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v3-v5">
+<polyline points="242,110.0 272,182.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v4-v6">
+<polyline points="307,42.0 342,98.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v5-v6">
+<polyline points="318,182.0 342,98.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-v3-v6">
+<polyline points="242,110.0 342,98.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="v0">
+<ellipse cx="54.0" cy="115.0" rx="23.0" ry="23.0" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v1">
+<ellipse cx="135.0" cy="50.0" rx="23.0" ry="23.0" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v2">
+<ellipse cx="130.0" cy="185.0" rx="23.0" ry="23.0" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v3">
+<ellipse cx="219.0" cy="110.0" rx="23.0" ry="23.0" fill="#FFE0A0" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v4">
+<ellipse cx="284.0" cy="42.0" rx="23.0" ry="23.0" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v5">
+<ellipse cx="295.0" cy="182.0" rx="23.0" ry="23.0" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+</g>
+<g id="v6">
+<ellipse cx="365.0" cy="98.0" rx="23.0" ry="23.0" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+</g>
+</svg>

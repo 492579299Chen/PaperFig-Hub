@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Bouchard et al. · JMLR 27(13), 2026 · Fig. 3 · jmlr.org/papers/v27/25-1557.html · © Authors 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad
+UQLM: A Python Package for Uncertainty Quantification in Large Language Models
+Illustration of LLM-as-a-Judge Workflow
+https://www.jmlr.org/papers/v27/25-1557.html
+https://creativecommons.org/licenses/by/4.0/
+调整行距和支线路径，加深输出数字的绿色以提高对比度。draw.io 以菱形简化装饰星标。
+抽取前两位评审、判断和分值，去除装饰及聚合分数，保留两路原始示例。</desc>
+<g id="edge-judge1-verdict1">
+<path d="M165 84.5L157.0 88.26L157.0 80.74Z" fill="#253746"/>
+<polyline points="124,84.5 157.0,84.5" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-verdict1-score1">
+<path d="M317 84.5L309.0 88.26L309.0 80.74Z" fill="#253746"/>
+<polyline points="270,84.5 309.0,84.5" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-judge2-verdict2">
+<path d="M165 171.5L157.0 175.26L157.0 167.74Z" fill="#253746"/>
+<polyline points="124,171.5 157.0,171.5" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-verdict2-score2">
+<path d="M317 171.5L309.0 175.26L309.0 167.74Z" fill="#253746"/>
+<polyline points="270,171.5 309.0,171.5" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="judgments">
+<text x="217.5" y="22.710000000000004" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">LLM</text>
+<text x="217.5" y="38.809999999999995" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Judgments</text>
+</g>
+<g id="scores">
+<text x="354.0" y="22.710000000000004" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Numerical</text>
+<text x="354.0" y="38.809999999999995" font-size="14" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Score</text>
+</g>
+<g id="judge1">
+<rect x="18" y="55" width="106" height="59" rx="0" fill="#FFFFFF" stroke="#101114" stroke-width="1.5"/>
+<text x="71.0" y="80.505" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">LLM</text>
+<text x="71.0" y="100.055" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Judge 1</text>
+</g>
+<g id="verdict1">
+<rect x="165" y="63" width="105" height="43" rx="6.45" fill="#F1FAFE" stroke="#626667" stroke-width="1.5"/>
+<text x="217.5" y="89.94" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Correct</text>
+</g>
+<g id="score1">
+<rect x="317" y="63" width="74" height="43" rx="6.45" fill="#FFFFFF" stroke="#626667" stroke-width="1.5"/>
+<text x="354.0" y="90.28" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">1.0</text>
+</g>
+<g id="judge2">
+<rect x="18" y="142" width="106" height="59" rx="0" fill="#FFFFFF" stroke="#101114" stroke-width="1.5"/>
+<text x="71.0" y="167.505" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">LLM</text>
+<text x="71.0" y="187.055" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Judge 2</text>
+</g>
+<g id="verdict2">
+<rect x="165" y="150" width="105" height="43" rx="6.45" fill="#F1FAFE" stroke="#626667" stroke-width="1.5"/>
+<text x="217.5" y="176.94" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Incorrect</text>
+</g>
+<g id="score2">
+<rect x="317" y="150" width="74" height="43" rx="6.45" fill="#FFFFFF" stroke="#626667" stroke-width="1.5"/>
+<text x="354.0" y="177.28" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">0.0</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Bouchard et al. · JMLR 2026 · Fig. 3 · CC BY 4.0</text>
+</g>
+</svg>

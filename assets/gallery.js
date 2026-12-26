@@ -1,0 +1,459 @@
+'use strict';
+
+const figures = Array.isArray(window.FIGURES) ? window.FIGURES : [];
+const byId = new Map(figures.map(figure => [figure.id, figure]));
+const get = id => document.getElementById(id);
+const modal = get('detail');
+const query = get('query');
+const filters = [get('venue'), get('year'), get('palette')];
+const figureTypes = ['模型结构图', '技术路线图', '模块交互图', '训练流程图',
+  '推理流程图', '数据处理流程图', '算法机制图', '系统架构图'];
+const imageViews = { reference: '论文原图', ppt: 'PowerPoint', drawing: 'draw.io' };
+const escape = value => String(value).replace(/[&<>"']/g, char =>
+  ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+const color = value => /^#[0-9a-f]{6}$/i.test(value) ? value : '#ffffff';
+const meta = figure => escape(figure.venue + ' ' + figure.year + ' · Fig. ' + figure.figure + ' · ' + figure.type);
+const originalTitle = figure => figure.caption_title || figure.name;
+const resources = Array.isArray(window.PAPERFIG_RESOURCES) ? window.PAPERFIG_RESOURCES : [];
+const assetsById = new Map(resources.map(r => ['asset-' + r.id, r]));
+const hubs = {
+  library: {items: figures},
+  palettes: {items: figures, label: '论文配色 · 点击色块复制 HEX', hint: '搜色系、用途、论文或 HEX'},
+  templates: {items: resources.filter(r=>r.kind==='template'),label: '可编辑的通用框架', hint: '搜模板，如多分支、技术路线、编码器'},
+  components: {items: resources.filter(r=>r.kind==='component'),label: '可独立取用的绘图组件',hint: '搜素材、论文、作者或 HEX 色值'}
+};
+const prefs = Object.fromEntries(Object.keys(hubs).map(k=>[k,{q:'',group:'',near:null}]));
+let section = 'library';
+const resourceQuery = get('resource-query');
+const dataKey = () => get('color-set').value;
+const rgb = hex => [1,3,5].map(i=>parseInt(hex.slice(i,i+2),16));
+
+function family(hex) {
+  const [r,g,b] = rgb(hex);
+  const high = Math.max(r,g,b), delta = high - Math.min(r,g,b);
+  if (delta < 13) return '灰阶';
+  const hue = ((high===r ? (g-b)/delta : high===g ? 2+(b-r)/delta : 4+(r-g)/delta)*60+360)%360;
+  return hue<39 || hue>=330 ? '红橙' : hue<72 ? '黄' : hue<162 ? '绿' : hue<250 ? '青蓝' : '紫';
+}
+
+function assetLinks(r) {
+  const path = 'resources/' + r.id + '/' + r.id;
+  return '<div class="downloads">' + [['pptx','PowerPoint'],['drawio','draw.io'],['svg','SVG']].map(([ext,label]) =>
+    `<a class="download" href="${path}.${ext}" download="${r.id}.${ext}"><span aria-hidden="true">↓</span>${label}</a>`).join('') + '</div>';
+}
+
+function originInfo(r) {
+  const f = byId.get(r.origin?.figure_id);
+  if (!f) return '';
+  return `<section class="asset-origin">
+    <div><a class="text-link" href="#${escape(f.id)}" target="_blank" rel="noopener">查看完整机制图 ↗</a>
+    · ${meta(f)} · <a class="text-link" href="${escape(f.license_link)}" target="_blank" rel="noopener">${escape(f.license)}</a></div>
+    <p>${escape(r.origin.changes)}</p>
+    <p><a class="text-link" href="${escape(f.url)}" target="_blank" rel="noopener">${escape(f.title)}</a><br>${escape(f.authors)}</p>
+    </section>`;
+}
+
+function derivedLinks(id) {
+  const parts = resources.filter(item=>item.origin?.figure_id===id);
+  if (!parts.length) return '';
+  return '<h3>可单独取用的组件</h3><p>'+parts.map(r=>
+    `<a class="text-link" href="#asset-${escape(r.id)}" target="_blank" rel="noopener">${escape(r.name)} ↗</a>`).join(' · ')+'</p>';
+}
+
+function assetCard(r) {
+  const f = byId.get(r.origin?.figure_id);
+  const source = f ? ` · ${escape(f.venue)} ${f.year} · Fig. ${escape(f.figure)}` : '';
+  return `<article class="card asset-card"><button class="preview" data-asset="${r.id}" aria-label="预览${escape(r.name)}">
+    <img loading="lazy" src="resources/${r.id}/${r.id}.svg" alt="${escape(r.name)}"></button>
+    <div class="card-body"><p class="meta">${escape(r.group)}${source}</p>
+    <h3><button class="title-button" data-asset="${r.id}">${escape(r.name)}</button></h3>
+    <p class="purpose">${escape(r.description)}</p>${assetLinks(r)}</div></article>`;
+}
+
+function openAsset(key) {
+  const r = assetsById.get(key);
+  if (!r || (modal.open && opened===key)) return;
+  document.body.append(get('notice'));
+  modal.innerHTML = `<section class="asset-detail">
+    <div class="viewer-bar"><p class="meta">PaperFig Hub · ${escape(r.group)}</p><button class="close" data-close>关闭</button></div>
+    <h2 id="detail-title">${escape(r.name)}</h2>
+    <img src="resources/${r.id}/${r.id}.svg" alt="${escape(r.name)}">
+    <p class="purpose">${escape(r.description)}</p>${assetLinks(r)}${originInfo(r)}</section>`;
+  opened=key;
+  if (!modal.open) modal.showModal();
+  modal.scrollTop=0;
+}
+
+function paletteCard(f) {
+  const sw = f.palette[dataKey()];
+  const values = sw.map(x=>x.hex).join(' ');
+  const colors = sw.map(c=> {
+    const info = c.role || c.pct + '%';
+    return `<button class="tone" data-copy="${color(c.hex)}" aria-label="复制 ${color(c.hex)} ${escape(info)}" title="${escape(info)} · ${color(c.hex)}">
+      <i style="background:${color(c.hex)}"></i><span>${color(c.hex)}</span></button>`;
+  }).join('');
+  return `<article class="card palette-card"><div class="card-body">
+    <p class="meta">${escape(f.name)}</p><h3>${escape(f.palette.name)}</h3>
+    <div class="tones ${sw.length>6?'long':''}">${colors}</div>
+    <p class="palette-label">${escape(f.venue)} ${f.year} · Fig. ${escape(f.figure)} · ${sw.length} 色</p>
+    <div class="downloads"><button class="download" data-copy="${values}">复制整组</button>
+    <button class="download" data-swatch-file="${f.id}">色卡 ↓</button><button class="source-link" data-open="${f.id}">查看来源 ↗</button></div>
+    </div></article>`;
+}
+
+function savePalette(f) {
+  const items = f.palette[dataKey()];
+  const rows = items.map((c,i)=>`<g transform="translate(24 ${92+i*59})">
+      <rect width="188" height="48" rx="5" fill="${color(c.hex)}" stroke="#dce1e1"/>
+      <text x="210" y="31" font-weight="bold">${color(c.hex)}</text>
+      <text x="355" y="31">${escape(c.role || c.pct + '%')}</text></g>`).join('');
+  const h=126+59*items.length;
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="${h}" viewBox="0 0 1000 ${h}">
+    <title>${escape(f.name)} · ${escape(f.palette.name)}</title>
+    <desc>${escape(f.authors)} · ${escape(f.url)} · ${escape(f.license)} · ${escape(f.license_link)}</desc>
+    <rect width="1000" height="${h}" fill="#fff"/>
+    <g font-family="Palatino Linotype, FangSong_GB2312, serif" font-size="20" fill="#1b332e">
+    <text x="24" y="35" font-size="25" font-weight="bold">PaperFig Hub · ${escape(f.palette.name)} · ${dataKey()==='roles'?'重绘配色':'原图高频色'}</text>
+    <text x="24" y="67">${escape(f.name)} · ${escape(f.venue)} ${f.year} · Fig. ${escape(f.figure)}</text>${rows}
+    <text x="24" y="${h-13}" font-size="15">${escape(f.url)} · ${escape(f.license)}</text></g></svg>`;
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml;charset=utf-8'}));
+  a.download=f.id+'-'+dataKey()+'.svg';
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+
+function renderResources() {
+  if (section==='library') return;
+  const {items}=hubs[section];
+  const pref=prefs[section];
+  const palettes=section==='palettes';
+  const terms=pref.q.trim().toLowerCase().split(/\s+/);
+  const matches=items.filter(item=>{
+    const fields=palettes ? [item.name,item.id,item.palette.name,item.title,item.venue,item.type,item.function,
+      ...item.keywords,...item.palette[dataKey()].flatMap(c=>[c.hex,c.role || ''])] :
+      [item.id,item.name,item.group,item.description,...item.tags,...item.colors];
+    const f=byId.get(item.origin?.figure_id);
+    if (f) fields.push(f.id,f.title,f.authors,f.caption_title,f.venue,f.year,'Fig. '+f.figure);
+    const text=fields.join(' ').toLowerCase();
+    return terms.every(word=>text.includes(word)) && (!pref.group || (palettes ?
+      item.palette[dataKey()].some(c=>family(c.hex)===pref.group) :
+      pref.group==='通用素材' ? !item.origin : item.group===pref.group));
+  });
+  if (pref.near) {
+    const dest=rgb(pref.near);
+    const score=f=>Math.min(...f.palette[dataKey()].map(c=>rgb(c.hex).reduce((s,n,i)=>s+(n-dest[i])**2,0)));
+    matches.sort((a,b)=>score(a)-score(b));
+  }
+  get('resource-count').textContent='显示 '+matches.length+' / '+items.length+(section==='components'?' 件':' 套');
+  get('resource-grid').innerHTML=matches.map(palettes ? paletteCard : assetCard).join('') ||
+    '<p class="empty">没有匹配的资源。请调整关键词或清除筛选。</p>';
+  get('resource-reset').hidden=!(pref.q || pref.group || pref.near);
+  get('color-controls').classList.toggle('sorted',!!pref.near);
+  for (const b of get('resource-groups').children) b.setAttribute('aria-pressed', String(pref.group===b.dataset.group));
+}
+
+function switchHub(key, scroll=false) {
+  if (!Object.hasOwn(hubs,key)) return;
+  section=key;
+  const library=key==='library';
+  get('figure-panel').hidden=!library;
+  get('resource-panel').hidden=library;
+  for (const a of document.querySelectorAll('[data-hub]')) {
+    a.lastElementChild.textContent=hubs[a.dataset.hub].items.length;
+    if (a.dataset.hub===key) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  }
+  if (!library) {
+    const current=hubs[key];
+    const palettes=key==='palettes';
+    resourceQuery.value=prefs[key].q;
+    resourceQuery.placeholder=current.hint;
+    get('resource-label').textContent=current.label;
+    get('color-controls').hidden=!palettes;
+    const groups=palettes ? ['红橙','黄','绿','青蓝','紫','灰阶'] : [...new Set(current.items.map(i=>i.group))];
+    if (key==='components' && current.items.some(i=>i.origin)) groups.unshift('通用素材');
+    get('resource-groups').innerHTML=['',...groups].map(g=>
+      `<button data-group="${escape(g)}">${escape(g || (palettes?'全部色系':'全部类别'))}</button>`).join('');
+    renderResources();
+  }
+  if (scroll) get('library').scrollIntoView({block:'start'});
+}
+resourceQuery.addEventListener('input',()=>{
+  prefs[section].q=resourceQuery.value;
+  renderResources();
+});
+get('near-color').addEventListener('input',e=>{
+  prefs.palettes.near=e.target.value;
+  renderResources();
+});
+get('color-set').addEventListener('change',renderResources);
+
+let activeType = '';
+let opened = '';
+let noticeTimer;
+
+for (const [index, values] of [
+  figures.map(figure => figure.venue),
+  figures.map(figure => figure.year).sort((a, b) => b - a),
+  figures.map(figure => figure.palette.name),
+].entries()) {
+  for (const value of new Set(values)) filters[index].add(new Option(value, value));
+}
+for (const type of ['', ...figureTypes]) {
+  const button = document.createElement('button');
+  button.textContent = type || '全部图型';
+  button.dataset.type = type;
+  button.append(document.createElement('span'));
+  get('types').append(button);
+}
+
+function filename(figure, extension) {
+  const title = originalTitle(figure).replace(/[\\/:*?"<>|]/g, '-').replace(/[. ]+$/, '');
+  return figure.year + '_' + figure.venue + '_Fig' + String(figure.figure).padStart(2, '0') + '_' + title + '.' + extension;
+}
+
+function downloads(figure) {
+  return '<div class="downloads">' + [['pptx', 'PowerPoint'], ['drawio', 'draw.io']].map(([ext, label]) =>
+    '<a class="download" href="' + escape(figure.files[ext]) + '" download="' + escape(filename(figure, ext)) +
+    '"><span aria-hidden="true">↓</span> ' + label + '</a>').join('') + '</div>';
+}
+
+function swatches(figure) {
+  return figure.palette.roles.map(role => {
+    const hex = color(role.hex);
+    const label = escape(role.role + ' ' + hex);
+    return '<button class="swatch" data-copy="' + hex + '" title="' + label + '" aria-label="复制 ' + label +
+      '" style="--swatch:' + hex + '"></button>';
+  }).join('');
+}
+
+function card(figure) {
+  const id = escape(figure.id);
+  return '<article class="card"><button class="preview" data-open="' + id + '" aria-label="查看 ' +
+    escape(figure.name) + '"><img loading="lazy" src="' + escape(figure.files.thumb) + '" alt="' + escape(figure.name) +
+    '"></button><div class="card-body"><p class="meta">' + meta(figure) +
+    '</p><h3><button class="title-button" data-open="' + id + '">' + escape(originalTitle(figure)) +
+    '</button></h3><p class="purpose">' + escape(figure.function) + '</p><p class="palette-label">' +
+    escape(figure.palette.name) + ' · 点击复制 HEX</p><div class="swatches">' + swatches(figure) +
+    '</div>' + downloads(figure) + '</div></article>';
+}
+
+function render() {
+  if (!figures.length) return;
+  const keywords = query.value.toLowerCase().trim().split(/\s+/);
+  const [venue, year, palette] = filters.map(filter => filter.value);
+  const filtered = figures.filter(figure => {
+    const text = [figure.type, figure.function, figure.layout, figure.transfer, figure.name, figure.caption_title,
+      figure.title, figure.authors, figure.venue, figure.year, ...figure.keywords, figure.palette.name,
+      ...figure.palette.roles.flatMap(role => [role.hex, role.role]),
+      ...figure.palette.top_pixels.map(entry => entry.hex)].join(' ').toLowerCase();
+    return (!venue || figure.venue === venue) &&
+      (!year || String(figure.year) === year) && (!palette || figure.palette.name === palette) &&
+      keywords.every(word => text.includes(word));
+  });
+  const matches = filtered;
+  const found = activeType ? matches.filter(figure => figure.type === activeType) : matches;
+  const counts = new Map();
+  for (const { type } of matches) counts.set(type, (counts.get(type) || 0) + 1);
+  for (const button of get('types').children) {
+    const type = button.dataset.type;
+    const count = type ? counts.get(type) || 0 : matches.length;
+    button.lastElementChild.textContent = count;
+    button.setAttribute('aria-pressed', String(type === activeType));
+    button.disabled = !!type && !count && type !== activeType;
+  }
+  get('count').textContent = '显示 ' + found.length + ' / ' + figures.length + ' 张';
+  get('grid').innerHTML = found.map(card).join('') || '<p class="empty">没有匹配的机制图。可缩短关键词或清除筛选。</p>';
+  get('reset').hidden = !(query.value || activeType || filters.some(filter => filter.value));
+}
+
+function detailedColors(items, label) {
+  return '<h3>' + label + '</h3><div class="color-list">' + items.map(item => {
+    const hex = color(item.hex);
+    return '<button data-copy="' + hex + '"><i aria-hidden="true" style="--swatch:' + hex + '"></i>' +
+      hex + (item.role ? ' ' + escape(item.role) : ' · ' + escape(item.pct) + '%') + '</button>';
+  }).join('') + '</div>';
+}
+
+function openFigure(id, initialView = 'reference') {
+  const figure = byId.get(id);
+  if (!figure || (modal.open && opened === id)) return;
+  document.body.append(get('notice'));
+  const images = Object.entries(imageViews).map(([key, label]) =>
+    '<button type="button" data-view="' + key + '">' + label + '</button>').join('');
+  modal.innerHTML = '<div class="detail-grid"><section class="viewer"><div class="viewer-bar"><div class="tabs" role="group" aria-label="切换预览">' +
+    images + '</div><button class="close" type="button" data-close>关闭</button></div>' +
+    '<img id="comparison" alt="' + escape(figure.name) + '"><a class="palette-label" id="full-image" target="_blank" rel="noopener">打开大图 ↗</a></section>' +
+    '<section class="details"><p class="meta">' + meta(figure) + '</p><h2 id="detail-title">' +
+    escape(originalTitle(figure)) + '</h2><p>' + escape(figure.function) + '</p>' + downloads(figure) +
+    derivedLinks(id) + '<h3>布局</h3><p>' + escape(figure.layout) + '</p>' +
+    detailedColors(figure.palette.roles, '重绘配色与用途') + detailedColors(figure.palette.top_pixels, '原图高频色') +
+    '<p>' + escape(figure.palette.measurement) + '</p>' +
+    '<h3>改编说明</h3><p>' + escape(figure.changes) + '</p>' +
+    '<p>PowerPoint 中有 ' + figure.objects.ppt_attached + ' 段连线已附着到图形或锚点。' +
+    (figure.objects.ppt_free ? '另有 ' + figure.objects.ppt_free + ' 条独立线，移动模块时需单独调整。' : '') + '</p>' +
+    '<h3>论文与署名</h3><p><a class="text-link" href="' + escape(figure.url) + '" target="_blank" rel="noopener">' +
+    escape(figure.title) + '</a><br>' + escape(figure.authors) + '<br>' + escape(figure.section) +
+    ' · <a class="text-link" href="' + escape(figure.pdf) + '#page=' + figure.page + '" target="_blank" rel="noopener">PDF 第 ' +
+    figure.page + ' 页</a> · <a class="text-link" href="' + escape(figure.license_link) + '">' + escape(figure.license) +
+    '</a></p></section></div>';
+  opened = id;
+  switchView(initialView);
+  if (!modal.open) modal.showModal();
+  modal.scrollTop = 0;
+}
+
+function switchView(view) {
+  const path = byId.get(opened).files[view];
+  get('comparison').src = path;
+  get('full-image').href = path;
+  for (const button of modal.querySelectorAll('[data-view]')) {
+    button.setAttribute('aria-pressed', String(button.dataset.view === view));
+  }
+}
+
+async function copyHex(hex) {
+  let copied = false;
+  try {
+    await navigator.clipboard.writeText(hex);
+    copied = true;
+  } catch {
+    const input = document.createElement('textarea');
+    input.value = hex;
+    (modal.open ? modal : document.body).append(input);
+    input.select();
+    try { copied = document.execCommand('copy'); } catch { copied = false; }
+    input.remove();
+  }
+  const notice = get('notice');
+  (modal.open ? modal : document.body).append(notice);
+  notice.textContent = (copied ? '已复制 ' : '色值 ') + hex;
+  notice.hidden = false;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => { notice.hidden = true; }, 2200);
+}
+
+function readFragment() {
+  const id = location.hash.slice(1);
+  if (byId.has(id)) {
+    if (history.state?.hub) switchHub(history.state.hub);
+    openFigure(id, history.state?.figure === id ? history.state.view : 'reference');
+  } else if (assetsById.has(id)) {
+    const tab = assetsById.get(id).kind === 'template' ? 'templates' : 'components';
+    if (section !== tab) switchHub(tab);
+    openAsset(id);
+  } else {
+    const closing = modal.open;
+    if (closing) modal.close();
+    if (Object.hasOwn(hubs,id)) switchHub(id, !closing);
+    else switchHub('library');
+  }
+}
+
+let offlineReady;
+function localDownload(link) {
+  if (!offlineReady) {
+    offlineReady = new Promise((resolve,reject) => {
+      const script = document.createElement('script');
+      script.src = 'assets/offline.js';
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.append(script);
+    });
+  }
+  offlineReady.then(() => {
+    const path = link.getAttribute('href');
+    const raw = atob(window.HUB_OFFLINE[path]);
+    const bytes = Uint8Array.from(raw,c=>c.charCodeAt(0));
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
+    a.download = link.download;
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  }).catch(()=>{
+    offlineReady = null;
+    const notice = get('notice');
+    (modal.open ? modal : document.body).append(notice);
+    notice.hidden = false;
+    notice.textContent = '离线下载索引不可用。可直接打开文件夹中的 ' + link.getAttribute('href');
+  });
+}
+
+document.addEventListener('click', event => {
+  const link = event.target.closest('a[download]');
+  if (location.protocol==='file:' && link && /\.(drawio|svg)$/i.test(link.getAttribute('href'))) {
+    event.preventDefault();
+    localDownload(link);
+    return;
+  }
+  const button = event.target.closest('button');
+  if (!button) return;
+  if (button.dataset.type !== undefined) {
+    activeType = button.dataset.type;
+    render();
+  }
+  if (byId.has(button.dataset.open)) {
+    const id = button.dataset.open;
+    const view = button.dataset.initialView || 'reference';
+    history.pushState({ figure: id, view, hub:section }, '', '#' + id);
+    openFigure(id, view);
+  }
+  if (button.dataset.view) switchView(button.dataset.view);
+  if (button.dataset.asset) {
+    const key = 'asset-' + button.dataset.asset;
+    history.pushState({figure:key,hub:section}, '', '#' + key);
+    openAsset(key);
+  }
+  if (button.dataset.group !== undefined) {
+    prefs[section].group = button.dataset.group;
+    renderResources();
+  }
+  if (button.dataset.swatchFile) savePalette(byId.get(button.dataset.swatchFile));
+  if (button.id === 'resource-reset') {
+    prefs[section] = {q:'',group:'',near:null};
+    resourceQuery.value='';
+    renderResources();
+    resourceQuery.focus();
+  }
+  if (button.hasAttribute('data-close')) modal.close();
+  if (button.dataset.copy) copyHex(button.dataset.copy);
+  if (button.id === 'reset') {
+    activeType = '';
+    query.value = '';
+    for (const filter of filters) filter.value = '';
+    render();
+    query.focus();
+  }
+});
+
+modal.addEventListener('close', () => {
+  if (modal.open) return;
+  if (location.hash === '#' + opened) {
+    if (history.state?.figure === opened) history.back();
+    else {
+      history.replaceState(null, '', '#' + section);
+      get('library').scrollIntoView({block:'start'});
+    }
+  }
+  opened = '';
+  const notice = get('notice');
+  document.body.append(notice);
+  notice.hidden = true;
+});
+window.addEventListener('hashchange', readFragment);
+document.addEventListener('keydown', event => {
+  if (event.key === '/' && !modal.open && !event.altKey && !event.metaKey && !event.ctrlKey &&
+      !event.target.closest('input,select,textarea,[contenteditable]')) {
+    event.preventDefault();
+    (section==='library' ? query : resourceQuery).focus();
+  }
+});
+for (const filter of filters) filter.addEventListener('change', render);
+query.addEventListener('input', render);
+if (!figures.length) {
+  document.querySelectorAll('.feature-button, .finder input, .finder select').forEach(el => el.disabled = true);
+}
+switchHub("library");
+render();
+readFragment();

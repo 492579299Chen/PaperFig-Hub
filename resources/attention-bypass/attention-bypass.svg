@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Huang et al. · ACL 2026 · Fig. 4 · doi.org/10.18653/v1/2026.acl-long.1213 · © ACL 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Yijie Huang, Xiaocui Yang, Shi Feng, Wen Zhang, Kaisong Song, Yifei Zhang, Daling Wang
+Cat-MoD: Accelerating Multimodal Alignment via Caption Token Guided Asymmetric Mixture-of-Depths
+Overview of Asymmetric Routing Pathways.
+https://aclanthology.org/2026.acl-long.1213/
+https://creativecommons.org/licenses/by/4.0/
+用统一字体重绘两条路径。虚线框和淡化模块保留，右侧旁路由四个相接的连接段组成，调整形状时可分别移动拐点。
+提取路径 B，移除词元行，简化转折点，用虚线框标记未启用的交叉注意力层。</desc>
+<g id="edge-b-self-b-router">
+<path d="M190.0 159L193.76 167.0L186.24 167.0Z" fill="#253746"/>
+<polyline points="190.0,178 190.0,167.0" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-b-router-turn-one">
+<polyline points="259.0,142.0 360,142.0" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-turn-one-turn-two">
+<polyline points="361.0,141 361.0,29" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="edge-turn-two-b-ffn">
+<path d="M315.0 28.0L323.0 24.240000000000002L323.0 31.759999999999998Z" fill="#253746"/>
+<polyline points="360,28.0 323.0,28.0" fill="none" stroke="#253746" stroke-width="2" /></g>
+<g id="b-ffn">
+<rect x="65.0" y="11" width="250" height="34" rx="5.1" fill="#F6DADA" stroke="#253746" stroke-width="1.5"/>
+<text x="190.0" y="33.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">FFN</text>
+</g>
+<g id="b-cross">
+<rect x="93.0" y="72" width="194" height="34" rx="5.1" fill="#EEEBE1" stroke="#93948D" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="190.0" y="94.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#64645F" text-anchor="middle">Cross-Attention</text>
+</g>
+<g id="b-router">
+<rect x="121.0" y="125" width="138" height="34" rx="5.1" fill="#C5DFB4" stroke="#253746" stroke-width="1.5"/>
+<text x="190.0" y="147.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Router</text>
+</g>
+<g id="b-self">
+<rect x="65.0" y="178" width="250" height="34" rx="5.1" fill="#F8E3CA" stroke="#253746" stroke-width="1.5"/>
+<text x="190.0" y="200.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Self-Attention</text>
+</g>
+<g id="turn-one">
+<rect x="360" y="141" width="2" height="2" rx="0" fill="#253746" stroke="none" stroke-width="1.5"/>
+</g>
+<g id="turn-two">
+<rect x="360" y="27" width="2" height="2" rx="0" fill="#253746" stroke="none" stroke-width="1.5"/>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Huang et al. · ACL 2026 · Fig. 4 · CC BY 4.0</text>
+</g>
+</svg>

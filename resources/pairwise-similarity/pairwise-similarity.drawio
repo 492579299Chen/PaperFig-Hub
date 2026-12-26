@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="pairwise-similarity" name="pairwise-similarity" attribution="Adapted from Bouchard et al. · JMLR 27(13), 2026 · Fig. 1 · jmlr.org/papers/v27/25-1557.html · © Authors 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/&#10;Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad&#10;UQLM: A Python Package for Uncertainty Quantification in Large Language Models&#10;Illustration of a Black-Box Scorer Workflow&#10;https://www.jmlr.org/papers/v27/25-1557.html&#10;https://creativecommons.org/licenses/by/4.0/&#10;保留示例问答和成对相似度。draw.io 用菱形表示装饰星，分支转角经微调。&#10;提取三组逐对比较的输入，保留参考回答和候选回答，移除省略号与总置信度。">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="420" pageHeight="240" background="#FFFFFF" shadow="0" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pairs" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#FFFFFF;strokeColor=#8496A1;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="17" y="15" width="386" height="191" />
+        </mxCell>
+        <mxCell id="pair0-op" parent="1" vertex="1" value="Similarity(" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="25" y="31" width="110" height="40" />
+        </mxCell>
+        <mxCell id="pair0-ref" parent="1" vertex="1" value="Paris" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#F1FAFE;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="134" y="31" width="88" height="40" />
+        </mxCell>
+        <mxCell id="pair0-sep" parent="1" vertex="1" value="," style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="224" y="31" width="19" height="40" />
+        </mxCell>
+        <mxCell id="pair0-alt" parent="1" vertex="1" value="It's Paris" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#FFFFFF;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="246" y="31" width="118" height="40" />
+        </mxCell>
+        <mxCell id="pair0-close" parent="1" vertex="1" value=")" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="363" y="31" width="23" height="40" />
+        </mxCell>
+        <mxCell id="pair1-op" parent="1" vertex="1" value="Similarity(" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="25" y="90" width="110" height="40" />
+        </mxCell>
+        <mxCell id="pair1-ref" parent="1" vertex="1" value="Paris" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#F1FAFE;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="134" y="90" width="88" height="40" />
+        </mxCell>
+        <mxCell id="pair1-sep" parent="1" vertex="1" value="," style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="224" y="90" width="19" height="40" />
+        </mxCell>
+        <mxCell id="pair1-alt" parent="1" vertex="1" value="Paris" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#FFFFFF;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="246" y="90" width="118" height="40" />
+        </mxCell>
+        <mxCell id="pair1-close" parent="1" vertex="1" value=")" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="363" y="90" width="23" height="40" />
+        </mxCell>
+        <mxCell id="pair2-op" parent="1" vertex="1" value="Similarity(" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="25" y="149" width="110" height="40" />
+        </mxCell>
+        <mxCell id="pair2-ref" parent="1" vertex="1" value="Paris" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#F1FAFE;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="134" y="149" width="88" height="40" />
+        </mxCell>
+        <mxCell id="pair2-sep" parent="1" vertex="1" value="," style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="224" y="149" width="19" height="40" />
+        </mxCell>
+        <mxCell id="pair2-alt" parent="1" vertex="1" value="Rome" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=#FFFFFF;strokeColor=#808080;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="246" y="149" width="118" height="40" />
+        </mxCell>
+        <mxCell id="pair2-close" parent="1" vertex="1" value=")" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#282C33;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="363" y="149" width="23" height="40" />
+        </mxCell>
+        <mxCell id="source-credit" parent="1" vertex="1" value="Adapted from Bouchard et al. · JMLR 2026 · Fig. 1 · CC BY 4.0" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=9.5;fontColor=#4D6478;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=0;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="2" y="218" width="416" height="18" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

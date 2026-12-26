@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="token-strip" name="token-strip">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="420" pageHeight="240" background="#FFFFFF" shadow="0" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="token-0" parent="1" vertex="1" value="S" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#FFE0A0;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="18" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-1" parent="1" vertex="1" value="1" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#BBDCF6;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="74" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-2" parent="1" vertex="1" value="2" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#BBDCF6;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="130" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-3" parent="1" vertex="1" value="3" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#BBDCF6;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="186" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-4" parent="1" vertex="1" value="4" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#BBDCF6;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="242" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-5" parent="1" vertex="1" value="5" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#BBDCF6;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="298" y="84" width="48" height="72" />
+        </mxCell>
+        <mxCell id="token-6" parent="1" vertex="1" value="E" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=20;fontColor=#1F3648;fontStyle=1;fillColor=#FFE0A0;strokeColor=#395467;strokeWidth=1.8;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="354" y="84" width="48" height="72" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Bouchard et al. · JMLR 27(13), 2026 · Fig. 1 · jmlr.org/papers/v27/25-1557.html · © Authors 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad
+UQLM: A Python Package for Uncertainty Quantification in Large Language Models
+Illustration of a Black-Box Scorer Workflow
+https://www.jmlr.org/papers/v27/25-1557.html
+https://creativecommons.org/licenses/by/4.0/
+保留示例问答和成对相似度。draw.io 用菱形表示装饰星，分支转角经微调。
+提取三组逐对比较的输入，保留参考回答和候选回答，移除省略号与总置信度。</desc>
+<g id="pairs">
+<rect x="17" y="15" width="386" height="191" rx="28.65" fill="#FFFFFF" stroke="#8496A1" stroke-width="1.5"/>
+</g>
+<g id="pair0-op">
+<text x="80.0" y="56.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Similarity(</text>
+</g>
+<g id="pair0-ref">
+<rect x="134" y="31" width="88" height="40" rx="6.0" fill="#F1FAFE" stroke="#808080" stroke-width="1.5"/>
+<text x="178.0" y="56.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Paris</text>
+</g>
+<g id="pair0-sep">
+<text x="233.5" y="56.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">,</text>
+</g>
+<g id="pair0-alt">
+<rect x="246" y="31" width="118" height="40" rx="6.0" fill="#FFFFFF" stroke="#808080" stroke-width="1.5"/>
+<text x="305.0" y="56.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">It&#x27;s Paris</text>
+</g>
+<g id="pair0-close">
+<text x="374.5" y="56.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">)</text>
+</g>
+<g id="pair1-op">
+<text x="80.0" y="115.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Similarity(</text>
+</g>
+<g id="pair1-ref">
+<rect x="134" y="90" width="88" height="40" rx="6.0" fill="#F1FAFE" stroke="#808080" stroke-width="1.5"/>
+<text x="178.0" y="115.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Paris</text>
+</g>
+<g id="pair1-sep">
+<text x="233.5" y="115.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">,</text>
+</g>
+<g id="pair1-alt">
+<rect x="246" y="90" width="118" height="40" rx="6.0" fill="#FFFFFF" stroke="#808080" stroke-width="1.5"/>
+<text x="305.0" y="115.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Paris</text>
+</g>
+<g id="pair1-close">
+<text x="374.5" y="115.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">)</text>
+</g>
+<g id="pair2-op">
+<text x="80.0" y="174.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Similarity(</text>
+</g>
+<g id="pair2-ref">
+<rect x="134" y="149" width="88" height="40" rx="6.0" fill="#F1FAFE" stroke="#808080" stroke-width="1.5"/>
+<text x="178.0" y="174.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Paris</text>
+</g>
+<g id="pair2-sep">
+<text x="233.5" y="174.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">,</text>
+</g>
+<g id="pair2-alt">
+<rect x="246" y="149" width="118" height="40" rx="6.0" fill="#FFFFFF" stroke="#808080" stroke-width="1.5"/>
+<text x="305.0" y="174.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Rome</text>
+</g>
+<g id="pair2-close">
+<text x="374.5" y="174.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">)</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Bouchard et al. · JMLR 2026 · Fig. 1 · CC BY 4.0</text>
+</g>
+</svg>

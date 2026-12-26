@@ -1,0 +1,140 @@
+<div align="center">
+
+<img src="assets/affiliations.png" width="570" alt="The Chinese University of Hong Kong, Shenzhen and the Urban Resilience &amp; Artificial Intelligence Lab">
+
+<a href="README.md">简体中文</a> · <strong>English</strong>
+
+<img src="assets/readme-banner.png" width="920" alt="PaperFig Hub and the UQLM parallel judging workflow">
+
+# PaperFig Hub
+
+**Editable mechanism diagrams from CCF A AI papers, 2025–2026**
+
+<a href="#editable-downloads"><img src="assets/badge-figures.png" height="20" alt="Eight diagram types"></a>
+<a href="#selection-and-review"><img src="assets/badge-years.png" height="20" alt="CCF A 2025–2026"></a>
+<a href="#editable-downloads"><img src="assets/badge-formats.png" height="20" alt="Editable PowerPoint and draw.io"></a>
+<a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="Machine-readable JSON catalog"></a>
+
+[Gallery](#gallery-preview) · [Palettes](#palettes) · [Templates](#templates) · [Components](#components) · [Download Skill ↓](skills/recreate-method-diagram.zip) · [Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start)
+
+</div>
+
+## Gallery preview
+
+PaperFig Hub provides editable research diagrams, color palettes, complete templates and reusable components. Filter paper figures by diagram type, venue, year, purpose or color. Each entry links to the source paper, original figure and both editable redraws.
+
+![The PaperFig Hub gallery with filters, thumbnails, color swatches, and download buttons](assets/gallery-preview.png)
+
+## Palettes
+
+Open the palette tab in the [local gallery](index.html#palettes) to switch between redraw colors and the most frequent colors in each original figure. Filter by color family, rank palettes by proximity to a selected color, copy HEX values or export a labeled SVG swatch sheet.
+
+## Templates
+
+Six independent layouts for research workflows, model architectures and feedback loops. Select a title to preview the SVG. These original resources are separate from the paper collection.
+
+| Resource | Editable files |
+| --- | --- |
+| [Multi-branch fusion](resources/parallel-fusion/parallel-fusion.svg) | [PPTX](resources/parallel-fusion/parallel-fusion.pptx) · [draw.io](resources/parallel-fusion/parallel-fusion.drawio) · [SVG](resources/parallel-fusion/parallel-fusion.svg) |
+| [Three-stage workflow](resources/research-stages/research-stages.svg) | [PPTX](resources/research-stages/research-stages.pptx) · [draw.io](resources/research-stages/research-stages.drawio) · [SVG](resources/research-stages/research-stages.svg) |
+| [Iterative optimization](resources/feedback-loop/feedback-loop.svg) | [PPTX](resources/feedback-loop/feedback-loop.pptx) · [draw.io](resources/feedback-loop/feedback-loop.drawio) · [SVG](resources/feedback-loop/feedback-loop.svg) |
+| [Baseline and variant](resources/paired-paths/paired-paths.svg) | [PPTX](resources/paired-paths/paired-paths.pptx) · [draw.io](resources/paired-paths/paired-paths.drawio) · [SVG](resources/paired-paths/paired-paths.svg) |
+| [Encoder and decoder](resources/encoder-decoder/encoder-decoder.svg) | [PPTX](resources/encoder-decoder/encoder-decoder.pptx) · [draw.io](resources/encoder-decoder/encoder-decoder.drawio) · [SVG](resources/encoder-decoder/encoder-decoder.svg) |
+| [Layered system](resources/layered-system/layered-system.svg) | [PPTX](resources/layered-system/layered-system.pptx) · [draw.io](resources/layered-system/layered-system.drawio) · [SVG](resources/layered-system/layered-system.svg) |
+
+## Components
+
+### Components adapted from papers
+
+Open a component to preview its SVG. The figure number links to the complete reference. Keep the [source credits and licenses](ATTRIBUTION.md) with any adaptation.
+
+| Component | Source figure | Editable files |
+| --- | --- | --- |
+| [Layer pipeline timing](resources/pipeline-timing/pipeline-timing.svg) | [ACL 2026 · Fig. 6](figures/comet-parallel/reference.png) | [PPTX](resources/pipeline-timing/pipeline-timing.pptx) · [draw.io](resources/pipeline-timing/pipeline-timing.drawio) · [SVG](resources/pipeline-timing/pipeline-timing.svg) |
+| [Cross-attention bypass](resources/attention-bypass/attention-bypass.svg) | [ACL 2026 · Fig. 4](figures/catmod/reference.png) | [PPTX](resources/attention-bypass/attention-bypass.pptx) · [draw.io](resources/attention-bypass/attention-bypass.drawio) · [SVG](resources/attention-bypass/attention-bypass.svg) |
+| [Draft token verification](resources/draft-verification/draft-verification.svg) | [ACL 2025 · Fig. 2](figures/edd/reference.png) | [PPTX](resources/draft-verification/draft-verification.pptx) · [draw.io](resources/draft-verification/draft-verification.drawio) · [SVG](resources/draft-verification/draft-verification.svg) |
+| [Interleaved speech and translation](resources/interleaved-context/interleaved-context.svg) | [ACL 2026 · Fig. 1](figures/hpo/reference.png) | [PPTX](resources/interleaved-context/interleaved-context.pptx) · [draw.io](resources/interleaved-context/interleaved-context.drawio) · [SVG](resources/interleaved-context/interleaved-context.svg) |
+| [LLM judge scores](resources/judge-verdict/judge-verdict.svg) | [JMLR 2026 · Fig. 3](figures/uqlm/reference.png) | [PPTX](resources/judge-verdict/judge-verdict.pptx) · [draw.io](resources/judge-verdict/judge-verdict.drawio) · [SVG](resources/judge-verdict/judge-verdict.svg) |
+| [Response verification and rewards](resources/reward-verifier/reward-verifier.svg) | [ACL 2026 · Fig. 1](figures/rifl/reference.png) | [PPTX](resources/reward-verifier/reward-verifier.pptx) · [draw.io](resources/reward-verifier/reward-verifier.drawio) · [SVG](resources/reward-verifier/reward-verifier.svg) |
+| [Pairwise answer similarity](resources/pairwise-similarity/pairwise-similarity.svg) | [JMLR 2026 · Fig. 1](figures/uqlm-black/reference.png) | [PPTX](resources/pairwise-similarity/pairwise-similarity.pptx) · [draw.io](resources/pairwise-similarity/pairwise-similarity.drawio) · [SVG](resources/pairwise-similarity/pairwise-similarity.svg) |
+| [Per-token probabilities](resources/token-probabilities/token-probabilities.svg) | [JMLR 2026 · Fig. 2](figures/uqlm-white/reference.png) | [PPTX](resources/token-probabilities/token-probabilities.pptx) · [draw.io](resources/token-probabilities/token-probabilities.drawio) · [SVG](resources/token-probabilities/token-probabilities.svg) |
+
+### General components
+
+| Resource | Editable files |
+| --- | --- |
+| [Feature maps](resources/feature-stack/feature-stack.svg) | [PPTX](resources/feature-stack/feature-stack.pptx) · [draw.io](resources/feature-stack/feature-stack.drawio) · [SVG](resources/feature-stack/feature-stack.svg) |
+| [Token sequence](resources/token-strip/token-strip.svg) | [PPTX](resources/token-strip/token-strip.pptx) · [draw.io](resources/token-strip/token-strip.drawio) · [SVG](resources/token-strip/token-strip.svg) |
+| [Attention matrix](resources/attention-grid/attention-grid.svg) | [PPTX](resources/attention-grid/attention-grid.pptx) · [draw.io](resources/attention-grid/attention-grid.drawio) · [SVG](resources/attention-grid/attention-grid.svg) |
+| [Image patches](resources/patch-grid/patch-grid.svg) | [PPTX](resources/patch-grid/patch-grid.pptx) · [draw.io](resources/patch-grid/patch-grid.drawio) · [SVG](resources/patch-grid/patch-grid.svg) |
+| [Graph network](resources/graph-network/graph-network.svg) | [PPTX](resources/graph-network/graph-network.pptx) · [draw.io](resources/graph-network/graph-network.drawio) · [SVG](resources/graph-network/graph-network.svg) |
+| [Fully connected network](resources/neural-layers/neural-layers.svg) | [PPTX](resources/neural-layers/neural-layers.pptx) · [draw.io](resources/neural-layers/neural-layers.drawio) · [SVG](resources/neural-layers/neural-layers.svg) |
+| [Residual block](resources/residual-block/residual-block.svg) | [PPTX](resources/residual-block/residual-block.pptx) · [draw.io](resources/residual-block/residual-block.drawio) · [SVG](resources/residual-block/residual-block.svg) |
+| [Operators](resources/operator-set/operator-set.svg) | [PPTX](resources/operator-set/operator-set.pptx) · [draw.io](resources/operator-set/operator-set.drawio) · [SVG](resources/operator-set/operator-set.svg) |
+| [FIFO queue](resources/queue/queue.svg) | [PPTX](resources/queue/queue.pptx) · [draw.io](resources/queue/queue.drawio) · [SVG](resources/queue/queue.svg) |
+| [Database](resources/data-store/data-store.svg) | [PPTX](resources/data-store/data-store.pptx) · [draw.io](resources/data-store/data-store.drawio) · [SVG](resources/data-store/data-store.svg) |
+| [Conditional routing](resources/routing-split/routing-split.svg) | [PPTX](resources/routing-split/routing-split.pptx) · [draw.io](resources/routing-split/routing-split.drawio) · [SVG](resources/routing-split/routing-split.svg) |
+| [Mixture of experts](resources/expert-mix/expert-mix.svg) | [PPTX](resources/expert-mix/expert-mix.pptx) · [draw.io](resources/expert-mix/expert-mix.drawio) · [SVG](resources/expert-mix/expert-mix.svg) |
+
+## Redraw and refine skill
+
+[Open SKILL.md](skills/recreate-method-diagram/SKILL.md) · [Download the skill bundle](skills/recreate-method-diagram.zip)
+
+Extract the full ZIP and point Codex to the `recreate-method-diagram` folder. It includes paper figures, palettes, templates and components. The search and editing scripts run offline with Python 3.10 or later and its standard library.
+
+> Use `$recreate-method-diagram` to draw three parallel reviewers checking facts, logic and citations. Merge their judgments into one decision. Deliver editable PowerPoint and draw.io files.
+
+The skill searches PaperFig Hub first, compares candidate layouts and adapts copies of both native files. If no structure fits, it draws from scratch. For revisions, your own files take priority. [See the adaptation example](skills/recreate-method-diagram/references/adapt.md).
+
+Export a preview from each editor to check typography, formulas, inset photos and connector routing. Include `source.json` with an adaptation and record any further changes.
+
+## Editable downloads
+
+<!-- paperfig:catalog -->
+**14 diagrams from 10 papers.** Select a caption to view the original figure.
+
+| Original caption title | Purpose or type | Paper | Files |
+| --- | --- | --- | --- |
+| [NHA Architectural Duality.](figures/nha/reference.png) | Compare attention layer configurations | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.176/) | [PPTX](figures/nha/nha.pptx) · [draw.io](figures/nha/nha.drawio) |
+| [An overview of the Lizard Attention architecture.](figures/lizard/reference.png) | Combine global linear attention with local window attention | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1613/) | [PPTX](figures/lizard/lizard.pptx) · [draw.io](figures/lizard/lizard.drawio) |
+| [Framework of RIFL.](figures/rifl/reference.png) | Score responses against a rubric and derive training rewards | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.820/) | [PPTX](figures/rifl/rifl.pptx) · [draw.io](figures/rifl/rifl.drawio) |
+| [Illustration of LLM-as-a-Judge Workflow](figures/uqlm/reference.png) | Aggregate confidence scores from several model judges | [JMLR 2026 · Fig. 3](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm/uqlm.pptx) · [draw.io](figures/uqlm/uqlm.drawio) |
+| [Overview of Asymmetric Routing Pathways.](figures/catmod/reference.png) | Compare the routes for active and saturated tokens | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1213/) | [PPTX](figures/catmod/catmod.pptx) · [draw.io](figures/catmod/catmod.drawio) |
+| [Model architecture of HPO.](figures/hpo/reference.png) | Interleave speech features and earlier translations | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.80/) | [PPTX](figures/hpo/hpo.pptx) · [draw.io](figures/hpo/hpo.drawio) |
+| [Architecture of the global memory mechanism.](figures/comet-global/reference.png) | Pass global memory between text chunks | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-global/comet-global.pptx) · [draw.io](figures/comet-global/comet-global.drawio) |
+| [The architecture of the temporary memory mechanism.](figures/comet-fifo/reference.png) | Show FIFO updates in temporary memory | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-fifo/comet-fifo.pptx) · [draw.io](figures/comet-fifo/comet-fifo.drawio) |
+| [Our proposed layer-level pipeline parallelism.](figures/comet-parallel/reference.png) | Pass layer states between workers during training | [ACL 2026 · Fig. 6](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-parallel/comet-parallel.pptx) · [draw.io](figures/comet-parallel/comet-parallel.drawio) |
+| [The three-stage annotation and evaluation pipeline.](figures/parita/reference.png) | Show model selection, annotation and validation | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.253/) | [PPTX](figures/parita/parita.pptx) · [draw.io](figures/parita/parita.drawio) |
+| [Illustration of a Black-Box Scorer Workflow](figures/uqlm-black/reference.png) | Estimate confidence from agreement across responses | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-black/uqlm-black.pptx) · [draw.io](figures/uqlm-black/uqlm-black.drawio) |
+| [Illustration of a Single-Generation White-Box Scorer Workflow](figures/uqlm-white/reference.png) | Estimate confidence from token probabilities in one response | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-white/uqlm-white.pptx) · [draw.io](figures/uqlm-white/uqlm-white.drawio) |
+| [Two categories of data dependencies in the attention-MoE pipeline.](figures/foldmoe/reference.png) | Distinguish dependencies between stages and between microbatches | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.186/) | [PPTX](figures/foldmoe/foldmoe.pptx) · [draw.io](figures/foldmoe/foldmoe.drawio) |
+| [Overview of our proposed Effective Draft Decoder.](figures/edd/reference.png) | Pass hidden states to a draft model for speculative decoding | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.486/) | [PPTX](figures/edd/edd.pptx) · [draw.io](figures/edd/edd.drawio) |
+<!-- /paperfig:catalog -->
+
+## Color palettes
+
+Click a gallery swatch to copy its HEX value. The catalog records both pixel frequencies in the original crop and the roles assigned to colors in the redraw. In UQLM, for example, `#278754` highlights the final confidence score.
+
+## Selection and review
+
+The collection covers diagrams that explain a model, algorithm, or technical workflow. Standalone result plots, including line and bar charts, are excluded. Mixed figures may include photos or example panels when they help explain the method. Embedded photos and video frames remain replaceable images. Editable files are checked against the original for layout, text and connection direction.
+
+## Quick start
+
+Open [index.html](index.html) locally, or serve this directory with the built-in Python HTTP server.
+
+```sh
+python -m http.server 8000
+```
+
+Open the [local gallery](http://127.0.0.1:8000/). The repository root can also serve as the [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+
+## Attribution
+
+See the [attribution record](ATTRIBUTION.md) for authors, paper links, figure numbers, CC BY 4.0 evidence, and descriptions of changes. The entry points and browsing layout were inspired by [CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery).
+
+The university mark is from the [CUHK-Shenzhen website](https://www.cuhk.edu.cn/zh-hans).
+
+---
+
+<p align="center">Presented by <strong>Foster Chen</strong> and <strong>Haiyan Hao</strong></p>

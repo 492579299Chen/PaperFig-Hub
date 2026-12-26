@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<g id="edge-enc1-enc2">
+<path d="M174 208.0L164.8 212.324L164.8 203.676Z" fill="#395467"/>
+<polyline points="118.0,115 118.0,208.0 164.8,208.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-enc2-bridge">
+<path d="M370 339.0L360.8 343.324L360.8 334.676Z" fill="#395467"/>
+<polyline points="254.0,242 254.0,339.0 360.8,339.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-bridge-dec2">
+<path d="M646.0 242L650.324 251.2L641.676 251.2Z" fill="#395467"/>
+<polyline points="530,339.0 646.0,339.0 646.0,251.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-dec2-dec1">
+<path d="M782.0 115L786.324 124.2L777.676 124.2Z" fill="#395467"/>
+<polyline points="726,208.0 782.0,208.0 782.0,124.2" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-enc1-dec1">
+<path d="M702 81.0L694.0 84.76L694.0 77.24Z" fill="#5D708B"/>
+<polyline points="198,81.0 694.0,81.0" fill="none" stroke="#5D708B" stroke-width="2" stroke-dasharray="8 6"/></g>
+<g id="edge-enc2-dec2">
+<path d="M566 208.0L558.0 211.76L558.0 204.24Z" fill="#5D708B"/>
+<polyline points="334,208.0 558.0,208.0" fill="none" stroke="#5D708B" stroke-width="2" stroke-dasharray="8 6"/></g>
+<g id="enc1">
+<rect x="38" y="47" width="160" height="68" rx="10.2" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+<text x="118.0" y="87.46000000000001" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Encoder 1</text>
+</g>
+<g id="enc2">
+<rect x="174" y="174" width="160" height="68" rx="10.2" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+<text x="254.0" y="214.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Encoder 2</text>
+</g>
+<g id="bridge">
+<rect x="370" y="305" width="160" height="68" rx="10.2" fill="#FFE0A0" stroke="#395467" stroke-width="1.8"/>
+<text x="450.0" y="345.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Bottleneck</text>
+</g>
+<g id="dec2">
+<rect x="566" y="174" width="160" height="68" rx="10.2" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="646.0" y="214.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Decoder 2</text>
+</g>
+<g id="dec1">
+<rect x="702" y="47" width="160" height="68" rx="10.2" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="782.0" y="87.46000000000001" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Decoder 1</text>
+</g>
+<g id="skip-1">
+<text x="450.0" y="61.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Skip connection</text>
+</g>
+<g id="skip-2">
+<text x="450.0" y="188.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Skip connection</text>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Zheng &amp; Wang · ACL 2025 · Fig. 2 · doi.org/10.18653/v1/2025.acl-long.486 · © ACL 2025 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Huanran Zheng, Xiaoling Wang
+Faster Speculative Decoding via Effective Draft Decoder with Pruned Candidate Tree
+Overview of our proposed Effective Draft Decoder.
+https://aclanthology.org/2025.acl-long.486/
+https://creativecommons.org/licenses/by/4.0/
+保留双栏层次、状态传递和词元次序。用可编辑下标和符号表示词元及判断。PPT 中同一层的多条竖箭头是独立线条。
+提取验证行和对应的四个判定标记，将被拒绝位置的斜杠改成短横线，保留原始顺序和颜色。</desc>
+<g id="verify">
+<rect x="16" y="97" width="388" height="94" rx="14.1" fill="#FFFFFF" stroke="#8799A5" stroke-width="1.5" stroke-dasharray="8 6"/>
+</g>
+<g id="verify-label">
+<text x="66.0" y="140.475" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Step N-1</text>
+<text x="66.0" y="157.725" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Verify</text>
+</g>
+<g id="accept2">
+<ellipse cx="146.0" cy="55.0" rx="24.0" ry="24.0" fill="#47AE53" stroke="none" stroke-width="1.5"/>
+<text x="146.0" y="64.52" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+</g>
+<g id="verify2">
+<rect x="119" y="118" width="54" height="52" rx="0" fill="#FAE0D5" stroke="#253746" stroke-width="1.5"/>
+<text x="146.0" y="151.14" font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">t₆</text>
+</g>
+<g id="accept3">
+<ellipse cx="217.0" cy="55.0" rx="24.0" ry="24.0" fill="#47AE53" stroke="none" stroke-width="1.5"/>
+<text x="217.0" y="64.52" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+</g>
+<g id="verify3">
+<rect x="190" y="118" width="54" height="52" rx="0" fill="#FAE0D5" stroke="#253746" stroke-width="1.5"/>
+<text x="217.0" y="151.14" font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">t₇</text>
+</g>
+<g id="accept4">
+<ellipse cx="288.0" cy="55.0" rx="24.0" ry="24.0" fill="#F44135" stroke="none" stroke-width="1.5"/>
+<text x="288.0" y="64.52" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+</g>
+<g id="verify4">
+<rect x="261" y="118" width="54" height="52" rx="0" fill="#FAE0D5" stroke="#253746" stroke-width="1.5"/>
+<text x="288.0" y="151.14" font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">–</text>
+</g>
+<g id="accept5">
+<ellipse cx="359.0" cy="55.0" rx="24.0" ry="24.0" fill="#F44135" stroke="none" stroke-width="1.5"/>
+<text x="359.0" y="64.52" font-size="28" font-family="Arial, sans-serif" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+</g>
+<g id="verify5">
+<rect x="332" y="118" width="54" height="52" rx="0" fill="#FAE0D5" stroke="#253746" stroke-width="1.5"/>
+<text x="359.0" y="151.14" font-size="21" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">–</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Zheng &amp; Wang · ACL 2025 · Fig. 2 · CC BY 4.0</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<g id="op-0">
+<ellipse cx="63.0" cy="120.0" rx="40.0" ry="40.0" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="63.0" y="131.56" font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">+</text>
+</g>
+<g id="op-1">
+<ellipse cx="161.0" cy="120.0" rx="40.0" ry="40.0" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+<text x="161.0" y="131.56" font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">×</text>
+</g>
+<g id="op-2">
+<ellipse cx="259.0" cy="120.0" rx="40.0" ry="40.0" fill="#FFE0A0" stroke="#395467" stroke-width="1.8"/>
+<text x="259.0" y="131.56" font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">C</text>
+</g>
+<g id="op-3">
+<ellipse cx="357.0" cy="120.0" rx="40.0" ry="40.0" fill="#D6CDF4" stroke="#395467" stroke-width="1.8"/>
+<text x="357.0" y="131.56" font-size="34" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Σ</text>
+</g>
+</svg>

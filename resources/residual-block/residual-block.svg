@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<g id="edge-in-fn">
+<path d="M151 149.0L141.8 153.324L141.8 144.676Z" fill="#395467"/>
+<polyline points="94,149.0 141.8,149.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-fn-sum">
+<path d="M323 149.0L313.8 153.324L313.8 144.676Z" fill="#395467"/>
+<polyline points="267,149.0 313.8,149.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-in-skip">
+<path d="M163 53.0L153.8 57.324L153.8 48.676Z" fill="#395467"/>
+<polyline points="59.0,122 59.0,53.0 153.8,53.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-skip-sum">
+<path d="M351.0 121L346.676 111.8L355.324 111.8Z" fill="#395467"/>
+<polyline points="256,53.0 351.0,53.0 351.0,111.8" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="in">
+<rect x="24" y="122" width="70" height="54" rx="8.1" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+<text x="59.0" y="155.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">x</text>
+</g>
+<g id="fn">
+<rect x="151" y="117" width="116" height="64" rx="9.6" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="209.0" y="155.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">F(x)</text>
+</g>
+<g id="sum">
+<ellipse cx="351.0" cy="149.0" rx="28.0" ry="28.0" fill="#FFE0A0" stroke="#395467" stroke-width="1.8"/>
+<text x="351.0" y="159.2" font-size="30" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">+</text>
+</g>
+<g id="skip">
+<rect x="163" y="32" width="93" height="42" rx="6.3" fill="#FFFFFF" stroke="#395467" stroke-width="1.8"/>
+<text x="209.5" y="58.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Skip</text>
+</g>
+</svg>

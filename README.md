@@ -1,0 +1,159 @@
+<div align="center">
+
+<img src="assets/affiliations.png" width="570" alt="香港中文大学（深圳）与城市韧性与人工智能实验室（URAI Lab）">
+
+<strong>简体中文</strong> · <a href="README.en.md">English</a>
+
+<img src="assets/readme-banner.png" width="920" alt="PaperFig Hub。右侧展示 UQLM 多模型并行评审的技术路线图">
+
+# PaperFig Hub
+
+<a href="#图型与双格式下载"><img src="assets/badge-figures.png" height="20" alt="8 种图型"></a>
+<a href="#收录与检查"><img src="assets/badge-years.png" height="20" alt="CCF A 2025–2026"></a>
+<a href="#图型与双格式下载"><img src="assets/badge-formats.png" height="20" alt="可编辑 PowerPoint 与 draw.io"></a>
+<a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="图库 JSON 索引"></a>
+
+[机制图库](#机制图库) · [配色中心](#配色中心) · [通用模板中心](#通用模板中心) · [素材中心](#素材中心) · [下载重绘 Skill ↓](skills/recreate-method-diagram.zip) · [使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始)
+
+</div>
+
+## 机制图库
+
+面向硕博生和科研人员的科研绘图资源库。按图型、刊会、年份、用途或配色筛选机制图，核对论文原图、PowerPoint 与 draw.io 重绘版，下载可编辑源文件。
+
+![PaperFig Hub 首页，包含图型筛选、配色和双格式下载](assets/gallery-preview.png)
+
+## 配色中心
+
+在[本地配色中心](index.html#palettes)切换重绘配色与原图高频色。支持色系筛选、近似色排序、单色或整组 HEX 复制、下载含来源和色值的 SVG 色卡。
+
+## 通用模板中心
+
+六套独立设计的流程图和架构图模板。点击名称预览 SVG。通用模板与素材单独收录，不计入论文图数。
+
+| 名称 | 可编辑文件 |
+| --- | --- |
+| [多分支融合](resources/parallel-fusion/parallel-fusion.svg) | [PPTX](resources/parallel-fusion/parallel-fusion.pptx) · [draw.io](resources/parallel-fusion/parallel-fusion.drawio) · [SVG](resources/parallel-fusion/parallel-fusion.svg) |
+| [三阶段技术路线](resources/research-stages/research-stages.svg) | [PPTX](resources/research-stages/research-stages.pptx) · [draw.io](resources/research-stages/research-stages.drawio) · [SVG](resources/research-stages/research-stages.svg) |
+| [迭代优化闭环](resources/feedback-loop/feedback-loop.svg) | [PPTX](resources/feedback-loop/feedback-loop.pptx) · [draw.io](resources/feedback-loop/feedback-loop.drawio) · [SVG](resources/feedback-loop/feedback-loop.svg) |
+| [双路径对照](resources/paired-paths/paired-paths.svg) | [PPTX](resources/paired-paths/paired-paths.pptx) · [draw.io](resources/paired-paths/paired-paths.drawio) · [SVG](resources/paired-paths/paired-paths.svg) |
+| [编码器与解码器](resources/encoder-decoder/encoder-decoder.svg) | [PPTX](resources/encoder-decoder/encoder-decoder.pptx) · [draw.io](resources/encoder-decoder/encoder-decoder.drawio) · [SVG](resources/encoder-decoder/encoder-decoder.svg) |
+| [分层系统架构](resources/layered-system/layered-system.svg) | [PPTX](resources/layered-system/layered-system.pptx) · [draw.io](resources/layered-system/layered-system.drawio) · [SVG](resources/layered-system/layered-system.svg) |
+
+## 素材中心
+
+### 论文组件
+
+点击组件名预览，点击图号查看完整原图。改编时请保留[原作署名与许可](ATTRIBUTION.md)，并注明改动。
+
+| 组件 | 来源图 | 可编辑文件 |
+| --- | --- | --- |
+| [分层流水线时序](resources/pipeline-timing/pipeline-timing.svg) | [ACL 2026 · Fig. 6](figures/comet-parallel/reference.png) | [PPTX](resources/pipeline-timing/pipeline-timing.pptx) · [draw.io](resources/pipeline-timing/pipeline-timing.drawio) · [SVG](resources/pipeline-timing/pipeline-timing.svg) |
+| [交叉注意力旁路](resources/attention-bypass/attention-bypass.svg) | [ACL 2026 · Fig. 4](figures/catmod/reference.png) | [PPTX](resources/attention-bypass/attention-bypass.pptx) · [draw.io](resources/attention-bypass/attention-bypass.drawio) · [SVG](resources/attention-bypass/attention-bypass.svg) |
+| [草稿词元验证](resources/draft-verification/draft-verification.svg) | [ACL 2025 · Fig. 2](figures/edd/reference.png) | [PPTX](resources/draft-verification/draft-verification.pptx) · [draw.io](resources/draft-verification/draft-verification.drawio) · [SVG](resources/draft-verification/draft-verification.svg) |
+| [语音与译文交错输入](resources/interleaved-context/interleaved-context.svg) | [ACL 2026 · Fig. 1](figures/hpo/reference.png) | [PPTX](resources/interleaved-context/interleaved-context.pptx) · [draw.io](resources/interleaved-context/interleaved-context.drawio) · [SVG](resources/interleaved-context/interleaved-context.svg) |
+| [多模型评审打分](resources/judge-verdict/judge-verdict.svg) | [JMLR 2026 · Fig. 3](figures/uqlm/reference.png) | [PPTX](resources/judge-verdict/judge-verdict.pptx) · [draw.io](resources/judge-verdict/judge-verdict.drawio) · [SVG](resources/judge-verdict/judge-verdict.svg) |
+| [回答验证与奖励](resources/reward-verifier/reward-verifier.svg) | [ACL 2026 · Fig. 1](figures/rifl/reference.png) | [PPTX](resources/reward-verifier/reward-verifier.pptx) · [draw.io](resources/reward-verifier/reward-verifier.drawio) · [SVG](resources/reward-verifier/reward-verifier.svg) |
+| [候选回答相似度](resources/pairwise-similarity/pairwise-similarity.svg) | [JMLR 2026 · Fig. 1](figures/uqlm-black/reference.png) | [PPTX](resources/pairwise-similarity/pairwise-similarity.pptx) · [draw.io](resources/pairwise-similarity/pairwise-similarity.drawio) · [SVG](resources/pairwise-similarity/pairwise-similarity.svg) |
+| [逐词元概率标注](resources/token-probabilities/token-probabilities.svg) | [JMLR 2026 · Fig. 2](figures/uqlm-white/reference.png) | [PPTX](resources/token-probabilities/token-probabilities.pptx) · [draw.io](resources/token-probabilities/token-probabilities.drawio) · [SVG](resources/token-probabilities/token-probabilities.svg) |
+
+### 通用素材
+
+| 名称 | 可编辑文件 |
+| --- | --- |
+| [多通道特征图](resources/feature-stack/feature-stack.svg) | [PPTX](resources/feature-stack/feature-stack.pptx) · [draw.io](resources/feature-stack/feature-stack.drawio) · [SVG](resources/feature-stack/feature-stack.svg) |
+| [词元序列](resources/token-strip/token-strip.svg) | [PPTX](resources/token-strip/token-strip.pptx) · [draw.io](resources/token-strip/token-strip.drawio) · [SVG](resources/token-strip/token-strip.svg) |
+| [注意力矩阵](resources/attention-grid/attention-grid.svg) | [PPTX](resources/attention-grid/attention-grid.pptx) · [draw.io](resources/attention-grid/attention-grid.drawio) · [SVG](resources/attention-grid/attention-grid.svg) |
+| [图像分块](resources/patch-grid/patch-grid.svg) | [PPTX](resources/patch-grid/patch-grid.pptx) · [draw.io](resources/patch-grid/patch-grid.drawio) · [SVG](resources/patch-grid/patch-grid.svg) |
+| [图网络](resources/graph-network/graph-network.svg) | [PPTX](resources/graph-network/graph-network.pptx) · [draw.io](resources/graph-network/graph-network.drawio) · [SVG](resources/graph-network/graph-network.svg) |
+| [全连接网络](resources/neural-layers/neural-layers.svg) | [PPTX](resources/neural-layers/neural-layers.pptx) · [draw.io](resources/neural-layers/neural-layers.drawio) · [SVG](resources/neural-layers/neural-layers.svg) |
+| [残差连接](resources/residual-block/residual-block.svg) | [PPTX](resources/residual-block/residual-block.pptx) · [draw.io](resources/residual-block/residual-block.drawio) · [SVG](resources/residual-block/residual-block.svg) |
+| [运算符组](resources/operator-set/operator-set.svg) | [PPTX](resources/operator-set/operator-set.pptx) · [draw.io](resources/operator-set/operator-set.drawio) · [SVG](resources/operator-set/operator-set.svg) |
+| [缓存队列](resources/queue/queue.svg) | [PPTX](resources/queue/queue.pptx) · [draw.io](resources/queue/queue.drawio) · [SVG](resources/queue/queue.svg) |
+| [数据库](resources/data-store/data-store.svg) | [PPTX](resources/data-store/data-store.pptx) · [draw.io](resources/data-store/data-store.drawio) · [SVG](resources/data-store/data-store.svg) |
+| [条件路由](resources/routing-split/routing-split.svg) | [PPTX](resources/routing-split/routing-split.pptx) · [draw.io](resources/routing-split/routing-split.drawio) · [SVG](resources/routing-split/routing-split.svg) |
+| [专家路由](resources/expert-mix/expert-mix.svg) | [PPTX](resources/expert-mix/expert-mix.pptx) · [draw.io](resources/expert-mix/expert-mix.drawio) · [SVG](resources/expert-mix/expert-mix.svg) |
+
+## 重绘与精修技能
+
+[下载重绘 Skill](skills/recreate-method-diagram.zip) · [查看 SKILL.md](skills/recreate-method-diagram/SKILL.md) · [查看改编示例](skills/recreate-method-diagram/references/adapt.md)
+
+解压完整 ZIP，在 Codex 中指定解压后的 `recreate-method-diagram` 目录。包内有论文图例、配色、通用模板及可独立取用的素材。查找与生成副本使用 Python 3.10 以上版本的标准库，可离线运行。
+
+> 用 `$recreate-method-diagram` 画一张技术路线图。三个评审模型分别检查事实、逻辑和引用，再把判断汇总到一个节点。请保留三条独立分支，输出可编辑的 PPTX 和 draw.io。
+
+技能先查 PaperFig Hub，比较候选图的输入、分支和输出。有相似结构就从两份源文件的副本开始，按需求改模块、连线、文字和颜色。找不到合适的结构时从头绘制。指定了已有稿时，优先修改该版本的副本。
+
+- **从原图重绘**。核对图源，整理模块和连线，分别生成可编辑的 PowerPoint 和 draw.io，保留独立照片与视频帧。[双格式重绘流程](skills/recreate-method-diagram/references/redraw.md)
+- **在已有稿上精修**。与原图对照，修正公式、斜排文字、恢复小图及调整线宽，逐项验证连接随动和文字可编辑性。[精修与验收流程](skills/recreate-method-diagram/references/refine.md)
+
+要核对最终版式，请用 PowerPoint 和 draw.io 分别导出预览。改编图请随附生成的 `source.json`，并补记后续修改。
+
+## 图型与双格式下载
+
+<!-- paperfig:catalog -->
+已收录 **10 篇论文中的 14 张机制图**。点击图注标题可核对论文原图。
+
+| 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
+| --- | --- | --- | --- |
+| [NHA Architectural Duality.](figures/nha/reference.png) | 模型结构图，比较同一模型的不同注意力层配置 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.176/) | [PPTX](figures/nha/nha.pptx) · [draw.io](figures/nha/nha.drawio) |
+| [An overview of the Lizard Attention architecture.](figures/lizard/reference.png) | 模型结构图，组合全局线性注意力与局部窗口注意力 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1613/) | [PPTX](figures/lizard/lizard.pptx) · [draw.io](figures/lizard/lizard.drawio) |
+| [Framework of RIFL.](figures/rifl/reference.png) | 训练流程图，用评分标准验证回答并构造训练奖励 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.820/) | [PPTX](figures/rifl/rifl.pptx) · [draw.io](figures/rifl/rifl.drawio) |
+| [Illustration of LLM-as-a-Judge Workflow](figures/uqlm/reference.png) | 技术路线图，汇总多个评审模型的判断 | [JMLR 2026 · Fig. 3](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm/uqlm.pptx) · [draw.io](figures/uqlm/uqlm.drawio) |
+| [Overview of Asymmetric Routing Pathways.](figures/catmod/reference.png) | 模块交互图，比较活跃和饱和词元的路由 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1213/) | [PPTX](figures/catmod/catmod.pptx) · [draw.io](figures/catmod/catmod.drawio) |
+| [Model architecture of HPO.](figures/hpo/reference.png) | 模型结构图，交错输入语音特征与前段译文 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.80/) | [PPTX](figures/hpo/hpo.pptx) · [draw.io](figures/hpo/hpo.drawio) |
+| [Architecture of the global memory mechanism.](figures/comet-global/reference.png) | 模块交互图，在相邻文本块之间传递记忆状态 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-global/comet-global.pptx) · [draw.io](figures/comet-global/comet-global.drawio) |
+| [The architecture of the temporary memory mechanism.](figures/comet-fifo/reference.png) | 模块交互图，演示临时记忆队列的写入与淘汰 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-fifo/comet-fifo.pptx) · [draw.io](figures/comet-fifo/comet-fifo.drawio) |
+| [Our proposed layer-level pipeline parallelism.](figures/comet-parallel/reference.png) | 训练流程图，跨进程传递同一层的状态 | [ACL 2026 · Fig. 6](https://aclanthology.org/2026.acl-long.1779/) | [PPTX](figures/comet-parallel/comet-parallel.pptx) · [draw.io](figures/comet-parallel/comet-parallel.drawio) |
+| [The three-stage annotation and evaluation pipeline.](figures/parita/reference.png) | 数据处理流程图，展示筛选、标注与独立验证三个阶段 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.253/) | [PPTX](figures/parita/parita.pptx) · [draw.io](figures/parita/parita.drawio) |
+| [Illustration of a Black-Box Scorer Workflow](figures/uqlm-black/reference.png) | 技术路线图，比较多条回答的语义一致性 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-black/uqlm-black.pptx) · [draw.io](figures/uqlm-black/uqlm-black.drawio) |
+| [Illustration of a Single-Generation White-Box Scorer Workflow](figures/uqlm-white/reference.png) | 推理流程图，根据单次生成的词元概率估计置信度 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-white/uqlm-white.pptx) · [draw.io](figures/uqlm-white/uqlm-white.drawio) |
+| [Two categories of data dependencies in the attention-MoE pipeline.](figures/foldmoe/reference.png) | 模块交互图，区分阶段间依赖和微批次间依赖 | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.186/) | [PPTX](figures/foldmoe/foldmoe.pptx) · [draw.io](figures/foldmoe/foldmoe.drawio) |
+| [Overview of our proposed Effective Draft Decoder.](figures/edd/reference.png) | 模块交互图，从目标模型向草稿模型传递隐藏状态 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.486/) | [PPTX](figures/edd/edd.pptx) · [draw.io](figures/edd/edd.drawio) |
+<!-- /paperfig:catalog -->
+
+## 从原图看配色
+
+每张图分别记录原图高频色及面积占比，以及重绘文件中颜色对应的角色。点击图库里的色块可复制 HEX。
+
+以 UQLM 为例，重绘用 `#F1FAFE` 标出回答与判断结果、`#F2F3F5` 标出拼接后的问答、`#278754` 标出最终置信度。[查看该图的索引数据](data/catalog.json)
+
+## 收录与检查
+
+1. 核对 CCF A 来源、正式发表年份、原图注、图号、方法段和素材许可。收模型结构、技术路线和其他解释机制的图。机制和样例混排可收，独立结果可视化、柱状图和折线图排除。
+2. 分别在 PowerPoint 和 draw.io 重绘，核查文字、对象与箭头。混排图中的照片及视频帧保留为可替换图片。各自导出预览，检查改字和移动对象。
+3. 记录原图配色、重绘角色色和每张图解释的机制。复核出处、改编说明与可编辑文件后加入图库。
+
+## 快速开始
+
+双击 [index.html](index.html) 可离线浏览。也可以用下面的命令启动本地服务。
+
+```sh
+python -m http.server 8000
+```
+
+随后打开 [本地图谱](http://127.0.0.1:8000/)。目录可直接用作静态站点的根目录，GitHub Pages 的配置见[官方文档](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
+
+## 仓库结构
+
+```text
+index.html          图库
+figures/            按图保存原图、预览和可编辑文件
+resources/          独立模板、绘图组件与三种矢量格式
+data/catalog.json   AI 可读索引
+llms.txt            索引字段说明
+skills/             重绘 Skill、离线图库包及双格式编辑脚本
+ATTRIBUTION.md      原作者、论文出处、图号、许可和改动
+```
+
+## 署名与参考
+
+每张图的作者、论文链接、图号、CC BY 4.0 依据和改动记录见[署名清单](ATTRIBUTION.md)。
+
+项目署名使用港中深及 URAI Lab 标识。校标取自[香港中文大学（深圳）官网](https://www.cuhk.edu.cn/zh-hans)。
+
+图库的入口和分类思路参考了 [CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery)。
+
+---
+
+<p align="center">Presented by <strong>Foster Chen</strong> and <strong>Haiyan Hao</strong></p>

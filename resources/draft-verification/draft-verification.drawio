@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="draft-verification" name="draft-verification" attribution="Adapted from Zheng &amp; Wang · ACL 2025 · Fig. 2 · doi.org/10.18653/v1/2025.acl-long.486 · © ACL 2025 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/&#10;Huanran Zheng, Xiaoling Wang&#10;Faster Speculative Decoding via Effective Draft Decoder with Pruned Candidate Tree&#10;Overview of our proposed Effective Draft Decoder.&#10;https://aclanthology.org/2025.acl-long.486/&#10;https://creativecommons.org/licenses/by/4.0/&#10;保留双栏层次、状态传递和词元次序。用可编辑下标和符号表示词元及判断。PPT 中同一层的多条竖箭头是独立线条。&#10;提取验证行和对应的四个判定标记，将被拒绝位置的斜杠改成短横线，保留原始顺序和颜色。">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="420" pageHeight="240" background="#FFFFFF" shadow="0" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="verify" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#FFFFFF;strokeColor=#8799A5;strokeWidth=1.5;dashed=1;shadow=0;">
+          <mxGeometry as="geometry" x="16" y="97" width="388" height="94" />
+        </mxCell>
+        <mxCell id="verify-label" parent="1" vertex="1" value="Step N-1&#10;Verify" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#253746;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="23" y="110" width="86" height="68" />
+        </mxCell>
+        <mxCell id="accept2" parent="1" vertex="1" value="✓" style="shape=ellipse;perimeter=ellipsePerimeter;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fontStyle=1;fillColor=#47AE53;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="122" y="31" width="48" height="48" />
+        </mxCell>
+        <mxCell id="verify2" parent="1" vertex="1" value="t₆" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#253746;fontStyle=1;fillColor=#FAE0D5;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="119" y="118" width="54" height="52" />
+        </mxCell>
+        <mxCell id="accept3" parent="1" vertex="1" value="✓" style="shape=ellipse;perimeter=ellipsePerimeter;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fontStyle=1;fillColor=#47AE53;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="193" y="31" width="48" height="48" />
+        </mxCell>
+        <mxCell id="verify3" parent="1" vertex="1" value="t₇" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#253746;fontStyle=1;fillColor=#FAE0D5;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="190" y="118" width="54" height="52" />
+        </mxCell>
+        <mxCell id="accept4" parent="1" vertex="1" value="×" style="shape=ellipse;perimeter=ellipsePerimeter;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fontStyle=1;fillColor=#F44135;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="264" y="31" width="48" height="48" />
+        </mxCell>
+        <mxCell id="verify4" parent="1" vertex="1" value="–" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#253746;fontStyle=1;fillColor=#FAE0D5;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="261" y="118" width="54" height="52" />
+        </mxCell>
+        <mxCell id="accept5" parent="1" vertex="1" value="×" style="shape=ellipse;perimeter=ellipsePerimeter;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=28;fontColor=#FFFFFF;fontStyle=1;fillColor=#F44135;strokeColor=none;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="335" y="31" width="48" height="48" />
+        </mxCell>
+        <mxCell id="verify5" parent="1" vertex="1" value="–" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=21;fontColor=#253746;fontStyle=1;fillColor=#FAE0D5;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="332" y="118" width="54" height="52" />
+        </mxCell>
+        <mxCell id="source-credit" parent="1" vertex="1" value="Adapted from Zheng &amp; Wang · ACL 2025 · Fig. 2 · CC BY 4.0" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=9.5;fontColor=#4D6478;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=0;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="2" y="218" width="416" height="18" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PaperFig Hub 为科研人员提供 CCF A 论文机制图、原图配色、通用模板与可编辑科研绘图素材，支持 PowerPoint、draw.io 和 SVG。">
+  <title>PaperFig Hub</title>
+  <link rel="stylesheet" href="assets/gallery.css">
+  <link rel="alternate" type="application/json" href="data/catalog.json" title="机制图索引">
+  <script src="data/catalog.js" defer></script>
+  <script src="resources/catalog.js" defer></script>
+  <script src="assets/gallery.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="./index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="25" height="25" fill="none">
+            <path d="M9 12h3m0 0V7h3.5M12 12v5h3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="3" y="9" width="6" height="6" rx="1.25" fill="currentColor"/>
+            <rect x="15.5" y="4.5" width="5.5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+            <rect x="15.5" y="14.5" width="5.5" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="brand-name" lang="en">PaperFig <span>Hub</span></span>
+      </a>
+      <div class="institution-marks" role="group" aria-label="机构标识">
+        <img class="university-mark" src="assets/cuhk-shenzhen.png" width="697" height="100" alt="香港中文大学（深圳）">
+        <img class="lab-mark" src="assets/urai-lab.png" width="1956" height="804" alt="城市韧性与人工智能实验室 · URAI Lab">
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="wrap intro" aria-labelledby="page-title">
+      <div class="intro-copy">
+        <p class="kicker">CCF A 人工智能 · 2025–2026</p>
+        <h1 id="page-title" lang="en">PaperFig <span>Hub</span></h1>
+        <p class="description">查找顶会顶刊的论文机制图，提取配色，选用技术路线模板和科研绘图素材。在 PowerPoint 或 draw.io 中直接编辑。</p>
+        <div class="actions">
+          <a class="primary" href="#library">浏览机制图 <span aria-hidden="true">↓</span></a>
+          <a class="quiet" href="skills/recreate-method-diagram.zip" download title="先在 PaperFig Hub 查找相似图，再改编 PowerPoint 和 draw.io 源文件">下载重绘 Skill <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="feature">
+        <button class="feature-button" data-open="uqlm" data-initial-view="ppt" type="button" aria-label="打开 UQLM 技术路线图">
+          <img src="figures/uqlm/ppt.png" alt="同一组问答分给多个评审模型，评审分数汇总为置信度">
+        </button>
+        <figcaption><span>UQLM · 多模型评审流程</span><span>JMLR 2026 · Fig. 3</span></figcaption>
+      </figure>
+    </section>
+    <nav class="wrap hub-nav" id="library" aria-label="资源分类">
+      <a href="#library" data-hub="library" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>机制图库<span></span></a>
+      <a href="#palettes" data-hub="palettes"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="18" rx="2"/><path d="m9 10 7-7 4 4-11 11M13 15h8v6H6M6 17v.5"/></svg>配色中心<span></span></a>
+      <a href="#templates" data-hub="templates"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M10 9v11"/></svg>通用模板中心<span></span></a>
+      <a href="#components" data-hub="components"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>素材中心<span></span></a>
+    </nav>
+    <section class="wrap library" id="figure-panel" aria-label="机制图库">
+      <div class="library-heading"><p>论文原图与可编辑重绘</p><p id="count" aria-live="polite"></p></div>
+      <div class="finder">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="query" type="search" aria-label="搜索机制图" placeholder="搜方法、用途、作者或 HEX 色值"><kbd aria-hidden="true">/</kbd></label>
+        <div class="filters">
+          <select id="venue" aria-label="刊会"><option value="">全部刊会</option></select>
+          <select id="year" aria-label="年份"><option value="">全部年份</option></select>
+          <select id="palette" aria-label="配色"><option value="">全部配色</option></select>
+        </div>
+      </div>
+      <div class="categories"><div id="types" role="group" aria-label="图型"></div><button id="reset" class="reset" type="button" hidden>清除筛选</button></div>
+      <div id="grid">
+        <p class="empty">图库尚未载入。请启用 JavaScript 并确认 data/catalog.js 文件可用，或查看 <a href="data/catalog.json">JSON 索引</a>。</p>
+      </div>
+    </section>
+    <section class="wrap center" id="resource-panel" aria-label="绘图资源" hidden>
+      <div class="library-heading"><p id="resource-label"></p><p id="resource-count" aria-live="polite"></p></div>
+      <div class="finder">
+        <label class="search"><span aria-hidden="true">⌕</span><input id="resource-query" type="search" aria-label="搜索当前资源"><kbd aria-hidden="true">/</kbd></label>
+        <div class="filters" id="color-controls">
+          <select id="color-set" aria-label="色板来源"><option value="roles">重绘配色</option><option value="top_pixels">原图高频色</option></select>
+          <label class="color-picker"><input type="color" id="near-color" value="#85b6b5">相近色优先</label>
+        </div>
+        <button class="reset" id="resource-reset" hidden>清除筛选</button>
+      </div>
+      <div id="resource-groups" role="group" aria-label="资源筛选"></div>
+      <div id="resource-grid"></div>
+    </section>
+  </main>
+  <footer class="wrap footer">
+    <div class="footer-links">
+      <span>依据 CCF 目录整理的独立项目</span>
+      <nav aria-label="页脚导航"><a href="README.md">项目说明</a><a href="data/catalog.json">JSON 索引</a><a href="ATTRIBUTION.md">署名与素材许可</a></nav>
+    </div>
+    <p class="presenter" lang="en">Presented by <strong>Foster Chen</strong> and <strong>Haiyan Hao</strong></p>
+  </footer>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <p id="notice" class="notice" role="status" hidden></p>
+</body>
+</html>

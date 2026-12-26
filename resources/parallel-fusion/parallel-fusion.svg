@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420">
+<g id="edge-source-branch-1">
+<path d="M250 108.0L240.8 112.324L240.8 103.676Z" fill="#395467"/>
+<polyline points="165,220.0 207.5,220.0 207.5,108.0 240.8,108.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-branch-1-fusion">
+<path d="M525 220.0L515.8 224.324L515.8 215.676Z" fill="#395467"/>
+<polyline points="420,108.0 472.5,108.0 472.5,220.0 515.8,220.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-source-branch-2">
+<path d="M250 220.0L240.8 224.324L240.8 215.676Z" fill="#395467"/>
+<polyline points="165,220.0 240.8,220.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-branch-2-fusion">
+<path d="M525 220.0L515.8 224.324L515.8 215.676Z" fill="#395467"/>
+<polyline points="420,220.0 515.8,220.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-source-branch-3">
+<path d="M250 332.0L240.8 336.324L240.8 327.676Z" fill="#395467"/>
+<polyline points="165,220.0 207.5,220.0 207.5,332.0 240.8,332.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-branch-3-fusion">
+<path d="M525 220.0L515.8 224.324L515.8 215.676Z" fill="#395467"/>
+<polyline points="420,332.0 472.5,332.0 472.5,220.0 515.8,220.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="edge-fusion-output">
+<path d="M733 220.0L723.8 224.324L723.8 215.676Z" fill="#395467"/>
+<polyline points="663,220.0 723.8,220.0" fill="none" stroke="#395467" stroke-width="2.3" /></g>
+<g id="header-0">
+<text x="96.0" y="41.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">INPUT</text>
+</g>
+<g id="header-1">
+<text x="335.0" y="41.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">BRANCHES</text>
+</g>
+<g id="header-2">
+<text x="594.0" y="41.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">FUSION</text>
+</g>
+<g id="header-3">
+<text x="802.0" y="41.44" font-size="16" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">OUTPUT</text>
+</g>
+<g id="source">
+<rect x="27" y="179" width="138" height="82" rx="12.299999999999999" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="96.0" y="226.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Input</text>
+</g>
+<g id="branch-1">
+<rect x="250" y="73" width="170" height="70" rx="10.5" fill="#BBDCF6" stroke="#395467" stroke-width="1.8"/>
+<text x="335.0" y="114.46000000000001" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Branch A</text>
+</g>
+<g id="branch-2">
+<rect x="250" y="185" width="170" height="70" rx="10.5" fill="#D6CDF4" stroke="#395467" stroke-width="1.8"/>
+<text x="335.0" y="226.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Branch B</text>
+</g>
+<g id="branch-3">
+<rect x="250" y="297" width="170" height="70" rx="10.5" fill="#FFE0A0" stroke="#395467" stroke-width="1.8"/>
+<text x="335.0" y="338.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Branch C</text>
+</g>
+<g id="fusion">
+<rect x="525" y="172" width="138" height="96" rx="14.399999999999999" fill="#A5E1D4" stroke="#395467" stroke-width="1.8"/>
+<text x="594.0" y="226.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Fuse</text>
+</g>
+<g id="output">
+<rect x="733" y="179" width="138" height="82" rx="12.299999999999999" fill="#D0E9BA" stroke="#395467" stroke-width="1.8"/>
+<text x="802.0" y="226.46" font-size="19" font-family="Arial, sans-serif" font-weight="700" fill="#1F3648" text-anchor="middle">Output</text>
+</g>
+</svg>

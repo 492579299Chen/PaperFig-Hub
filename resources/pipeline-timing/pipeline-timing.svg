@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Zhao et al. · ACL 2026 · Fig. 6 · doi.org/10.18653/v1/2026.acl-long.1779 · © ACL 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Runsong Zhao, Shilei Liu, Jiwei Tang, Langming Liu, Haibin Chen, Weidong Zhang, Yujin Yuan, Tong Xiao, Jingbo Zhu, Wenbo Su, Bo Zheng
+CoMeT: Collaborative Memory Transformer for Efficient Long Context Modeling
+Our proposed layer-level pipeline parallelism.
+https://aclanthology.org/2026.acl-long.1779/
+https://creativecommons.org/licenses/by/4.0/
+保留全部 18 个层块和通信方向。底部进程分组用直角括线表示，PPT 和 draw.io 的虚线长度略有差异。
+截取前三层和前四个分块，保留跨进程通信的虚线，将工作进程名放在分块下方。</desc>
+<g id="edge-c0-level0-c1-level0">
+<path d="M158 145.0L152.0 147.82L152.0 142.18Z" fill="#253746"/>
+<polyline points="138,145.0 152.0,145.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c1-level0-c2-level0">
+<path d="M258 145.0L252.0 147.82L252.0 142.18Z" fill="#785817"/>
+<polyline points="218,145.0 252.0,145.0" fill="none" stroke="#785817" stroke-width="1.5" stroke-dasharray="8 6"/></g>
+<g id="edge-c2-level0-c3-level0">
+<path d="M338 145.0L332.0 147.82L332.0 142.18Z" fill="#253746"/>
+<polyline points="318,145.0 332.0,145.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c0-level0-c0-level1">
+<path d="M108.0 104L110.82 110.0L105.18 110.0Z" fill="#253746"/>
+<polyline points="108.0,128 108.0,110.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c0-level1-c1-level1">
+<path d="M158 87.0L152.0 89.82L152.0 84.18Z" fill="#253746"/>
+<polyline points="138,87.0 152.0,87.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c1-level0-c1-level1">
+<path d="M188.0 104L190.82 110.0L185.18 110.0Z" fill="#253746"/>
+<polyline points="188.0,128 188.0,110.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c1-level1-c2-level1">
+<path d="M258 87.0L252.0 89.82L252.0 84.18Z" fill="#785817"/>
+<polyline points="218,87.0 252.0,87.0" fill="none" stroke="#785817" stroke-width="1.5" stroke-dasharray="8 6"/></g>
+<g id="edge-c2-level0-c2-level1">
+<path d="M288.0 104L290.82 110.0L285.18 110.0Z" fill="#253746"/>
+<polyline points="288.0,128 288.0,110.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c2-level1-c3-level1">
+<path d="M338 87.0L332.0 89.82L332.0 84.18Z" fill="#253746"/>
+<polyline points="318,87.0 332.0,87.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c3-level0-c3-level1">
+<path d="M368.0 104L370.82 110.0L365.18 110.0Z" fill="#253746"/>
+<polyline points="368.0,128 368.0,110.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c0-level1-c0-level2">
+<path d="M108.0 46L110.82 52.0L105.18 52.0Z" fill="#253746"/>
+<polyline points="108.0,70 108.0,52.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c0-level2-c1-level2">
+<path d="M158 29.0L152.0 31.82L152.0 26.18Z" fill="#253746"/>
+<polyline points="138,29.0 152.0,29.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c1-level1-c1-level2">
+<path d="M188.0 46L190.82 52.0L185.18 52.0Z" fill="#253746"/>
+<polyline points="188.0,70 188.0,52.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c1-level2-c2-level2">
+<path d="M258 29.0L252.0 31.82L252.0 26.18Z" fill="#785817"/>
+<polyline points="218,29.0 252.0,29.0" fill="none" stroke="#785817" stroke-width="1.5" stroke-dasharray="8 6"/></g>
+<g id="edge-c2-level1-c2-level2">
+<path d="M288.0 46L290.82 52.0L285.18 52.0Z" fill="#253746"/>
+<polyline points="288.0,70 288.0,52.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c2-level2-c3-level2">
+<path d="M338 29.0L332.0 31.82L332.0 26.18Z" fill="#253746"/>
+<polyline points="318,29.0 332.0,29.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="edge-c3-level1-c3-level2">
+<path d="M368.0 46L370.82 52.0L365.18 52.0Z" fill="#253746"/>
+<polyline points="368.0,70 368.0,52.0" fill="none" stroke="#253746" stroke-width="1.5" /></g>
+<g id="level0">
+<text x="39.0" y="150.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Layer 0</text>
+</g>
+<g id="c0-level0">
+<rect x="78" y="128" width="60" height="34" rx="5.1" fill="#EDE2BD" stroke="#253746" stroke-width="1.5"/>
+<text x="108.0" y="150.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=0</text>
+</g>
+<g id="c1-level0">
+<rect x="158" y="128" width="60" height="34" rx="5.1" fill="#EDE2BD" stroke="#253746" stroke-width="1.5"/>
+<text x="188.0" y="150.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=0</text>
+</g>
+<g id="c2-level0">
+<rect x="258" y="128" width="60" height="34" rx="5.1" fill="#93ACCD" stroke="#253746" stroke-width="1.5"/>
+<text x="288.0" y="150.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=1</text>
+</g>
+<g id="c3-level0">
+<rect x="338" y="128" width="60" height="34" rx="5.1" fill="#93ACCD" stroke="#253746" stroke-width="1.5"/>
+<text x="368.0" y="150.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=1</text>
+</g>
+<g id="level1">
+<text x="39.0" y="92.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Layer 1</text>
+</g>
+<g id="c0-level1">
+<rect x="78" y="70" width="60" height="34" rx="5.1" fill="#93ACCD" stroke="#253746" stroke-width="1.5"/>
+<text x="108.0" y="92.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=1</text>
+</g>
+<g id="c1-level1">
+<rect x="158" y="70" width="60" height="34" rx="5.1" fill="#93ACCD" stroke="#253746" stroke-width="1.5"/>
+<text x="188.0" y="92.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=1</text>
+</g>
+<g id="c2-level1">
+<rect x="258" y="70" width="60" height="34" rx="5.1" fill="#F6CDCC" stroke="#253746" stroke-width="1.5"/>
+<text x="288.0" y="92.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=2</text>
+</g>
+<g id="c3-level1">
+<rect x="338" y="70" width="60" height="34" rx="5.1" fill="#F6CDCC" stroke="#253746" stroke-width="1.5"/>
+<text x="368.0" y="92.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=2</text>
+</g>
+<g id="level2">
+<text x="39.0" y="34.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Layer 2</text>
+</g>
+<g id="c0-level2">
+<rect x="78" y="12" width="60" height="34" rx="5.1" fill="#F6CDCC" stroke="#253746" stroke-width="1.5"/>
+<text x="108.0" y="34.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=2</text>
+</g>
+<g id="c1-level2">
+<rect x="158" y="12" width="60" height="34" rx="5.1" fill="#F6CDCC" stroke="#253746" stroke-width="1.5"/>
+<text x="188.0" y="34.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=2</text>
+</g>
+<g id="c2-level2">
+<rect x="258" y="12" width="60" height="34" rx="5.1" fill="#DFAE36" stroke="#253746" stroke-width="1.5"/>
+<text x="288.0" y="34.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=3</text>
+</g>
+<g id="c3-level2">
+<rect x="338" y="12" width="60" height="34" rx="5.1" fill="#DFAE36" stroke="#253746" stroke-width="1.5"/>
+<text x="368.0" y="34.1" font-size="15" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">TS=3</text>
+</g>
+<g id="c0-name">
+<text x="108.0" y="180.08" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Chunk 0</text>
+</g>
+<g id="c1-name">
+<text x="188.0" y="180.08" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Chunk 1</text>
+</g>
+<g id="c2-name">
+<text x="288.0" y="180.08" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Chunk 2</text>
+</g>
+<g id="c3-name">
+<text x="368.0" y="180.08" font-size="12" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Chunk 3</text>
+</g>
+<g id="worker0">
+<rect x="78" y="188" width="140" height="23" rx="3.4499999999999997" fill="#ECF2F6" stroke="none" stroke-width="1.5"/>
+<text x="148.0" y="203.92" font-size="13" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Worker 0</text>
+</g>
+<g id="worker1">
+<rect x="258" y="188" width="140" height="23" rx="3.4499999999999997" fill="#ECF2F6" stroke="none" stroke-width="1.5"/>
+<text x="328.0" y="203.92" font-size="13" font-family="Arial, sans-serif" font-weight="700" fill="#253746" text-anchor="middle">Worker 1</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Zhao et al. · ACL 2026 · Fig. 6 · CC BY 4.0</text>
+</g>
+</svg>

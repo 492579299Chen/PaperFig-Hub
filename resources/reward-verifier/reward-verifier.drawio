@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="reward-verifier" name="reward-verifier" attribution="Adapted from He et al. · ACL 2026 · Fig. 1 · doi.org/10.18653/v1/2026.acl-long.820 · © ACL 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/&#10;Yun He, Wenzhe Li, Hejia Zhang, Songlin Li, Karishma Mandyam, Sopan Khosla, Yuanhao Xiong, Nanshu Wang, Xiaoliang Peng, Beibin Li, Shengjie Bi, Shishir G Patil, Qi Qi, Shengyu Feng, Julian Katz-Samuels, Richard Yuanzhe Pang, Sujan Kumar Gonugondla, Hunter Lang, Yue Yu, Yundi Qian, Maryam Fazel-Zarandi, Licheng Yu, Amine Benhalloum, Hany Hassan Awadalla, Manaal Faruqui&#10;AdvancedIF: Rubric-Based Benchmarking and Reinforcement Learning for Advancing LLM Instruction Following&#10;Framework of RIFL.&#10;https://aclanthology.org/2026.acl-long.820/&#10;https://creativecommons.org/licenses/by/4.0/&#10;原图内的六条标准转为可编辑文本。只保留原图可见的奖励示例，调整卡片堆叠和间隔。底部无箭头曲线表示更新关系，两个编辑器的曲率略有差异。另加署名。&#10;提取回答、验证和奖励三组对象，合并奖励标题与卡片，省略特定样例的评分条件。">
+    <mxGraphModel grid="0" page="1" pageScale="1" pageWidth="420" pageHeight="240" background="#FFFFFF" shadow="0" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="edge-response-verifier" parent="1" edge="1" value="" source="response" target="verifier" style="html=0;edgeStyle=none;rounded=0;curved=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#253746;strokeWidth=2;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-verifier-reward" parent="1" edge="1" value="" source="verifier" target="reward" style="html=0;edgeStyle=none;rounded=0;curved=0;startArrow=none;endArrow=block;endFill=1;strokeColor=#253746;strokeWidth=2;dashed=0;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;exitDx=0;exitDy=0;entryDx=0;entryDy=0;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="response-back2" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#FFF2CC;strokeColor=#75848D;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="23" y="50" width="77" height="102" />
+        </mxCell>
+        <mxCell id="response-back1" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#FFF2CC;strokeColor=#75848D;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="16" y="61" width="91" height="102" />
+        </mxCell>
+        <mxCell id="response" parent="1" vertex="1" value="Response" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#253746;fontStyle=1;fillColor=#FFF2CC;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="9" y="72" width="105" height="102" />
+        </mxCell>
+        <mxCell id="reward-back2" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#EEEEEE;strokeColor=#75848D;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="283" y="50" width="114" height="102" />
+        </mxCell>
+        <mxCell id="reward-back1" parent="1" vertex="1" value="" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=17;fontColor=#000000;fontStyle=1;fillColor=#EEEEEE;strokeColor=#75848D;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="276" y="61" width="128" height="102" />
+        </mxCell>
+        <mxCell id="reward" parent="1" vertex="1" value="Reward Design&#10;and Shaping" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=15;fontColor=#253746;fontStyle=1;fillColor=#EEEEEE;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="269" y="72" width="142" height="102" />
+        </mxCell>
+        <mxCell id="verifier" parent="1" vertex="1" value="Verifier" style="shape=rectangle;rounded=1;arcSize=15;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=16;fontColor=#253746;fontStyle=1;fillColor=#EEEEEE;strokeColor=#253746;strokeWidth=1.5;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="142" y="96" width="99" height="54" />
+        </mxCell>
+        <mxCell id="source-credit" parent="1" vertex="1" value="Adapted from He et al. · ACL 2026 · Fig. 1 · CC BY 4.0" style="shape=rectangle;rounded=0;html=0;align=center;verticalAlign=middle;spacing=0;whiteSpace=nowrap;fontFamily=Arial;fontSize=9.5;fontColor=#4D6478;fontStyle=1;fillColor=none;strokeColor=none;strokeWidth=0;dashed=0;shadow=0;">
+          <mxGeometry as="geometry" x="2" y="218" width="416" height="18" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

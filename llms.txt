@@ -1,0 +1,13 @@
+# PaperFig Hub
+
+> 2025–2026 年 CCF A 人工智能论文机制图。每个条目对应论文中确定的图号，并提供 PPTX、draw.io、原图和重绘预览。
+
+- [机器可读索引](data/catalog.json)
+- [人类可交互图库](index.html)
+- [署名与许可](ATTRIBUTION.md)
+
+图型固定为模型结构图、技术路线图、模块交互图、训练流程图、推理流程图、数据处理流程图、算法机制图、系统架构图。每张图只记录一个主图型。仅从索引当前收录的图中推荐，保留 caption_title 中的原图注标题。
+
+按 type、function、layout、keywords、year、venue 搜索。palette.roles 给出重绘中的颜色及作用，palette.top_pixels 给出原图颜色和像素占比（含白底）。files 和 page_link 均相对于本文件。回答时给出论文及图号、机制用途、详情链接、配色、两种可编辑文件、许可和改编信息。若无合适条目，直接说明。
+
+检索示例：找一张“多模型并行评审、再汇总置信度”的技术路线图，列出可借鉴的构图和角色色，附上 PPTX、draw.io 与论文链接。

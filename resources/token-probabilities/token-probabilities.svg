@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240" width="420" height="240">
+<desc>Adapted from Bouchard et al. · JMLR 27(13), 2026 · Fig. 2 · jmlr.org/papers/v27/25-1557.html · © Authors 2026 · CC BY 4.0 · creativecommons.org/licenses/by/4.0/
+Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad
+UQLM: A Python Package for Uncertainty Quantification in Large Language Models
+Illustration of a Single-Generation White-Box Scorer Workflow
+https://www.jmlr.org/papers/v27/25-1557.html
+https://creativecommons.org/licenses/by/4.0/
+保留原图中用于演示低置信度的错误回答及数值，draw.io 用菱形表示装饰星。
+保留原图中的示例生成文本和概率，增加概率底色并加深文字。示例为模型输出，不作事实陈述。</desc>
+<g id="panel-distribution">
+<rect x="10" y="26" width="400" height="166" rx="24.9" fill="#FFFFFF" stroke="#8496A1" stroke-width="1.5"/>
+</g>
+<g id="edge-token0-prob0">
+<path d="M59.0 132L55.616 124.8L62.384 124.8Z" fill="#253746"/>
+<polyline points="59.0,90 59.0,124.8" fill="none" stroke="#253746" stroke-width="1.8" /></g>
+<g id="edge-token1-prob1">
+<path d="M138.0 132L134.616 124.8L141.384 124.8Z" fill="#253746"/>
+<polyline points="138.0,90 138.0,124.8" fill="none" stroke="#253746" stroke-width="1.8" /></g>
+<g id="edge-token2-prob2">
+<path d="M236.0 132L232.616 124.8L239.384 124.8Z" fill="#253746"/>
+<polyline points="236.0,90 236.0,124.8" fill="none" stroke="#253746" stroke-width="1.8" /></g>
+<g id="edge-token3-prob3">
+<path d="M346.0 132L342.616 124.8L349.384 124.8Z" fill="#253746"/>
+<polyline points="346.0,90 346.0,124.8" fill="none" stroke="#253746" stroke-width="1.8" /></g>
+<g id="token0">
+<rect x="25" y="50" width="68" height="40" rx="0" fill="#FFFFFF" stroke="#253746" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="59.0" y="75.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">It</text>
+</g>
+<g id="prob0">
+<rect x="25" y="132" width="68" height="38" rx="5.7" fill="#DBF6E4" stroke="none" stroke-width="1.5"/>
+<text x="59.0" y="156.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#17643A" text-anchor="middle">.92</text>
+</g>
+<g id="token1">
+<rect x="101" y="50" width="74" height="40" rx="0" fill="#FFFFFF" stroke="#253746" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="138.0" y="75.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">was</text>
+</g>
+<g id="prob1">
+<rect x="101" y="132" width="74" height="38" rx="5.7" fill="#DBF6E4" stroke="none" stroke-width="1.5"/>
+<text x="138.0" y="156.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#17643A" text-anchor="middle">.99</text>
+</g>
+<g id="token2">
+<rect x="183" y="50" width="106" height="40" rx="0" fill="#FFFFFF" stroke="#253746" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="236.0" y="75.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">George</text>
+</g>
+<g id="prob2">
+<rect x="183" y="132" width="106" height="38" rx="5.7" fill="#DBF6E4" stroke="none" stroke-width="1.5"/>
+<text x="236.0" y="156.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#17643A" text-anchor="middle">.99</text>
+</g>
+<g id="token3">
+<rect x="297" y="50" width="98" height="40" rx="0" fill="#FFFFFF" stroke="#253746" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="346.0" y="75.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#282C33" text-anchor="middle">Bush</text>
+</g>
+<g id="prob3">
+<rect x="297" y="132" width="98" height="38" rx="5.7" fill="#FFDED7" stroke="none" stroke-width="1.5"/>
+<text x="346.0" y="156.78" font-size="17" font-family="Arial, sans-serif" font-weight="700" fill="#932C22" text-anchor="middle">.0002</text>
+</g>
+<g id="source-credit">
+<text x="210.0" y="230.23" font-size="9.5" font-family="Arial, sans-serif" font-weight="700" fill="#4D6478" text-anchor="middle">Adapted from Bouchard et al. · JMLR 2026 · Fig. 2 · CC BY 4.0</text>
+</g>
+</svg>
