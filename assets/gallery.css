@@ -91,6 +91,12 @@ kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; color: 
 .footer { border-top: 1px solid var(--line); margin-top: 32px; padding-block: 16px 24px; font-size: 15px; color: var(--muted); }
 .footer-links, .footer-links nav { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .footer-links { justify-content: space-between; }
+.rights-note { margin-top: 12px; line-height: 1.7; text-wrap: pretty; }
+.credit-row { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 15px; color: var(--forest); }
+.credit-row button { background: #f0f6ea; border: 1px solid #cfdbcb; border-radius: 6px; padding: 5px 10px; font-weight: 600; }
+.credit-row button:hover { border-color: var(--forest); }
+.credit-row span { flex-basis: 100%; line-height: 1.5; overflow-wrap: anywhere; }
+.credit-row textarea { flex-basis: 100%; min-width: 0; padding: 8px; font: inherit; resize: vertical; }
 .presenter { margin-top: 20px; text-align: center; text-wrap: balance; }
 .presenter strong { color: var(--ink); white-space: nowrap; }
 dialog { border: 0; border-radius: 14px; padding: 0; width: min(1120px, calc(100vw - 28px)); max-height: 92vh; color: var(--ink); }

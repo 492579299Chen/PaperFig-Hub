@@ -96,12 +96,34 @@ function assetLinks(r) {
     `<a class="download" ${assetAttr(path+'.'+ext,'href')} download="${r.id}.${ext}"><span aria-hidden="true">↓</span>${label}</a>`).join('') + '</div>';
 }
 
+function creditText(f, component) {
+  return [
+    `${f.authors}. ${f.title}. ${f.edition}, Fig. ${f.figure}. ${f.url}`,
+    f.copyright,
+    `${f.license} · ${f.license_link} · ${f.license_evidence}`,
+    `PaperFig Hub 重绘（https://492579299chen.github.io/PaperFig-Hub/#${f.id}）　${f.changes}`,
+    component && `组件「${component.name}」　${component.origin.changes}`
+  ].filter(Boolean).join('\n');
+}
+
+function creditRow(f) {
+  const holder = f.copyright === `© ${f.year} ${f.authors}`
+    ? `© ${f.year} 原论文作者（见作者名单）` : f.copyright;
+  return `<div class="credit-row">
+    <span>${escape(holder || '版权归属详见原论文')}</span>
+    <button type="button" data-credit="${escape(f.id)}">复制署名</button>
+    <a class="text-link" href="${escape(f.license_link)}" target="_blank" rel="noopener">${escape(f.license)}</a>
+    <a class="text-link" href="${escape(f.license_evidence)}" target="_blank" rel="noopener">许可依据 ↗</a>
+  </div>`;
+}
+
 function originInfo(r) {
   const f = byId.get(r.origin?.figure_id);
   if (!f) return '';
   return `<section class="asset-origin">
     <div><a class="text-link" href="#${escape(f.id)}" target="_blank" rel="noopener">查看完整机制图 ↗</a>
-    · ${meta(f)} · <a class="text-link" href="${escape(f.license_link)}" target="_blank" rel="noopener">${escape(f.license)}</a></div>
+    · ${meta(f)}</div>
+    ${creditRow(f)}
     <p>${escape(r.origin.changes)}</p>
     <p><a class="text-link" href="${escape(f.url)}" target="_blank" rel="noopener">${escape(f.title)}</a><br>${escape(f.authors)}</p>
     </section>`;
@@ -164,7 +186,7 @@ function savePalette(f) {
   const h=126+59*items.length;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="${h}" viewBox="0 0 1000 ${h}">
     <title>${escape(f.name)} · ${escape(f.palette.name)}</title>
-    <desc>${escape(f.authors)} · ${escape(f.url)} · ${escape(f.license)} · ${escape(f.license_link)}</desc>
+    <desc>${escape(creditText(f))}</desc>
     <rect width="1000" height="${h}" fill="#fff"/>
     <g font-family="Palatino Linotype, FangSong_GB2312, serif" font-size="20" fill="#1b332e">
     <text x="24" y="35" font-size="25" font-weight="bold">PaperFig Hub · ${escape(f.palette.name)} · ${dataKey()==='roles'?'重绘配色':'原图高频色'}</text>
@@ -362,7 +384,7 @@ function openFigure(id, initialView = 'reference') {
     '<div class="view-links"><a class="palette-label" id="full-image" target="_blank" rel="noopener">打开大图 ↗</a>' +
     (location.protocol==='file:' ? '' : '<button class="source-link" data-share>复制图链接</button>') + '</div></section>' +
     '<section class="details"><p class="meta">' + meta(figure) + '</p><h2 id="detail-title">' +
-    escape(originalTitle(figure)) + '</h2><p>' + escape(figure.function) + '</p>' + downloads(figure) +
+    escape(originalTitle(figure)) + '</h2><p>' + escape(figure.function) + '</p>' + downloads(figure) + creditRow(figure) +
     derivedLinks(id) + '<h3>布局</h3><p>' + escape(figure.layout) + '</p>' +
     detailedColors(figure.palette.roles, '重绘配色与用途') + detailedColors(figure.palette.top_pixels, '原图高频色') +
     '<p>' + escape(figure.palette.measurement) + '</p>' +
@@ -372,8 +394,7 @@ function openFigure(id, initialView = 'reference') {
     '<h3>论文与署名</h3><p><a class="text-link" href="' + escape(figure.url) + '" target="_blank" rel="noopener">' +
     escape(figure.title) + '</a><br>' + escape(figure.authors) + '<br>' + escape(figure.section) +
     ' · <a class="text-link" href="' + escape(figure.pdf) + '#page=' + figure.page + '" target="_blank" rel="noopener">PDF 第 ' +
-    figure.page + ' 页</a> · <a class="text-link" href="' + escape(figure.license_link) + '">' + escape(figure.license) +
-    '</a></p>' + relatedFigures(figure) + '</section></div>';
+    figure.page + ' 页</a></p>' + relatedFigures(figure) + '</section></div>';
   opened = id;
   switchView(initialView);
   if (!modal.open) modal.showModal();
@@ -421,6 +442,19 @@ async function copyText(value, label=value) {
   }
   const notice = get('notice');
   (modal.open ? modal : document.body).append(notice);
+  if (!copied && label==='署名') {
+    const row = modal.querySelector('.credit-row');
+    if (row) {
+      const field = row.querySelector('textarea') || document.createElement('textarea');
+      field.setAttribute('aria-label','署名内容，请手动复制');
+      field.readOnly = true;
+      field.rows = 5;
+      field.value = value;
+      row.append(field);
+      field.select();
+      value = '已选中署名，请手动复制';
+    }
+  }
   notice.textContent = copied ? '已复制' + (label===value ? ' ' : '') + label : value;
   notice.hidden = false;
   clearTimeout(noticeTimer);
@@ -529,6 +563,10 @@ document.addEventListener('click', event => {
     switchView(current==='reference' ? 'ppt' : current, get('paired').hidden);
   }
   if (button.dataset.view) switchView(button.dataset.view,button.dataset.view!=='reference' && !get('paired').hidden);
+  if (button.dataset.credit) {
+    const source = byId.get(button.dataset.credit);
+    if (source) copyText(creditText(source, assetsById.get(opened)), '署名');
+  }
   if (button.hasAttribute('data-share')) {
     const url = new URL(location.href);
     url.search='';

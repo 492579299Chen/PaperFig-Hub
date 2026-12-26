@@ -21,7 +21,7 @@
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
-[Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start)
+[Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start) · [Copyright](#copyright)
 
 </div>
 
@@ -149,9 +149,17 @@ Open the [local gallery](http://127.0.0.1:8000/).
 - The gallery is now [live on GitHub Pages](https://492579299chen.github.io/PaperFig-Hub/). Compare originals with editable redraws and share individual figures.
 - Eight [paper components](https://492579299chen.github.io/PaperFig-Hub/#components) link back to their source diagrams, credits and adaptation notes.
 
-## Attribution
+## Copyright
 
-See the [attribution record](ATTRIBUTION.md) for authors, paper links, figure numbers, CC BY 4.0 evidence, and descriptions of changes. The entry points and browsing layout were inspired by [CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery).
+**Copyright in the original papers and figures remains with their publishers, authors or other rights holders.** PaperFig Hub curates figure excerpts, produces editable vector redraws and provides diagram components. We claim no copyright in the originals.
+
+Check the [credits and license for each figure](ATTRIBUTION.md). The ACL papers here follow [ACL’s copyright notice](https://aclanthology.org/faq/copyright/). The [UQLM paper](https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1) credits its authors as copyright holders. When sharing material covered by [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit the authors, link the source and license, retain supplied notices and previous modification notes, and identify your own changes. You can copy credits from each figure or paper component.
+
+Paper licenses do not automatically cover separately credited material, institutional marks, standalone templates or project code. No endorsement is implied. To request a correction, rights review or removal, open a [GitHub issue](https://github.com/492579299Chen/PaperFig-Hub/issues) with the paper link, figure number and concern. Please keep private documents out of public issues.
+
+## Acknowledgments
+
+The entry points and browsing layout were inspired by [CNS Paper Figure Gallery](https://github.com/daydayup-xq/cns-paper-figure-gallery).
 
 The university mark is from the [CUHK-Shenzhen website](https://www.cuhk.edu.cn/zh-hans).
 

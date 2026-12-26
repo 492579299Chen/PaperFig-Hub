@@ -94,9 +94,16 @@ def paths(root, row):
     return result
 
 
+def source_credit(row):
+    credit = {k: row[k] for k in ('id', 'title', 'authors', 'caption_title', 'venue', 'year', 'figure',
+                                  'url', 'license', 'license_link', 'license_evidence', 'changes')}
+    credit['copyright'] = row.get('copyright', '')
+    return credit
+
+
 def summary(root, row):
-    entry = {k: row[k] for k in ('id', 'name', 'type', 'function', 'layout', 'transfer',
-                                 'caption_title', 'venue', 'year', 'figure', 'url')}
+    entry = source_credit(row)
+    entry.update({k: row[k] for k in ('name', 'type', 'function', 'layout', 'transfer')})
     entry['roles'] = row['palette']['roles']
     entry['files'] = {k: str(v) for k, v in paths(root, row).items() if k != 'thumb'}
     return entry
@@ -216,9 +223,8 @@ def adapt(root, row, out, edits):
         ppt_data, draw_data = edited_presentation(files['pptx'], xml(ppt)), xml(draw)
     else:
         ppt_data, draw_data = files['pptx'].read_bytes(), files['drawio'].read_bytes()
-    record = {k: row[k] for k in ('id', 'title', 'caption_title', 'authors', 'edition', 'figure', 'page',
-                                  'url', 'license', 'license_link', 'license_evidence', 'changes',
-                                  'type', 'function', 'palette')}
+    record = source_credit(row)
+    record.update({k: row[k] for k in ('edition', 'page', 'type', 'function', 'palette')})
     record.update(library='PaperFig Hub', adaptation={'labels': names, 'colors': colors},
                   status='Working copy. Verify the revised method, layout and both renderings before delivery.')
     stem = row['id'] + '-adapted'
@@ -253,9 +259,7 @@ def resource_matches(root, query, kind, rows):
         fields = [key, item['name'], item['group'], item['description'], *item['tags'], *item['colors']]
         if 'origin' in item:
             source = papers[item['origin']['figure_id']]
-            item['source'] = {k: source[k] for k in (
-                'id', 'title', 'authors', 'caption_title', 'venue', 'year', 'figure',
-                'url', 'license', 'license_link', 'changes')}
+            item['source'] = source_credit(source)
             fields.extend([source['id'], source['title'], source['authors'], source['caption_title'],
                            source['venue'], str(source['year']), 'Fig. ' + str(source['figure'])])
         content = ' '.join(fields).casefold()

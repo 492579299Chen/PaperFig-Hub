@@ -19,7 +19,7 @@
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
-[使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始)
+[使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始) · [版权声明](#版权声明)
 
 </div>
 
@@ -166,9 +166,15 @@ ATTRIBUTION.md      原作者、论文出处、图号、许可和改动
 - [在线图库](https://492579299chen.github.io/PaperFig-Hub/)已开放，可对照原图和两种重绘稿，分享单张图的链接。
 - [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components)新增 8 件论文组件，每件都能回到完整机制图，查阅署名与改编说明。
 
-## 署名与参考
+## 版权声明
 
-每张图的作者、论文链接、图号、CC BY 4.0 依据和改动记录见[署名清单](ATTRIBUTION.md)。
+**原论文和原图的版权仍归出版方、作者或其他原权利人所有。** PaperFig Hub 负责整理和矢量化，提供原图裁片、可编辑重绘稿及绘图素材，不主张原作版权。
+
+请先查阅[逐图署名与许可依据](ATTRIBUTION.md)。本库收录的 ACL 论文按 [ACL 的版权声明](https://aclanthology.org/faq/copyright/) 标注，UQLM 的版权归属见 [JMLR 论文首页](https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1)。分享受 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.zh-hans) 许可的内容时，请注明作者和来源，保留版权、许可链接及既有改动说明，并标明自己的修改。图和论文组件的详情页可直接复制署名。
+
+论文许可不自动涵盖另有声明的第三方素材、校徽、实验室标识、独立模板或项目代码。展示标识不代表相关机构为项目背书。若需更正署名、核查授权或申请下架，请通过 [GitHub Issues](https://github.com/492579299Chen/PaperFig-Hub/issues) 提供论文链接、图号和问题说明，请勿公开上传私人证明材料。
+
+## 项目参考
 
 项目署名使用港中深及 URAI Lab 标识。校标取自[香港中文大学（深圳）官网](https://www.cuhk.edu.cn/zh-hans)。
 

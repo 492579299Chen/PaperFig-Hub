@@ -115,7 +115,8 @@ window.FIGURES = [
       "measurement": "原图裁区按 5 倍渲染，以含白底的全部像素为分母，列出频数前十的精确 RGB 值。角色色取自重绘对象。"
     },
     "caption_title": "NHA Architectural Duality.",
-    "page_link": "index.html#nha"
+    "page_link": "index.html#nha",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "lizard",
@@ -244,7 +245,8 @@ window.FIGURES = [
       "measurement": "按整张原图统计像素占比，含白底。角色色逐项核对 PPT 和 draw.io。"
     },
     "caption_title": "An overview of the Lizard Attention architecture.",
-    "page_link": "index.html#lizard"
+    "page_link": "index.html#lizard",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "rifl",
@@ -369,7 +371,8 @@ window.FIGURES = [
       "measurement": "按整张原图统计像素占比，含白底。角色色逐项核对 PPT 和 draw.io。"
     },
     "caption_title": "Framework of RIFL.",
-    "page_link": "index.html#rifl"
+    "page_link": "index.html#rifl",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "uqlm",
@@ -489,7 +492,8 @@ window.FIGURES = [
       "measurement": "原图裁区按 5 倍渲染，以含白底的全部像素为分母，列出频数前十的精确 RGB 值。角色色取自重绘对象。"
     },
     "caption_title": "Illustration of LLM-as-a-Judge Workflow",
-    "page_link": "index.html#uqlm"
+    "page_link": "index.html#uqlm",
+    "copyright": "© 2026 Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad"
   },
   {
     "id": "catmod",
@@ -613,7 +617,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Overview of Asymmetric Routing Pathways.",
-    "page_link": "index.html#catmod"
+    "page_link": "index.html#catmod",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "hpo",
@@ -731,7 +736,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Model architecture of HPO.",
-    "page_link": "index.html#hpo"
+    "page_link": "index.html#hpo",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "comet-global",
@@ -845,7 +851,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Architecture of the global memory mechanism.",
-    "page_link": "index.html#comet-global"
+    "page_link": "index.html#comet-global",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "comet-fifo",
@@ -959,7 +966,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "The architecture of the temporary memory mechanism.",
-    "page_link": "index.html#comet-fifo"
+    "page_link": "index.html#comet-fifo",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "comet-parallel",
@@ -1080,7 +1088,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Our proposed layer-level pipeline parallelism.",
-    "page_link": "index.html#comet-parallel"
+    "page_link": "index.html#comet-parallel",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "parita",
@@ -1198,7 +1207,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "The three-stage annotation and evaluation pipeline.",
-    "page_link": "index.html#parita"
+    "page_link": "index.html#parita",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "uqlm-black",
@@ -1315,7 +1325,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Illustration of a Black-Box Scorer Workflow",
-    "page_link": "index.html#uqlm-black"
+    "page_link": "index.html#uqlm-black",
+    "copyright": "© 2026 Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad"
   },
   {
     "id": "uqlm-white",
@@ -1432,7 +1443,8 @@ window.FIGURES = [
       "measurement": "原始裁区的像素频率含背景。重绘角色色在两种源文件中逐色检查。"
     },
     "caption_title": "Illustration of a Single-Generation White-Box Scorer Workflow",
-    "page_link": "index.html#uqlm-white"
+    "page_link": "index.html#uqlm-white",
+    "copyright": "© 2026 Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad"
   },
   {
     "id": "foldmoe",
@@ -1556,7 +1568,8 @@ window.FIGURES = [
       "measurement": "按整张原图统计像素占比，含白底。角色色逐项核对 PPT 和 draw.io。"
     },
     "caption_title": "Two categories of data dependencies in the attention-MoE pipeline.",
-    "page_link": "index.html#foldmoe"
+    "page_link": "index.html#foldmoe",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   },
   {
     "id": "edd",
@@ -1680,6 +1693,7 @@ window.FIGURES = [
       "measurement": "原图裁区按 5 倍渲染，以含白底的全部像素为分母，列出频数前十的精确 RGB 值。角色色取自重绘对象。"
     },
     "caption_title": "Overview of our proposed Effective Draft Decoder.",
-    "page_link": "index.html#edd"
+    "page_link": "index.html#edd",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   }
 ];
