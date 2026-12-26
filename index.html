@@ -3,6 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Optional public HTTPS roots. Retain figures/... or resources/... below each root.
+       Empty values serve the local files. Never include credentials or signed URLs here. -->
+  <meta name="paperfig-figures" content="">
+  <meta name="paperfig-thumbnails" content="">
+  <meta name="paperfig-resources" content="">
   <meta name="description" content="PaperFig Hub 为科研人员提供 CCF A 论文机制图、原图配色、通用模板与可编辑科研绘图素材，支持 PowerPoint、draw.io 和 SVG。">
   <title>PaperFig Hub</title>
   <link rel="stylesheet" href="assets/gallery.css">
@@ -44,7 +49,8 @@
       </div>
       <figure class="feature">
         <button class="feature-button" data-open="uqlm" data-initial-view="ppt" type="button" aria-label="打开 UQLM 技术路线图">
-          <img src="figures/uqlm/ppt.png" alt="同一组问答分给多个评审模型，评审分数汇总为置信度">
+          <img data-feature-src="figures/uqlm/ppt.png" alt="同一组问答分给多个评审模型，评审分数汇总为置信度">
+          <noscript><img src="figures/uqlm/ppt.png" alt="UQLM 多模型评审流程"></noscript>
         </button>
         <figcaption><span>UQLM · 多模型评审流程</span><span>JMLR 2026 · Fig. 3</span></figcaption>
       </figure>

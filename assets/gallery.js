@@ -14,6 +14,60 @@ const escape = value => String(value).replace(/[&<>"']/g, char =>
 const color = value => /^#[0-9a-f]{6}$/i.test(value) ? value : '#ffffff';
 const meta = figure => escape(figure.venue + ' ' + figure.year + ' · Fig. ' + figure.figure + ' · ' + figure.type);
 const originalTitle = figure => figure.caption_title || figure.name;
+
+/* BEGIN ASSET URLS */
+function resolveAsset(path, bases, protocol) {
+  if (protocol !== 'https:' && protocol !== 'http:') return path;
+  const match = /^(figures|resources)\/[a-z0-9-]+\/([a-z0-9-]+)\.(png|pptx|drawio|svg)$/.exec(path);
+  if (!match) return path;
+  const group = match[1]==='figures' && path.endsWith('/thumb.png') ? 'thumbnails' : match[1];
+  const base = bases[group];
+  if (!base || !/^https:\/\/[^/?#\s\\]+(?:\/[^?#\s\\]*)?$/i.test(base)) return path;
+  try {
+    const url = new URL(base);
+    if (url.username || url.password) return path;
+    url.pathname = url.pathname.replace(/\/+$/, '') + '/' + path;
+    return url.href;
+  } catch {
+    return path;
+  }
+}
+/* END ASSET URLS */
+
+const assetBases = Object.fromEntries(['figures','thumbnails','resources'].map(group =>
+  [group, document.querySelector('meta[name="paperfig-'+group+'"]')?.content.trim() || '']));
+const assetURL = path => resolveAsset(path, assetBases, location.protocol);
+function assetAttr(path, attr='src') {
+  const url = assetURL(path);
+  return attr+'="'+escape(url)+'"'+(url===path ? '' : ' data-local="'+escape(path)+'"');
+}
+function showImage(img, path) {
+  const url = assetURL(path);
+  if (url!==path) img.dataset.local=path;
+  else delete img.dataset.local;
+  img.src=url;
+}
+// A failed mirror must not hide a figure still available in the published snapshot.
+document.addEventListener('error', event => {
+  const img=event.target;
+  if (!(img instanceof HTMLImageElement) || !img.dataset.local) return;
+  const local=img.dataset.local;
+  delete img.dataset.local;
+  img.src=local;
+  if (img.id==='comparison') get('full-image').href=local;
+  if (img.id==='paired-original') get('full-reference').href=local;
+}, true);
+const featureImage=document.querySelector('[data-feature-src]');
+if (featureImage) showImage(featureImage, featureImage.dataset.featureSrc);
+if (location.protocol==='https:' && location.hostname==='492579299chen.github.io') {
+  const project='https://github.com/492579299Chen/PaperFig-Hub';
+  const link=document.querySelector('footer a[href="README.md"]');
+  if (link) {
+    link.href=project;
+    link.textContent='GitHub ↗';
+    document.querySelector('footer a[href="ATTRIBUTION.md"]').href=project+'/blob/main/ATTRIBUTION.md';
+  }
+}
 const resources = Array.isArray(window.PAPERFIG_RESOURCES) ? window.PAPERFIG_RESOURCES : [];
 const assetsById = new Map(resources.map(r => ['asset-' + r.id, r]));
 const hubs = {
@@ -39,7 +93,7 @@ function family(hex) {
 function assetLinks(r) {
   const path = 'resources/' + r.id + '/' + r.id;
   return '<div class="downloads">' + [['pptx','PowerPoint'],['drawio','draw.io'],['svg','SVG']].map(([ext,label]) =>
-    `<a class="download" href="${path}.${ext}" download="${r.id}.${ext}"><span aria-hidden="true">↓</span>${label}</a>`).join('') + '</div>';
+    `<a class="download" ${assetAttr(path+'.'+ext,'href')} download="${r.id}.${ext}"><span aria-hidden="true">↓</span>${label}</a>`).join('') + '</div>';
 }
 
 function originInfo(r) {
@@ -64,7 +118,7 @@ function assetCard(r) {
   const f = byId.get(r.origin?.figure_id);
   const source = f ? ` · ${escape(f.venue)} ${f.year} · Fig. ${escape(f.figure)}` : '';
   return `<article class="card asset-card"><button class="preview" data-asset="${r.id}" aria-label="预览${escape(r.name)}">
-    <img loading="lazy" src="resources/${r.id}/${r.id}.svg" alt="${escape(r.name)}"></button>
+    <img loading="lazy" ${assetAttr('resources/'+r.id+'/'+r.id+'.svg')} alt="${escape(r.name)}"></button>
     <div class="card-body"><p class="meta">${escape(r.group)}${source}</p>
     <h3><button class="title-button" data-asset="${r.id}">${escape(r.name)}</button></h3>
     <p class="purpose">${escape(r.description)}</p>${assetLinks(r)}</div></article>`;
@@ -77,7 +131,7 @@ function openAsset(key) {
   modal.innerHTML = `<section class="asset-detail">
     <div class="viewer-bar"><p class="meta">PaperFig Hub · ${escape(r.group)}</p><button class="close" data-close>关闭</button></div>
     <h2 id="detail-title">${escape(r.name)}</h2>
-    <img src="resources/${r.id}/${r.id}.svg" alt="${escape(r.name)}">
+    <img ${assetAttr('resources/'+r.id+'/'+r.id+'.svg')} alt="${escape(r.name)}">
     <p class="purpose">${escape(r.description)}</p>${assetLinks(r)}${originInfo(r)}</section>`;
   opened=key;
   if (!modal.open) modal.showModal();
@@ -215,7 +269,7 @@ function filename(figure, extension) {
 
 function downloads(figure) {
   return '<div class="downloads">' + [['pptx', 'PowerPoint'], ['drawio', 'draw.io']].map(([ext, label]) =>
-    '<a class="download" href="' + escape(figure.files[ext]) + '" download="' + escape(filename(figure, ext)) +
+    '<a class="download" ' + assetAttr(figure.files[ext],'href') + ' download="' + escape(filename(figure, ext)) +
     '"><span aria-hidden="true">↓</span> ' + label + '</a>').join('') + '</div>';
 }
 
@@ -231,7 +285,7 @@ function swatches(figure) {
 function card(figure) {
   const id = escape(figure.id);
   return '<article class="card"><button class="preview" data-open="' + id + '" aria-label="查看 ' +
-    escape(figure.name) + '"><img loading="lazy" src="' + escape(figure.files.thumb) + '" alt="' + escape(figure.name) +
+    escape(figure.name) + '"><img loading="lazy" ' + assetAttr(figure.files.thumb) + ' alt="' + escape(figure.name) +
     '"></button><div class="card-body"><p class="meta">' + meta(figure) +
     '</p><h3><button class="title-button" data-open="' + id + '">' + escape(originalTitle(figure)) +
     '</button></h3><p class="purpose">' + escape(figure.function) + '</p><p class="palette-label">' +
@@ -276,6 +330,23 @@ function detailedColors(items, label) {
   }).join('') + '</div>';
 }
 
+function relatedFigures(figure) {
+  const tags = new Set(figure.keywords.filter(k=>!/(色|灰阶)$/.test(k)));
+  const related = figures.filter(f=>f.id!==figure.id).map(f=>{
+    const shared = f.keywords.filter(k=>tags.has(k));
+    const sameType = f.type===figure.type;
+    const score = shared.length*3 + (sameType ? 2 : 0) + (f.url===figure.url ? 1 : 0);
+    const reason = shared.length ? shared.slice(0,2).join(' · ') : sameType ? f.type : '同一篇论文';
+    return {f, score, reason};
+  }).filter(r=>r.score).sort((a,b)=>b.score-a.score).slice(0,3);
+  if (!related.length) return '';
+  return '<h3>相关机制图</h3><div class="related">'+related.map(({f,reason})=>
+    `<a href="#${escape(f.id)}" target="_blank" rel="noopener">
+       <img loading="lazy" ${assetAttr(f.files.thumb)} alt="">
+       <span><b>${escape(originalTitle(f))} ↗</b><small>${escape(reason)}</small></span>
+     </a>`).join('')+'</div>';
+}
+
 function openFigure(id, initialView = 'reference') {
   const figure = byId.get(id);
   if (!figure || (modal.open && opened === id)) return;
@@ -283,8 +354,13 @@ function openFigure(id, initialView = 'reference') {
   const images = Object.entries(imageViews).map(([key, label]) =>
     '<button type="button" data-view="' + key + '">' + label + '</button>').join('');
   modal.innerHTML = '<div class="detail-grid"><section class="viewer"><div class="viewer-bar"><div class="tabs" role="group" aria-label="切换预览">' +
-    images + '</div><button class="close" type="button" data-close>关闭</button></div>' +
-    '<img id="comparison" alt="' + escape(figure.name) + '"><a class="palette-label" id="full-image" target="_blank" rel="noopener">打开大图 ↗</a></section>' +
+    images + '<button type="button" id="compare-pair" aria-pressed="false">原图对照</button></div>' +
+    '<button class="close" type="button" data-close>关闭</button></div>' +
+    '<div class="panes"><figure id="paired" hidden><figcaption>论文原图</figcaption>' +
+    '<a id="full-reference" target="_blank" rel="noopener"></a></figure>' +
+    '<figure><figcaption id="view-name" hidden></figcaption><img id="comparison" alt="' + escape(figure.name) + '"></figure></div>' +
+    '<div class="view-links"><a class="palette-label" id="full-image" target="_blank" rel="noopener">打开大图 ↗</a>' +
+    (location.protocol==='file:' ? '' : '<button class="source-link" data-share>复制图链接</button>') + '</div></section>' +
     '<section class="details"><p class="meta">' + meta(figure) + '</p><h2 id="detail-title">' +
     escape(originalTitle(figure)) + '</h2><p>' + escape(figure.function) + '</p>' + downloads(figure) +
     derivedLinks(id) + '<h3>布局</h3><p>' + escape(figure.layout) + '</p>' +
@@ -297,30 +373,47 @@ function openFigure(id, initialView = 'reference') {
     escape(figure.title) + '</a><br>' + escape(figure.authors) + '<br>' + escape(figure.section) +
     ' · <a class="text-link" href="' + escape(figure.pdf) + '#page=' + figure.page + '" target="_blank" rel="noopener">PDF 第 ' +
     figure.page + ' 页</a> · <a class="text-link" href="' + escape(figure.license_link) + '">' + escape(figure.license) +
-    '</a></p></section></div>';
+    '</a></p>' + relatedFigures(figure) + '</section></div>';
   opened = id;
   switchView(initialView);
   if (!modal.open) modal.showModal();
   modal.scrollTop = 0;
 }
 
-function switchView(view) {
-  const path = byId.get(opened).files[view];
-  get('comparison').src = path;
-  get('full-image').href = path;
+function switchView(view, compare=false) {
+  const files=byId.get(opened).files;
+  const path=files[view];
+  const pair=get('paired');
+  get('comparison').dataset.viewKey=view;
+  showImage(get('comparison'),path);
+  get('full-image').href=assetURL(path);
+  get('full-image').textContent = compare ? '打开重绘大图 ↗' : '打开大图 ↗';
+  get('view-name').textContent=imageViews[view]+' 重绘';
+  get('view-name').hidden=!compare;
+  get('compare-pair').setAttribute('aria-pressed',String(compare));
+  modal.querySelector('.detail-grid').classList.toggle('comparing',compare);
+  if (compare && !get('paired-original')) {
+    const original=new Image();
+    original.id='paired-original';
+    original.alt='论文原图 · '+byId.get(opened).name;
+    get('full-reference').append(original);
+    showImage(original, files.reference);
+    get('full-reference').href=assetURL(files.reference);
+  }
+  pair.hidden=!compare;
   for (const button of modal.querySelectorAll('[data-view]')) {
     button.setAttribute('aria-pressed', String(button.dataset.view === view));
   }
 }
 
-async function copyHex(hex) {
+async function copyText(value, label=value) {
   let copied = false;
   try {
-    await navigator.clipboard.writeText(hex);
+    await navigator.clipboard.writeText(value);
     copied = true;
   } catch {
     const input = document.createElement('textarea');
-    input.value = hex;
+    input.value = value;
     (modal.open ? modal : document.body).append(input);
     input.select();
     try { copied = document.execCommand('copy'); } catch { copied = false; }
@@ -328,7 +421,7 @@ async function copyHex(hex) {
   }
   const notice = get('notice');
   (modal.open ? modal : document.body).append(notice);
-  notice.textContent = (copied ? '已复制 ' : '色值 ') + hex;
+  notice.textContent = copied ? '已复制' + (label===value ? ' ' : '') + label : value;
   notice.hidden = false;
   clearTimeout(noticeTimer);
   noticeTimer = setTimeout(() => { notice.hidden = true; }, 2200);
@@ -351,6 +444,37 @@ function readFragment() {
   }
 }
 
+function downloadBlob(blob, name) {
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob);
+  a.download=name;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+}
+
+// Cross-origin links ignore the download attribute. Keep the caption-based name via a CORS GET.
+async function mirrorDownload(link) {
+  if (link.getAttribute('aria-busy')==='true') return;
+  link.setAttribute('aria-busy','true');
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),20000);
+  try {
+    const response=await fetch(link.href,{credentials:'omit',signal:controller.signal});
+    if (!response.ok || response.headers.get('content-type')?.includes('text/html')) throw Error();
+    const blob=await response.blob();
+    if (!blob.size) throw Error();
+    downloadBlob(blob,link.download);
+  } catch {
+    const local=document.createElement('a');
+    local.href=link.dataset.local;
+    local.download=link.download;
+    document.body.append(local); local.click(); local.remove();
+  } finally {
+    clearTimeout(timer);
+    link.removeAttribute('aria-busy');
+  }
+}
+
 let offlineReady;
 function localDownload(link) {
   if (!offlineReady) {
@@ -366,11 +490,7 @@ function localDownload(link) {
     const path = link.getAttribute('href');
     const raw = atob(window.HUB_OFFLINE[path]);
     const bytes = Uint8Array.from(raw,c=>c.charCodeAt(0));
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([bytes],{type:'application/octet-stream'}));
-    a.download = link.download;
-    document.body.append(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+    downloadBlob(new Blob([bytes],{type:'application/octet-stream'}),link.download);
   }).catch(()=>{
     offlineReady = null;
     const notice = get('notice');
@@ -382,6 +502,11 @@ function localDownload(link) {
 
 document.addEventListener('click', event => {
   const link = event.target.closest('a[download]');
+  if (link?.dataset.local && !event.ctrlKey && !event.metaKey && !event.shiftKey) {
+    event.preventDefault();
+    mirrorDownload(link);
+    return;
+  }
   if (location.protocol==='file:' && link && /\.(drawio|svg)$/i.test(link.getAttribute('href'))) {
     event.preventDefault();
     localDownload(link);
@@ -399,7 +524,17 @@ document.addEventListener('click', event => {
     history.pushState({ figure: id, view, hub:section }, '', '#' + id);
     openFigure(id, view);
   }
-  if (button.dataset.view) switchView(button.dataset.view);
+  if (button.id==='compare-pair') {
+    const current=get('comparison').dataset.viewKey;
+    switchView(current==='reference' ? 'ppt' : current, get('paired').hidden);
+  }
+  if (button.dataset.view) switchView(button.dataset.view,button.dataset.view!=='reference' && !get('paired').hidden);
+  if (button.hasAttribute('data-share')) {
+    const url = new URL(location.href);
+    url.search='';
+    url.hash=opened;
+    copyText(url.href,'图链接');
+  }
   if (button.dataset.asset) {
     const key = 'asset-' + button.dataset.asset;
     history.pushState({figure:key,hub:section}, '', '#' + key);
@@ -417,7 +552,7 @@ document.addEventListener('click', event => {
     resourceQuery.focus();
   }
   if (button.hasAttribute('data-close')) modal.close();
-  if (button.dataset.copy) copyHex(button.dataset.copy);
+  if (button.dataset.copy) copyText(button.dataset.copy);
   if (button.id === 'reset') {
     activeType = '';
     query.value = '';

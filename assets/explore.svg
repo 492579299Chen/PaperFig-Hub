@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="312" height="54" viewBox="0 0 312 54" role="img" aria-labelledby="title">
+  <title id="title">Explore PaperFig Hub</title>
+  <rect width="312" height="54" rx="10" fill="#142E29"/>
+  <g stroke="#D8EBAA" stroke-width="1.7" fill="none" stroke-linejoin="round">
+    <path d="M25 27h7V20h5M32 27v7h5"/>
+    <rect x="18" y="24" width="7" height="6" rx="1" fill="#D8EBAA"/>
+    <rect x="37" y="17" width="7" height="6" rx="1"/>
+    <rect x="37" y="31" width="7" height="6" rx="1"/>
+    <path d="M278 33l13-13M278 20h13v13" stroke-linecap="round"/>
+  </g>
+  <text x="157" y="34" fill="#F4F7EF" font-size="20" font-weight="bold" font-family="Palatino Linotype, Palatino, Georgia, serif" text-anchor="middle">Explore PaperFig Hub</text>
+</svg>

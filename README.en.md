@@ -4,7 +4,7 @@
 
 <a href="README.md">简体中文</a> · <strong>English</strong>
 
-<img src="assets/readme-banner.png" width="920" alt="PaperFig Hub and the UQLM parallel judging workflow">
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/readme-banner.png" width="920" alt="PaperFig Hub and the UQLM parallel judging workflow"></a>
 
 # PaperFig Hub
 
@@ -15,19 +15,34 @@
 <a href="#editable-downloads"><img src="assets/badge-formats.png" height="20" alt="Editable PowerPoint and draw.io"></a>
 <a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="Machine-readable JSON catalog"></a>
 
-[Gallery](#gallery-preview) · [Palettes](#palettes) · [Templates](#templates) · [Components](#components) · [Download Skill ↓](skills/recreate-method-diagram.zip) · [Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start)
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
+
+<!-- paperfig:stats -->14 diagrams · 10 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+
+[Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
+
+[Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start)
 
 </div>
 
 ## Gallery preview
 
-PaperFig Hub provides editable research diagrams, color palettes, complete templates and reusable components. Filter paper figures by diagram type, venue, year, purpose or color. Each entry links to the source paper, original figure and both editable redraws.
+[Open the gallery](https://492579299chen.github.io/PaperFig-Hub/#library) to search by diagram type, venue, year, purpose or color. Select a figure to compare the original with either redraw, copy a link or find related diagrams. Download the editable PowerPoint and draw.io files directly.
+
+| [Lizard · Attention](https://492579299chen.github.io/PaperFig-Hub/#lizard) | [EDD · Draft decoding](https://492579299chen.github.io/PaperFig-Hub/#edd) | [CoMeT · Pipeline](https://492579299chen.github.io/PaperFig-Hub/#comet-parallel) |
+| :---: | :---: | :---: |
+| [![Lizard · Attention](figures/lizard/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#lizard) | [![EDD · Draft decoding](figures/edd/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#edd) | [![CoMeT · Pipeline](figures/comet-parallel/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#comet-parallel) |
+
+<details>
+<summary>Gallery preview</summary>
 
 ![The PaperFig Hub gallery with filters, thumbnails, color swatches, and download buttons](assets/gallery-preview.png)
 
+</details>
+
 ## Palettes
 
-Open the palette tab in the [local gallery](index.html#palettes) to switch between redraw colors and the most frequent colors in each original figure. Filter by color family, rank palettes by proximity to a selected color, copy HEX values or export a labeled SVG swatch sheet.
+Open the [palette browser](https://492579299chen.github.io/PaperFig-Hub/#palettes) to switch between redraw colors and the most frequent colors in each original figure. Filter by color family, rank palettes by proximity to a selected color, copy HEX values or export a labeled SVG swatch sheet.
 
 ## Templates
 
@@ -78,7 +93,7 @@ Open a component to preview its SVG. The figure number links to the complete ref
 
 ## Redraw and refine skill
 
-[Open SKILL.md](skills/recreate-method-diagram/SKILL.md) · [Download the skill bundle](skills/recreate-method-diagram.zip)
+[Open SKILL.md](skills/recreate-method-diagram/SKILL.md) · [Download the skill bundle](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
 Extract the full ZIP and point Codex to the `recreate-method-diagram` folder. It includes paper figures, palettes, templates and components. The search and editing scripts run offline with Python 3.10 or later and its standard library.
 
@@ -127,7 +142,12 @@ Open [index.html](index.html) locally, or serve this directory with the built-in
 python -m http.server 8000
 ```
 
-Open the [local gallery](http://127.0.0.1:8000/). The repository root can also serve as the [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+Open the [local gallery](http://127.0.0.1:8000/).
+
+## Updates
+
+- The gallery is now [live on GitHub Pages](https://492579299chen.github.io/PaperFig-Hub/). Compare originals with editable redraws and share individual figures.
+- Eight [paper components](https://492579299chen.github.io/PaperFig-Hub/#components) link back to their source diagrams, credits and adaptation notes.
 
 ## Attribution
 

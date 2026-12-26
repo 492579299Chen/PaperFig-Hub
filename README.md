@@ -4,7 +4,7 @@
 
 <strong>简体中文</strong> · <a href="README.en.md">English</a>
 
-<img src="assets/readme-banner.png" width="920" alt="PaperFig Hub。右侧展示 UQLM 多模型并行评审的技术路线图">
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/readme-banner.png" width="920" alt="PaperFig Hub。右侧展示 UQLM 多模型并行评审的技术路线图"></a>
 
 # PaperFig Hub
 
@@ -13,19 +13,34 @@
 <a href="#图型与双格式下载"><img src="assets/badge-formats.png" height="20" alt="可编辑 PowerPoint 与 draw.io"></a>
 <a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="图库 JSON 索引"></a>
 
-[机制图库](#机制图库) · [配色中心](#配色中心) · [通用模板中心](#通用模板中心) · [素材中心](#素材中心) · [下载重绘 Skill ↓](skills/recreate-method-diagram.zip) · [使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始)
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
+
+<!-- paperfig:stats -->14 张机制图 · 10 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+
+[机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
+
+[使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始)
 
 </div>
 
 ## 机制图库
 
-面向硕博生和科研人员的科研绘图资源库。按图型、刊会、年份、用途或配色筛选机制图，核对论文原图、PowerPoint 与 draw.io 重绘版，下载可编辑源文件。
+[打开机制图库](https://492579299chen.github.io/PaperFig-Hub/#library)，按图型、刊会、年份、用途或配色找图。点开一张图，选择「原图对照」即可并排核对原图与 PowerPoint 或 draw.io 重绘稿。还可以查看相关图、复制链接和下载源文件。
+
+| [Lizard · 注意力架构](https://492579299chen.github.io/PaperFig-Hub/#lizard) | [EDD · 草稿解码](https://492579299chen.github.io/PaperFig-Hub/#edd) | [CoMeT · 层级流水线](https://492579299chen.github.io/PaperFig-Hub/#comet-parallel) |
+| :---: | :---: | :---: |
+| [![Lizard · 注意力架构](figures/lizard/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#lizard) | [![EDD · 草稿解码](figures/edd/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#edd) | [![CoMeT · 层级流水线](figures/comet-parallel/thumb.png)](https://492579299chen.github.io/PaperFig-Hub/#comet-parallel) |
+
+<details>
+<summary>查看图库界面</summary>
 
 ![PaperFig Hub 首页，包含图型筛选、配色和双格式下载](assets/gallery-preview.png)
 
+</details>
+
 ## 配色中心
 
-在[本地配色中心](index.html#palettes)切换重绘配色与原图高频色。支持色系筛选、近似色排序、单色或整组 HEX 复制、下载含来源和色值的 SVG 色卡。
+在[配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes)切换重绘配色与原图高频色。支持色系筛选、近似色排序、单色或整组 HEX 复制、下载含来源和色值的 SVG 色卡。
 
 ## 通用模板中心
 
@@ -76,7 +91,7 @@
 
 ## 重绘与精修技能
 
-[下载重绘 Skill](skills/recreate-method-diagram.zip) · [查看 SKILL.md](skills/recreate-method-diagram/SKILL.md) · [查看改编示例](skills/recreate-method-diagram/references/adapt.md)
+[下载重绘 Skill](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip) · [查看 SKILL.md](skills/recreate-method-diagram/SKILL.md) · [查看改编示例](skills/recreate-method-diagram/references/adapt.md)
 
 解压完整 ZIP，在 Codex 中指定解压后的 `recreate-method-diagram` 目录。包内有论文图例、配色、通用模板及可独立取用的素材。查找与生成副本使用 Python 3.10 以上版本的标准库，可离线运行。
 
@@ -132,7 +147,7 @@
 python -m http.server 8000
 ```
 
-随后打开 [本地图谱](http://127.0.0.1:8000/)。目录可直接用作静态站点的根目录，GitHub Pages 的配置见[官方文档](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)。
+随后打开[本地图库](http://127.0.0.1:8000/)。
 
 ## 仓库结构
 
@@ -145,6 +160,11 @@ llms.txt            索引字段说明
 skills/             重绘 Skill、离线图库包及双格式编辑脚本
 ATTRIBUTION.md      原作者、论文出处、图号、许可和改动
 ```
+
+## 项目更新
+
+- [在线图库](https://492579299chen.github.io/PaperFig-Hub/)已开放，可对照原图和两种重绘稿，分享单张图的链接。
+- [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components)新增 8 件论文组件，每件都能回到完整机制图，查阅署名与改编说明。
 
 ## 署名与参考
 
