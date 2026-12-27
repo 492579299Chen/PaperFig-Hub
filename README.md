@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->14 张机制图 · 10 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->28 张机制图 · 20 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **10 篇论文中的 14 张机制图**。点击图注标题可核对论文原图。
+已收录 **20 篇论文中的 28 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -125,6 +125,20 @@
 | [Illustration of a Single-Generation White-Box Scorer Workflow](figures/uqlm-white/reference.png) | 推理流程图，根据单次生成的词元概率估计置信度 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-white/uqlm-white.pptx) · [draw.io](figures/uqlm-white/uqlm-white.drawio) |
 | [Two categories of data dependencies in the attention-MoE pipeline.](figures/foldmoe/reference.png) | 模块交互图，区分阶段间依赖和微批次间依赖 | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.186/) | [PPTX](figures/foldmoe/foldmoe.pptx) · [draw.io](figures/foldmoe/foldmoe.drawio) |
 | [Overview of our proposed Effective Draft Decoder.](figures/edd/reference.png) | 模块交互图，从目标模型向草稿模型传递隐藏状态 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.486/) | [PPTX](figures/edd/edd.pptx) · [draw.io](figures/edd/edd.drawio) |
+| [Overview of a Typical VLM Architecture from raw video and text inputs through encoding, mul-timodal fusion, and final text generation.](figures/video-vlm/reference.png) | 模型结构图，说明典型视频语言模型如何从视频和问题生成文本。视频帧经抽样、视觉编码和时序聚合后投影到语言模型的嵌入空间，问题则经语言编码器直接送入语言模型。 | [ACL 2025 · Fig. 8](https://aclanthology.org/2025.acl-long.1000/) | [PPTX](figures/video-vlm/video-vlm.pptx) · [draw.io](figures/video-vlm/video-vlm.drawio) |
+| [The overall architecture of the Variational Autoencoder.](figures/proxy-vae/reference.png) | 模型结构图，展示变分自编码器如何为单个模态学习潜在分布，利用均值和方差重参数化采样，再解码重建输入。顶部标出分布约束与重建损失。 | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-vae/proxy-vae.pptx) · [draw.io](figures/proxy-vae/proxy-vae.drawio) |
+| [Framework of the EIERL method, comprising two modules: exploration and exploitation.](figures/eierl/reference.png) | 算法机制图，用于任务型对话的策略学习。左侧通过选择、交叉和变异探索新策略，并按精英判别器的决定注入优良个体。右侧用经验回放训练智能体并复制个体。两个种群都与环境交互。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.171/) | [PPTX](figures/eierl/eierl.pptx) · [draw.io](figures/eierl/eierl.drawio) |
+| [The architecture of intramorphic testing (we define P, Ci, R as the program, the i-th component of the program, and the program’s output, respectively).](figures/ut-oracle/reference.png) | 算法机制图，用相同的测试分别运行应用参考补丁和应用生成补丁的程序，再比较两组输出。若输出一致，就满足图中定义的关系。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-oracle/ut-oracle.pptx) · [draw.io](figures/ut-oracle/ut-oracle.drawio) |
+| [The architecture of UTBoost.](figures/ut-boost/reference.png) | 技术路线图，先用原有测试对照参考补丁与生成补丁。第一轮失败则判为错误。通过后生成补充测试，第二轮失败标为可疑，通过则按流程判为正确。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-boost/ut-boost.pptx) · [draw.io](figures/ut-boost/ut-boost.drawio) |
+| [Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | 模块交互图，展示动态对话中的单轮评估。学生提问，教师回答，学生把新信息整合到已有知识中，随后接受测验。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
+| [Architecture of PaSa.](figures/pasa/reference.png) | 系统架构图，说明爬取器如何检索论文、沿引文扩展或停止处理当前论文，以及筛选器怎样结合用户要求逐篇判断。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.572/) | [PPTX](figures/pasa/pasa.pptx) · [draw.io](figures/pasa/pasa.drawio) |
+| [Weak-to-strong paradigms.](figures/weak-strong/reference.png) | 算法机制图，比较三类弱到强的训练方法。左列由教师模型向学生模型提供监督，中列与奖励模型交互，右列通过与环境交互进行自训练。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.635/) | [PPTX](figures/weak-strong/weak-strong.pptx) · [draw.io](figures/weak-strong/weak-strong.drawio) |
+| [Schematic of the context-aware module.](figures/takin-context/reference.png) | 模块交互图，展示 Takin-VC 如何让目标音色与源语音的内容对齐。源内容经投影后提供查询，目标音色提供键和值。多头交叉注意力的输出经层归一化和前馈网络得到融合特征。 | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-context/takin-context.pptx) · [draw.io](figures/takin-context/takin-context.drawio) |
+| [Model architecture of DNCASR, Ew is the output of the Wav encoder, Es is the output of the speaker encoder.](figures/dncasr-model/reference.png) | 模型结构图，低分辨率说话人编码与高分辨率语音编码分别送入两个解码器。ASR 解码器再向 DNC 解码器提供特征，帮助对齐转写与说话人轮次。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-model/dncasr-model.pptx) · [draw.io](figures/dncasr-model/dncasr-model.drawio) |
+| [Detailed architecture of the decoder blocks in DNCASR during joint fine-tuning stage 1.](figures/dncasr-decoders/reference.png) | 模块交互图，第一阶段联合微调时，ASR 解码器把波形交叉注意力的输出送入同层 DNC 解码器的连接注意力模块。词序列和说话人序列分别提供训练目标。 | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-decoders/dncasr-decoders.pptx) · [draw.io](figures/dncasr-decoders/dncasr-decoders.drawio) |
+| [Information flow from WCA to SCA features between each pairs of decoder block in stage 1.](figures/dncasr-stage1/reference.png) | 模块交互图，解释第一阶段联合微调如何在 ASR 和 DNC 解码器之间传递信息。前三个历史索引使用填充嵌入，后两个当前索引只关注各自轮次的词和边界标记。 | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-stage1/dncasr-stage1.pptx) · [draw.io](figures/dncasr-stage1/dncasr-stage1.drawio) |
+| [Information flow in stage 2.](figures/dncasr/reference.png) | 模块交互图，解释第二阶段微调时，DNC 解码器如何按说话轮次使用预先计算的词特征。每个色块对应一个 W_CA 特征。 | [ACL 2025 · Fig. 5](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr/dncasr.pptx) · [draw.io](figures/dncasr/dncasr.drawio) |
+| [Overview of model merging techniques.](figures/model-merging/reference.png) | 算法机制图，对比两种模型合并方法。单专家方案把基座模型和领域专家模型做球面线性插值。多专家方案从同一基座分别训练多个领域专家，再用合并算子形成统一模型。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.950/) | [PPTX](figures/model-merging/model-merging.pptx) · [draw.io](figures/model-merging/model-merging.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

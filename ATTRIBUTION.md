@@ -166,3 +166,143 @@ Huanran Zheng, Xiaoling Wang，《Faster Speculative Decoding via Effective Draf
 
 **提取组件**　[草稿词元验证](https://492579299chen.github.io/PaperFig-Hub/#asset-draft-verification)　提取验证行和对应的四个判定标记，将被拒绝位置的斜杠改成短横线，保留原始顺序和颜色。
 
+## Overview of a Typical VLM Architecture from raw video and text inputs through encoding, mul-timodal fusion, and final text generation.
+
+Olga Loginova, Sofía Ortega Loguinova，《Deep Temporal Reasoning in Video Language Models: A Cross-Linguistic Evaluation of Action Duration and Completion through Perfect Times》。ACL 2025 · Long Papers, pp. 20472–20502，Fig. 8。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1000/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#video-vlm) · [本地图条目](index.html#video-vlm) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将原稿中的独立线段和箭头重建为八条连接符，恢复粗体标题及示例分行。用可编辑形状重绘胶片和对话气泡。补充出处与许可。
+
+## The overall architecture of the Variational Autoencoder.
+
+Aoqiang Zhu, Min Hu, Xiaohua Wang, Jiaoyun Yang, Yiming Tang, Ning An，《Proxy-Driven Robust Multimodal Sentiment Analysis with Incomplete Data》。ACL 2025 · Long Papers, pp. 22123–22138，Fig. 3。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1075/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proxy-vae) · [本地图条目](index.html#proxy-vae) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两列编码与解码模块、两条采样折线和分布参数分支。恢复输入上标、两个损失符号及下标，调整间距。右侧映射层按出版图保留原拼写 “dimensional pace”。补充出处与许可。
+
+## Framework of the EIERL method, comprising two modules: exploration and exploitation.
+
+Yangyang Zhao, Ben Niu, Libo Qin, Shihan Wang，《An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals》。ACL 2025 · Long Papers, pp. 3429–3442，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.171/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#eierl) · [本地图条目](index.html#eierl) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排顶部经验标签，恢复两条选择支路和更新回线，在变异与注入交汇处加入可移动的连接点。将中央空心双箭头改为连接环境与种群的双向线，交互标签移至线旁。补充出处与许可。
+
+## The architecture of intramorphic testing (we define P, Ci, R as the program, the i-th component of the program, and the program’s output, respectively).
+
+Boxi Yu, Yuxuan Zhu, Pinjia He, Daniel Kang，《UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench》。ACL 2025 · Long Papers, pp. 3762–3774，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.189/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ut-oracle) · [本地图条目](index.html#ut-oracle) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两列组件，分开编辑八处下标并恢复撇号。将底部空心图形换成绑定两个结果的双向连接符。补充出处与许可。
+
+## The architecture of UTBoost.
+
+Boxi Yu, Yuxuan Zhu, Pinjia He, Daniel Kang，《UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench》。ACL 2025 · Long Papers, pp. 3762–3774，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.189/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ut-boost) · [本地图条目](index.html#ut-boost) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三路输入和两轮判定，图标改用独立几何对象与字符，分开绑定两处失败出口，保留原始三色框。补充出处与许可。
+
+## Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.
+
+Aum Kendapadi, Kerem Zaman, Rakesh R. Menon, Shashank Srivastava，《INTERACT: Enabling Interactive, Question-Driven Learning in Large Language Models》。ACL 2025 · Long Papers, pp. 8992–9024，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.441/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#interact-loop) · [本地图条目](index.html#interact-loop) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复四色圆角框、黑色粗描边和等宽粗体，微调框高及行距。换为原生箭头，重新连接四条脱离模块的连线。补充出处与许可。
+
+## Architecture of PaSa.
+
+Yichen He, Guanhua Huang, Peiyuan Feng, Yuan Lin, Yuchen Zhang, Hang Li, Weinan E，《PaSa: An LLM Agent for Comprehensive Academic Paper Search》。ACL 2025 · Volume 1, Long Papers，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.572/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#pasa) · [本地图条目](index.html#pasa) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用原生图元重新设计机器人、检索工具、文献与判断符号。空心箭头改用深色实心连接线，保留检索、引文扩展与队列回流。
+
+## Weak-to-strong paradigms.
+
+Fangzhi Xu, Qiushi Sun, Kanzhi Cheng, Jun Liu, Yu Qiao, Zhiyong Wu，《Interactive Evolution: A Neural-Symbolic Self-Training Framework For Large Language Models》。ACL 2025 · Long Papers, pp. 12975–12993，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.635/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#weak-strong) · [本地图条目](index.html#weak-strong) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　改用八条原生连接符，重建三列输入和两组闭合反馈路径。为保持箭头可随模块移动，将直箭头接至框边。补充出处与许可。
+
+## Schematic of the context-aware module.
+
+Yang Yuguang, Yu Pan, Jixun Yao, Xiang Zhang, Jianhao Ye, Hongbin Zhou, Lei Xie, Lei Ma, Jianjun Zhao，《Takin-VC: Expressive Zero-Shot Voice Conversion via Adaptive Hybrid Content Encoding and Enhanced Timbre Modeling》。ACL 2025 · Long Papers, pp. 1731–1742，Fig. 3。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.87/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#takin-context) · [本地图条目](index.html#takin-context) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两组输入、四层主干和灰色底板。恢复三个变量的两层下标，按原页补足底板右侧留白，微调行距和输出箭头的间距。补充出处与许可。
+
+## Model architecture of DNCASR, Ew is the output of the Wav encoder, Es is the output of the speaker encoder.
+
+Xianrui Zheng, Chao Zhang, Phil Woodland，《DNCASR: End-to-End Training for Speaker-Attributed ASR》。ACL 2025 · Volume 1, Long Papers，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.899/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dncasr-model) · [本地图条目](index.html#dncasr-model) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建 8 个说话人嵌入色块、14 根波形条和带下标的特征标签，调整间距，补充出处。
+
+## Detailed architecture of the decoder blocks in DNCASR during joint fine-tuning stage 1.
+
+Xianrui Zheng, Chao Zhang, Phil Woodland，《DNCASR: End-to-End Training for Speaker-Attributed ASR》。ACL 2025 · Volume 1, Long Papers，Fig. 3。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.899/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dncasr-decoders) · [本地图条目](index.html#dncasr-decoders) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建 8 个说话人嵌入色块、14 根波形条和带下标的特征标签，调整间距，补充出处。把同一层的残差出入点分开，各词元独立可编辑。
+
+## Information flow from WCA to SCA features between each pairs of decoder block in stage 1.
+
+Xianrui Zheng, Chao Zhang, Phil Woodland，《DNCASR: End-to-End Training for Speaker-Attributed ASR》。ACL 2025 · Volume 1, Long Papers，Fig. 4。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.899/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dncasr-stage1) · [本地图条目](index.html#dncasr-stage1) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将原图六个输入和五个带下标的索引改为可编辑文本，拉开单词和特殊标记间距，分别绑定汇入同一索引的箭头。
+
+## Information flow in stage 2.
+
+Xianrui Zheng, Chao Zhang, Phil Woodland，《DNCASR: End-to-End Training for Speaker-Attributed ASR》。ACL 2025 · Volume 1, Long Papers，Fig. 5。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.899/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dncasr) · [本地图条目](index.html#dncasr) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图轮次重建 15 个特征块，按轮次分组。将汇入同一标签的箭头略微分开，便于独立调整。下标采用可编辑字符。
+
+## Overview of model merging techniques.
+
+Jean-Philippe Corbeil, Amin Dada, Jean-Michel Attendu, Asma Ben Abacha, Alessandro Sordoni, Lucas Caccia, Francois Beaulieu, Thomas Lin, Jens Kleesiek, Paul Vozila，《A Modular Approach for Clinical SLMs Driven by Synthetic Data with Pre-Instruction Tuning, Model Merging, and Clinical-Tasks Alignment》。ACL 2025 · Long Papers, pp. 19352–19374，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.950/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#model-merging) · [本地图条目](index.html#model-merging) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原稿恢复两组方案、六边形和阶段标记。把两侧共用连线拆成带连接点的分段，保留两个基座模型的直连路径与专家分支。补充出处与许可。
+

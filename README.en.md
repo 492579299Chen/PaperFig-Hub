@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->14 diagrams · 10 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->28 diagrams · 20 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**14 diagrams from 10 papers.** Select a caption to view the original figure.
+**28 diagrams from 20 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -124,6 +124,20 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustration of a Single-Generation White-Box Scorer Workflow](figures/uqlm-white/reference.png) | Estimate confidence from token probabilities in one response | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/25-1557.html) | [PPTX](figures/uqlm-white/uqlm-white.pptx) · [draw.io](figures/uqlm-white/uqlm-white.drawio) |
 | [Two categories of data dependencies in the attention-MoE pipeline.](figures/foldmoe/reference.png) | Distinguish dependencies between stages and between microbatches | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.186/) | [PPTX](figures/foldmoe/foldmoe.pptx) · [draw.io](figures/foldmoe/foldmoe.drawio) |
 | [Overview of our proposed Effective Draft Decoder.](figures/edd/reference.png) | Pass hidden states to a draft model for speculative decoding | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.486/) | [PPTX](figures/edd/edd.pptx) · [draw.io](figures/edd/edd.drawio) |
+| [Overview of a Typical VLM Architecture from raw video and text inputs through encoding, mul-timodal fusion, and final text generation.](figures/video-vlm/reference.png) | Model architecture | [ACL 2025 · Fig. 8](https://aclanthology.org/2025.acl-long.1000/) | [PPTX](figures/video-vlm/video-vlm.pptx) · [draw.io](figures/video-vlm/video-vlm.drawio) |
+| [The overall architecture of the Variational Autoencoder.](figures/proxy-vae/reference.png) | Model architecture | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-vae/proxy-vae.pptx) · [draw.io](figures/proxy-vae/proxy-vae.drawio) |
+| [Framework of the EIERL method, comprising two modules: exploration and exploitation.](figures/eierl/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.171/) | [PPTX](figures/eierl/eierl.pptx) · [draw.io](figures/eierl/eierl.drawio) |
+| [The architecture of intramorphic testing (we define P, Ci, R as the program, the i-th component of the program, and the program’s output, respectively).](figures/ut-oracle/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-oracle/ut-oracle.pptx) · [draw.io](figures/ut-oracle/ut-oracle.drawio) |
+| [The architecture of UTBoost.](figures/ut-boost/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-boost/ut-boost.pptx) · [draw.io](figures/ut-boost/ut-boost.drawio) |
+| [Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
+| [Architecture of PaSa.](figures/pasa/reference.png) | System architecture | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.572/) | [PPTX](figures/pasa/pasa.pptx) · [draw.io](figures/pasa/pasa.drawio) |
+| [Weak-to-strong paradigms.](figures/weak-strong/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.635/) | [PPTX](figures/weak-strong/weak-strong.pptx) · [draw.io](figures/weak-strong/weak-strong.drawio) |
+| [Schematic of the context-aware module.](figures/takin-context/reference.png) | Module interaction | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-context/takin-context.pptx) · [draw.io](figures/takin-context/takin-context.drawio) |
+| [Model architecture of DNCASR, Ew is the output of the Wav encoder, Es is the output of the speaker encoder.](figures/dncasr-model/reference.png) | Model architecture | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-model/dncasr-model.pptx) · [draw.io](figures/dncasr-model/dncasr-model.drawio) |
+| [Detailed architecture of the decoder blocks in DNCASR during joint fine-tuning stage 1.](figures/dncasr-decoders/reference.png) | Module interaction | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-decoders/dncasr-decoders.pptx) · [draw.io](figures/dncasr-decoders/dncasr-decoders.drawio) |
+| [Information flow from WCA to SCA features between each pairs of decoder block in stage 1.](figures/dncasr-stage1/reference.png) | Module interaction | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr-stage1/dncasr-stage1.pptx) · [draw.io](figures/dncasr-stage1/dncasr-stage1.drawio) |
+| [Information flow in stage 2.](figures/dncasr/reference.png) | Module interaction | [ACL 2025 · Fig. 5](https://aclanthology.org/2025.acl-long.899/) | [PPTX](figures/dncasr/dncasr.pptx) · [draw.io](figures/dncasr/dncasr.drawio) |
+| [Overview of model merging techniques.](figures/model-merging/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.950/) | [PPTX](figures/model-merging/model-merging.pptx) · [draw.io](figures/model-merging/model-merging.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
