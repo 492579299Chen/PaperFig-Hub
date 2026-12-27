@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->111 diagrams · 87 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->114 diagrams · 90 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**111 diagrams from 87 papers.** Select a caption to view the original figure.
+**114 diagrams from 90 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -221,6 +221,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Architecture of functional net with kernel embedding.](figures/kernel-embedding/reference.png) | Model architecture | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-0659.html) | [PPTX](figures/kernel-embedding/kernel-embedding.pptx) · [draw.io](figures/kernel-embedding/kernel-embedding.drawio) |
 | [(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.](figures/dropconnect/reference.png) | Model architecture | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/20-1396.html) | [PPTX](figures/dropconnect/dropconnect.pptx) · [draw.io](figures/dropconnect/dropconnect.drawio) |
 | [Sketch of the FDRR architecture given in (14).](figures/fdrr/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0034.html) | [PPTX](figures/fdrr/fdrr.pptx) · [draw.io](figures/fdrr/fdrr.drawio) |
+| [The flowchart of CSSLM.](figures/csslm/reference.png) | Technical workflow | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1885.html) | [PPTX](figures/csslm/csslm.pptx) · [draw.io](figures/csslm/csslm.drawio) |
+| [Overview of the actor-critic model architecture.](figures/memory-gym/reference.png) | Model architecture | [JMLR 2025 · Fig. 4](https://www.jmlr.org/papers/v26/24-0043.html) | [PPTX](figures/memory-gym/memory-gym.pptx) · [draw.io](figures/memory-gym/memory-gym.drawio) |
+| [Pipeline for our explanation framework.](figures/shift-explanations/reference.png) | Technical workflow | [JMLR 2025 · Fig. 3](https://www.jmlr.org/papers/v26/24-0352.html) | [PPTX](figures/shift-explanations/shift-explanations.pptx) · [draw.io](figures/shift-explanations/shift-explanations.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

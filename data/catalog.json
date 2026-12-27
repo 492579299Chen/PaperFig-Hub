@@ -13703,5 +13703,336 @@
     "caption_title": "Sketch of the FDRR architecture given in (14).",
     "page_link": "index.html#fdrr",
     "copyright": "© 2026 Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens Sirotenko"
+  },
+  {
+    "id": "csslm",
+    "name": "The flowchart of CSSLM.",
+    "title": "Towards Convexity in Anomaly Detection: A New Formulation of SSLM with Unique Optimal Solutions",
+    "year": 2026,
+    "authors": "Hongying Liu, Hao Wang, Haoran Chu, Yibo Wu",
+    "edition": "JMLR 27(89), pp. 1–36, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/24-1885.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/24-1885/24-1885.pdf",
+    "page": 12,
+    "section": "§2 · CSSLM, pp. 11–12",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从左上角读入参数。第一个条件不成立时向下返回负无穷。第二个条件不成立时沿竖线分别检查开区间、右端点和零点，右侧列出对应的求解方式。",
+    "function": "在异常检测中，CSSLM 依据参数取值选择求解方式。先排除目标无下界的情况，再根据 μ + ν 与 m/ℓ 的关系选择原二次规划，或按 μ 的取值切换到另一二次规划、线性规划或直接返回解。",
+    "transfer": "保留第二个判断框与竖线的组合。修改阈值时同步核对开区间与两个端点，避免遗漏等号或改变分支的含义。",
+    "keywords": [
+      "CSSLM",
+      "异常检测",
+      "二次规划",
+      "线性规划",
+      "参数条件",
+      "分支流程"
+    ],
+    "changes": "重建 11 组对象及 10 条有向连线。保留原图黑白配色与不等式。公式用可编辑的正体文本，空心箭头改为实心箭头，底部增加改编署名。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/24-1885/24-1885.pdf#page=1",
+    "objects": {
+      "nodes": 28,
+      "texts": 16,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/csslm/thumb.png",
+      "reference": "figures/csslm/reference.png",
+      "ppt": "figures/csslm/ppt.png",
+      "drawing": "figures/csslm/drawio.png",
+      "pptx": "figures/csslm/csslm.pptx",
+      "drawio": "figures/csslm/csslm.drawio"
+    },
+    "palette": {
+      "name": "黑白分支流程",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "条件、文字、边框与箭头"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "画布及节点底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.5
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.748
+        },
+        {
+          "hex": "#DEDEDE",
+          "pct": 0.265
+        },
+        {
+          "hex": "#ABABAB",
+          "pct": 0.227
+        },
+        {
+          "hex": "#CDCDCD",
+          "pct": 0.227
+        },
+        {
+          "hex": "#898989",
+          "pct": 0.196
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.127
+        },
+        {
+          "hex": "#9A9A9A",
+          "pct": 0.121
+        },
+        {
+          "hex": "#656565",
+          "pct": 0.106
+        },
+        {
+          "hex": "#F1F1F1",
+          "pct": 0.084
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The flowchart of CSSLM.",
+    "page_link": "index.html#csslm",
+    "copyright": "© 2026 Hongying Liu, Hao Wang, Haoran Chu, Yibo Wu"
+  },
+  {
+    "id": "memory-gym",
+    "name": "Overview of the actor-critic model architecture.",
+    "title": "Memory Gym: Towards Endless Tasks to Benchmark Memory Capabilities of Agents",
+    "year": 2025,
+    "authors": "Marco Pleines, Matthias Pallasch, Frank Zimmer, Mike Preuss",
+    "edition": "JMLR 26(6), pp. 1–40, 2025",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v26/24-0043.html",
+    "pdf": "https://www.jmlr.org/papers/volume26/24-0043/24-0043.pdf",
+    "page": 11,
+    "section": "§4.1 · Actor-Critic Model Architecture, pp. 10–11",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "从顶部两类输入向下读。浅绿色带内，上方箭头把记忆送回 TrXL，下方箭头指向记忆。沿底部横线从左到右依次读策略、价值、观测重建与真值估计。",
+    "function": "Memory Gym 用 Atari CNN 编码视觉观测，可选的向量观测经全连接层编码。两路特征合并后送入 TrXL，与情景记忆读写交互。策略和价值预测共享这一表征，另有视觉重建与真值估计两个辅助输出。",
+    "transfer": "增减输出头时，将每个输出的连线接在 TrXL 分组的横线上。更换记忆模块时，保留相互独立的读取和写入端口。",
+    "keywords": [
+      "Memory Gym",
+      "Actor-Critic",
+      "TrXL",
+      "情景记忆",
+      "观测编码",
+      "多任务学习"
+    ],
+    "changes": "按原图重建三层视觉观测卡、浅绿记忆区和四个输出。观测箭头垂直接入框边，读写各有一个方向。主色取自原图，细边框采用对应的近似色，底部加改编署名。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume26/24-0043/24-0043.pdf#page=1",
+    "objects": {
+      "nodes": 40,
+      "texts": 23,
+      "drawio_edges": 11,
+      "ppt_attached": 11,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/memory-gym/thumb.png",
+      "reference": "figures/memory-gym/reference.png",
+      "ppt": "figures/memory-gym/ppt.png",
+      "drawing": "figures/memory-gym/drawio.png",
+      "pptx": "figures/memory-gym/memory-gym.pptx",
+      "drawio": "figures/memory-gym/memory-gym.drawio"
+    },
+    "palette": {
+      "name": "浅绿记忆区与红绿蓝叠层",
+      "roles": [
+        {
+          "hex": "#D5E7D4",
+          "role": "记忆编码区和视觉观测中层"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "视觉观测前层"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "视觉观测后层"
+        },
+        {
+          "hex": "#F5F5F5",
+          "role": "编码器与输出区背景"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模块底色"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和有向连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F5F5F5",
+          "pct": 44.299
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 28.382
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 17.164
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 2.411
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.185
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 0.382
+        },
+        {
+          "hex": "#D4D4D4",
+          "pct": 0.234
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.227
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.172
+        },
+        {
+          "hex": "#DDEADC",
+          "pct": 0.126
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the actor-critic model architecture.",
+    "page_link": "index.html#memory-gym",
+    "copyright": "© 2025 Marco Pleines, Matthias Pallasch, Frank Zimmer, Mike Preuss"
+  },
+  {
+    "id": "shift-explanations",
+    "name": "Pipeline for our explanation framework.",
+    "title": "\"What is Different Between These Datasets?\" A Framework for Explaining Data Distribution Shifts",
+    "year": 2025,
+    "authors": "Varun Babbar, Zhicheng Guo, Cynthia Rudin",
+    "edition": "JMLR 26(180), pp. 1–64, 2025",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v26/24-0352.html",
+    "pdf": "https://www.jmlr.org/papers/volume26/24-0352/24-0352.pdf",
+    "page": 8,
+    "section": "§3 · Explanation framework, pp. 7–8",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "从左侧判断框开始。下方的 Yes 通向四种方法，上方的 No 进入第二次判断。能构造特征时，顶部文字提示返回起点。否则沿右侧箭头进入潜空间。",
+    "function": "比较两个数据集的分布时，先判断有没有可解释的特征。有这类特征时，可按数据类型选用降维可视化、影响样本、原型或属性解释。缺少时，先看能否构造可解释特征。若无法构造，则映射到潜空间做降维可视化或原型解释。",
+    "transfer": "用两级判断组织方法选择。保留两个列表中的共同项，把有额外前提的方法放在较长的列表中。分支标签与起点分组，移动后可单独微调。",
+    "keywords": [
+      "数据集比较",
+      "分布偏移",
+      "可解释性",
+      "潜空间",
+      "原型解释",
+      "条件分支"
+    ],
+    "changes": "重建 6 组可编辑对象及 5 条有向连线，将 4 个分支标签与判断框分组。恢复两份衬线字体列表，微调行距并让箭头贴齐框边。保留原图的浅灰底色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume26/24-0352/24-0352.pdf#page=1",
+    "objects": {
+      "nodes": 32,
+      "texts": 20,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/shift-explanations/thumb.png",
+      "reference": "figures/shift-explanations/reference.png",
+      "ppt": "figures/shift-explanations/ppt.png",
+      "drawing": "figures/shift-explanations/drawio.png",
+      "pptx": "figures/shift-explanations/shift-explanations.pptx",
+      "drawio": "figures/shift-explanations/shift-explanations.drawio"
+    },
+    "palette": {
+      "name": "白色画布上的黑色分支与浅灰框",
+      "roles": [
+        {
+          "hex": "#EDEDED",
+          "role": "判断框与方法列表底色"
+        },
+        {
+          "hex": "#000000",
+          "role": "说明、分支标签、边框与有向连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 62.533
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 27.38
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.442
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 0.344
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.246
+        },
+        {
+          "hex": "#E4E4E4",
+          "pct": 0.188
+        },
+        {
+          "hex": "#EBEBEB",
+          "pct": 0.15
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 0.127
+        },
+        {
+          "hex": "#0E0E0E",
+          "pct": 0.122
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 0.119
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Pipeline for our explanation framework.",
+    "page_link": "index.html#shift-explanations",
+    "copyright": "© 2025 Varun Babbar, Zhicheng Guo, Cynthia Rudin"
   }
 ]

@@ -1136,3 +1136,33 @@ Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens S
 
 **重绘改动**　重绘 14 条前向连接和两条红色残差连接。红线的圆角换成可编辑的直角折线，缩小加号以避开箭头。块名和各层下标分别可改，保留原图的六种功能色。补充出处与许可。
 
+## The flowchart of CSSLM.
+
+Hongying Liu, Hao Wang, Haoran Chu, Yibo Wu，《Towards Convexity in Anomaly Detection: A New Formulation of SSLM with Unique Optimal Solutions》。JMLR 27(89), pp. 1–36, 2026，Fig. 1。
+
+© 2026 Hongying Liu, Hao Wang, Haoran Chu, Yibo Wu
+
+[论文](https://www.jmlr.org/papers/v27/24-1885.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#csslm) · [本地图条目](index.html#csslm) · [许可依据](https://www.jmlr.org/papers/volume27/24-1885/24-1885.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建 11 组对象及 10 条有向连线。保留原图黑白配色与不等式。公式用可编辑的正体文本，空心箭头改为实心箭头，底部增加改编署名。补充出处与许可。
+
+## Overview of the actor-critic model architecture.
+
+Marco Pleines, Matthias Pallasch, Frank Zimmer, Mike Preuss，《Memory Gym: Towards Endless Tasks to Benchmark Memory Capabilities of Agents》。JMLR 26(6), pp. 1–40, 2025，Fig. 4。
+
+© 2025 Marco Pleines, Matthias Pallasch, Frank Zimmer, Mike Preuss
+
+[论文](https://www.jmlr.org/papers/v26/24-0043.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#memory-gym) · [本地图条目](index.html#memory-gym) · [许可依据](https://www.jmlr.org/papers/volume26/24-0043/24-0043.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建三层视觉观测卡、浅绿记忆区和四个输出。观测箭头垂直接入框边，读写各有一个方向。主色取自原图，细边框采用对应的近似色，底部加改编署名。补充出处与许可。
+
+## Pipeline for our explanation framework.
+
+Varun Babbar, Zhicheng Guo, Cynthia Rudin，《"What is Different Between These Datasets?" A Framework for Explaining Data Distribution Shifts》。JMLR 26(180), pp. 1–64, 2025，Fig. 3。
+
+© 2025 Varun Babbar, Zhicheng Guo, Cynthia Rudin
+
+[论文](https://www.jmlr.org/papers/v26/24-0352.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#shift-explanations) · [本地图条目](index.html#shift-explanations) · [许可依据](https://www.jmlr.org/papers/volume26/24-0352/24-0352.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建 6 组可编辑对象及 5 条有向连线，将 4 个分支标签与判断框分组。恢复两份衬线字体列表，微调行距并让箭头贴齐框边。保留原图的浅灰底色。补充出处与许可。
+
