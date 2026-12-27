@@ -12538,5 +12538,261 @@ window.FIGURES = [
     "caption_title": "High-level workflow of Warmup Generations.",
     "page_link": "index.html#warmup-sequences",
     "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "plain-cnp",
+    "name": "A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).",
+    "title": "Gridded Transformer Neural Processes for Spatio-Temporal Data",
+    "year": 2025,
+    "authors": "Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner",
+    "edition": "ICML 2025 · PMLR 267, pp. 1722–1761",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/ashman25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ashman25a/ashman25a.pdf",
+    "page": 13,
+    "section": "Appendix A · Original CNP, p. 13",
+    "figure": "5",
+    "type": "模型结构图",
+    "layout": "从下往上读。两路红线进入求和块，随后与目标蓝线在 τ 汇合。紫线从解码器分到 μ 和 σ。",
+    "function": "把各上下文样本分别嵌入并求和，再把聚合结果与目标表示拼接，交由解码器预测分布参数。",
+    "transfer": "更换聚合算子时保留上下文与目标的颜色区分。仅在汇合以后使用表示共同依赖的紫色。",
+    "keywords": [
+      "条件神经过程",
+      "CNP",
+      "上下文聚合",
+      "置换不变性",
+      "Garnelo et al. 2018a"
+    ],
+    "changes": "重建逐点嵌入和求和、拼接、解码分支，将下标、公式与图例改为分组文本。将求和块上方的箭尾与求和符号分开。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 92,
+      "texts": 53,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/plain-cnp/thumb.png",
+      "reference": "figures/plain-cnp/reference.png",
+      "ppt": "figures/plain-cnp/ppt.png",
+      "drawing": "figures/plain-cnp/drawio.png",
+      "pptx": "figures/plain-cnp/plain-cnp.pptx",
+      "drawio": "figures/plain-cnp/plain-cnp.drawio"
+    },
+    "palette": {
+      "name": "黄、粉、淡紫区分三个阶段，红、蓝、紫标记依赖关系",
+      "roles": [
+        {
+          "hex": "#FFF2CC",
+          "role": "逐点嵌入层"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "嵌入函数"
+        },
+        {
+          "hex": "#F8CECC",
+          "role": "处理层"
+        },
+        {
+          "hex": "#F2A19C",
+          "role": "上下文运算"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "解码层"
+        },
+        {
+          "hex": "#FE0100",
+          "role": "仅依赖上下文"
+        },
+        {
+          "hex": "#0000FE",
+          "role": "仅依赖目标"
+        },
+        {
+          "hex": "#7D0180",
+          "role": "同时依赖上下文和目标"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 57.605
+        },
+        {
+          "hex": "#F8CECC",
+          "pct": 17.016
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 8.229
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 7.999
+        },
+        {
+          "hex": "#F2A19C",
+          "pct": 1.409
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 0.73
+        },
+        {
+          "hex": "#B85450",
+          "pct": 0.479
+        },
+        {
+          "hex": "#9673A6",
+          "pct": 0.449
+        },
+        {
+          "hex": "#D6B656",
+          "pct": 0.44
+        },
+        {
+          "hex": "#FBE1E0",
+          "pct": 0.257
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).",
+    "page_link": "index.html#plain-cnp",
+    "copyright": "© 2025 Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner"
+  },
+  {
+    "id": "conv-cnp",
+    "name": "A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).",
+    "title": "Gridded Transformer Neural Processes for Spatio-Temporal Data",
+    "year": 2025,
+    "authors": "Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner",
+    "edition": "ICML 2025 · PMLR 267, pp. 1722–1761",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/ashman25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ashman25a/ashman25a.pdf",
+    "page": 14,
+    "section": "Appendix A · ConvCNP, p. 14, Eqs. 6–8",
+    "figure": "6",
+    "type": "模型结构图",
+    "layout": "红色支路从底部进入网格编码及第一到第 L 层卷积，顶部核求和接收蓝色目标输入，紫色路径表示共同依赖。",
+    "function": "把上下文用核插值映射到网格，以卷积处理离散信号，再按目标位置插值并解码分布参数。",
+    "transfer": "修改核函数时分别核对下方网格编码和上方目标解码。更改层数时同步修改中间特征的层号。",
+    "keywords": [
+      "条件神经过程",
+      "ConvCNP",
+      "核插值",
+      "卷积神经网络",
+      "Gordon et al. 2020"
+    ],
+    "changes": "重建离散化、卷积与两次核求和，恢复 σ、坐标、转置和层号。拉开粉色虚线与下方恒等编码公式的间距。公式为分组文本。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 151,
+      "texts": 104,
+      "drawio_edges": 15,
+      "ppt_attached": 15,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/conv-cnp/thumb.png",
+      "reference": "figures/conv-cnp/reference.png",
+      "ppt": "figures/conv-cnp/ppt.png",
+      "drawing": "figures/conv-cnp/drawio.png",
+      "pptx": "figures/conv-cnp/conv-cnp.pptx",
+      "drawio": "figures/conv-cnp/conv-cnp.drawio"
+    },
+    "palette": {
+      "name": "黄、粉、淡紫区分三个阶段，红、蓝、紫标记依赖关系",
+      "roles": [
+        {
+          "hex": "#FFF2CC",
+          "role": "逐点嵌入层"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "嵌入函数"
+        },
+        {
+          "hex": "#F8CECC",
+          "role": "处理层"
+        },
+        {
+          "hex": "#F2A19C",
+          "role": "上下文运算"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "解码层"
+        },
+        {
+          "hex": "#FE0100",
+          "role": "仅依赖上下文"
+        },
+        {
+          "hex": "#0000FE",
+          "role": "仅依赖目标"
+        },
+        {
+          "hex": "#7D0180",
+          "role": "同时依赖上下文和目标"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 53.174
+        },
+        {
+          "hex": "#F8CECC",
+          "pct": 22.726
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 6.443
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 6.265
+        },
+        {
+          "hex": "#F2A19C",
+          "pct": 3.235
+        },
+        {
+          "hex": "#FBE1DF",
+          "pct": 1.042
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 0.575
+        },
+        {
+          "hex": "#B85450",
+          "pct": 0.412
+        },
+        {
+          "hex": "#9673A6",
+          "pct": 0.352
+        },
+        {
+          "hex": "#D6B656",
+          "pct": 0.346
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).",
+    "page_link": "index.html#conv-cnp",
+    "copyright": "© 2025 Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner"
   }
 ];

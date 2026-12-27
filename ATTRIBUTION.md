@@ -1036,3 +1036,23 @@ Senyu Li, Zipeng Sun, Jiayi Wang, Xue Liu, Pontus Stenetorp, Siva Reddy, David I
 
 **重绘改动**　依据论文首页重新裁图，移除误入的邮箱。重建三个带原色描边的椭圆和两条可随节点移动的箭头。箭头略小于原图，调整行距，合并图注断词并补充署名与许可。
 
+## A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).
+
+Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner，《Gridded Transformer Neural Processes for Spatio-Temporal Data》。ICML 2025 · PMLR 267, pp. 1722–1761，Fig. 5。
+
+© 2025 Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner
+
+[论文](https://proceedings.mlr.press/v267/ashman25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#plain-cnp) · [本地图条目](index.html#plain-cnp) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建逐点嵌入和求和、拼接、解码分支，将下标、公式与图例改为分组文本。将求和块上方的箭尾与求和符号分开。补充出处与许可。
+
+## A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).
+
+Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner，《Gridded Transformer Neural Processes for Spatio-Temporal Data》。ICML 2025 · PMLR 267, pp. 1722–1761，Fig. 6。
+
+© 2025 Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner
+
+[论文](https://proceedings.mlr.press/v267/ashman25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#conv-cnp) · [本地图条目](index.html#conv-cnp) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建离散化、卷积与两次核求和，恢复 σ、坐标、转置和层号。拉开粉色虚线与下方恒等编码公式的间距。公式为分组文本。补充出处与许可。
+

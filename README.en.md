@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->101 diagrams · 80 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->103 diagrams · 81 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**101 diagrams from 80 papers.** Select a caption to view the original figure.
+**103 diagrams from 81 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -211,6 +211,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The workflow of the span-level correlation distillation.](figures/span-products/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.212/) | [PPTX](figures/span-products/span-products.pptx) · [draw.io](figures/span-products/span-products.drawio) |
 | [Overview of the proposed pipeline.](figures/sql-preference/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1031/) | [PPTX](figures/sql-preference/sql-preference.pptx) · [draw.io](figures/sql-preference/sql-preference.drawio) |
 | [High-level workflow of Warmup Generations.](figures/warmup-sequences/reference.png) | Inference workflow | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.434/) | [PPTX](figures/warmup-sequences/warmup-sequences.pptx) · [draw.io](figures/warmup-sequences/warmup-sequences.drawio) |
+| [A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).](figures/plain-cnp/reference.png) | Model architecture | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/plain-cnp/plain-cnp.pptx) · [draw.io](figures/plain-cnp/plain-cnp.drawio) |
+| [A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).](figures/conv-cnp/reference.png) | Model architecture | [ICML 2025 · Fig. 6](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/conv-cnp/conv-cnp.pptx) · [draw.io](figures/conv-cnp/conv-cnp.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->101 张机制图 · 80 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->103 张机制图 · 81 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **80 篇论文中的 101 张机制图**。点击图注标题可核对论文原图。
+已收录 **81 篇论文中的 103 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -212,6 +212,8 @@
 | [The workflow of the span-level correlation distillation.](figures/span-products/reference.png) | 算法机制图，把序列分成两个片段，在各片段内将相邻词元的概率向量逐元素相乘，再以 L2 距离约束学生与教师的结果。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.212/) | [PPTX](figures/span-products/span-products.pptx) · [draw.io](figures/span-products/span-products.drawio) |
 | [Overview of the proposed pipeline.](figures/sql-preference/reference.png) | 技术路线图，先为问题和数据库合成推理过程并监督微调模型。对采样得到的 SQL 和标准 SQL 比较执行结果，构造正确与错误推理的偏好对，再做直接偏好优化。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1031/) | [PPTX](figures/sql-preference/sql-preference.pptx) · [draw.io](figures/sql-preference/sql-preference.drawio) |
 | [High-level workflow of Warmup Generations.](figures/warmup-sequences/reference.png) | 推理流程图，模型先根据输入生成一段预热序列，再把预热序列和原输入一起作为条件生成目标序列。图中展示生成顺序，未展开训练目标。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.434/) | [PPTX](figures/warmup-sequences/warmup-sequences.pptx) · [draw.io](figures/warmup-sequences/warmup-sequences.drawio) |
+| [A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).](figures/plain-cnp/reference.png) | 模型结构图，把各上下文样本分别嵌入并求和，再把聚合结果与目标表示拼接，交由解码器预测分布参数。 | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/plain-cnp/plain-cnp.pptx) · [draw.io](figures/plain-cnp/plain-cnp.drawio) |
+| [A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).](figures/conv-cnp/reference.png) | 模型结构图，把上下文用核插值映射到网格，以卷积处理离散信号，再按目标位置插值并解码分布参数。 | [ICML 2025 · Fig. 6](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/conv-cnp/conv-cnp.pptx) · [draw.io](figures/conv-cnp/conv-cnp.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
