@@ -306,3 +306,323 @@ Jean-Philippe Corbeil, Amin Dada, Jean-Michel Attendu, Asma Ben Abacha, Alessand
 
 **重绘改动**　按原稿恢复两组方案、六边形和阶段标记。把两侧共用连线拆成带连接点的分段，保留两个基座模型的直连路径与专家分支。补充出处与许可。
 
+## Inference pipeline of DISCHARGEQA.
+
+Justice Ou, Tinglin Huang, Yilun Zhao, Ziyang Yu, Yifei Shen, Peiqing Lu, Rex Ying，《Experience Retrieval-Augmentation with Electronic Health Records Enables Accurate Discharge QA》。ACL 2026 · Long Papers, pp. 23406–23430，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1073/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dischargeqa) · [本地图条目](index.html#dischargeqa) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页重建三列与十三个选项。收细框线，保留列名开口，七支箭头改为随模块移动的原生连接线。补充出处与许可。
+
+## Construction pipeline of KOCO-BENCH.
+
+Xue Jiang, Ge Li, Jiaru Qian, Xianjie Shi, Chenjie Li, Hao Zhu, Ziyu Wang, Jielun Zhang, Zeyu Zhao, Kechi Zhang, Jia Li, Wenpin Jiao, Zhi Jin, Yihong Dong，《KoCo-Bench: Can Large Language Models Leverage Domain Knowledge in Software Development?》。ACL 2026 · Long Papers, pp. 28422–28441，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1311/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#koco-bench) · [本地图条目](index.html#koco-bench) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘 11 条原生连接线，包含两条分叉曲线和两组往返弧线。加高框体，将分支文字移开并居中排列条目。补充出处与许可。
+
+## Overview of the data generation process.
+
+Akriti Jain, Anish Mulay, Divyansh Verma, Aishani Pandey, Pritika Ramu, Aparna Garimella，《Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents》。ACL 2026 · Volume 1, Long Papers, pp. 31774–31786，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1465/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#decisive-docs) · [本地图条目](index.html#decisive-docs) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建四个分组和三个向下箭头。用基础图形重画文件图标，简化折角，恢复分栏线及文件名，统一流程中轴线。补充出处与许可。
+
+## This figure illustrates the workflow of our method, with the green sections representing our method modules.
+
+Wei Shao, Zheng Lingchao, Pengyu Wang, Peizhen Zheng, Li Jun, Yuwei Fan，《LoPT: Lossless Parallel Tokenization Acceleration for Long Context Inference of Large Language Model》。ACL 2026 · Long Papers, pp. 33107–33122，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1529/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lopt) · [本地图条目](index.html#lopt) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重排编号和位置格，恢复分块标记、阈值分支和块长反馈线。将匹配位置的斜指引改为垂直箭头。补充出处与许可。
+
+## Multi-label token classification architecture for nested NER.
+
+Aya Mourad, Mustafa Jarrar，《AdabNER: Arabic Digital Archive Books with Nested Entity Recognition》。ACL 2026 · Volume 1, Long Papers, pp. 33382–33396，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1541/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#adab-ner) · [本地图条目](index.html#adab-ner) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　复原三个阿拉伯语词元、四类标签和十二个示例概率。七条箭头绑定到对应词元、模型和输出列。保留原图色条的示意长度，统一行列间距。补充出处与许可。
+
+## PLURULE construction pipeline
+
+Zoher Kachwala, Bao Tran Truong, Rasika Muralidharan, Haewoon Kwak, Jisun An, Filippo Menczer，《PluRule: A Benchmark for Moderating Pluralistic Communities on Social Media》。ACL 2026 · Long Papers, pp. 34452–34471，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1590/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#plurule) · [本地图条目](index.html#plurule) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页重建七个分组，统一输出名为大写，微调行距。将分离箭头换成随模块移动的连接线。补充出处与许可。
+
+## DiningBench Data Construction Pipeline.
+
+Song Jin, Juntian Zhang, Xun Zhang, Zeying Tian, Fei Jiang, Guojun Yin, Wei Lin, Yong Liu, Rui Yan，《DiningBench: A Hierarchical Multi-view Benchmark for Perception and Reasoning in the Dietary Domain》。ACL 2026 · Long Papers, pp. 35289–35310，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1630/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#diningbench) · [本地图条目](index.html#diningbench) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两阶段文字、模型标记、任务分支和样本数。放宽行距并上移模型标签，改为原生箭头并简化底色阴影。补充出处与许可。
+
+## End-to-end evaluation pipeline of EVM-QuestBench.
+
+Pei Yang, Wanyi Chen, Ke Wang, Lynn Ai, Eric Yang, Tianyu Shi，《EVM-QuestBench: An Execution-Grounded Benchmark for Natural-Language Transaction Code Generation》。ACL 2026 · Long Papers, pp. 35513–35529，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1642/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#evm-quest) · [本地图条目](index.html#evm-quest) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建六栏及二十四张卡片。加粗标题，调整执行步骤间距，以五条跨栏连接符和十八条栏内连接符恢复顺序。补充出处与许可。
+
+## An illustration of the EMR architecture and the role of episodic memory.
+
+Dohyeon Lee, Yeonseok Jeong, Seung-won Hwang，《Beyond Markovian Forgetfulness: Episodic Memory for Reasoning-Intensive Retrieval》。ACL 2026 · Long Papers, pp. 37266–37280，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1728/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#emr) · [本地图条目](index.html#emr) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三步状态、累计六行的记忆表和两次策略决策。将读写标记改为可编辑对象，对齐表格边界和箭头端点。补充出处与许可。
+
+## Inter-Layer Hybrid in NHA.
+
+Jusen Du, Jiaxi Hu, Tao Zhang, Weigao Sun, Yu Cheng，《Native Hybrid Attention for Efficient Sequence Modeling》。ACL 2026 · Volume 1, Long Papers，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.176/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#nha-layers) · [本地图条目](index.html#nha-layers) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　原生形状分别绘制记忆块的三个可见面，按行分组。层间箭头与层框绑定。两版渐变过渡和分隔虚线的间距略有差别。
+
+## RRG Pipeline with bias induced in each step.
+
+Satyam Kumar, Kaustubh Shivshankar Shejole, Pushpak Bhattacharyya，《Looking at Radiology Report Generation through a Causal Lens: A Survey》。ACL 2026 · Long Papers, pp. 4029–4057，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.186/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rrg-stages) · [本地图条目](index.html#rrg-stages) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按论文图 1 恢复阶段文字分行、六条偏差虚线和共同策略入口，略增行距及线宽。补充出处与许可。
+
+## The architecture of our DEM-MOE model.
+
+Yinuo Xu, Veronica Derricks, Allison Earl, David Jurgens，《Modeling Annotator Disagreement with Demographic-Aware Experts and Synthetic Perspectives》。ACL 2026 · Volume 1, Long Papers, pp. 41260–41294，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1914/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dem-moe) · [本地图条目](index.html#dem-moe) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建三路拼接、选择器、两个专家标签与加权输出。扩大编码器圆形以容纳名称，去除误加的黑描边。简化图标并下移选择器卡片以避开文字。补充出处与许可。
+
+## Uncertainty-aware MCTS Framework for Optimization Problem Solving.
+
+Linlin Yu, Xujiang Zhao, Dong Li, Yanchi Liu, Wei Cheng, Zhengzhang Chen, Chen Zhao, Feng Chen, Haifeng Chen，《Uncertainty-Aware Test-Time Search for Optimization Problem Solving》。ACL 2026 · Volume 1, Long Papers, pp. 42658–42669，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1975/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#umcts) · [本地图条目](index.html#umcts) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依据原页补齐四个阶段标题和说明，重绘四棵树。阶段间改用实心箭头，反馈改用直角虚线以避开节点，说明统一字重。补充来源和许可。
+
+## leaf model architecture.
+
+Robin Vujanic, Thomas Rückstieß，《LEAF: Knowledge Distillation of Text Embedding Models with Teacher-Aligned Representations》。ACL 2026 · Long Papers, pp. 43362–43383，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2008/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#leaf-model) · [本地图条目](index.html#leaf-model) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建五个方框和首尾变量组，改用两端原生箭头。分开排版三个下标和投影上标，留出行距。补充出处与许可。
+
+## The architecture of unified generator with hybrid prompting mechanism.
+
+Hieu Man, Van-Cuong Pham, Nghia Trung Ngo, Franck Dernoncourt, Thien Huu Nguyen，《Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI》。ACL 2026 · Long Papers, pp. 43592–43604，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2018/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#eavae-prompt) · [本地图条目](index.html#eavae-prompt) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依据出版页重建两排词元、右侧输入与生成器，绑定七条箭头。加高输出框，为第二行文字留出间距。补充出处与许可。
+
+## Overview of the proposed GMoE architecture.
+
+Geonwoo Hong, Taehwan Kim，《GMoE: Global Mixture of Experts with Logit Propagation》。ACL 2026 · Long Papers, pp. 44599–44614，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2065/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gmoe) · [本地图条目](index.html#gmoe) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　核实出版页并补齐截断图注，分离变量的上下标，恢复加法节点和三个通道。使用原生虚线、箭头和分支点。补充出处与许可。
+
+## Overview of the SCL-SLT pipeline.
+
+Chang Hao Lai, Rui Zhao, Xuewen Zhong, Jinsong Su, Yidong Chen，《Selective Contrastive Learning For Gloss Free Sign Language Translation》。ACL 2026 · Long Papers, pp. 45648–45660，Fig. 5。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2116/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#scl-slt) · [本地图条目](index.html#scl-slt) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三个步骤和六条主箭头，补齐两个网络内共四十条线。统一框高、步骤编号间距与文字留白，用带端点的连接符替代粗块箭头。补充出处与许可。
+
+## The workflow for leveraging proxy explanations from budget-friendly models to reduce the cost of explaining expensive LLMs.
+
+Junhao Liu, Haonan Yu, Zhenyu Yan, Xin Zhang，《Revitalizing Black-Box Interpretability: Actionable Interpretability for LLMs via Proxy Models》。ACL 2026 · Long Papers, pp. 4806–4844，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.220/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proxy-explanation) · [本地图条目](index.html#proxy-explanation) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将输入、模型、局部解释和用户分组，重绘人物和模型三面。调整留白、虚线节距及箭头，保留模型大小关系和三条操作路径。补充出处与许可。
+
+## ImReasoner inference algorithm flowchart.
+
+Ching-Yun Ko, Payel Das, Sihui Dai, Georgios Kollias, Subhajit Chaudhury, Aurelie C. Lozano, Pin-Yu Chen，《ImReasoner: Improving Memory-based Language Models for Reasoning-in-a-Haystack Tasks》。ACL 2026 · Volume 1, Long Papers, pp. 606–622，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.26/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#imreasoner) · [本地图条目](index.html#imreasoner) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按论文页独立重绘，补回编码框中的上下文、初始空集及支持集公式。分开两路写回后的读取端点，恢复过滤和多跳的条件分支。补充论文出处与许可。
+
+## Conceptual Illustration of the Augmentation-Filtering Data Curation Pipeline.
+
+Jianshuo Dong, Yutong Zhang, Liu Yan, Zhenyu Zhong, Tao Wei, Chao Zhang, Han Qiu，《Revisiting the Reliability of Language Models in Instruction-Following》。ACL 2026 · Long Papers, pp. 7784–7812，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.354/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ifeval-plus) · [本地图条目](index.html#ifeval-plus) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页恢复浅绿圆角底板。将分支、合流及判定路径绘为 15 条原生连接线，调整双色文字间距，统一判定圆直径。补充出处与许可。
+
+## Workflow for Corpus Creation
+
+Bolun Sun, Charles Chang, Yuen Yuen Ang, Ruotong Mu, Yuchen Xu, Zhengxin Zhang, Pingxu Hao，《CAPC-CG: A Large-Scale, Expert-Directed LLM-Annotated Corpus of Adaptive Policy Communication in China》。ACL 2026 · Long Papers, pp. 944–966，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.42/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#capc-corpus) · [本地图条目](index.html#capc-corpus) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复九个步骤和双向校准回路，弧线改为折线。将原图末框的 Trainging 更正为 Training，保留原图注。补充出处与许可。
+
+## Two-Round Labeling Workflow
+
+Bolun Sun, Charles Chang, Yuen Yuen Ang, Ruotong Mu, Yuchen Xu, Zhengxin Zhang, Pingxu Hao，《CAPC-CG: A Large-Scale, Expert-Directed LLM-Annotated Corpus of Adaptive Policy Communication in China》。ACL 2026 · Long Papers, pp. 944–966，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.42/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#capc-labels) · [本地图条目](index.html#capc-labels) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两级底板、八个类别圆与三组括线，用直角连接替代圆角路径，保留第二轮的 U 和全部分支。补充出处与许可。
+
+## Segmentation Workflow
+
+Bolun Sun, Charles Chang, Yuen Yuen Ang, Ruotong Mu, Yuchen Xu, Zhengxin Zhang, Pingxu Hao，《CAPC-CG: A Large-Scale, Expert-Directed LLM-Annotated Corpus of Adaptive Policy Communication in China》。ACL 2026 · Long Papers, pp. 944–966，Fig. 8。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.42/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#capc-segment) · [本地图条目](index.html#capc-segment) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三个文件、六个处理节点和本地重建菱形，保留两条虚线文件关系，将两处阶段名移至实线正上方。补充出处与许可。
+
+## Pipeline of PIAST.
+
+Paweł Batorski, Paul Swoboda，《PIAST: Rapid Prompting with In-context Augmentation for Scarce Training data》。ACL 2026 · Long Papers, pp. 11222–11242，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.515/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#piast) · [本地图条目](index.html#piast) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　还原七组模块与示例更新回路，按原图取样用纯色代替渐变和阴影，将紫色曲线改为带端点的折线，移开遮挡线条的标注。补充出处与许可。
+
+## SpiderFlow architecture.
+
+Zihan Chang, Shuibing He, Bo Zhou, Sheng Xiao, Siling Yang, Rui Wang, Zhe Pan，《SpiderFlow: Efficient Topology-Aware Scheduling for LLM Training Across Decentralized GPU Clusters》。ACL 2026 · Long Papers, pp. 13603–13615，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.619/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spiderflow) · [本地图条目](index.html#spiderflow) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除初稿重叠边框。把竖排资源编排器改为横排两行，集群中的三个服务器并排画出。三支淡蓝色流程箭头、黑色状态反馈与三条集群连线均绑定端点。补充出处与许可。
+
+## Context compression architecture.
+
+Yujan Ting, Xu Tang, Terrence Chen, Weijing Huang，《Bridging the Memorization-Utilization Gap: Near-Lossless Context Compression via Reinforcement Learning》。ACL 2026 · Long Papers, pp. 14949–14972，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.682/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#context-compression) · [本地图条目](index.html#context-compression) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三个代表性分块、共享权重支路、记忆序列和指令。用直角括线代替花括号，下标拆成独立文本。补充出处与许可。
+
+## Training-free baseline Workflow: We initialize each training-free baseline agent using the unified action catalog and its configuration.
+
+Lei Ding, Bin He, Chenguang Wang, Yang Liu，《ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents》。ACL 2026 · Volume 1, Long Papers，Fig. 10。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.832/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proactor-training-free) · [本地图条目](index.html#proactor-training-free) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　拉开编号与折线的间距，保留右侧外绕路径，分析模块的两条入边使用分开的接点。两版均使用可编辑形状和连接线，补充出处。
+
+## SFT baseline Workflow: We integrate the ArcticTraining Framework into the baseline workflow by customizing data format, plugging the evaluation at the fixed steps, and simplifying the analysis step, which is highlighted in purple color in the diagram.
+
+Lei Ding, Bin He, Chenguang Wang, Yang Liu，《ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents》。ACL 2026 · Volume 1, Long Papers，Fig. 11。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.832/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proactor-sft) · [本地图条目](index.html#proactor-sft) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复格式转换、训练、评估和分析四个紫色模块，修正初始化标签并拆分分析模块的两个入口。两版均使用可编辑形状和连接线，补充出处。
+
+## DDP-Based Training Phase Summary: ART-F orchestrates distributed data-parallel (DDP) training by initializing a master process and multiple worker processes, distributing training payloads—rollout trajectory groups with rewards—across workers, coordinating checkpoints, and aggregating progress and results throughout training.
+
+Lei Ding, Bin He, Chenguang Wang, Yang Liu，《ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents》。ACL 2026 · Volume 1, Long Papers，Fig. 20。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.832/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proactor-ddp) · [本地图条目](index.html#proactor-ddp) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复轨迹卡片和工作进程底板的错层，拆开 Report to 与 Master Queue，分开中间两条传递路径。两版均使用可编辑形状和连接线，补充出处。
+
+## ART-F Client Workflow: The training client coordinates with the ART-F backend to manage parallel rollout requests through a load-balanced inference cluster, collect reward-annotated trajectories, and trigger single-GPU or DDP training, enabling efficient end-to-end reinforcement learning.
+
+Lei Ding, Bin He, Chenguang Wang, Yang Liu，《ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents》。ACL 2026 · Volume 1, Long Papers，Fig. 21。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.832/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proactor-client) · [本地图条目](index.html#proactor-client) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复阶段底板、负载均衡器和后端通信接点，分开继续训练与终止分支并调整判断框文字。两版均使用可编辑形状和连接线，补充出处。
+
+## The annotation data pipeline unifies domain metadata and dialogue inputs into standardized tool catalogs, initializes a configurable AI agent, and performs scalable batch annotation to produce structured annotated outputs.
+
+Lei Ding, Bin He, Chenguang Wang, Yang Liu，《ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents》。ACL 2026 · Volume 1, Long Papers，Fig. 7。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.832/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proactor-annotation) · [本地图条目](index.html#proactor-annotation) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复应用领域外框，分开两处大括号和步骤号，将并行分支放在三个独立接点上。两版均使用可编辑形状和连接线，补充出处。
+
+## The multilingual distillation process.
+
+Chengyan Wu, Bolei Ma, Ningyuan Deng, Yanqing He, Yun Xue, Xiaoyong Liu，《MSMO-ABSA: Multi-Scale and Multi-Objective Optimization for Cross-Lingual Aspect-Based Sentiment Analysis》。ACL 2026 · Long Papers, pp. 18723–18735，Fig. 5。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.851/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#msmo-distill) · [本地图条目](index.html#msmo-distill) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分离并放大 14 处下标，将概率分布绘成可缩放的矢量曲线，重连四条箭头。依据正文校正章节为 3.3。补充出处与许可。
+
