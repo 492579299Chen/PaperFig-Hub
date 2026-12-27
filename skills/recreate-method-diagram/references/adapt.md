@@ -12,14 +12,14 @@ python -B scripts/paperfig.py show uqlm
 
 ## 在副本中同步改字和配色
 
-下例把 UQLM 的三个评审改为三位复核员，将最终分数改用紫色强调。只演示局部编辑，真实改编要按用户内容改完其余示例。将需要的修改保存为 UTF-8 的 `edits.json`，标签按稳定对象 ID 指定，换行用 `\n`。
+下例将 UQLM 的三项评审结果改为 Accept、Reject、Accept，并用紫色强调最终分数。将下面的内容保存为 UTF-8 的 `edits.json`。这些结果对应 `show` 列出的 `verdict1`、`verdict2` 和 `verdictK`。如需修改多行评审名称，请在两份副本中手工编辑 `manual_labels` 列出的 `judge1`、`judge2` 和 `judgeK`。
 
 ```json
 {
   "labels": {
-    "judge1": "Reviewer\nA",
-    "judge2": "Reviewer\nB",
-    "judgeK": "Reviewer\nK"
+    "verdict1": "Accept",
+    "verdict2": "Reject",
+    "verdictK": "Accept"
   },
   "colors": {"#278754": "#67439B"}
 }
