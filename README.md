@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->103 张机制图 · 81 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->106 张机制图 · 83 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **81 篇论文中的 103 张机制图**。点击图注标题可核对论文原图。
+已收录 **83 篇论文中的 106 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -214,6 +214,9 @@
 | [High-level workflow of Warmup Generations.](figures/warmup-sequences/reference.png) | 推理流程图，模型先根据输入生成一段预热序列，再把预热序列和原输入一起作为条件生成目标序列。图中展示生成顺序，未展开训练目标。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.434/) | [PPTX](figures/warmup-sequences/warmup-sequences.pptx) · [draw.io](figures/warmup-sequences/warmup-sequences.drawio) |
 | [A diagram illustrating the architecture of the plain CNP (Garnelo et al., 2018a).](figures/plain-cnp/reference.png) | 模型结构图，把各上下文样本分别嵌入并求和，再把聚合结果与目标表示拼接，交由解码器预测分布参数。 | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/plain-cnp/plain-cnp.pptx) · [draw.io](figures/plain-cnp/plain-cnp.drawio) |
 | [A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).](figures/conv-cnp/reference.png) | 模型结构图，把上下文用核插值映射到网格，以卷积处理离散信号，再按目标位置插值并解码分布参数。 | [ICML 2025 · Fig. 6](https://proceedings.mlr.press/v267/ashman25a.html) | [PPTX](figures/conv-cnp/conv-cnp.pptx) · [draw.io](figures/conv-cnp/conv-cnp.drawio) |
+| [Shared architecture for conditional diffusion generation.](figures/conditional-transfer/reference.png) | 模型结构图，源域和目标域的条件变量分别通过同一骨干网络 h 编码。将在源域学到的表示用于目标域条件扩散。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/conditional-transfer/conditional-transfer.pptx) · [draw.io](figures/conditional-transfer/conditional-transfer.drawio) |
+| [Shared architecture for unconditional diffusion generation.](figures/latent-transfer/reference.png) | 模型结构图，在共享潜空间中学习无条件扩散，再由源域和目标域各自的生成映射把潜变量 U 还原为对应域的样本。 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/latent-transfer/latent-transfer.pptx) · [draw.io](figures/latent-transfer/latent-transfer.drawio) |
+| [Depiction of the architecture of our operator class.](figures/neural-operator/reference.png) | 模型结构图，输入函数分别经过算子变换与残差映射。两项和独立的偏置项相加，逐分量激活后由内积得到输出。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0507.html) | [PPTX](figures/neural-operator/neural-operator.pptx) · [draw.io](figures/neural-operator/neural-operator.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

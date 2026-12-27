@@ -1056,3 +1056,33 @@ Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turn
 
 **重绘改动**　重建离散化、卷积与两次核求和，恢复 σ、坐标、转置和层号。拉开粉色虚线与下方恒等编码公式的间距。公式为分组文本。补充出处与许可。
 
+## Shared architecture for conditional diffusion generation.
+
+Xinyu Tian, Xiaotong Shen，《Enhancing Accuracy in Generative Models via Knowledge Transfer》。JMLR 27(79), pp. 1–58, 2026，Fig. 1。
+
+© 2026 Xinyu Tian, Xiaotong Shen
+
+[论文](https://www.jmlr.org/papers/v27/24-1291.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#conditional-transfer) · [本地图条目](index.html#conditional-transfer) · [许可依据](https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两个反向过程、共享骨干与三层网络，调整回弧避开时间变量。加深网络线和灰底标签文字。公式采用分组文本及上横线。补充出处与许可。
+
+## Shared architecture for unconditional diffusion generation.
+
+Xinyu Tian, Xiaotong Shen，《Enhancing Accuracy in Generative Models via Knowledge Transfer》。JMLR 27(79), pp. 1–58, 2026，Fig. 2。
+
+© 2026 Xinyu Tian, Xiaotong Shen
+
+[论文](https://www.jmlr.org/papers/v27/24-1291.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#latent-transfer) · [本地图条目](index.html#latent-transfer) · [许可依据](https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建共享扩散和两个生成映射，改用实心连接箭头。分开主路径与神经元，加深网线和灰底标签文字。公式采用分组文本及上横线。补充出处与许可。
+
+## Depiction of the architecture of our operator class.
+
+Mike Nguyen, Nicole Mücke，《Optimal Convergence Rates for Neural Operators》。JMLR 27(163), pp. 1–78, 2026，Fig. 1。
+
+© 2026 Mike Nguyen, Nicole Mücke
+
+[论文](https://www.jmlr.org/papers/v27/25-0507.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#neural-operator) · [本地图条目](index.html#neural-operator) · [许可依据](https://www.jmlr.org/papers/volume27/25-0507/25-0507.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 1 恢复灰底、三支公式、加号及输出内积，修复原稿白字。上下两条折线改为斜线，在激活节点分开接入。公式为分组文本。补充出处与许可。
+

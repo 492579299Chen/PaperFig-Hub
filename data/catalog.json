@@ -12794,5 +12794,339 @@
     "caption_title": "A diagram illustrating the architecture of the ConvCNP (Gordon et al., 2020).",
     "page_link": "index.html#conv-cnp",
     "copyright": "© 2025 Matthew Ashman, Cristiana Diaconu, Eric Langezaal, Adrian Weller, Richard E Turner"
+  },
+  {
+    "id": "conditional-transfer",
+    "name": "Shared architecture for conditional diffusion generation.",
+    "title": "Enhancing Accuracy in Generative Models via Knowledge Transfer",
+    "year": 2026,
+    "authors": "Xinyu Tian, Xiaotong Shen",
+    "edition": "JMLR 27(79), pp. 1–58, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/24-1291.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf",
+    "page": 4,
+    "section": "§2.1 · Conditional generation, p. 4",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "下方 Z 的两路输入进入共享骨干，输出分别送入上方两个域的反向过程。蓝箭头表示加噪，橙箭头表示去噪。",
+    "function": "源域和目标域的条件变量分别通过同一骨干网络 h 编码。将在源域学到的表示用于目标域条件扩散。",
+    "transfer": "修改条件变量时一并调整 Z、h 的输入下标及相应扩散分支。保留两侧不同的输入和输出时刻。",
+    "keywords": [
+      "条件扩散",
+      "迁移学习",
+      "共享骨干",
+      "条件表示"
+    ],
+    "changes": "重建两个反向过程、共享骨干与三层网络，调整回弧避开时间变量。加深网络线和灰底标签文字。公式采用分组文本及上横线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf#page=1",
+    "objects": {
+      "nodes": 342,
+      "texts": 50,
+      "drawio_edges": 74,
+      "ppt_attached": 74,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/conditional-transfer/thumb.png",
+      "reference": "figures/conditional-transfer/reference.png",
+      "ppt": "figures/conditional-transfer/ppt.png",
+      "drawing": "figures/conditional-transfer/drawio.png",
+      "pptx": "figures/conditional-transfer/conditional-transfer.pptx",
+      "drawio": "figures/conditional-transfer/conditional-transfer.drawio"
+    },
+    "palette": {
+      "name": "橙蓝色区分网络层，浅蓝色标记时间或条件，深蓝与橙色区分正向和反向过程",
+      "roles": [
+        {
+          "hex": "#D7D7D7",
+          "role": "输入和输出标签底色"
+        },
+        {
+          "hex": "#FBE3D6",
+          "role": "共享网络参数底色"
+        },
+        {
+          "hex": "#C1E5F5",
+          "role": "时间及条件特征"
+        },
+        {
+          "hex": "#EB7C30",
+          "role": "网络中间层"
+        },
+        {
+          "hex": "#5A99D3",
+          "role": "蓝色神经元层"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 88.087
+        },
+        {
+          "hex": "#D7D7D7",
+          "pct": 2.192
+        },
+        {
+          "hex": "#C1E5F5",
+          "pct": 0.924
+        },
+        {
+          "hex": "#FBE3D6",
+          "pct": 0.675
+        },
+        {
+          "hex": "#EB7C30",
+          "pct": 0.311
+        },
+        {
+          "hex": "#5A99D3",
+          "pct": 0.228
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.194
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.168
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.155
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 0.13
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Shared architecture for conditional diffusion generation.",
+    "page_link": "index.html#conditional-transfer",
+    "copyright": "© 2026 Xinyu Tian, Xiaotong Shen"
+  },
+  {
+    "id": "latent-transfer",
+    "name": "Shared architecture for unconditional diffusion generation.",
+    "title": "Enhancing Accuracy in Generative Models via Knowledge Transfer",
+    "year": 2026,
+    "authors": "Xinyu Tian, Xiaotong Shen",
+    "edition": "JMLR 27(79), pp. 1–58, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/24-1291.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf",
+    "page": 6,
+    "section": "§2.2 · Unconditional generation, p. 6",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "下方虚框中的扩散过程产生共享潜变量，两个向上箭头连接域特定的映射。图注末尾沿用原文 Θu，图内目标映射按原图标为 Θ 的 gt 下标。",
+    "function": "在共享潜空间中学习无条件扩散，再由源域和目标域各自的生成映射把潜变量 U 还原为对应域的样本。",
+    "transfer": "共享部分和两个域分组编辑，改映射名时同步更新下标。穿过网络的水平箭头表示从 U 到样本的方向。",
+    "keywords": [
+      "无条件扩散",
+      "共享潜空间",
+      "迁移学习",
+      "生成映射"
+    ],
+    "changes": "重建共享扩散和两个生成映射，改用实心连接箭头。分开主路径与神经元，加深网线和灰底标签文字。公式采用分组文本及上横线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/24-1291/24-1291.pdf#page=1",
+    "objects": {
+      "nodes": 309,
+      "texts": 31,
+      "drawio_edges": 69,
+      "ppt_attached": 69,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/latent-transfer/thumb.png",
+      "reference": "figures/latent-transfer/reference.png",
+      "ppt": "figures/latent-transfer/ppt.png",
+      "drawing": "figures/latent-transfer/drawio.png",
+      "pptx": "figures/latent-transfer/latent-transfer.pptx",
+      "drawio": "figures/latent-transfer/latent-transfer.drawio"
+    },
+    "palette": {
+      "name": "橙蓝色区分网络层，浅蓝色标记时间或条件，深蓝与橙色区分正向和反向过程",
+      "roles": [
+        {
+          "hex": "#D7D7D7",
+          "role": "输入和输出标签底色"
+        },
+        {
+          "hex": "#FBE3D6",
+          "role": "共享网络参数底色"
+        },
+        {
+          "hex": "#C1E5F5",
+          "role": "时间及条件特征"
+        },
+        {
+          "hex": "#EB7C30",
+          "role": "网络中间层"
+        },
+        {
+          "hex": "#5A99D3",
+          "role": "蓝色神经元层"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 86.392
+        },
+        {
+          "hex": "#D7D7D7",
+          "pct": 2.848
+        },
+        {
+          "hex": "#FBE3D6",
+          "pct": 0.852
+        },
+        {
+          "hex": "#EB7C30",
+          "pct": 0.394
+        },
+        {
+          "hex": "#C1E5F5",
+          "pct": 0.334
+        },
+        {
+          "hex": "#5A99D3",
+          "pct": 0.282
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.27
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.214
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.2
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.18
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Shared architecture for unconditional diffusion generation.",
+    "page_link": "index.html#latent-transfer",
+    "copyright": "© 2026 Xinyu Tian, Xiaotong Shen"
+  },
+  {
+    "id": "neural-operator",
+    "name": "Depiction of the architecture of our operator class.",
+    "title": "Optimal Convergence Rates for Neural Operators",
+    "year": 2026,
+    "authors": "Mike Nguyen, Nicole Mücke",
+    "edition": "JMLR 27(163), pp. 1–78, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/25-0507.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/25-0507/25-0507.pdf",
+    "page": 6,
+    "section": "§2.1 · Two-Layer Neural Operator, Eq. (3), pp. 5–6",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上方是算子分支，中间是残差分支，下方偏置由给定函数与可训练矩阵相乘得到。三个加号表示共同求和。",
+    "function": "输入函数分别经过算子变换与残差映射。两项和独立的偏置项相加，逐分量激活后由内积得到输出。",
+    "transfer": "更改算子时保留输入的两条出边。偏置有自己的函数输入，图中没有从 u 直接到偏置的边。",
+    "keywords": [
+      "神经算子",
+      "残差映射",
+      "函数偏置",
+      "逐分量激活",
+      "内积"
+    ],
+    "changes": "按图 1 恢复灰底、三支公式、加号及输出内积，修复原稿白字。上下两条折线改为斜线，在激活节点分开接入。公式为分组文本。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/25-0507/25-0507.pdf#page=1",
+    "objects": {
+      "nodes": 41,
+      "texts": 22,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/neural-operator/thumb.png",
+      "reference": "figures/neural-operator/reference.png",
+      "ppt": "figures/neural-operator/ppt.png",
+      "drawing": "figures/neural-operator/drawio.png",
+      "pptx": "figures/neural-operator/neural-operator.pptx",
+      "drawio": "figures/neural-operator/neural-operator.drawio"
+    },
+    "palette": {
+      "name": "浅灰底板与深灰文字、箭头",
+      "roles": [
+        {
+          "hex": "#EDEDED",
+          "role": "浅灰底板与节点填充"
+        },
+        {
+          "hex": "#121212",
+          "role": "公式、轮廓与传播方向"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#EDEDED",
+          "pct": 84.364
+        },
+        {
+          "hex": "#121212",
+          "pct": 5.418
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 4.634
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 0.214
+        },
+        {
+          "hex": "#131313",
+          "pct": 0.143
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 0.137
+        },
+        {
+          "hex": "#212121",
+          "pct": 0.123
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 0.123
+        },
+        {
+          "hex": "#232323",
+          "pct": 0.121
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 0.121
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Depiction of the architecture of our operator class.",
+    "page_link": "index.html#neural-operator",
+    "copyright": "© 2026 Mike Nguyen, Nicole Mücke"
   }
 ]
