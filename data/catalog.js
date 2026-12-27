@@ -13356,5 +13356,231 @@ window.FIGURES = [
     "caption_title": "Flowchart of the computation process for Ĉ(X_new).",
     "page_link": "index.html#tcp-interval",
     "copyright": "© 2026 Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang"
+  },
+  {
+    "id": "kernel-embedding",
+    "name": "Architecture of functional net with kernel embedding.",
+    "title": "Nonlinear functional regression by functional deep neural network with kernel embedding",
+    "year": 2025,
+    "authors": "Zhongjie Shi, Jun Fan, Linhao Song, Ding-Xuan Zhou, Johan A.K. Suykens",
+    "edition": "JMLR 26(284), pp. 1–49, 2025",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v26/23-0659.html",
+    "pdf": "https://www.jmlr.org/papers/volume26/23-0659/23-0659.pdf",
+    "page": 6,
+    "section": "Definition 1, Eqs. (2.4)–(2.7), pp. 5–6",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左到右依次看蓝色函数框、黄色投影系数、三列青色节点和紫色输出。各列的三点表示省略的分量。",
+    "function": "输入函数经核积分变换得到嵌入，再投影到一组特征函数上。投影系数送入神经网络，最后一层的线性组合给出预测。",
+    "transfer": "按列移动节点组可保留连线。修改核函数时同步更新两个 K 下标，输出的 NN 下标也可独立改写。",
+    "keywords": [
+      "函数型回归",
+      "核嵌入",
+      "特征函数",
+      "投影",
+      "降维",
+      "全连接网络"
+    ],
+    "changes": "重画两个蓝色直角框和各层圆点，将 7 条初稿连线恢复为 39 条原生连接。重新排版三个下标，保留原图五种角色色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume26/23-0659/23-0659.pdf#page=1",
+    "objects": {
+      "nodes": 123,
+      "texts": 20,
+      "drawio_edges": 39,
+      "ppt_attached": 39,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/kernel-embedding/thumb.png",
+      "reference": "figures/kernel-embedding/reference.png",
+      "ppt": "figures/kernel-embedding/ppt.png",
+      "drawing": "figures/kernel-embedding/drawio.png",
+      "pptx": "figures/kernel-embedding/kernel-embedding.pptx",
+      "drawio": "figures/kernel-embedding/kernel-embedding.drawio"
+    },
+    "palette": {
+      "name": "青色网络搭配黄色投影、蓝色输入和紫色输出",
+      "roles": [
+        {
+          "hex": "#00ADEF",
+          "role": "输入函数与核嵌入"
+        },
+        {
+          "hex": "#FFF100",
+          "role": "投影系数"
+        },
+        {
+          "hex": "#007F7F",
+          "role": "网络各层"
+        },
+        {
+          "hex": "#B266B2",
+          "role": "预测值"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式与连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 82.027
+        },
+        {
+          "hex": "#007F7F",
+          "pct": 7.898
+        },
+        {
+          "hex": "#FFF100",
+          "pct": 1.978
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.431
+        },
+        {
+          "hex": "#00ADEF",
+          "pct": 1.337
+        },
+        {
+          "hex": "#B266B2",
+          "pct": 1.163
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.063
+        },
+        {
+          "hex": "#898989",
+          "pct": 0.051
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.049
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.043
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of functional net with kernel embedding.",
+    "page_link": "index.html#kernel-embedding",
+    "copyright": "© 2025 Zhongjie Shi, Jun Fan, Linhao Song, Ding-Xuan Zhou, Johan A.K. Suykens"
+  },
+  {
+    "id": "dropconnect",
+    "name": "(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.",
+    "title": "Almost Sure Convergence of Dropout Algorithms for Neural Networks",
+    "year": 2025,
+    "authors": "Albert Senen–Cerda, Jaron Sanders",
+    "edition": "JMLR 26(283), pp. 1–53, 2025",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v26/20-1396.html",
+    "pdf": "https://www.jmlr.org/papers/volume26/20-1396/20-1396.pdf",
+    "page": 2,
+    "section": "§1 · Introduction, pp. 1–2",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左到右比较全连接与稀疏连接，再看右侧树形网络。黑色箭头连接各层，灰色箭头标示输入与输出。",
+    "function": "DropConnect 在每次训练时随机屏蔽连接。图 (a) 的完整网络有 240 条输入到输出路径，图 (b) 的稀疏网络只剩 5 条。图 (c) 给出深度为 3 的有根树。原图注称移除概率为 p，紧随图后的正文写为 1 − p。两幅图的标记与正文一致，按正文将 p 理解为保留概率。",
+    "transfer": "按列移动节点组，灰色端口与变量可一起移动。制作稀疏示例时先确定需要保留的边，再核对输入到输出的路径数。",
+    "keywords": [
+      "DropConnect",
+      "Dropout",
+      "随机掩码",
+      "网络稀疏化",
+      "有根树",
+      "神经网络"
+    ],
+    "changes": "按 PDF 的可见笔画重建 47 个圆和 102 条原生箭头，去掉双稿中误显示的 38 条透明连接。变量与下标分开排版，采用实心箭头，保留原图注及图中 p 的取值。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume26/20-1396/20-1396.pdf#page=1",
+    "objects": {
+      "nodes": 303,
+      "texts": 52,
+      "drawio_edges": 102,
+      "ppt_attached": 102,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dropconnect/thumb.png",
+      "reference": "figures/dropconnect/reference.png",
+      "ppt": "figures/dropconnect/ppt.png",
+      "drawing": "figures/dropconnect/drawio.png",
+      "pptx": "figures/dropconnect/dropconnect.pptx",
+      "drawio": "figures/dropconnect/dropconnect.drawio"
+    },
+    "palette": {
+      "name": "黑白网络与灰色输入输出",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "层间有向连接、圆周与文字"
+        },
+        {
+          "hex": "#7F7F7F",
+          "role": "输入输出箭头"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "节点内部与背景"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.505
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.207
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.106
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.086
+        },
+        {
+          "hex": "#7F7F7F",
+          "pct": 0.076
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.073
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.073
+        },
+        {
+          "hex": "#F6F6F6",
+          "pct": 0.068
+        },
+        {
+          "hex": "#020202",
+          "pct": 0.066
+        },
+        {
+          "hex": "#050505",
+          "pct": 0.065
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.",
+    "page_link": "index.html#dropconnect",
+    "copyright": "© 2025 Albert Senen–Cerda, Jaron Sanders"
   }
 ];

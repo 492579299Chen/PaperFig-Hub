@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->108 张机制图 · 84 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->110 张机制图 · 86 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **84 篇论文中的 108 张机制图**。点击图注标题可核对论文原图。
+已收录 **86 篇论文中的 110 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -219,6 +219,8 @@
 | [Depiction of the architecture of our operator class.](figures/neural-operator/reference.png) | 模型结构图，输入函数分别经过算子变换与残差映射。两项和独立的偏置项相加，逐分量激活后由内积得到输出。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0507.html) | [PPTX](figures/neural-operator/neural-operator.pptx) · [draw.io](figures/neural-operator/neural-operator.drawio) |
 | [Flowchart of the computation process for Λ(𝓘₁).](figures/tcp-correction/reference.png) | 技术路线图，在多次自助抽样中分别估计回归函数和残差分位数，再用各次校准后的经验分布确定区间的修正量 Λ。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-correction/tcp-correction.pptx) · [draw.io](figures/tcp-correction/tcp-correction.drawio) |
 | [Flowchart of the computation process for Ĉ(X_new).](figures/tcp-interval/reference.png) | 技术路线图，左支计算校正后的回归预测，右支计算残差分位数和修正量。两支合并，为新样本构造迁移保形预测区间。 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-interval/tcp-interval.pptx) · [draw.io](figures/tcp-interval/tcp-interval.drawio) |
+| [Architecture of functional net with kernel embedding.](figures/kernel-embedding/reference.png) | 模型结构图，输入函数经核积分变换得到嵌入，再投影到一组特征函数上。投影系数送入神经网络，最后一层的线性组合给出预测。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-0659.html) | [PPTX](figures/kernel-embedding/kernel-embedding.pptx) · [draw.io](figures/kernel-embedding/kernel-embedding.drawio) |
+| [(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.](figures/dropconnect/reference.png) | 模型结构图，DropConnect 在每次训练时随机屏蔽连接。图 (a) 的完整网络有 240 条输入到输出路径，图 (b) 的稀疏网络只剩 5 条。图 (c) 给出深度为 3 的有根树。原图注称移除概率为 p，紧随图后的正文写为 1 − p。两幅图的标记与正文一致，按正文将 p 理解为保留概率。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/20-1396.html) | [PPTX](figures/dropconnect/dropconnect.pptx) · [draw.io](figures/dropconnect/dropconnect.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

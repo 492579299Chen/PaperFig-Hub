@@ -1106,3 +1106,23 @@ Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang，《Transfer Conformal 
 
 **重绘改动**　按同版图 2 边界复裁，去掉外部正文与式（9）。重建四输入、两条计算分支和区间输出，校正图注中的帽号与下标。补充出处与许可。
 
+## Architecture of functional net with kernel embedding.
+
+Zhongjie Shi, Jun Fan, Linhao Song, Ding-Xuan Zhou, Johan A.K. Suykens，《Nonlinear functional regression by functional deep neural network with kernel embedding》。JMLR 26(284), pp. 1–49, 2025，Fig. 1。
+
+© 2025 Zhongjie Shi, Jun Fan, Linhao Song, Ding-Xuan Zhou, Johan A.K. Suykens
+
+[论文](https://www.jmlr.org/papers/v26/23-0659.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#kernel-embedding) · [本地图条目](index.html#kernel-embedding) · [许可依据](https://www.jmlr.org/papers/volume26/23-0659/23-0659.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画两个蓝色直角框和各层圆点，将 7 条初稿连线恢复为 39 条原生连接。重新排版三个下标，保留原图五种角色色。补充出处与许可。
+
+## (a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.
+
+Albert Senen–Cerda, Jaron Sanders，《Almost Sure Convergence of Dropout Algorithms for Neural Networks》。JMLR 26(283), pp. 1–53, 2025，Fig. 1。
+
+© 2025 Albert Senen–Cerda, Jaron Sanders
+
+[论文](https://www.jmlr.org/papers/v26/20-1396.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dropconnect) · [本地图条目](index.html#dropconnect) · [许可依据](https://www.jmlr.org/papers/volume26/20-1396/20-1396.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按 PDF 的可见笔画重建 47 个圆和 102 条原生箭头，去掉双稿中误显示的 38 条透明连接。变量与下标分开排版，采用实心箭头，保留原图注及图中 p 的取值。补充出处与许可。
+

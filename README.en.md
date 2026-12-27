@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->108 diagrams · 84 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->110 diagrams · 86 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**108 diagrams from 84 papers.** Select a caption to view the original figure.
+**110 diagrams from 86 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -218,6 +218,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Depiction of the architecture of our operator class.](figures/neural-operator/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0507.html) | [PPTX](figures/neural-operator/neural-operator.pptx) · [draw.io](figures/neural-operator/neural-operator.drawio) |
 | [Flowchart of the computation process for Λ(𝓘₁).](figures/tcp-correction/reference.png) | Technical workflow | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-correction/tcp-correction.pptx) · [draw.io](figures/tcp-correction/tcp-correction.drawio) |
 | [Flowchart of the computation process for Ĉ(X_new).](figures/tcp-interval/reference.png) | Technical workflow | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-interval/tcp-interval.pptx) · [draw.io](figures/tcp-interval/tcp-interval.drawio) |
+| [Architecture of functional net with kernel embedding.](figures/kernel-embedding/reference.png) | Model architecture | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-0659.html) | [PPTX](figures/kernel-embedding/kernel-embedding.pptx) · [draw.io](figures/kernel-embedding/kernel-embedding.drawio) |
+| [(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.](figures/dropconnect/reference.png) | Model architecture | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/20-1396.html) | [PPTX](figures/dropconnect/dropconnect.pptx) · [draw.io](figures/dropconnect/dropconnect.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
