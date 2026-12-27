@@ -1176,3 +1176,33 @@ Songshan Yang, Delin Zhao, Runze Li，《Statistical Inference for High-dimensio
 
 **重绘改动**　依原图重建 12 个公式框和 16 条带箭头的连线，略调字号与间距。变量及上下标用独立文本，对齐后与框分组。部分估计帽号改为同组的原生矢量形状。保留蓝色同组分支和红色交叉分支。补充出处与许可。
 
+## Two-stage training of Gated Selective Attention (GSA).
+
+Chien Van Nguyen, Ryan A. Rossi, Linh Ngo Van, Franck Dernoncourt, Thien Huu Nguyen，《Octopus: Gated Selective Attention for Memory-Bounded Long-Context Inference in Large Language Models》。ACL 2026 · Long Papers, pp. 35311–35323，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1631/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gsa-training) · [本地图条目](index.html#gsa-training) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页重建两阶段分支、门控曲线和损失下标。将浅色短斜纹改为连续的可编辑细斜线，调整标题、公式间距与两栏对齐。保留原采集字段，另据出版页补全图注。补充出处与许可。
+
+## Inference with a budgeted KV cache.
+
+Chien Van Nguyen, Ryan A. Rossi, Linh Ngo Van, Franck Dernoncourt, Thien Huu Nguyen，《Octopus: Gated Selective Attention for Memory-Bounded Long-Context Inference in Large Language Models》。ACL 2026 · Long Papers, pp. 35311–35323，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1631/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gsa-cache) · [本地图条目](index.html#gsa-cache) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图保留十个候选位置及七个状态编号。将三路汇合点略微分开，右移状态公式，避免与门控曲线重叠。保留查询旁路和三类图例。补充出处与许可。
+
+## Schematic of Code Topology: Layout of the Toric code (L = 4).
+
+Yotam Peled, David Zenati, Eliya Nachmani，《Neural Minimum Weight Perfect Matching for Quantum Error Codes》。ICML 2026 · PMLR 306, pp. 97778–97793，Fig. 5。
+
+© 2026 Yotam Peled, David Zenati, Eliya Nachmani
+
+[论文](https://proceedings.mlr.press/v306/peled26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#toric-layout) · [本地图条目](index.html#toric-layout) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建 4×4 网格，调整圆点和底线的先后层次。灰点在各格边中点对齐，左侧指示箭头吸附到圆周，X 标签上移避开蓝线。补充出处与许可。
+

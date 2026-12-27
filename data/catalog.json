@@ -14148,5 +14148,369 @@
     "caption_title": "Flowchart of the procedure for constructing the DS rank Lasso estimator.",
     "page_link": "index.html#ds-rank-lasso",
     "copyright": "© 2026 Songshan Yang, Delin Zhao, Runze Li"
+  },
+  {
+    "id": "gsa-training",
+    "name": "Two-stage training of Gated Selective Attention (GSA).",
+    "title": "Octopus: Gated Selective Attention for Memory-Bounded Long-Context Inference in Large Language Models",
+    "year": 2026,
+    "authors": "Chien Van Nguyen, Ryan A. Rossi, Linh Ngo Van, Franck Dernoncourt, Thien Huu Nguyen",
+    "edition": "ACL 2026 · Long Papers, pp. 35311–35323",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1631/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1631.pdf",
+    "page": 2,
+    "section": "§3.3 · Training Objective, Fig. 2 on p. 35312",
+    "figure": "2",
+    "type": "训练流程图",
+    "layout": "两栏均从下方的隐藏状态向上读。左栏对齐教师和学生的输出，右栏只保留学生分支。每栏最右的细线都从门控模块连到正则项。",
+    "function": "冻结预训练主干，先把门控选择注意力的输出与教师注意力对齐，再用下一词元预测微调门控。两个阶段都保留门控正则项。",
+    "transfer": "并列表示两个训练阶段时，将共享投影放在同一高度。把阶段特有的目标放在上方，贯穿两阶段的约束放在外侧。",
+    "keywords": [
+      "Octopus",
+      "GSA",
+      "注意力蒸馏",
+      "门控",
+      "语言建模",
+      "稀疏注意力"
+    ],
+    "changes": "按原页重建两阶段分支、门控曲线和损失下标。将浅色短斜纹改为连续的可编辑细斜线，调整标题、公式间距与两栏对齐。保留原采集字段，另据出版页补全图注。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 157,
+      "texts": 40,
+      "drawio_edges": 29,
+      "ppt_attached": 29,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gsa-training/thumb.png",
+      "reference": "figures/gsa-training/reference.png",
+      "ppt": "figures/gsa-training/ppt.png",
+      "drawing": "figures/gsa-training/drawio.png",
+      "pptx": "figures/gsa-training/gsa-training.pptx",
+      "drawio": "figures/gsa-training/gsa-training.drawio"
+    },
+    "palette": {
+      "name": "蓝色教师和红色学生分支",
+      "roles": [
+        {
+          "hex": "#D9E7FB",
+          "role": "教师注意力"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "蒸馏阶段学生注意力"
+        },
+        {
+          "hex": "#FAD9D5",
+          "role": "语言建模阶段的注意力"
+        },
+        {
+          "hex": "#0000FF",
+          "role": "查询、键、值投影"
+        },
+        {
+          "hex": "#000000",
+          "role": "损失和数据流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 79.854
+        },
+        {
+          "hex": "#FAD9D5",
+          "pct": 3.39
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 1.42
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 1.35
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.582
+        },
+        {
+          "hex": "#FFFEFE",
+          "pct": 0.491
+        },
+        {
+          "hex": "#FDFEFF",
+          "pct": 0.437
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.302
+        },
+        {
+          "hex": "#FFFDFD",
+          "pct": 0.27
+        },
+        {
+          "hex": "#FEFEFF",
+          "pct": 0.235
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Two-stage training of Gated Selective Attention (GSA).",
+    "page_link": "index.html#gsa-training",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "gsa-cache",
+    "name": "Inference with a budgeted KV cache.",
+    "title": "Octopus: Gated Selective Attention for Memory-Bounded Long-Context Inference in Large Language Models",
+    "year": 2026,
+    "authors": "Chien Van Nguyen, Ryan A. Rossi, Linh Ngo Van, Franck Dernoncourt, Thien Huu Nguyen",
+    "edition": "ACL 2026 · Long Papers, pp. 35311–35323",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1631/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1631.pdf",
+    "page": 4,
+    "section": "§3.4 · Inference with Budgeted KV Cache, Fig. 3 on p. 35314",
+    "figure": "3",
+    "type": "推理流程图",
+    "layout": "上方是查询支路。下方三路汇成蓝色状态，进入预算框。十格中只有七格标着下标，斜纹表示未保留的位置。",
+    "function": "将当前的键、值和门控分数组成缓存状态。示例保留一个起始位置、四个按分数选出的位置和两个最近位置。查询绕过缓存，直接进入注意力模块。",
+    "transfer": "画带容量约束的选择过程时，把候选位置留在原顺序，用颜色标记保留原因。调整预算后同时核对着色格数、编号和图例。",
+    "keywords": [
+      "Octopus",
+      "GSA",
+      "键值缓存",
+      "KV Cache",
+      "长上下文",
+      "TopB",
+      "门控选择注意力"
+    ],
+    "changes": "按原图保留十个候选位置及七个状态编号。将三路汇合点略微分开，右移状态公式，避免与门控曲线重叠。保留查询旁路和三类图例。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 105,
+      "texts": 59,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gsa-cache/thumb.png",
+      "reference": "figures/gsa-cache/reference.png",
+      "ppt": "figures/gsa-cache/ppt.png",
+      "drawing": "figures/gsa-cache/drawio.png",
+      "pptx": "figures/gsa-cache/gsa-cache.pptx",
+      "drawio": "figures/gsa-cache/gsa-cache.drawio"
+    },
+    "palette": {
+      "name": "黄蓝粉三类保留位置",
+      "roles": [
+        {
+          "hex": "#FFFF87",
+          "role": "固定保留的起始位置"
+        },
+        {
+          "hex": "#B0DDF0",
+          "role": "按门控值选中"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "最近位置和注意力模块"
+        },
+        {
+          "hex": "#E9F0F3",
+          "role": "不保留的槽位斜纹"
+        },
+        {
+          "hex": "#66B1FF",
+          "role": "新增键值状态"
+        },
+        {
+          "hex": "#0000FF",
+          "role": "三个投影"
+        },
+        {
+          "hex": "#FF3333",
+          "role": "门控"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 79.953
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 6.584
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 3.461
+        },
+        {
+          "hex": "#B0DDF0",
+          "pct": 2.003
+        },
+        {
+          "hex": "#FFFF87",
+          "pct": 0.817
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.724
+        },
+        {
+          "hex": "#66B1FF",
+          "pct": 0.424
+        },
+        {
+          "hex": "#0000FF",
+          "pct": 0.309
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.212
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.207
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Inference with a budgeted KV cache.",
+    "page_link": "index.html#gsa-cache",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "toric-layout",
+    "name": "Schematic of Code Topology: Layout of the Toric code (L = 4).",
+    "title": "Neural Minimum Weight Perfect Matching for Quantum Error Codes",
+    "year": 2026,
+    "authors": "Yotam Peled, David Zenati, Eliya Nachmani",
+    "edition": "ICML 2026 · PMLR 306, pp. 97778–97793",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/peled26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/peled26a/peled26a.pdf",
+    "page": 14,
+    "section": "Appendix A · Surface Codes, Fig. 5",
+    "figure": "5",
+    "type": "模型结构图",
+    "layout": "横向与纵向各有 16 个独立位置。右侧与底部各画 4 个灰点，均为周期边界的重复表示。左侧引线指向一个白点。",
+    "function": "用边长为 4 的网格说明环面码的量子比特位置。白色圆点位于边上，右侧和底部的灰点重复表示周期连接。蓝色十字和紫色方格分别标记顶点与面上的稳定子示例。",
+    "transfer": "移动网格组可以保留引线连接。进入组内可分别修改节点、格线、两种标记及字母。改变边长时同步更新对边的重复位置。",
+    "keywords": [
+      "环面码",
+      "网格拓扑",
+      "量子纠错",
+      "周期边界",
+      "稳定子",
+      "Toric code"
+    ],
+    "changes": "重建 4×4 网格，调整圆点和底线的先后层次。灰点在各格边中点对齐，左侧指示箭头吸附到圆周，X 标签上移避开蓝线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 58,
+      "texts": 4,
+      "drawio_edges": 1,
+      "ppt_attached": 1,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/toric-layout/thumb.png",
+      "reference": "figures/toric-layout/reference.png",
+      "ppt": "figures/toric-layout/ppt.png",
+      "drawing": "figures/toric-layout/drawio.png",
+      "pptx": "figures/toric-layout/toric-layout.pptx",
+      "drawio": "figures/toric-layout/toric-layout.drawio"
+    },
+    "palette": {
+      "name": "黑白网格与蓝紫标记",
+      "roles": [
+        {
+          "hex": "#FFFFFF",
+          "role": "独立位置"
+        },
+        {
+          "hex": "#CCCCCC",
+          "role": "周期边界的重复位置"
+        },
+        {
+          "hex": "#3333FF",
+          "role": "顶点标记 X"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "方格标记 Z"
+        },
+        {
+          "hex": "#9573A6",
+          "role": "方格外框"
+        },
+        {
+          "hex": "#000000",
+          "role": "网格与指示箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 87.587
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.406
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 2.96
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.158
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.15
+        },
+        {
+          "hex": "#9573A6",
+          "pct": 0.15
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.113
+        },
+        {
+          "hex": "#878787",
+          "pct": 0.111
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.109
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 0.107
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Schematic of Code Topology: Layout of the Toric code (L = 4).",
+    "page_link": "index.html#toric-layout",
+    "copyright": "© 2026 Yotam Peled, David Zenati, Eliya Nachmani"
   }
 ]
