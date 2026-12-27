@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->132 张机制图 · 101 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->134 张机制图 · 103 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **101 篇论文中的 132 张机制图**。点击图注标题可核对论文原图。
+已收录 **103 篇论文中的 134 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -243,6 +243,8 @@
 | [VJEPA architecture.](figures/vjepa/reference.png) | 模型结构图，从历史上下文估计目标隐变量的分布。采样支路汇入负对数似然，目标分布另接 KL 正则项。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/vjepa/vjepa.pptx) · [draw.io](figures/vjepa/vjepa.drawio) |
 | [BJEPA Architecture.](figures/bjepa/reference.png) | 模型结构图，将似然与先验按专家乘积合并，用后验推断目标隐变量。训练目标只沿右侧红色虚线进入匹配损失。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/bjepa/bjepa.pptx) · [draw.io](figures/bjepa/bjepa.drawio) |
 | [Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).](figures/linconlayer/reference.png) | 模型结构图，说明如何将神经网络的无约束输出 y 经线性约束层变成满足约束的输出 x。上方列出线性条件与可选距离。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yan26m.html) | [PPTX](figures/linconlayer/linconlayer.pptx) · [draw.io](figures/linconlayer/linconlayer.drawio) |
+| [Workflow of Fourier filter layer.](figures/fourier-filter/reference.png) | 模块交互图，说明 LipsNet++ 怎样把历史观测变换到频域，选取半谱与可训练矩阵逐元素相乘，再恢复共轭对称频谱并变回时域。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/song25a.html) | [PPTX](figures/fourier-filter/fourier-filter.pptx) · [draw.io](figures/fourier-filter/fourier-filter.drawio) |
+| [A general framework of continual learning.](figures/continual-learning/reference.png) | 技术路线图，展示持续学习的一般设定。各阶段依次接收任务数据，访问旧数据受限，最后用合并任务测试已学知识。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/gao25i.html) | [PPTX](figures/continual-learning/continual-learning.pptx) · [draw.io](figures/continual-learning/continual-learning.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

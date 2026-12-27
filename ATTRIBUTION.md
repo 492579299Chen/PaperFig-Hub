@@ -1346,3 +1346,23 @@ Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Lia
 
 **重绘改动**　去页眉线，将网络标签移到节点上方，渐变改为浅色填充，空心箭头改成可连接实线。恢复上标、下标及切角输出框。补充出处与许可。
 
+## Workflow of Fourier filter layer.
+
+Xujie Song, Liangfa Chen, Tong Liu, Wenxuan Wang, Yinuo Wang, Shentao Qin, Yinsong Ma, Jingliang Duan, Shengbo Eben Li，《LipsNet++: Unifying Filter and Controller into a Policy Network》。ICML 2025 · PMLR 267, pp. 56204–56241，Fig. 2。
+
+© 2025 Xujie Song, Liangfa Chen, Tong Liu, Wenxuan Wang, Yinuo Wang, Shentao Qin, Yinsong Ma, Jingliang Duan, Shengbo Eben Li
+
+[论文](https://proceedings.mlr.press/v267/song25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#fourier-filter) · [本地图条目](index.html#fourier-filter) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　裁去页眉线，按原图重建五个矩阵、虚框、逐元素乘法和上下标。略调组间距，箭头和折线改为吸附连接。补充出处与许可。
+
+## A general framework of continual learning.
+
+Rui Gao, Weiwei Liu，《Model Uncertainty Quantification by Conformal Prediction in Continual Learning》。ICML 2025 · PMLR 267, pp. 18453–18469，Fig. 1。
+
+© 2025 Rui Gao, Weiwei Liu
+
+[论文](https://proceedings.mlr.press/v267/gao25i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#continual-learning) · [本地图条目](index.html#continual-learning) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留黑红配色、三列阶段与底部汇合，省去行标题末的冒号，放宽后两列间距，将红色斜排说明改为横排。三个帽号和两处红叉均为可编辑形状。补充出处与许可。
+

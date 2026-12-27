@@ -16155,5 +16155,240 @@ window.FIGURES = [
     "caption_title": "Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).",
     "page_link": "index.html#linconlayer",
     "copyright": "© 2026 Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi"
+  },
+  {
+    "id": "fourier-filter",
+    "name": "Workflow of Fourier filter layer.",
+    "title": "LipsNet++: Unifying Filter and Controller into a Policy Network",
+    "year": 2025,
+    "authors": "Xujie Song, Liangfa Chen, Tong Liu, Wenxuan Wang, Yinuo Wang, Shentao Qin, Yinsong Ma, Jingliang Duan, Shengbo Eben Li",
+    "edition": "ICML 2025 · PMLR 267, pp. 56204–56241",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/song25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/song25a/song25a.pdf",
+    "page": 4,
+    "section": "§3.2 · Fourier Filter Layer · Fig. 2, p. 4",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "左上橙色矩阵经 FFT 得到双色频谱，蓝色虚框内的半谱和下方灰色矩阵在圆点处相乘。右边经 IFFT 得到粉色输出。",
+    "function": "说明 LipsNet++ 怎样把历史观测变换到频域，选取半谱与可训练矩阵逐元素相乘，再恢复共轭对称频谱并变回时域。",
+    "transfer": "按组移动五个矩阵或乘法节点。进入组内可单独改格子颜色、时间下标或转置符号。",
+    "keywords": [
+      "LipsNet++",
+      "FFT",
+      "IFFT",
+      "时域",
+      "频域",
+      "滤波",
+      "共轭对称",
+      "逐元素相乘"
+    ],
+    "changes": "裁去页眉线，按原图重建五个矩阵、虚框、逐元素乘法和上下标。略调组间距，箭头和折线改为吸附连接。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 104,
+      "texts": 19,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fourier-filter/thumb.png",
+      "reference": "figures/fourier-filter/reference.png",
+      "ppt": "figures/fourier-filter/ppt.png",
+      "drawing": "figures/fourier-filter/drawio.png",
+      "pptx": "figures/fourier-filter/fourier-filter.pptx",
+      "drawio": "figures/fourier-filter/fourier-filter.drawio"
+    },
+    "palette": {
+      "name": "橙色输入与蓝色频谱",
+      "roles": [
+        {
+          "hex": "#FFDDB3",
+          "role": "历史观测"
+        },
+        {
+          "hex": "#C5DFB4",
+          "role": "频域左半区"
+        },
+        {
+          "hex": "#BCD6ED",
+          "role": "蓝虚框内半谱"
+        },
+        {
+          "hex": "#B4C6E7",
+          "role": "共轭对称后的频谱"
+        },
+        {
+          "hex": "#FFD1D1",
+          "role": "滤波后时域输出"
+        },
+        {
+          "hex": "#6C6C6C",
+          "role": "可训练滤波矩阵边线"
+        },
+        {
+          "hex": "#000000",
+          "role": "连线与标记"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.526
+        },
+        {
+          "hex": "#B4C6E7",
+          "pct": 2.198
+        },
+        {
+          "hex": "#FFD1D1",
+          "pct": 2.12
+        },
+        {
+          "hex": "#FFDDB3",
+          "pct": 2.117
+        },
+        {
+          "hex": "#BCD6ED",
+          "pct": 1.103
+        },
+        {
+          "hex": "#C5DFB4",
+          "pct": 1.069
+        },
+        {
+          "hex": "#CA736E",
+          "pct": 0.822
+        },
+        {
+          "hex": "#C55A11",
+          "pct": 0.812
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.764
+        },
+        {
+          "hex": "#1F4E79",
+          "pct": 0.526
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of Fourier filter layer.",
+    "page_link": "index.html#fourier-filter",
+    "copyright": "© 2025 Xujie Song, Liangfa Chen, Tong Liu, Wenxuan Wang, Yinuo Wang, Shentao Qin, Yinsong Ma, Jingliang Duan, Shengbo Eben Li"
+  },
+  {
+    "id": "continual-learning",
+    "name": "A general framework of continual learning.",
+    "title": "Model Uncertainty Quantification by Conformal Prediction in Continual Learning",
+    "year": 2025,
+    "authors": "Rui Gao, Weiwei Liu",
+    "edition": "ICML 2025 · PMLR 267, pp. 18453–18469",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/gao25i.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gao25i/gao25i.pdf",
+    "page": 2,
+    "section": "§1 · Introduction · Fig. 1, p. 2",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "三行分别标出模型、数据和任务。红叉标记访问与交换限制，底部三路任务汇合，右侧测试线从最后一个模型指向合并任务。",
+    "function": "展示持续学习的一般设定。各阶段依次接收任务数据，访问旧数据受限，最后用合并任务测试已学知识。",
+    "transfer": "按组移动模型、数据集、任务或合并节点。帽号可以单独编辑。红叉随所属组移动，大幅调整列距后需手动对准连线。",
+    "keywords": [
+      "持续学习",
+      "continual learning",
+      "数据访问限制",
+      "任务序列",
+      "联合测试"
+    ],
+    "changes": "保留黑红配色、三列阶段与底部汇合，省去行标题末的冒号，放宽后两列间距，将红色斜排说明改为横排。三个帽号和两处红叉均为可编辑形状。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 75,
+      "texts": 30,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/continual-learning/thumb.png",
+      "reference": "figures/continual-learning/reference.png",
+      "ppt": "figures/continual-learning/ppt.png",
+      "drawing": "figures/continual-learning/drawio.png",
+      "pptx": "figures/continual-learning/continual-learning.pptx",
+      "drawio": "figures/continual-learning/continual-learning.drawio"
+    },
+    "palette": {
+      "name": "黑色结构与红色限制",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "模型、数据集、任务与测试路径"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "访问限制和不可交换关系"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "节点内部与留白"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 91.901
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.573
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.297
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.125
+        },
+        {
+          "hex": "#C3C3C3",
+          "pct": 0.105
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.1
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 0.084
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.079
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.076
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.064
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A general framework of continual learning.",
+    "page_link": "index.html#continual-learning",
+    "copyright": "© 2025 Rui Gao, Weiwei Liu"
   }
 ];

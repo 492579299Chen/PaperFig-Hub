@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->132 diagrams · 101 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->134 diagrams · 103 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**132 diagrams from 101 papers.** Select a caption to view the original figure.
+**134 diagrams from 103 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -242,6 +242,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [VJEPA architecture.](figures/vjepa/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/vjepa/vjepa.pptx) · [draw.io](figures/vjepa/vjepa.drawio) |
 | [BJEPA Architecture.](figures/bjepa/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/bjepa/bjepa.pptx) · [draw.io](figures/bjepa/bjepa.drawio) |
 | [Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).](figures/linconlayer/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yan26m.html) | [PPTX](figures/linconlayer/linconlayer.pptx) · [draw.io](figures/linconlayer/linconlayer.drawio) |
+| [Workflow of Fourier filter layer.](figures/fourier-filter/reference.png) | Module interaction | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/song25a.html) | [PPTX](figures/fourier-filter/fourier-filter.pptx) · [draw.io](figures/fourier-filter/fourier-filter.drawio) |
+| [A general framework of continual learning.](figures/continual-learning/reference.png) | Technical workflow | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/gao25i.html) | [PPTX](figures/continual-learning/continual-learning.pptx) · [draw.io](figures/continual-learning/continual-learning.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
