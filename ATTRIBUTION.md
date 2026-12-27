@@ -1086,3 +1086,23 @@ Mike Nguyen, Nicole Mücke，《Optimal Convergence Rates for Neural Operators�
 
 **重绘改动**　按图 1 恢复灰底、三支公式、加号及输出内积，修复原稿白字。上下两条折线改为斜线，在激活节点分开接入。公式为分组文本。补充出处与许可。
 
+## Flowchart of the computation process for Λ(𝓘₁).
+
+Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang，《Transfer Conformal Predictive Inference for Regression》。JMLR 27(90), pp. 1–68, 2026，Fig. 1。
+
+© 2026 Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang
+
+[论文](https://www.jmlr.org/papers/v27/24-1899.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tcp-correction) · [本地图条目](index.html#tcp-correction) · [许可依据](https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从隔离稿重建 13 个节点组，恢复灰色初估层、橙色校准层中的公式和汇入黄色输出的四个箭头。F 的帽号单独绘制，补全图注第二句。补充出处与许可。
+
+## Flowchart of the computation process for Ĉ(X_new).
+
+Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang，《Transfer Conformal Predictive Inference for Regression》。JMLR 27(90), pp. 1–68, 2026，Fig. 2。
+
+© 2026 Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang
+
+[论文](https://www.jmlr.org/papers/v27/24-1899.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tcp-interval) · [本地图条目](index.html#tcp-interval) · [许可依据](https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按同版图 2 边界复裁，去掉外部正文与式（9）。重建四输入、两条计算分支和区间输出，校正图注中的帽号与下标。补充出处与许可。
+

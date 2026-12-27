@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->106 张机制图 · 83 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->108 张机制图 · 84 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **83 篇论文中的 106 张机制图**。点击图注标题可核对论文原图。
+已收录 **84 篇论文中的 108 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -217,6 +217,8 @@
 | [Shared architecture for conditional diffusion generation.](figures/conditional-transfer/reference.png) | 模型结构图，源域和目标域的条件变量分别通过同一骨干网络 h 编码。将在源域学到的表示用于目标域条件扩散。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/conditional-transfer/conditional-transfer.pptx) · [draw.io](figures/conditional-transfer/conditional-transfer.drawio) |
 | [Shared architecture for unconditional diffusion generation.](figures/latent-transfer/reference.png) | 模型结构图，在共享潜空间中学习无条件扩散，再由源域和目标域各自的生成映射把潜变量 U 还原为对应域的样本。 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/latent-transfer/latent-transfer.pptx) · [draw.io](figures/latent-transfer/latent-transfer.drawio) |
 | [Depiction of the architecture of our operator class.](figures/neural-operator/reference.png) | 模型结构图，输入函数分别经过算子变换与残差映射。两项和独立的偏置项相加，逐分量激活后由内积得到输出。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0507.html) | [PPTX](figures/neural-operator/neural-operator.pptx) · [draw.io](figures/neural-operator/neural-operator.drawio) |
+| [Flowchart of the computation process for Λ(𝓘₁).](figures/tcp-correction/reference.png) | 技术路线图，在多次自助抽样中分别估计回归函数和残差分位数，再用各次校准后的经验分布确定区间的修正量 Λ。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-correction/tcp-correction.pptx) · [draw.io](figures/tcp-correction/tcp-correction.drawio) |
+| [Flowchart of the computation process for Ĉ(X_new).](figures/tcp-interval/reference.png) | 技术路线图，左支计算校正后的回归预测，右支计算残差分位数和修正量。两支合并，为新样本构造迁移保形预测区间。 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-interval/tcp-interval.pptx) · [draw.io](figures/tcp-interval/tcp-interval.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

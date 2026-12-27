@@ -13128,5 +13128,233 @@
     "caption_title": "Depiction of the architecture of our operator class.",
     "page_link": "index.html#neural-operator",
     "copyright": "© 2026 Mike Nguyen, Nicole Mücke"
+  },
+  {
+    "id": "tcp-correction",
+    "name": "Flowchart of the computation process for Λ(𝓘₁).",
+    "title": "Transfer Conformal Predictive Inference for Regression",
+    "year": 2026,
+    "authors": "Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang",
+    "edition": "JMLR 27(90), pp. 1–68, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/24-1899.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf",
+    "page": 11,
+    "section": "§3.2.2 · Debiasing step, Eq. (8), p. 11",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "四列代表第 1、2、中间省略的各次与第 T 次抽样。相同计算阶段横向对齐，结果向下汇合。",
+    "function": "在多次自助抽样中分别估计回归函数和残差分位数，再用各次校准后的经验分布确定区间的修正量 Λ。",
+    "transfer": "复制一个完整分支时同步更新抽样序号、分位数上标和分布函数下标。F 上的帽号是同组的矢量形状。",
+    "keywords": [
+      "迁移学习",
+      "保形预测",
+      "自助抽样",
+      "分位数",
+      "偏差校正"
+    ],
+    "changes": "从隔离稿重建 13 个节点组，恢复灰色初估层、橙色校准层中的公式和汇入黄色输出的四个箭头。F 的帽号单独绘制，补全图注第二句。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf#page=1",
+    "objects": {
+      "nodes": 99,
+      "texts": 59,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tcp-correction/thumb.png",
+      "reference": "figures/tcp-correction/reference.png",
+      "ppt": "figures/tcp-correction/ppt.png",
+      "drawing": "figures/tcp-correction/drawio.png",
+      "pptx": "figures/tcp-correction/tcp-correction.pptx",
+      "drawio": "figures/tcp-correction/tcp-correction.drawio"
+    },
+    "palette": {
+      "name": "浅蓝输入、浅灰初估、橙色校准与亮黄输出",
+      "roles": [
+        {
+          "hex": "#ADD8E6",
+          "role": "输入数据"
+        },
+        {
+          "hex": "#D3D3D3",
+          "role": "初步估计"
+        },
+        {
+          "hex": "#FFA500",
+          "role": "分支计算"
+        },
+        {
+          "hex": "#FFFF00",
+          "role": "合并结果"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式、轮廓与箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.798
+        },
+        {
+          "hex": "#D3D3D3",
+          "pct": 5.958
+        },
+        {
+          "hex": "#FFA500",
+          "pct": 4.301
+        },
+        {
+          "hex": "#ADD8E6",
+          "pct": 2.232
+        },
+        {
+          "hex": "#FFFF00",
+          "pct": 1.862
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.187
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.156
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.141
+        },
+        {
+          "hex": "#D5D5D5",
+          "pct": 0.131
+        },
+        {
+          "hex": "#D4D4D4",
+          "pct": 0.13
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Flowchart of the computation process for Λ(𝓘₁).",
+    "page_link": "index.html#tcp-correction",
+    "copyright": "© 2026 Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang"
+  },
+  {
+    "id": "tcp-interval",
+    "name": "Flowchart of the computation process for Ĉ(X_new).",
+    "title": "Transfer Conformal Predictive Inference for Regression",
+    "year": 2026,
+    "authors": "Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang",
+    "edition": "JMLR 27(90), pp. 1–68, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/24-1899.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf",
+    "page": 12,
+    "section": "§3.2.3 · Conformal step, Eq. (9), p. 12",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "左侧 I₂、S₂ 与右侧 I₁、S₁ 分别汇入两枚橙色椭圆。黄色矩形表示最终预测区间。",
+    "function": "左支计算校正后的回归预测，右支计算残差分位数和修正量。两支合并，为新样本构造迁移保形预测区间。",
+    "transfer": "移动整组保留端口。回归函数的下标是 I₂，分位数的上标是 I₁。下方 X 的下标 new 表示新样本。",
+    "keywords": [
+      "迁移学习",
+      "保形预测",
+      "预测区间",
+      "分位数",
+      "回归"
+    ],
+    "changes": "按同版图 2 边界复裁，去掉外部正文与式（9）。重建四输入、两条计算分支和区间输出，校正图注中的帽号与下标。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/24-1899/24-1899.pdf#page=1",
+    "objects": {
+      "nodes": 44,
+      "texts": 25,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tcp-interval/thumb.png",
+      "reference": "figures/tcp-interval/reference.png",
+      "ppt": "figures/tcp-interval/ppt.png",
+      "drawing": "figures/tcp-interval/drawio.png",
+      "pptx": "figures/tcp-interval/tcp-interval.pptx",
+      "drawio": "figures/tcp-interval/tcp-interval.drawio"
+    },
+    "palette": {
+      "name": "浅蓝输入、橙色计算与亮黄区间",
+      "roles": [
+        {
+          "hex": "#ADD8E6",
+          "role": "输入数据"
+        },
+        {
+          "hex": "#FFA500",
+          "role": "分支计算"
+        },
+        {
+          "hex": "#FFFF00",
+          "role": "合并结果"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式、轮廓与箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 73.305
+        },
+        {
+          "hex": "#FFA500",
+          "pct": 9.018
+        },
+        {
+          "hex": "#ADD8E6",
+          "pct": 5.898
+        },
+        {
+          "hex": "#FFFF00",
+          "pct": 3.872
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.262
+        },
+        {
+          "hex": "#FFA600",
+          "pct": 0.121
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.095
+        },
+        {
+          "hex": "#F7F7F7",
+          "pct": 0.092
+        },
+        {
+          "hex": "#F7F700",
+          "pct": 0.091
+        },
+        {
+          "hex": "#F8F800",
+          "pct": 0.077
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Flowchart of the computation process for Ĉ(X_new).",
+    "page_link": "index.html#tcp-interval",
+    "copyright": "© 2026 Ce Zhang, Ting Li, Jinhan Xie, Linglong Kong, Bei Jiang"
   }
 ]

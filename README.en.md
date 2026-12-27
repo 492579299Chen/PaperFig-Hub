@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->106 diagrams · 83 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->108 diagrams · 84 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**106 diagrams from 83 papers.** Select a caption to view the original figure.
+**108 diagrams from 84 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -216,6 +216,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Shared architecture for conditional diffusion generation.](figures/conditional-transfer/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/conditional-transfer/conditional-transfer.pptx) · [draw.io](figures/conditional-transfer/conditional-transfer.drawio) |
 | [Shared architecture for unconditional diffusion generation.](figures/latent-transfer/reference.png) | Model architecture | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1291.html) | [PPTX](figures/latent-transfer/latent-transfer.pptx) · [draw.io](figures/latent-transfer/latent-transfer.drawio) |
 | [Depiction of the architecture of our operator class.](figures/neural-operator/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0507.html) | [PPTX](figures/neural-operator/neural-operator.pptx) · [draw.io](figures/neural-operator/neural-operator.drawio) |
+| [Flowchart of the computation process for Λ(𝓘₁).](figures/tcp-correction/reference.png) | Technical workflow | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-correction/tcp-correction.pptx) · [draw.io](figures/tcp-correction/tcp-correction.drawio) |
+| [Flowchart of the computation process for Ĉ(X_new).](figures/tcp-interval/reference.png) | Technical workflow | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-interval/tcp-interval.pptx) · [draw.io](figures/tcp-interval/tcp-interval.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
