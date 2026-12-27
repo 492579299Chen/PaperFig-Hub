@@ -2304,7 +2304,7 @@ window.FIGURES = [
   },
   {
     "id": "interact-loop",
-    "name": "Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.",
+    "name": "Workflow of the evaluation process in each dialogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.",
     "title": "INTERACT: Enabling Interactive, Question-Driven Learning in Large Language Models",
     "year": 2025,
     "authors": "Aum Kendapadi, Kerem Zaman, Rakesh R. Menon, Shashank Srivastava",
@@ -2415,7 +2415,7 @@ window.FIGURES = [
       ],
       "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
     },
-    "caption_title": "Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.",
+    "caption_title": "Workflow of the evaluation process in each dialogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.",
     "page_link": "index.html#interact-loop",
     "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   },
@@ -11434,6 +11434,1109 @@ window.FIGURES = [
     },
     "caption_title": "Schematic of the memory-augmented module.",
     "page_link": "index.html#takin-memory",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "conjoint-news",
+    "name": "Proposed Conjoint Fake News Detection Architecture",
+    "title": "Detection of Human and Machine-Authored Fake News in Urdu",
+    "year": 2025,
+    "authors": "Muhammad Zain Ali, Yuxia Wang, Bernhard Pfahringer, Tony C Smith",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 3419–3428",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.170/",
+    "pdf": "https://aclanthology.org/2025.acl-long.170.pdf",
+    "page": 6,
+    "section": "图见第 3424 页，方法见 §4.2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧两个箭头分出作者来源与真假判断。每条分支的虚线列出两个可能值，实线将判断送入标签拼接模块。右侧按原图顺序列出四种组合。",
+    "function": "把新闻四分类拆成两个问题。上支判断文本由人还是机器撰写，下支判断内容真假。两种判断拼接得到四种标签。",
+    "transfer": "可改写两个二分类任务及右侧标签。替换类别时保留上支在前、下支在后的拼接顺序，检查四个组合是否齐全。",
+    "keywords": [
+      "假新闻检测",
+      "机器生成文本",
+      "标签拼接",
+      "文本分类",
+      "Conjoint Fake News Detection"
+    ],
+    "changes": "恢复两个判别分支、蓝色加号、八条虚线、四种带下划线的标签和输出框的双段曲线。输入箭头改用可跟随模块移动的连接线，箭头轮廓、字距和虚线间隔有细微差异。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 44,
+      "texts": 20,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/conjoint-news/thumb.png",
+      "reference": "figures/conjoint-news/reference.png",
+      "ppt": "figures/conjoint-news/ppt.png",
+      "drawing": "figures/conjoint-news/drawio.png",
+      "pptx": "figures/conjoint-news/conjoint-news.pptx",
+      "drawio": "figures/conjoint-news/conjoint-news.drawio"
+    },
+    "palette": {
+      "name": "深蓝分支与黑白分类框",
+      "roles": [
+        {
+          "hex": "#156082",
+          "role": "分支箭头、虚线与组合加号"
+        },
+        {
+          "hex": "#000000",
+          "role": "模块轮廓与文字"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模块填充与底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.124
+        },
+        {
+          "hex": "#156082",
+          "pct": 1.146
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 0.105
+        },
+        {
+          "hex": "#E4E4E4",
+          "pct": 0.097
+        },
+        {
+          "hex": "#0A0A0A",
+          "pct": 0.097
+        },
+        {
+          "hex": "#E5E5E5",
+          "pct": 0.095
+        },
+        {
+          "hex": "#363636",
+          "pct": 0.095
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.092
+        },
+        {
+          "hex": "#373737",
+          "pct": 0.09
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.086
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Proposed Conjoint Fake News Detection Architecture",
+    "page_link": "index.html#conjoint-news",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "draft-schedule",
+    "name": "Parallelized pipeline for speculative decoding, where the draft model and TETRIS runtime can be hidden entirely through parallelization.",
+    "title": "TETRIS: Optimal Draft Token Selection for Batch Speculative Decoding",
+    "year": 2025,
+    "authors": "Zhaoxuan Wu, Zijian Zhou, Arun Verma, Alok Prakash, Daniela Rus, Bryan Kian Hsiang Low",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 33329–33345",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1598/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1598.pdf",
+    "page": 8,
+    "section": "图见第 33336 页，参见相邻正文关于并行执行的说明",
+    "figure": "6",
+    "type": "技术路线图",
+    "layout": "上方单进程依次执行红、黄、蓝三段。下方第一进程运行目标模型，第二进程完成草稿和调度后空闲，三个周期的左右边界分别对齐。",
+    "function": "说明推测解码中怎样用目标模型运行的时间覆盖草稿生成和 Tetris 调度开销。图中表示两种执行方案的时序关系，不能据色块长度推算实测加速比。",
+    "transfer": "替换阶段名和耗时示意时，保持上下两行每轮的起止位置一致，绿色只标空闲时段。",
+    "keywords": [
+      "推测解码",
+      "草稿模型",
+      "并行调度",
+      "流水线",
+      "TETRIS",
+      "speculative decoding"
+    ],
+    "changes": "重建两种执行方式和五个调度短段，恢复图例、三处 Idle、延续号与时间轴。标题字宽、延续号点形与轴端箭头略有差异。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 41,
+      "texts": 16,
+      "drawio_edges": 1,
+      "ppt_attached": 1,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/draft-schedule/thumb.png",
+      "reference": "figures/draft-schedule/reference.png",
+      "ppt": "figures/draft-schedule/ppt.png",
+      "drawing": "figures/draft-schedule/drawio.png",
+      "pptx": "figures/draft-schedule/draft-schedule.pptx",
+      "drawio": "figures/draft-schedule/draft-schedule.drawio"
+    },
+    "palette": {
+      "name": "粉色分区与红黄蓝执行阶段、绿色空闲段",
+      "roles": [
+        {
+          "hex": "#F5E1EC",
+          "role": "两种执行方式的背景"
+        },
+        {
+          "hex": "#DB3A26",
+          "role": "草稿模型"
+        },
+        {
+          "hex": "#EFBC3F",
+          "role": "Tetris 调度"
+        },
+        {
+          "hex": "#48A0F9",
+          "role": "目标模型"
+        },
+        {
+          "hex": "#54AE32",
+          "role": "空闲时段"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "图例与空闲标签"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和时间轴"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F5E1EC",
+          "pct": 30.463
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 20.783
+        },
+        {
+          "hex": "#48A0F9",
+          "pct": 7.499
+        },
+        {
+          "hex": "#54AE32",
+          "pct": 2.806
+        },
+        {
+          "hex": "#F6E0EC",
+          "pct": 1.706
+        },
+        {
+          "hex": "#DB3A26",
+          "pct": 1.268
+        },
+        {
+          "hex": "#F3E2EC",
+          "pct": 1.141
+        },
+        {
+          "hex": "#F4E2EC",
+          "pct": 0.984
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.942
+        },
+        {
+          "hex": "#F4E1EC",
+          "pct": 0.811
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Parallelized pipeline for speculative decoding, where the draft model and TETRIS runtime can be hidden entirely through parallelization.",
+    "page_link": "index.html#draft-schedule",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dst-losses",
+    "name": "Model architecture of the LLM-based generative accountability modeling for DST.",
+    "title": "Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling",
+    "year": 2025,
+    "authors": "Suvodip Dey, Yi-Jyun Sun, Gokhan Tur, Dilek Hakkani-Tür",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 28830–28843",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1399/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1399.pdf",
+    "page": 3,
+    "section": "图见第 28832 页，方法见 §3.1–3.2，式 1–4",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "从底部的上下文、分隔符和对话状态向上读。分隔符上方接线性分类头，它与左上的槽位标签共同指向粉色损失。右侧大括号仅覆盖对话状态。",
+    "function": "用上下文末尾分隔符的表示预测用户是否给出了各个槽位，同时训练语言模型生成对话状态。语言模型损失和加权的槽位二元交叉熵共同组成训练目标。",
+    "transfer": "替换槽位和上下文示例时同步更改左上标签。监督信号送入分类损失，保留独立的状态生成分支。",
+    "keywords": [
+      "对话状态跟踪",
+      "槽位分类",
+      "二元交叉熵",
+      "语言模型",
+      "DST",
+      "Accountability Modeling"
+    ],
+    "changes": "重画槽位序列和状态大括号，拆分变量与下标。标签到 BCE 的空心宽箭头改为实心连接线，便于移动后保持绑定。字号和端点间距略有调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 44,
+      "texts": 27,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dst-losses/thumb.png",
+      "reference": "figures/dst-losses/reference.png",
+      "ppt": "figures/dst-losses/ppt.png",
+      "drawing": "figures/dst-losses/drawio.png",
+      "pptx": "figures/dst-losses/dst-losses.pptx",
+      "drawio": "figures/dst-losses/dst-losses.drawio"
+    },
+    "palette": {
+      "name": "浅绿主干、浅蓝分类头和粉橙双损失",
+      "roles": [
+        {
+          "hex": "#CCFFCC",
+          "role": "语言模型"
+        },
+        {
+          "hex": "#CCE4FF",
+          "role": "槽位分类头"
+        },
+        {
+          "hex": "#FFCCFF",
+          "role": "槽位二元交叉熵"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "语言模型损失"
+        },
+        {
+          "hex": "#994B00",
+          "role": "上下文及对话状态示例"
+        },
+        {
+          "hex": "#000000",
+          "role": "框线、标签及路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 68.639
+        },
+        {
+          "hex": "#CCFFCC",
+          "pct": 18.057
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.211
+        },
+        {
+          "hex": "#CCE4FF",
+          "pct": 3.115
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 1.374
+        },
+        {
+          "hex": "#FFCCFF",
+          "pct": 1.339
+        },
+        {
+          "hex": "#994B00",
+          "pct": 0.37
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.288
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.189
+        },
+        {
+          "hex": "#516551",
+          "pct": 0.188
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Model architecture of the LLM-based generative accountability modeling for DST.",
+    "page_link": "index.html#dst-losses",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "evaluation-agent",
+    "name": "Overview of our tool-using AI annotator architecture, referred to as Evaluation Agent.",
+    "title": "Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?",
+    "year": 2025,
+    "authors": "Arduin Findeis, Floris Weers, Guoli Yin, Ke Ye, Ruoming Pang, Tom Gunter",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 15997–16020",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.779/",
+    "pdf": "https://aclanthology.org/2025.acl-long.779.pdf",
+    "page": 2,
+    "section": "图见第 15998 页，方法见 §3",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "由绿色回答框向右读。灰色区域内依次是领域判断、工具调用和最终决策。下方弧线绕过工具区和决策框，单独接入红色输出。",
+    "function": "评估代理先判断哪些工具适合核查两份回答，再汇总所选工具的结果并作出偏好判断。如果两份回答都不适用任何工具，就退回基线标注器。",
+    "transfer": "可替换中间的三种工具并保留上下两条路径。三支箭头表示可供选择的工具，实际只调用初判认为有用的工具。",
+    "keywords": [
+      "评估代理",
+      "模型评测",
+      "外部工具",
+      "事实核查",
+      "偏好标注",
+      "LLM-as-a-Judge",
+      "Evaluation Agent"
+    ],
+    "changes": "依出版页重建灰色分区、白字模块、三路输入输出、工具说明引线和两条基线弧线。保留图中 Select and runs 及 Judgement 的写法。调整底部说明行距、虚线间距和箭头，两个编辑器的弧线曲率略有差别。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 60,
+      "texts": 25,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/evaluation-agent/thumb.png",
+      "reference": "figures/evaluation-agent/reference.png",
+      "ppt": "figures/evaluation-agent/ppt.png",
+      "drawing": "figures/evaluation-agent/drawio.png",
+      "pptx": "figures/evaluation-agent/evaluation-agent.pptx",
+      "drawio": "figures/evaluation-agent/evaluation-agent.drawio"
+    },
+    "palette": {
+      "name": "深蓝决策区、浅蓝工具与绿红端点",
+      "roles": [
+        {
+          "hex": "#6AAA7E",
+          "role": "模型回答"
+        },
+        {
+          "hex": "#D3666C",
+          "role": "最终评判"
+        },
+        {
+          "hex": "#41627D",
+          "role": "初判、工具标题和终判"
+        },
+        {
+          "hex": "#5580A3",
+          "role": "核查工具"
+        },
+        {
+          "hex": "#D3D3D3",
+          "role": "代理范围"
+        },
+        {
+          "hex": "#E9E9E9",
+          "role": "工具区"
+        },
+        {
+          "hex": "#8C8C8C",
+          "role": "基线标注器、编号和连线"
+        },
+        {
+          "hex": "#666666",
+          "role": "工具说明和基线描边"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "框内文字"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 48.867
+        },
+        {
+          "hex": "#D3D3D3",
+          "pct": 17.028
+        },
+        {
+          "hex": "#8C8C8C",
+          "pct": 6.824
+        },
+        {
+          "hex": "#41627D",
+          "pct": 6.025
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 5.042
+        },
+        {
+          "hex": "#6AAA7E",
+          "pct": 1.205
+        },
+        {
+          "hex": "#5580A3",
+          "pct": 0.663
+        },
+        {
+          "hex": "#5581A3",
+          "pct": 0.491
+        },
+        {
+          "hex": "#5580A2",
+          "pct": 0.459
+        },
+        {
+          "hex": "#D3666C",
+          "pct": 0.451
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of our tool-using AI annotator architecture, referred to as Evaluation Agent.",
+    "page_link": "index.html#evaluation-agent",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "lexical-tasks",
+    "name": "Overview of the proposed framework and the lexical proficiency tasks.",
+    "title": "Evaluating Lexical Proficiency in Neural Language Models",
+    "year": 2025,
+    "authors": "Cristiano Ciaccio, Alessio Miaschi, Felice Dell’Orletta",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 1267–1286",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.64/",
+    "pdf": "https://aclanthology.org/2025.acl-long.64.pdf",
+    "page": 1,
+    "section": "图见 §1，任务定义见 §§2.1–2.3，框架见 §3",
+    "figure": "1",
+    "type": "模块交互图",
+    "layout": "沿每行从左到右读，三个输入汇入中间的 LM，再沿相同颜色找到各自的输出。上下两行粗体说明训练和测试范围。",
+    "function": "用同一语言模型处理三种词汇任务。根据释义找词，根据词与释义生成例句，根据词与用例生成释义。训练使用词典词条，测试还覆盖新词和临时造词。",
+    "transfer": "适合比较共享模型的多个输入输出任务。复制一行时成组移动文字和底板，并给图例补上相应色点。",
+    "keywords": [
+      "语言模型",
+      "词汇能力",
+      "反向词典",
+      "用例生成",
+      "释义生成",
+      "多任务",
+      "新词"
+    ],
+    "changes": "按原页去除误入裁区的作者单位和邮箱。重建三路输入输出、图例和六条原生连线，略调间距与曲率。保留释义任务框的浅橙和图例圆点的浅黄，补充来源和许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 23,
+      "texts": 13,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/lexical-tasks/thumb.png",
+      "reference": "figures/lexical-tasks/reference.png",
+      "ppt": "figures/lexical-tasks/ppt.png",
+      "drawing": "figures/lexical-tasks/drawio.png",
+      "pptx": "figures/lexical-tasks/lexical-tasks.pptx",
+      "drawio": "figures/lexical-tasks/lexical-tasks.drawio"
+    },
+    "palette": {
+      "name": "粉蓝橙三路任务与薄荷绿模型",
+      "roles": [
+        {
+          "hex": "#F8CDCC",
+          "role": "反向词典任务"
+        },
+        {
+          "hex": "#DAE8FB",
+          "role": "用例生成任务"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "释义生成任务框"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "释义生成图例圆点"
+        },
+        {
+          "hex": "#D4E8D4",
+          "role": "语言模型"
+        },
+        {
+          "hex": "#36383D",
+          "role": "模块与图例轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 63.469
+        },
+        {
+          "hex": "#F8CDCC",
+          "pct": 7.42
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 6.859
+        },
+        {
+          "hex": "#DAE8FB",
+          "pct": 6.781
+        },
+        {
+          "hex": "#36383D",
+          "pct": 3.3
+        },
+        {
+          "hex": "#D4E8D4",
+          "pct": 1.117
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.515
+        },
+        {
+          "hex": "#6A6C6F",
+          "pct": 0.345
+        },
+        {
+          "hex": "#5D5E62",
+          "pct": 0.343
+        },
+        {
+          "hex": "#BCBDBF",
+          "pct": 0.196
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed framework and the lexical proficiency tasks.",
+    "page_link": "index.html#lexical-tasks",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "register-attention",
+    "name": "Illustration of the attention view among different architectures.",
+    "title": "Registering Source Tokens to Target Language Spaces in Multilingual Neural Machine Translation",
+    "year": 2025,
+    "authors": "Zhi Qu, Yiran Wang, Jiannan Mao, Chenchen Ding, Hideki Tanaka, Masao Utiyama, Taro Watanabe",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 21687–21706",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1052/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1052.pdf",
+    "page": 1,
+    "section": "图见 §1 前，机制见 §3.2 · Registering",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从上到下依次是编码器与解码器、纯解码器、注册机制。按红箭头从右向左读。第三行先从绿色指向橙色，再从橙色指向蓝色。",
+    "function": "比较多语机器翻译架构中目标词元能关注哪些表示。第三行在源词元与目标词元之间插入注册词元，目标词元通过注册词元获取源侧信息。",
+    "transfer": "每组三个圆可一起移动。保留中间橙色组的两个独立端点，即可分别调整两段注意力连接。",
+    "keywords": [
+      "机器翻译",
+      "多语言",
+      "注意力掩码",
+      "注册词元",
+      "Transformer",
+      "Registering"
+    ],
+    "changes": "按出版图重建三行共 21 个词元和图例，恢复手写体风格。四条原生弧线使用随组移动的端口，微调曲率、箭头和末行两端口间距。合并图注断行词。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 44,
+      "texts": 10,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/register-attention/thumb.png",
+      "reference": "figures/register-attention/reference.png",
+      "ppt": "figures/register-attention/ppt.png",
+      "drawing": "figures/register-attention/drawio.png",
+      "pptx": "figures/register-attention/register-attention.pptx",
+      "drawio": "figures/register-attention/register-attention.drawio"
+    },
+    "palette": {
+      "name": "蓝绿区分源和目标，橙色标示注册词元",
+      "roles": [
+        {
+          "hex": "#7E7F7E",
+          "role": "编码器输出与图例框"
+        },
+        {
+          "hex": "#3682BD",
+          "role": "源词元"
+        },
+        {
+          "hex": "#92C554",
+          "role": "目标词元"
+        },
+        {
+          "hex": "#FFA400",
+          "role": "注册词元"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "注意力方向"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与轮廓"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 81.051
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.224
+        },
+        {
+          "hex": "#92C554",
+          "pct": 3.123
+        },
+        {
+          "hex": "#7E7F7E",
+          "pct": 2.66
+        },
+        {
+          "hex": "#3682BD",
+          "pct": 2.121
+        },
+        {
+          "hex": "#FFA400",
+          "pct": 1.115
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.763
+        },
+        {
+          "hex": "#C3C3C3",
+          "pct": 0.158
+        },
+        {
+          "hex": "#A8A9A8",
+          "pct": 0.144
+        },
+        {
+          "hex": "#979897",
+          "pct": 0.144
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the attention view among different architectures.",
+    "page_link": "index.html#register-attention",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "span-products",
+    "name": "The workflow of the span-level correlation distillation.",
+    "title": "Multi-Granularity Semantic Revision for Large Language Model Distillation",
+    "year": 2026,
+    "authors": "Xiaoyu Liu, Yun Zhang, Wei Li, Simiao Li, Xudong Huang, Hanting Chen, Yehui Tang, Jie Hu, Zhiwei Xiong, Yunhe Wang",
+    "edition": "ACL 2026 · Volume 1, Long Papers, pp. 4637–4658",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.212/",
+    "pdf": "https://aclanthology.org/2026.acl-long.212.pdf",
+    "page": 6,
+    "section": "图见第 4642 页，方法见第 4641 页式 10",
+    "figure": "4",
+    "type": "算法机制图",
+    "layout": "上排是学生，下排是教师。蓝框包含前三个词元，绿框包含最后两个。右侧两块分别配对第 1 和 2、第 2 和 3、第 4 和 5 个词元。",
+    "function": "把序列分成两个片段，在各片段内将相邻词元的概率向量逐元素相乘，再以 L2 距离约束学生与教师的结果。",
+    "transfer": "替换词组时同步调整两个模型的分段和右侧配对。相邻词元只有同属一个片段才配对。",
+    "keywords": [
+      "知识蒸馏",
+      "片段一致性",
+      "相邻词元",
+      "逐元素乘积",
+      "Hadamard",
+      "L2 距离"
+    ],
+    "changes": "按原页重建表格、两个片段、六处逐元素乘积与一处损失括号。用独立可编辑文本表示分布及上下标，调整间距和箭头端点以适应对象移动。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 116,
+      "texts": 77,
+      "drawio_edges": 3,
+      "ppt_attached": 3,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/span-products/thumb.png",
+      "reference": "figures/span-products/reference.png",
+      "ppt": "figures/span-products/ppt.png",
+      "drawing": "figures/span-products/drawio.png",
+      "pptx": "figures/span-products/span-products.pptx",
+      "drawio": "figures/span-products/span-products.drawio"
+    },
+    "palette": {
+      "name": "浅黄与杏色区分师生，蓝绿区分片段",
+      "roles": [
+        {
+          "hex": "#FFF9D9",
+          "role": "学生模型"
+        },
+        {
+          "hex": "#FAE1CB",
+          "role": "教师模型"
+        },
+        {
+          "hex": "#DBE7FA",
+          "role": "词元分布"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "相邻词元的配对格"
+        },
+        {
+          "hex": "#7DA6DF",
+          "role": "首个片段及其两组相邻词元"
+        },
+        {
+          "hex": "#66AB9E",
+          "role": "第二片段及其一组相邻词元"
+        },
+        {
+          "hex": "#000000",
+          "role": "变量、连线与损失括号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 60.16
+        },
+        {
+          "hex": "#DBE7FA",
+          "pct": 9.474
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 8.926
+        },
+        {
+          "hex": "#FFF9D9",
+          "pct": 3.123
+        },
+        {
+          "hex": "#FAE1CB",
+          "pct": 3.121
+        },
+        {
+          "hex": "#7DA6DF",
+          "pct": 2.712
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.41
+        },
+        {
+          "hex": "#66AB9E",
+          "pct": 1.636
+        },
+        {
+          "hex": "#99B9E7",
+          "pct": 0.367
+        },
+        {
+          "hex": "#89BDB9",
+          "pct": 0.36
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The workflow of the span-level correlation distillation.",
+    "page_link": "index.html#span-products",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sql-preference",
+    "name": "Overview of the proposed pipeline.",
+    "title": "Uncovering the Impact of Chain-of-Thought Reasoning for Direct Preference Optimization: Lessons from Text-to-SQL",
+    "year": 2025,
+    "authors": "Hanbing Liu, Haoyang Li, Xiaokang Zhang, Ruotong Chen, Haiyong Xu, Tian Tian, Qi Qi, Jing Zhang",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 21223–21261",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1031/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1031.pdf",
+    "page": 4,
+    "section": "图见第 21226 页，方法见 §3.2–3.4",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "左侧三段大括号划分数据增强、监督微调与偏好优化。增强数据右侧的竖线进入采样比较。微调模型引出的折线跨过这条竖线，向下接入偏好优化。",
+    "function": "先为问题和数据库合成推理过程并监督微调模型。对采样得到的 SQL 和标准 SQL 比较执行结果，构造正确与错误推理的偏好对，再做直接偏好优化。",
+    "transfer": "可替换三个蓝框内的数据字段。保留微调模型与增强数据各自的去向，移动模型组后复核跨线弧和竖线的相对位置。",
+    "keywords": [
+      "Text-to-SQL",
+      "CoT",
+      "SFT",
+      "DPO",
+      "思维链",
+      "直接偏好优化",
+      "执行结果比较"
+    ],
+    "changes": "恢复三段大括号、独立模型下标、右侧跨线弧和两条独立输入。保留原图 Sampling and Compare 措辞。数据字段的尖括号单独可编辑。线端、行距和模型下标间距略有差异。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 47,
+      "texts": 29,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sql-preference/thumb.png",
+      "reference": "figures/sql-preference/reference.png",
+      "ppt": "figures/sql-preference/ppt.png",
+      "drawing": "figures/sql-preference/drawio.png",
+      "pptx": "figures/sql-preference/sql-preference.pptx",
+      "drawio": "figures/sql-preference/sql-preference.drawio"
+    },
+    "palette": {
+      "name": "数据浅蓝、操作浅灰、模型浅绿",
+      "roles": [
+        {
+          "hex": "#DDEAF5",
+          "role": "原始、增强和偏好数据集"
+        },
+        {
+          "hex": "#DADADA",
+          "role": "合成、训练与比较步骤"
+        },
+        {
+          "hex": "#E2F0D9",
+          "role": "模型参数"
+        },
+        {
+          "hex": "#B2B2B2",
+          "role": "分步括号"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和连接线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 52.543
+        },
+        {
+          "hex": "#DDEAF5",
+          "pct": 22.841
+        },
+        {
+          "hex": "#DADADA",
+          "pct": 13.793
+        },
+        {
+          "hex": "#E2F0D9",
+          "pct": 2.427
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.281
+        },
+        {
+          "hex": "#B2B2B2",
+          "pct": 0.162
+        },
+        {
+          "hex": "#F0F0F0",
+          "pct": 0.124
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.118
+        },
+        {
+          "hex": "#BCBCBC",
+          "pct": 0.112
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 0.11
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed pipeline.",
+    "page_link": "index.html#sql-preference",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "warmup-sequences",
+    "name": "High-level workflow of Warmup Generations.",
+    "title": "Warmup Generations: A Task-Agnostic Approach for Guiding Sequence-to-Sequence Learning with Unsupervised Initial State Generation",
+    "year": 2025,
+    "authors": "Senyu Li, Zipeng Sun, Jiayi Wang, Xue Liu, Pontus Stenetorp, Siva Reddy, David Ifeoluwa Adelani",
+    "edition": "ACL 2025 · Volume 1, Long Papers, pp. 8870–8880",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.434/",
+    "pdf": "https://aclanthology.org/2025.acl-long.434.pdf",
+    "page": 1,
+    "section": "图见 §1，中间序列的条件生成见 §3",
+    "figure": "1",
+    "type": "推理流程图",
+    "layout": "从左至右读蓝色输入、绿色预热序列和浅黄色输出。中间的双引号标出作者提出的中间状态。",
+    "function": "模型先根据输入生成一段预热序列，再把预热序列和原输入一起作为条件生成目标序列。图中展示生成顺序，未展开训练目标。",
+    "transfer": "适合说明两步生成流程。编辑每个椭圆中的两行文字，移动整组即可保留连线。",
+    "keywords": [
+      "序列生成",
+      "预热序列",
+      "条件生成",
+      "中间状态",
+      "自然语言处理",
+      "Warmup Generations"
+    ],
+    "changes": "依据论文首页重新裁图，移除误入的邮箱。重建三个带原色描边的椭圆和两条可随节点移动的箭头。箭头略小于原图，调整行距，合并图注断词并补充署名与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 10,
+      "texts": 7,
+      "drawio_edges": 2,
+      "ppt_attached": 2,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/warmup-sequences/thumb.png",
+      "reference": "figures/warmup-sequences/reference.png",
+      "ppt": "figures/warmup-sequences/ppt.png",
+      "drawing": "figures/warmup-sequences/drawio.png",
+      "pptx": "figures/warmup-sequences/warmup-sequences.pptx",
+      "drawio": "figures/warmup-sequences/warmup-sequences.drawio"
+    },
+    "palette": {
+      "name": "浅蓝、浅绿与浅黄序列",
+      "roles": [
+        {
+          "hex": "#DAE8FC",
+          "role": "输入序列"
+        },
+        {
+          "hex": "#D5E8D4",
+          "role": "预热序列"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "输出序列"
+        },
+        {
+          "hex": "#6C8EBF",
+          "role": "输入轮廓"
+        },
+        {
+          "hex": "#82B366",
+          "role": "预热轮廓"
+        },
+        {
+          "hex": "#D6B656",
+          "role": "输出轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 45.202
+        },
+        {
+          "hex": "#DAE8FC",
+          "pct": 15.201
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 15.052
+        },
+        {
+          "hex": "#D5E8D4",
+          "pct": 14.835
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.73
+        },
+        {
+          "hex": "#6C8EBF",
+          "pct": 0.217
+        },
+        {
+          "hex": "#D6B656",
+          "pct": 0.212
+        },
+        {
+          "hex": "#82B366",
+          "pct": 0.206
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.157
+        },
+        {
+          "hex": "#D4E7D3",
+          "pct": 0.092
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "High-level workflow of Warmup Generations.",
+    "page_link": "index.html#warmup-sequences",
     "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   }
 ];

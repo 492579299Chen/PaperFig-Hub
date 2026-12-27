@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->92 diagrams · 71 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->101 diagrams · 80 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**92 diagrams from 71 papers.** Select a caption to view the original figure.
+**101 diagrams from 80 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Framework of the EIERL method, comprising two modules: exploration and exploitation.](figures/eierl/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.171/) | [PPTX](figures/eierl/eierl.pptx) · [draw.io](figures/eierl/eierl.drawio) |
 | [The architecture of intramorphic testing (we define P, Ci, R as the program, the i-th component of the program, and the program’s output, respectively).](figures/ut-oracle/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-oracle/ut-oracle.pptx) · [draw.io](figures/ut-oracle/ut-oracle.drawio) |
 | [The architecture of UTBoost.](figures/ut-boost/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-boost/ut-boost.pptx) · [draw.io](figures/ut-boost/ut-boost.drawio) |
-| [Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
+| [Workflow of the evaluation process in each dialogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
 | [Architecture of PaSa.](figures/pasa/reference.png) | System architecture | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.572/) | [PPTX](figures/pasa/pasa.pptx) · [draw.io](figures/pasa/pasa.drawio) |
 | [Weak-to-strong paradigms.](figures/weak-strong/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.635/) | [PPTX](figures/weak-strong/weak-strong.pptx) · [draw.io](figures/weak-strong/weak-strong.drawio) |
 | [Schematic of the context-aware module.](figures/takin-context/reference.png) | Module interaction | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-context/takin-context.pptx) · [draw.io](figures/takin-context/takin-context.drawio) |
@@ -202,6 +202,15 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Two network architectures: master-worker and mesh networks.](figures/communication-mesh/reference.png) | Module interaction | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-1168.html) | [PPTX](figures/communication-mesh/communication-mesh.pptx) · [draw.io](figures/communication-mesh/communication-mesh.drawio) |
 | [Scheme of CBM (left) and CEM (right) architectures.](figures/concept-paths/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1121.html) | [PPTX](figures/concept-paths/concept-paths.pptx) · [draw.io](figures/concept-paths/concept-paths.drawio) |
 | [Schematic of the memory-augmented module.](figures/takin-memory/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-memory/takin-memory.pptx) · [draw.io](figures/takin-memory/takin-memory.drawio) |
+| [Proposed Conjoint Fake News Detection Architecture](figures/conjoint-news/reference.png) | Model architecture | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.170/) | [PPTX](figures/conjoint-news/conjoint-news.pptx) · [draw.io](figures/conjoint-news/conjoint-news.drawio) |
+| [Parallelized pipeline for speculative decoding, where the draft model and TETRIS runtime can be hidden entirely through parallelization.](figures/draft-schedule/reference.png) | Technical workflow | [ACL 2025 · Fig. 6](https://aclanthology.org/2025.acl-long.1598/) | [PPTX](figures/draft-schedule/draft-schedule.pptx) · [draw.io](figures/draft-schedule/draft-schedule.drawio) |
+| [Model architecture of the LLM-based generative accountability modeling for DST.](figures/dst-losses/reference.png) | Model architecture | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1399/) | [PPTX](figures/dst-losses/dst-losses.pptx) · [draw.io](figures/dst-losses/dst-losses.drawio) |
+| [Overview of our tool-using AI annotator architecture, referred to as Evaluation Agent.](figures/evaluation-agent/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.779/) | [PPTX](figures/evaluation-agent/evaluation-agent.pptx) · [draw.io](figures/evaluation-agent/evaluation-agent.drawio) |
+| [Overview of the proposed framework and the lexical proficiency tasks.](figures/lexical-tasks/reference.png) | Module interaction | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.64/) | [PPTX](figures/lexical-tasks/lexical-tasks.pptx) · [draw.io](figures/lexical-tasks/lexical-tasks.drawio) |
+| [Illustration of the attention view among different architectures.](figures/register-attention/reference.png) | Model architecture | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1052/) | [PPTX](figures/register-attention/register-attention.pptx) · [draw.io](figures/register-attention/register-attention.drawio) |
+| [The workflow of the span-level correlation distillation.](figures/span-products/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.212/) | [PPTX](figures/span-products/span-products.pptx) · [draw.io](figures/span-products/span-products.drawio) |
+| [Overview of the proposed pipeline.](figures/sql-preference/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1031/) | [PPTX](figures/sql-preference/sql-preference.pptx) · [draw.io](figures/sql-preference/sql-preference.drawio) |
+| [High-level workflow of Warmup Generations.](figures/warmup-sequences/reference.png) | Inference workflow | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.434/) | [PPTX](figures/warmup-sequences/warmup-sequences.pptx) · [draw.io](figures/warmup-sequences/warmup-sequences.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

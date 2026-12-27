@@ -216,7 +216,7 @@ Boxi Yu, Yuxuan Zhu, Pinjia He, Daniel Kang，《UTBoost: Rigorous Evaluation of
 
 **重绘改动**　重建三路输入和两轮判定，图标改用独立几何对象与字符，分开绑定两处失败出口，保留原始三色框。补充出处与许可。
 
-## Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.
+## Workflow of the evaluation process in each dialogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.
 
 Aum Kendapadi, Kerem Zaman, Rakesh R. Menon, Shashank Srivastava，《INTERACT: Enabling Interactive, Question-Driven Learning in Large Language Models》。ACL 2025 · Long Papers, pp. 8992–9024，Fig. 2。
 
@@ -945,4 +945,94 @@ Yang Yuguang, Yu Pan, Jixun Yao, Xiang Zhang, Jianhao Ye, Hongbin Zhou, Lei Xie,
 [论文](https://aclanthology.org/2025.acl-long.87/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#takin-memory) · [本地图条目](index.html#takin-memory) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 **重绘改动**　恢复两组音色下标和 Conv1d 原文，重画放大区域与残差分支。增大求和圆和两行标签间距，调整输出箭头位置并在底部补署名。补充出处与许可。
+
+## Proposed Conjoint Fake News Detection Architecture
+
+Muhammad Zain Ali, Yuxia Wang, Bernhard Pfahringer, Tony C Smith，《Detection of Human and Machine-Authored Fake News in Urdu》。ACL 2025 · Volume 1, Long Papers, pp. 3419–3428，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.170/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#conjoint-news) · [本地图条目](index.html#conjoint-news) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两个判别分支、蓝色加号、八条虚线、四种带下划线的标签和输出框的双段曲线。输入箭头改用可跟随模块移动的连接线，箭头轮廓、字距和虚线间隔有细微差异。补充出处与许可。
+
+## Parallelized pipeline for speculative decoding, where the draft model and TETRIS runtime can be hidden entirely through parallelization.
+
+Zhaoxuan Wu, Zijian Zhou, Arun Verma, Alok Prakash, Daniela Rus, Bryan Kian Hsiang Low，《TETRIS: Optimal Draft Token Selection for Batch Speculative Decoding》。ACL 2025 · Volume 1, Long Papers, pp. 33329–33345，Fig. 6。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1598/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#draft-schedule) · [本地图条目](index.html#draft-schedule) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两种执行方式和五个调度短段，恢复图例、三处 Idle、延续号与时间轴。标题字宽、延续号点形与轴端箭头略有差异。补充出处与许可。
+
+## Model architecture of the LLM-based generative accountability modeling for DST.
+
+Suvodip Dey, Yi-Jyun Sun, Gokhan Tur, Dilek Hakkani-Tür，《Know Your Mistakes: Towards Preventing Overreliance on Task-Oriented Conversational AI Through Accountability Modeling》。ACL 2025 · Volume 1, Long Papers, pp. 28830–28843，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1399/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dst-losses) · [本地图条目](index.html#dst-losses) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画槽位序列和状态大括号，拆分变量与下标。标签到 BCE 的空心宽箭头改为实心连接线，便于移动后保持绑定。字号和端点间距略有调整。补充出处与许可。
+
+## Overview of our tool-using AI annotator architecture, referred to as Evaluation Agent.
+
+Arduin Findeis, Floris Weers, Guoli Yin, Ke Ye, Ruoming Pang, Tom Gunter，《Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?》。ACL 2025 · Volume 1, Long Papers, pp. 15997–16020，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.779/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#evaluation-agent) · [本地图条目](index.html#evaluation-agent) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依出版页重建灰色分区、白字模块、三路输入输出、工具说明引线和两条基线弧线。保留图中 Select and runs 及 Judgement 的写法。调整底部说明行距、虚线间距和箭头，两个编辑器的弧线曲率略有差别。补充出处与许可。
+
+## Overview of the proposed framework and the lexical proficiency tasks.
+
+Cristiano Ciaccio, Alessio Miaschi, Felice Dell’Orletta，《Evaluating Lexical Proficiency in Neural Language Models》。ACL 2025 · Volume 1, Long Papers, pp. 1267–1286，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.64/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lexical-tasks) · [本地图条目](index.html#lexical-tasks) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页去除误入裁区的作者单位和邮箱。重建三路输入输出、图例和六条原生连线，略调间距与曲率。保留释义任务框的浅橙和图例圆点的浅黄，补充来源和许可。
+
+## Illustration of the attention view among different architectures.
+
+Zhi Qu, Yiran Wang, Jiannan Mao, Chenchen Ding, Hideki Tanaka, Masao Utiyama, Taro Watanabe，《Registering Source Tokens to Target Language Spaces in Multilingual Neural Machine Translation》。ACL 2025 · Volume 1, Long Papers, pp. 21687–21706，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1052/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#register-attention) · [本地图条目](index.html#register-attention) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版图重建三行共 21 个词元和图例，恢复手写体风格。四条原生弧线使用随组移动的端口，微调曲率、箭头和末行两端口间距。合并图注断行词。补充出处与许可。
+
+## The workflow of the span-level correlation distillation.
+
+Xiaoyu Liu, Yun Zhang, Wei Li, Simiao Li, Xudong Huang, Hanting Chen, Yehui Tang, Jie Hu, Zhiwei Xiong, Yunhe Wang，《Multi-Granularity Semantic Revision for Large Language Model Distillation》。ACL 2026 · Volume 1, Long Papers, pp. 4637–4658，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.212/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#span-products) · [本地图条目](index.html#span-products) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页重建表格、两个片段、六处逐元素乘积与一处损失括号。用独立可编辑文本表示分布及上下标，调整间距和箭头端点以适应对象移动。补充出处与许可。
+
+## Overview of the proposed pipeline.
+
+Hanbing Liu, Haoyang Li, Xiaokang Zhang, Ruotong Chen, Haiyong Xu, Tian Tian, Qi Qi, Jing Zhang，《Uncovering the Impact of Chain-of-Thought Reasoning for Direct Preference Optimization: Lessons from Text-to-SQL》。ACL 2025 · Volume 1, Long Papers, pp. 21223–21261，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1031/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sql-preference) · [本地图条目](index.html#sql-preference) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三段大括号、独立模型下标、右侧跨线弧和两条独立输入。保留原图 Sampling and Compare 措辞。数据字段的尖括号单独可编辑。线端、行距和模型下标间距略有差异。补充出处与许可。
+
+## High-level workflow of Warmup Generations.
+
+Senyu Li, Zipeng Sun, Jiayi Wang, Xue Liu, Pontus Stenetorp, Siva Reddy, David Ifeoluwa Adelani，《Warmup Generations: A Task-Agnostic Approach for Guiding Sequence-to-Sequence Learning with Unsupervised Initial State Generation》。ACL 2025 · Volume 1, Long Papers, pp. 8870–8880，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.434/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#warmup-sequences) · [本地图条目](index.html#warmup-sequences) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依据论文首页重新裁图，移除误入的邮箱。重建三个带原色描边的椭圆和两条可随节点移动的箭头。箭头略小于原图，调整行距，合并图注断词并补充署名与许可。
 

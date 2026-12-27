@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->92 张机制图 · 71 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->101 张机制图 · 80 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **71 篇论文中的 92 张机制图**。点击图注标题可核对论文原图。
+已收录 **80 篇论文中的 101 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -130,7 +130,7 @@
 | [Framework of the EIERL method, comprising two modules: exploration and exploitation.](figures/eierl/reference.png) | 算法机制图，用于任务型对话的策略学习。左侧通过选择、交叉和变异探索新策略，并按精英判别器的决定注入优良个体。右侧用经验回放训练智能体并复制个体。两个种群都与环境交互。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.171/) | [PPTX](figures/eierl/eierl.pptx) · [draw.io](figures/eierl/eierl.drawio) |
 | [The architecture of intramorphic testing (we define P, Ci, R as the program, the i-th component of the program, and the program’s output, respectively).](figures/ut-oracle/reference.png) | 算法机制图，用相同的测试分别运行应用参考补丁和应用生成补丁的程序，再比较两组输出。若输出一致，就满足图中定义的关系。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-oracle/ut-oracle.pptx) · [draw.io](figures/ut-oracle/ut-oracle.drawio) |
 | [The architecture of UTBoost.](figures/ut-boost/reference.png) | 技术路线图，先用原有测试对照参考补丁与生成补丁。第一轮失败则判为错误。通过后生成补充测试，第二轮失败标为可疑，通过则按流程判为正确。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.189/) | [PPTX](figures/ut-boost/ut-boost.pptx) · [draw.io](figures/ut-boost/ut-boost.drawio) |
-| [Workflow of the evaluation process in each di-alogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | 模块交互图，展示动态对话中的单轮评估。学生提问，教师回答，学生把新信息整合到已有知识中，随后接受测验。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
+| [Workflow of the evaluation process in each dialogue turn of the dynamic interactions setting, starting with the student asking a concept-related question.](figures/interact-loop/reference.png) | 模块交互图，展示动态对话中的单轮评估。学生提问，教师回答，学生把新信息整合到已有知识中，随后接受测验。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.441/) | [PPTX](figures/interact-loop/interact-loop.pptx) · [draw.io](figures/interact-loop/interact-loop.drawio) |
 | [Architecture of PaSa.](figures/pasa/reference.png) | 系统架构图，说明爬取器如何检索论文、沿引文扩展或停止处理当前论文，以及筛选器怎样结合用户要求逐篇判断。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.572/) | [PPTX](figures/pasa/pasa.pptx) · [draw.io](figures/pasa/pasa.drawio) |
 | [Weak-to-strong paradigms.](figures/weak-strong/reference.png) | 算法机制图，比较三类弱到强的训练方法。左列由教师模型向学生模型提供监督，中列与奖励模型交互，右列通过与环境交互进行自训练。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.635/) | [PPTX](figures/weak-strong/weak-strong.pptx) · [draw.io](figures/weak-strong/weak-strong.drawio) |
 | [Schematic of the context-aware module.](figures/takin-context/reference.png) | 模块交互图，展示 Takin-VC 如何让目标音色与源语音的内容对齐。源内容经投影后提供查询，目标音色提供键和值。多头交叉注意力的输出经层归一化和前馈网络得到融合特征。 | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-context/takin-context.pptx) · [draw.io](figures/takin-context/takin-context.drawio) |
@@ -203,6 +203,15 @@
 | [Two network architectures: master-worker and mesh networks.](figures/communication-mesh/reference.png) | 模块交互图，对比稀疏线性回归的两种通信架构。左边每个工作节点与主节点双向交换信息，右边各节点只与相连的邻居交换信息。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-1168.html) | [PPTX](figures/communication-mesh/communication-mesh.pptx) · [draw.io](figures/communication-mesh/communication-mesh.drawio) |
 | [Scheme of CBM (left) and CEM (right) architectures.](figures/concept-paths/reference.png) | 模型结构图，对比概念瓶颈模型与概念嵌入模型。左侧用预测概念标量生成输出。右侧从正负概念向量估计标量并构造加权向量，红色路径显示信息可经向量传给预测头。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1121.html) | [PPTX](figures/concept-paths/concept-paths.pptx) · [draw.io](figures/concept-paths/concept-paths.drawio) |
 | [Schematic of the memory-augmented module.](figures/takin-memory/reference.png) | 模块交互图，Takin-VC 用记忆增强模块提取目标音色条件。投影后的特征经过自注意力模块和 FiLM 层，右侧展开单个模块内的分组归一化、自注意力、卷积投影和残差相加。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-memory/takin-memory.pptx) · [draw.io](figures/takin-memory/takin-memory.drawio) |
+| [Proposed Conjoint Fake News Detection Architecture](figures/conjoint-news/reference.png) | 模型结构图，把新闻四分类拆成两个问题。上支判断文本由人还是机器撰写，下支判断内容真假。两种判断拼接得到四种标签。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.170/) | [PPTX](figures/conjoint-news/conjoint-news.pptx) · [draw.io](figures/conjoint-news/conjoint-news.drawio) |
+| [Parallelized pipeline for speculative decoding, where the draft model and TETRIS runtime can be hidden entirely through parallelization.](figures/draft-schedule/reference.png) | 技术路线图，说明推测解码中怎样用目标模型运行的时间覆盖草稿生成和 Tetris 调度开销。图中表示两种执行方案的时序关系，不能据色块长度推算实测加速比。 | [ACL 2025 · Fig. 6](https://aclanthology.org/2025.acl-long.1598/) | [PPTX](figures/draft-schedule/draft-schedule.pptx) · [draw.io](figures/draft-schedule/draft-schedule.drawio) |
+| [Model architecture of the LLM-based generative accountability modeling for DST.](figures/dst-losses/reference.png) | 模型结构图，用上下文末尾分隔符的表示预测用户是否给出了各个槽位，同时训练语言模型生成对话状态。语言模型损失和加权的槽位二元交叉熵共同组成训练目标。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1399/) | [PPTX](figures/dst-losses/dst-losses.pptx) · [draw.io](figures/dst-losses/dst-losses.drawio) |
+| [Overview of our tool-using AI annotator architecture, referred to as Evaluation Agent.](figures/evaluation-agent/reference.png) | 模块交互图，评估代理先判断哪些工具适合核查两份回答，再汇总所选工具的结果并作出偏好判断。如果两份回答都不适用任何工具，就退回基线标注器。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.779/) | [PPTX](figures/evaluation-agent/evaluation-agent.pptx) · [draw.io](figures/evaluation-agent/evaluation-agent.drawio) |
+| [Overview of the proposed framework and the lexical proficiency tasks.](figures/lexical-tasks/reference.png) | 模块交互图，用同一语言模型处理三种词汇任务。根据释义找词，根据词与释义生成例句，根据词与用例生成释义。训练使用词典词条，测试还覆盖新词和临时造词。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.64/) | [PPTX](figures/lexical-tasks/lexical-tasks.pptx) · [draw.io](figures/lexical-tasks/lexical-tasks.drawio) |
+| [Illustration of the attention view among different architectures.](figures/register-attention/reference.png) | 模型结构图，比较多语机器翻译架构中目标词元能关注哪些表示。第三行在源词元与目标词元之间插入注册词元，目标词元通过注册词元获取源侧信息。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1052/) | [PPTX](figures/register-attention/register-attention.pptx) · [draw.io](figures/register-attention/register-attention.drawio) |
+| [The workflow of the span-level correlation distillation.](figures/span-products/reference.png) | 算法机制图，把序列分成两个片段，在各片段内将相邻词元的概率向量逐元素相乘，再以 L2 距离约束学生与教师的结果。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.212/) | [PPTX](figures/span-products/span-products.pptx) · [draw.io](figures/span-products/span-products.drawio) |
+| [Overview of the proposed pipeline.](figures/sql-preference/reference.png) | 技术路线图，先为问题和数据库合成推理过程并监督微调模型。对采样得到的 SQL 和标准 SQL 比较执行结果，构造正确与错误推理的偏好对，再做直接偏好优化。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.1031/) | [PPTX](figures/sql-preference/sql-preference.pptx) · [draw.io](figures/sql-preference/sql-preference.drawio) |
+| [High-level workflow of Warmup Generations.](figures/warmup-sequences/reference.png) | 推理流程图，模型先根据输入生成一段预热序列，再把预热序列和原输入一起作为条件生成目标序列。图中展示生成顺序，未展开训练目标。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.434/) | [PPTX](figures/warmup-sequences/warmup-sequences.pptx) · [draw.io](figures/warmup-sequences/warmup-sequences.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
