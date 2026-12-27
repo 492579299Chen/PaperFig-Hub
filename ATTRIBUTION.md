@@ -1166,3 +1166,13 @@ Varun Babbar, Zhicheng Guo, Cynthia Rudin，《"What is Different Between These 
 
 **重绘改动**　重建 6 组可编辑对象及 5 条有向连线，将 4 个分支标签与判断框分组。恢复两份衬线字体列表，微调行距并让箭头贴齐框边。保留原图的浅灰底色。补充出处与许可。
 
+## Flowchart of the procedure for constructing the DS rank Lasso estimator.
+
+Songshan Yang, Delin Zhao, Runze Li，《Statistical Inference for High-dimensional Partially Linear Models via Debiased Rank Lasso》。JMLR 27(166), pp. 1–75, 2026，Fig. 1。
+
+© 2026 Songshan Yang, Delin Zhao, Runze Li
+
+[论文](https://www.jmlr.org/papers/v27/25-0591.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ds-rank-lasso) · [本地图条目](index.html#ds-rank-lasso) · [许可依据](https://www.jmlr.org/papers/volume27/25-0591/25-0591.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依原图重建 12 个公式框和 16 条带箭头的连线，略调字号与间距。变量及上下标用独立文本，对齐后与框分组。部分估计帽号改为同组的原生矢量形状。保留蓝色同组分支和红色交叉分支。补充出处与许可。
+

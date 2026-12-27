@@ -14034,5 +14034,119 @@ window.FIGURES = [
     "caption_title": "Pipeline for our explanation framework.",
     "page_link": "index.html#shift-explanations",
     "copyright": "© 2025 Varun Babbar, Zhicheng Guo, Cynthia Rudin"
+  },
+  {
+    "id": "ds-rank-lasso",
+    "name": "Flowchart of the procedure for constructing the DS rank Lasso estimator.",
+    "title": "Statistical Inference for High-dimensional Partially Linear Models via Debiased Rank Lasso",
+    "year": 2026,
+    "authors": "Songshan Yang, Delin Zhao, Runze Li",
+    "edition": "JMLR 27(166), pp. 1–75, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/25-0591.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/25-0591/25-0591.pdf",
+    "page": 4,
+    "section": "§2.1 · Data-Splitting Rank Lasso, pp. 3–4",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "沿黑线从上到下读。两条红色长虚线穿过中间区域，表示把另一组数据送入计算。交叉处没有节点。左右外侧蓝色支路供对照。",
+    "function": "将样本等分，用第一组拟合非参数回归，再用第二组计算部分预测残差，得到第一份秩 Lasso 估计。两组交换角色后再估计一次，最后取均值。蓝色虚线给出同组拟合残差，只有红色虚线汇入的两组残差进入估计步骤。",
+    "transfer": "让两条计算路径在左右两侧对称排列，用交叉线表明数据来自另一侧。将不参与最终计算的参照量放到外侧，两个估计量在底部汇合。",
+    "keywords": [
+      "数据拆分",
+      "交叉拟合",
+      "秩 Lasso",
+      "半线性模型",
+      "残差",
+      "非参数回归",
+      "样本外预测"
+    ],
+    "changes": "依原图重建 12 个公式框和 16 条带箭头的连线，略调字号与间距。变量及上下标用独立文本，对齐后与框分组。部分估计帽号改为同组的原生矢量形状。保留蓝色同组分支和红色交叉分支。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/25-0591/25-0591.pdf#page=1",
+    "objects": {
+      "nodes": 265,
+      "texts": 233,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/ds-rank-lasso/thumb.png",
+      "reference": "figures/ds-rank-lasso/reference.png",
+      "ppt": "figures/ds-rank-lasso/ppt.png",
+      "drawing": "figures/ds-rank-lasso/drawio.png",
+      "pptx": "figures/ds-rank-lasso/ds-rank-lasso.pptx",
+      "drawio": "figures/ds-rank-lasso/ds-rank-lasso.drawio"
+    },
+    "palette": {
+      "name": "浅蓝底与红蓝虚线",
+      "roles": [
+        {
+          "hex": "#B4C7E7",
+          "role": "数据、残差与估计量背景"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字、边框和主流程实线"
+        },
+        {
+          "hex": "#4472C4",
+          "role": "同组数据的拟合残差"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "交叉计算的部分预测残差"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.77
+        },
+        {
+          "hex": "#B4C7E7",
+          "pct": 18.799
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.768
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.087
+        },
+        {
+          "hex": "#CBCBCB",
+          "pct": 0.078
+        },
+        {
+          "hex": "#222222",
+          "pct": 0.077
+        },
+        {
+          "hex": "#F0F0F0",
+          "pct": 0.065
+        },
+        {
+          "hex": "#ADBFDE",
+          "pct": 0.064
+        },
+        {
+          "hex": "#AFC1E0",
+          "pct": 0.063
+        },
+        {
+          "hex": "#454545",
+          "pct": 0.062
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Flowchart of the procedure for constructing the DS rank Lasso estimator.",
+    "page_link": "index.html#ds-rank-lasso",
+    "copyright": "© 2026 Songshan Yang, Delin Zhao, Runze Li"
   }
 ];

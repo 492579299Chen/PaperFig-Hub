@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->114 张机制图 · 90 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->115 张机制图 · 91 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **90 篇论文中的 114 张机制图**。点击图注标题可核对论文原图。
+已收录 **91 篇论文中的 115 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -225,6 +225,7 @@
 | [The flowchart of CSSLM.](figures/csslm/reference.png) | 技术路线图，在异常检测中，CSSLM 依据参数取值选择求解方式。先排除目标无下界的情况，再根据 μ + ν 与 m/ℓ 的关系选择原二次规划，或按 μ 的取值切换到另一二次规划、线性规划或直接返回解。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/24-1885.html) | [PPTX](figures/csslm/csslm.pptx) · [draw.io](figures/csslm/csslm.drawio) |
 | [Overview of the actor-critic model architecture.](figures/memory-gym/reference.png) | 模型结构图，Memory Gym 用 Atari CNN 编码视觉观测，可选的向量观测经全连接层编码。两路特征合并后送入 TrXL，与情景记忆读写交互。策略和价值预测共享这一表征，另有视觉重建与真值估计两个辅助输出。 | [JMLR 2025 · Fig. 4](https://www.jmlr.org/papers/v26/24-0043.html) | [PPTX](figures/memory-gym/memory-gym.pptx) · [draw.io](figures/memory-gym/memory-gym.drawio) |
 | [Pipeline for our explanation framework.](figures/shift-explanations/reference.png) | 技术路线图，比较两个数据集的分布时，先判断有没有可解释的特征。有这类特征时，可按数据类型选用降维可视化、影响样本、原型或属性解释。缺少时，先看能否构造可解释特征。若无法构造，则映射到潜空间做降维可视化或原型解释。 | [JMLR 2025 · Fig. 3](https://www.jmlr.org/papers/v26/24-0352.html) | [PPTX](figures/shift-explanations/shift-explanations.pptx) · [draw.io](figures/shift-explanations/shift-explanations.drawio) |
+| [Flowchart of the procedure for constructing the DS rank Lasso estimator.](figures/ds-rank-lasso/reference.png) | 技术路线图，将样本等分，用第一组拟合非参数回归，再用第二组计算部分预测残差，得到第一份秩 Lasso 估计。两组交换角色后再估计一次，最后取均值。蓝色虚线给出同组拟合残差，只有红色虚线汇入的两组残差进入估计步骤。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0591.html) | [PPTX](figures/ds-rank-lasso/ds-rank-lasso.pptx) · [draw.io](figures/ds-rank-lasso/ds-rank-lasso.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
