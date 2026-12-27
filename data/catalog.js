@@ -13582,5 +13582,126 @@ window.FIGURES = [
     "caption_title": "(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.",
     "page_link": "index.html#dropconnect",
     "copyright": "© 2025 Albert Senen–Cerda, Jaron Sanders"
+  },
+  {
+    "id": "fdrr",
+    "name": "Sketch of the FDRR architecture given in (14).",
+    "title": "A Neural Network Approach to Learning Solutions of a Class of Elliptic Variational Inequalities",
+    "year": 2026,
+    "authors": "Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens Sirotenko",
+    "edition": "JMLR 27(157), pp. 1–48, 2026",
+    "venue": "JMLR",
+    "url": "https://www.jmlr.org/papers/v27/25-0034.html",
+    "pdf": "https://www.jmlr.org/papers/volume27/25-0034/25-0034.pdf",
+    "page": 9,
+    "section": "Equation (14), pp. 8–9",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左到右读深蓝色主路径。浅蓝色虚线框标出第一个和最后一个残差块，红色旁路从块输入直接连到加号，省略号表示中间的重复结构。",
+    "function": "FDRR 先对输入 x 做仿射变换，再依次通过 d 个残差块。每个块重复两次仿射变换和激活，最后加回该块的输入。输出层将结果映射为 u(x)。",
+    "transfer": "修改层数时同步编辑末块编号、两层仿射变换的下标和输出层下标。复制残差块时检查每条红线从该块的输入出发，并在加号上方接入。",
+    "keywords": [
+      "FDRR",
+      "残差网络",
+      "仿射变换",
+      "激活函数",
+      "跨层连接",
+      "变分不等式"
+    ],
+    "changes": "重绘 14 条前向连接和两条红色残差连接。红线的圆角换成可编辑的直角折线，缩小加号以避开箭头。块名和各层下标分别可改，保留原图的六种功能色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://www.jmlr.org/papers/volume27/25-0034/25-0034.pdf#page=1",
+    "objects": {
+      "nodes": 48,
+      "texts": 25,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fdrr/thumb.png",
+      "reference": "figures/fdrr/reference.png",
+      "ppt": "figures/fdrr/ppt.png",
+      "drawing": "figures/fdrr/drawio.png",
+      "pptx": "figures/fdrr/fdrr.pptx",
+      "drawio": "figures/fdrr/fdrr.drawio"
+    },
+    "palette": {
+      "name": "浅蓝底、绿黄模块与红色残差线",
+      "roles": [
+        {
+          "hex": "#ADD6F1",
+          "role": "输入与输出"
+        },
+        {
+          "hex": "#A9DFBF",
+          "role": "仿射变换"
+        },
+        {
+          "hex": "#F8E69F",
+          "role": "激活函数"
+        },
+        {
+          "hex": "#EBF4FA",
+          "role": "残差块底色"
+        },
+        {
+          "hex": "#BF392B",
+          "role": "残差连接"
+        },
+        {
+          "hex": "#2C3E50",
+          "role": "前向连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 47.942
+        },
+        {
+          "hex": "#EBF4FA",
+          "pct": 35.106
+        },
+        {
+          "hex": "#A9DFBF",
+          "pct": 9.999
+        },
+        {
+          "hex": "#F8E69F",
+          "pct": 1.597
+        },
+        {
+          "hex": "#ADD6F1",
+          "pct": 1.026
+        },
+        {
+          "hex": "#BF392B",
+          "pct": 0.428
+        },
+        {
+          "hex": "#2C3E50",
+          "pct": 0.26
+        },
+        {
+          "hex": "#006600",
+          "pct": 0.16
+        },
+        {
+          "hex": "#C75E54",
+          "pct": 0.11
+        },
+        {
+          "hex": "#E5DBDE",
+          "pct": 0.11
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Sketch of the FDRR architecture given in (14).",
+    "page_link": "index.html#fdrr",
+    "copyright": "© 2026 Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens Sirotenko"
   }
 ];

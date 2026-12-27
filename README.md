@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->110 张机制图 · 86 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->111 张机制图 · 87 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **86 篇论文中的 110 张机制图**。点击图注标题可核对论文原图。
+已收录 **87 篇论文中的 111 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -221,6 +221,7 @@
 | [Flowchart of the computation process for Ĉ(X_new).](figures/tcp-interval/reference.png) | 技术路线图，左支计算校正后的回归预测，右支计算残差分位数和修正量。两支合并，为新样本构造迁移保形预测区间。 | [JMLR 2026 · Fig. 2](https://www.jmlr.org/papers/v27/24-1899.html) | [PPTX](figures/tcp-interval/tcp-interval.pptx) · [draw.io](figures/tcp-interval/tcp-interval.drawio) |
 | [Architecture of functional net with kernel embedding.](figures/kernel-embedding/reference.png) | 模型结构图，输入函数经核积分变换得到嵌入，再投影到一组特征函数上。投影系数送入神经网络，最后一层的线性组合给出预测。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-0659.html) | [PPTX](figures/kernel-embedding/kernel-embedding.pptx) · [draw.io](figures/kernel-embedding/kernel-embedding.drawio) |
 | [(a,b) Dropconnect’s training step (Wan et al., 2013) in a NN with L = 3 layers.](figures/dropconnect/reference.png) | 模型结构图，DropConnect 在每次训练时随机屏蔽连接。图 (a) 的完整网络有 240 条输入到输出路径，图 (b) 的稀疏网络只剩 5 条。图 (c) 给出深度为 3 的有根树。原图注称移除概率为 p，紧随图后的正文写为 1 − p。两幅图的标记与正文一致，按正文将 p 理解为保留概率。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/20-1396.html) | [PPTX](figures/dropconnect/dropconnect.pptx) · [draw.io](figures/dropconnect/dropconnect.drawio) |
+| [Sketch of the FDRR architecture given in (14).](figures/fdrr/reference.png) | 模型结构图，FDRR 先对输入 x 做仿射变换，再依次通过 d 个残差块。每个块重复两次仿射变换和激活，最后加回该块的输入。输出层将结果映射为 u(x)。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-0034.html) | [PPTX](figures/fdrr/fdrr.pptx) · [draw.io](figures/fdrr/fdrr.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -1126,3 +1126,13 @@ Albert Senen–Cerda, Jaron Sanders，《Almost Sure Convergence of Dropout Algo
 
 **重绘改动**　按 PDF 的可见笔画重建 47 个圆和 102 条原生箭头，去掉双稿中误显示的 38 条透明连接。变量与下标分开排版，采用实心箭头，保留原图注及图中 p 的取值。补充出处与许可。
 
+## Sketch of the FDRR architecture given in (14).
+
+Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens Sirotenko，《A Neural Network Approach to Learning Solutions of a Class of Elliptic Variational Inequalities》。JMLR 27(157), pp. 1–48, 2026，Fig. 1。
+
+© 2026 Amal Alphonse, Michael Hintermüller, Alexander Kister, Chin Hang Lun, Clemens Sirotenko
+
+[论文](https://www.jmlr.org/papers/v27/25-0034.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#fdrr) · [本地图条目](index.html#fdrr) · [许可依据](https://www.jmlr.org/papers/volume27/25-0034/25-0034.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘 14 条前向连接和两条红色残差连接。红线的圆角换成可编辑的直角折线，缩小加号以避开箭头。块名和各层下标分别可改，保留原图的六种功能色。补充出处与许可。
+
