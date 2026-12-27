@@ -15202,5 +15202,257 @@ window.FIGURES = [
     "caption_title": "VLM-Action Expert Pipeline Parallelism based on Observation Similarity",
     "page_link": "index.html#vaefusion",
     "copyright": "© 2026 Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu"
+  },
+  {
+    "id": "prism-block",
+    "name": "The PRISM Architecture.",
+    "title": "Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks",
+    "year": 2026,
+    "authors": "Alper Yildirim, İbrahim Yücedağ",
+    "edition": "ICML 2026 · PMLR 306, pp. 148935–148947",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/yildirim26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yildirim26a/yildirim26a.pdf",
+    "page": 2,
+    "section": "§§3.1–3.2 · PRISM, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左到右依次读六个模块。卷积框内的 ⊗ 表示相乘，蓝色短线表示相位。原图写 Filter F，图注写 filters H，两处沿用各自的符号。",
+    "function": "RoSE 将输入词元编码成复数相量。FFT 将表示转入频域，门控谐波卷积应用掩码和滤波器，再经 IFFT 与归一化输出。",
+    "transfer": "替换频域操作时可单独编辑掩码、滤波器和乘号。移动卷积模块后检查两侧箭头。",
+    "keywords": [
+      "PRISM",
+      "RoSE",
+      "谐波卷积",
+      "频域门控",
+      "FFT"
+    ],
+    "changes": "移除残缺页眉，恢复相位指针和乘号，重建六个模块与五条数据箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 27,
+      "texts": 16,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/prism-block/thumb.png",
+      "reference": "figures/prism-block/reference.png",
+      "ppt": "figures/prism-block/ppt.png",
+      "drawing": "figures/prism-block/drawio.png",
+      "pptx": "figures/prism-block/prism-block.pptx",
+      "drawio": "figures/prism-block/prism-block.drawio"
+    },
+    "palette": {
+      "name": "蓝色嵌入、紫色变换与黄绿色卷积",
+      "roles": [
+        {
+          "hex": "#FFE0B2",
+          "role": "输入词元"
+        },
+        {
+          "hex": "#B3E5FC",
+          "role": "复数嵌入"
+        },
+        {
+          "hex": "#E1BEE7",
+          "role": "正反变换"
+        },
+        {
+          "hex": "#F0F4C3",
+          "role": "谐波卷积"
+        },
+        {
+          "hex": "#DCEDC8",
+          "role": "门控掩码"
+        },
+        {
+          "hex": "#C5E1A5",
+          "role": "滤波器"
+        },
+        {
+          "hex": "#FFCDD2",
+          "role": "归一化"
+        },
+        {
+          "hex": "#333333",
+          "role": "边线与标签"
+        },
+        {
+          "hex": "#0277BD",
+          "role": "相位指针"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 48.691
+        },
+        {
+          "hex": "#F0F4C3",
+          "pct": 11.95
+        },
+        {
+          "hex": "#B3E5FC",
+          "pct": 8.935
+        },
+        {
+          "hex": "#E1BEE7",
+          "pct": 7.781
+        },
+        {
+          "hex": "#FFCDD2",
+          "pct": 5.451
+        },
+        {
+          "hex": "#FFE0B2",
+          "pct": 4.522
+        },
+        {
+          "hex": "#C5E1A5",
+          "pct": 2.342
+        },
+        {
+          "hex": "#333333",
+          "pct": 2.32
+        },
+        {
+          "hex": "#DCEDC8",
+          "pct": 2.226
+        },
+        {
+          "hex": "#343434",
+          "pct": 0.215
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The PRISM Architecture.",
+    "page_link": "index.html#prism-block",
+    "copyright": "© 2026 Alper Yildirim, İbrahim Yücedağ"
+  },
+  {
+    "id": "prism-hybrids",
+    "name": "Hybrid architecture designs.",
+    "title": "Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks",
+    "year": 2026,
+    "authors": "Alper Yildirim, İbrahim Yücedağ",
+    "edition": "ICML 2026 · PMLR 306, pp. 148935–148947",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/yildirim26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yildirim26a/yildirim26a.pdf",
+    "page": 7,
+    "section": "§6.2 · WPT and PRISM Hybrid, Fig. 5",
+    "figure": "5",
+    "type": "模型结构图",
+    "layout": "左侧并行处理关系信息和感知信息。右侧仅波分支经过编码器，粒子分支沿虚线直达拼接层。黄色模块把复数表示映射为实数表示。",
+    "function": "左图的 WPT 把两路特征分别投影到 256 维再合并。右图的 PRISM Hybrid 保留 512 维的原始嵌入，经旁路与编码结果拼接后投影。",
+    "transfer": "调整特征维度时同步修改投影层和拼接层的标注。保留右侧虚线旁路和两处独立的汇合端点。",
+    "keywords": [
+      "WPT",
+      "PRISM Hybrid",
+      "双流网络",
+      "相位桥",
+      "旁路连接"
+    ],
+    "changes": "去掉页眉，重绘两个子图。按图注将原图分段的感知支路和虚线旁路分别接成一条连接，移开压在线上的标注。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 53,
+      "texts": 38,
+      "drawio_edges": 15,
+      "ppt_attached": 15,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/prism-hybrids/thumb.png",
+      "reference": "figures/prism-hybrids/reference.png",
+      "ppt": "figures/prism-hybrids/ppt.png",
+      "drawing": "figures/prism-hybrids/drawio.png",
+      "pptx": "figures/prism-hybrids/prism-hybrids.pptx",
+      "drawio": "figures/prism-hybrids/prism-hybrids.drawio"
+    },
+    "palette": {
+      "name": "绿蓝双支路、黄色相位桥与粉色融合",
+      "roles": [
+        {
+          "hex": "#E8EAF6",
+          "role": "动态嵌入"
+        },
+        {
+          "hex": "#C8E6C9",
+          "role": "复数投影与编码"
+        },
+        {
+          "hex": "#BBDEFB",
+          "role": "实数投影与 Transformer"
+        },
+        {
+          "hex": "#FFF9C4",
+          "role": "相位桥"
+        },
+        {
+          "hex": "#F8BBD0",
+          "role": "拼接"
+        },
+        {
+          "hex": "#E0E0E0",
+          "role": "输出"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.37
+        },
+        {
+          "hex": "#BBDEFB",
+          "pct": 4.356
+        },
+        {
+          "hex": "#E8EAF6",
+          "pct": 2.685
+        },
+        {
+          "hex": "#C8E6C9",
+          "pct": 2.642
+        },
+        {
+          "hex": "#E0E0E0",
+          "pct": 2.546
+        },
+        {
+          "hex": "#F8BBD0",
+          "pct": 2.427
+        },
+        {
+          "hex": "#FFF9C4",
+          "pct": 1.402
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.274
+        },
+        {
+          "hex": "#424242",
+          "pct": 0.18
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.17
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Hybrid architecture designs.",
+    "page_link": "index.html#prism-hybrids",
+    "copyright": "© 2026 Alper Yildirim, İbrahim Yücedağ"
   }
 ];

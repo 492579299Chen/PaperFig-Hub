@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->124 diagrams · 96 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->126 diagrams · 97 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**124 diagrams from 96 papers.** Select a caption to view the original figure.
+**126 diagrams from 97 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -234,6 +234,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Domain-Specific Adaptation.](figures/mas-domain/reference.png) | Inference workflow | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-domain/mas-domain.pptx) · [draw.io](figures/mas-domain/mas-domain.drawio) |
 | [Bottom: Schematic illustration of the DP-Cache mechanism.](figures/dp-cache/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/dp-cache/dp-cache.pptx) · [draw.io](figures/dp-cache/dp-cache.drawio) |
 | [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | Technical workflow | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
+| [The PRISM Architecture.](figures/prism-block/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-block/prism-block.pptx) · [draw.io](figures/prism-block/prism-block.drawio) |
+| [Hybrid architecture designs.](figures/prism-hybrids/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-hybrids/prism-hybrids.pptx) · [draw.io](figures/prism-hybrids/prism-hybrids.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

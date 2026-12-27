@@ -1266,3 +1266,23 @@ Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu，《Characteri
 
 **重绘改动**　去除页眉，分开观测、预填充和扩散步骤。浅色渐变改为实色，恢复并行汇合弧线、事件标记与红色双向时差。补充出处与许可。
 
+## The PRISM Architecture.
+
+Alper Yildirim, İbrahim Yücedağ，《Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks》。ICML 2026 · PMLR 306, pp. 148935–148947，Fig. 1。
+
+© 2026 Alper Yildirim, İbrahim Yücedağ
+
+[论文](https://proceedings.mlr.press/v306/yildirim26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#prism-block) · [本地图条目](index.html#prism-block) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除残缺页眉，恢复相位指针和乘号，重建六个模块与五条数据箭头。补充出处与许可。
+
+## Hybrid architecture designs.
+
+Alper Yildirim, İbrahim Yücedağ，《Language as a Wave Phenomenon: Semantic Phase Locking and Interference in Neural Networks》。ICML 2026 · PMLR 306, pp. 148935–148947，Fig. 5。
+
+© 2026 Alper Yildirim, İbrahim Yücedağ
+
+[论文](https://proceedings.mlr.press/v306/yildirim26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#prism-hybrids) · [本地图条目](index.html#prism-hybrids) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉，重绘两个子图。按图注将原图分段的感知支路和虚线旁路分别接成一条连接，移开压在线上的标注。补充出处与许可。
+

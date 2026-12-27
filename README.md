@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->124 张机制图 · 96 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->126 张机制图 · 97 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **96 篇论文中的 124 张机制图**。点击图注标题可核对论文原图。
+已收录 **97 篇论文中的 126 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -235,6 +235,8 @@
 | [Domain-Specific Adaptation.](figures/mas-domain/reference.png) | 推理流程图，智能体按地点和年份查找影片。路由器在找到影片后转向导演信息与答案生成，未找到且步数少于四步时重新查找，达到上限时直接结束。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-domain/mas-domain.pptx) · [draw.io](figures/mas-domain/mas-domain.drawio) |
 | [Bottom: Schematic illustration of the DP-Cache mechanism.](figures/dp-cache/reference.png) | 算法机制图，DP-Cache 在稳定扩散区间缓存计算结果，中间三个示意步复用缓存，到下一个绿色节点才更新。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/dp-cache/dp-cache.pptx) · [draw.io](figures/dp-cache/dp-cache.drawio) |
 | [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | 技术路线图，V-AEFusion 用先前观测启动前五步扩散，同时为最新观测做预填充。两条路径在第 6 至 10 步会合。 | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
+| [The PRISM Architecture.](figures/prism-block/reference.png) | 模型结构图，RoSE 将输入词元编码成复数相量。FFT 将表示转入频域，门控谐波卷积应用掩码和滤波器，再经 IFFT 与归一化输出。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-block/prism-block.pptx) · [draw.io](figures/prism-block/prism-block.drawio) |
+| [Hybrid architecture designs.](figures/prism-hybrids/reference.png) | 模型结构图，左图的 WPT 把两路特征分别投影到 256 维再合并。右图的 PRISM Hybrid 保留 512 维的原始嵌入，经旁路与编码结果拼接后投影。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-hybrids/prism-hybrids.pptx) · [draw.io](figures/prism-hybrids/prism-hybrids.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
