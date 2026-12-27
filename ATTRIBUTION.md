@@ -1206,3 +1206,63 @@ Yotam Peled, David Zenati, Eliya Nachmani，《Neural Minimum Weight Perfect Mat
 
 **重绘改动**　重建 4×4 网格，调整圆点和底线的先后层次。灰点在各格边中点对齐，左侧指示箭头吸附到圆周，X 标签上移避开蓝线。补充出处与许可。
 
+## Gantt chart illustrating the k-step-off pipeline.
+
+Yuwei Zhang, Chengyu Dong, Shuowei Jin, Changlong Yu, Hejie Cui, Hongye Jin, Xinyang Zhang, Hamed Bonab, Colin Lockard, Jianshu Chen, Zhenyu Shi, Jingbo Shang, Xian Li, Bing Yin，《CoMem: Context Management with A Decoupled Long-Context Model》。ICML 2026 · PMLR 306, pp. 155062–155077，Fig. 4。
+
+© 2026 Yuwei Zhang, Chengyu Dong, Shuowei Jin, Changlong Yu, Hejie Cui, Hongye Jin, Xinyang Zhang, Hamed Bonab, Colin Lockard, Jianshu Chen, Zhenyu Shi, Jingbo Shang, Xian Li, Bing Yin
+
+[论文](https://proceedings.mlr.press/v306/zhang26ai.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#comem-schedule) · [本地图条目](index.html#comem-schedule) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建五步时间轴、缓存斜纹和上下标。底行两处记忆耗时式分成两行，避开时间分隔线。补充出处与许可。
+
+## Recursive Audit Chain.
+
+Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu，《MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns》。ICML 2026 · PMLR 306, pp. 48248–48273，Fig. 6。
+
+© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu
+
+[论文](https://proceedings.mlr.press/v306/huang26by.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mas-audit) · [本地图条目](index.html#mas-audit) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用出版页补回起点、首条箭头和反馈框底边。重建三条路由和右侧反馈，挪开条件文字以免遮住连线。补充出处与许可。
+
+## Conditional Parallelism.
+
+Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu，《MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns》。ICML 2026 · PMLR 306, pp. 48248–48273，Fig. 8。
+
+© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu
+
+[论文](https://proceedings.mlr.press/v306/huang26by.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mas-parallel) · [本地图条目](index.html#mas-parallel) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　还原四个直角模块与角色斜体，删除重叠边框。加深曲线并将四组灰底标注移到连线旁。补充出处与许可。
+
+## Domain-Specific Adaptation.
+
+Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu，《MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns》。ICML 2026 · PMLR 306, pp. 48248–48273，Fig. 10。
+
+© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu
+
+[论文](https://proceedings.mlr.press/v306/huang26by.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mas-domain) · [本地图条目](index.html#mas-domain) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建四个专职节点及菱形路由。去掉年份核验框的重复描边，移开灰底标签，保留步骤阈值和三条分支。补充出处与许可。
+
+## Bottom: Schematic illustration of the DP-Cache mechanism.
+
+Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu，《Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment》。ICML 2026 · PMLR 306, pp. 164773–164786，Fig. 7。
+
+© 2026 Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu
+
+[论文](https://proceedings.mlr.press/v306/zhou26e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dp-cache) · [本地图条目](index.html#dp-cache) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘下部缓存机制，移除上方统计曲线及轴标题。分开变量和下标，保留三段灰色虚线框与两端绿色缓存。补充出处与许可。
+
+## VLM-Action Expert Pipeline Parallelism based on Observation Similarity
+
+Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu，《Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment》。ICML 2026 · PMLR 306, pp. 164773–164786，Fig. 9。
+
+© 2026 Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu
+
+[论文](https://proceedings.mlr.press/v306/zhou26e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#vaefusion) · [本地图条目](index.html#vaefusion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉，分开观测、预填充和扩散步骤。浅色渐变改为实色，恢复并行汇合弧线、事件标记与红色双向时差。补充出处与许可。
+

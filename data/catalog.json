@@ -14512,5 +14512,695 @@
     "caption_title": "Schematic of Code Topology: Layout of the Toric code (L = 4).",
     "page_link": "index.html#toric-layout",
     "copyright": "© 2026 Yotam Peled, David Zenati, Eliya Nachmani"
+  },
+  {
+    "id": "comem-schedule",
+    "name": "Gantt chart illustrating the k-step-off pipeline.",
+    "title": "CoMem: Context Management with A Decoupled Long-Context Model",
+    "year": 2026,
+    "authors": "Yuwei Zhang, Chengyu Dong, Shuowei Jin, Changlong Yu, Hejie Cui, Hongye Jin, Xinyang Zhang, Hamed Bonab, Colin Lockard, Jianshu Chen, Zhenyu Shi, Jingbo Shang, Xian Li, Bing Yin",
+    "edition": "ICML 2026 · PMLR 306, pp. 155062–155077",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/zhang26ai.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ai/zhang26ai.pdf",
+    "page": 6,
+    "section": "§3 · k-step-off pipeline, Fig. 4 on PDF p. 6",
+    "figure": "4",
+    "type": "技术路线图",
+    "layout": "横向为五个时间步。全上下文只画智能体一行，另两种方案在下方并列显示记忆模型的执行时段。图中的一步延迟在第 3、4、5 步标斜纹，两步延迟仅在第 3、5 步标斜纹。",
+    "function": "比较全上下文推理与两种异步记忆更新方式。浅蓝实色表示复用前缀后的增量预填充，斜纹表示摘要变化后需要重新编码，绿色表示解码。",
+    "transfer": "可按行移动智能体和记忆模型，逐项修改时间式。更换调度周期时，同时调整斜纹、缓存前缀和记忆行。四条竖虚线表示时间边界。",
+    "keywords": [
+      "异步推理",
+      "上下文管理",
+      "前缀缓存",
+      "CoMem",
+      "KV cache",
+      "k-step-off",
+      "甘特图"
+    ],
+    "changes": "重建五步时间轴、缓存斜纹和上下标。底行两处记忆耗时式分成两行，避开时间分隔线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 543,
+      "texts": 432,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/comem-schedule/thumb.png",
+      "reference": "figures/comem-schedule/reference.png",
+      "ppt": "figures/comem-schedule/ppt.png",
+      "drawing": "figures/comem-schedule/drawio.png",
+      "pptx": "figures/comem-schedule/comem-schedule.pptx",
+      "drawio": "figures/comem-schedule/comem-schedule.drawio"
+    },
+    "palette": {
+      "name": "蓝绿时段与缓存斜纹",
+      "roles": [
+        {
+          "hex": "#C1E5F5",
+          "role": "预填充及未缓存时的斜纹"
+        },
+        {
+          "hex": "#C2F0C7",
+          "role": "解码"
+        },
+        {
+          "hex": "#042433",
+          "role": "时段框线"
+        },
+        {
+          "hex": "#000000",
+          "role": "时间标记与计算式"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 76.157
+        },
+        {
+          "hex": "#C2F0C7",
+          "pct": 10.674
+        },
+        {
+          "hex": "#C1E5F5",
+          "pct": 4.196
+        },
+        {
+          "hex": "#042433",
+          "pct": 1.704
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.154
+        },
+        {
+          "hex": "#7E7E7E",
+          "pct": 0.189
+        },
+        {
+          "hex": "#BBBBBB",
+          "pct": 0.123
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.123
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.121
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.119
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Gantt chart illustrating the k-step-off pipeline.",
+    "page_link": "index.html#comem-schedule",
+    "copyright": "© 2026 Yuwei Zhang, Chengyu Dong, Shuowei Jin, Changlong Yu, Hejie Cui, Hongye Jin, Xinyang Zhang, Hamed Bonab, Colin Lockard, Jianshu Chen, Zhenyu Shi, Jingbo Shang, Xian Li, Bing Yin"
+  },
+  {
+    "id": "mas-audit",
+    "name": "Recursive Audit Chain.",
+    "title": "MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns",
+    "year": 2026,
+    "authors": "Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu",
+    "edition": "ICML 2026 · PMLR 306, pp. 48248–48273",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26by.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26by/huang26by.pdf",
+    "page": 14,
+    "section": "Appendix D.1 · Emergent Pattern I, Fig. 6",
+    "figure": "6",
+    "type": "推理流程图",
+    "layout": "上方进入求解，左列执行和审查，右侧反馈到求解器。原图 6 标为 Retries < 3，图 7 的代码判断是 retries > 3 时结束，二者在边界上有差异。这里按图 6 绘制。",
+    "function": "规划后由求解器生成代码。工具执行和结果解析完成后，审查节点把结论交给路由器。批准和重试达限分别结束，拒绝且重试少于三次时反馈给求解器。",
+    "transfer": "更换审查规则时分别修改批准、达限和拒绝三个标签，并核对反馈返回的节点。",
+    "keywords": [
+      "递归审查",
+      "重试",
+      "智能体",
+      "HotpotQA",
+      "MAS-Architect"
+    ],
+    "changes": "用出版页补回起点、首条箭头和反馈框底边。重建三条路由和右侧反馈，挪开条件文字以免遮住连线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 33,
+      "texts": 21,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mas-audit/thumb.png",
+      "reference": "figures/mas-audit/reference.png",
+      "ppt": "figures/mas-audit/ppt.png",
+      "drawing": "figures/mas-audit/drawio.png",
+      "pptx": "figures/mas-audit/mas-audit.pptx",
+      "drawio": "figures/mas-audit/mas-audit.drawio"
+    },
+    "palette": {
+      "name": "淡紫执行链与粉色反馈",
+      "roles": [
+        {
+          "hex": "#ECECFF",
+          "role": "执行链和路由"
+        },
+        {
+          "hex": "#FFF4DD",
+          "role": "审查"
+        },
+        {
+          "hex": "#FFEBEE",
+          "role": "重试与反馈"
+        },
+        {
+          "hex": "#FF99FF",
+          "role": "起止"
+        },
+        {
+          "hex": "#EAEAEA",
+          "role": "分支与传递条件"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 76.831
+        },
+        {
+          "hex": "#ECECFF",
+          "pct": 9.103
+        },
+        {
+          "hex": "#FFEBEE",
+          "pct": 3.594
+        },
+        {
+          "hex": "#FFF4DD",
+          "pct": 1.419
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 0.573
+        },
+        {
+          "hex": "#FF99FF",
+          "pct": 0.385
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.138
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 0.098
+        },
+        {
+          "hex": "#EDEDFF",
+          "pct": 0.095
+        },
+        {
+          "hex": "#E5E5E5",
+          "pct": 0.081
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Recursive Audit Chain.",
+    "page_link": "index.html#mas-audit",
+    "copyright": "© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu"
+  },
+  {
+    "id": "mas-parallel",
+    "name": "Conditional Parallelism.",
+    "title": "MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns",
+    "year": 2026,
+    "authors": "Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu",
+    "edition": "ICML 2026 · PMLR 306, pp. 48248–48273",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26by.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26by/huang26by.pdf",
+    "page": 15,
+    "section": "Appendix D.2 · Emergent Pattern II, Fig. 8",
+    "figure": "8",
+    "type": "模块交互图",
+    "layout": "沿主链从上到下读取。一个研究节点表示并行任务，左侧标注聚合操作，右侧长弧回到规划节点。",
+    "function": "规划智能体拆分问题，研究智能体并行检索。汇总后经质量检查，无效时返回分解步骤，有效或达到重试上限时结束。",
+    "transfer": "可替换任务分解和结果归并方式。若更改重试规则，需同时更新回路与结束条件。",
+    "keywords": [
+      "条件并行",
+      "任务分解",
+      "Map Reduce",
+      "HotpotQA",
+      "MAS-Architect"
+    ],
+    "changes": "还原四个直角模块与角色斜体，删除重叠边框。加深曲线并将四组灰底标注移到连线旁。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 26,
+      "texts": 16,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mas-parallel/thumb.png",
+      "reference": "figures/mas-parallel/reference.png",
+      "ppt": "figures/mas-parallel/ppt.png",
+      "drawing": "figures/mas-parallel/drawio.png",
+      "pptx": "figures/mas-parallel/mas-parallel.pptx",
+      "drawio": "figures/mas-parallel/mas-parallel.drawio"
+    },
+    "palette": {
+      "name": "粉紫绿分工与浅红质检",
+      "roles": [
+        {
+          "hex": "#FF99FF",
+          "role": "任务分解"
+        },
+        {
+          "hex": "#BBBBFF",
+          "role": "并行检索"
+        },
+        {
+          "hex": "#DDFFDD",
+          "role": "汇总"
+        },
+        {
+          "hex": "#FFDDDD",
+          "role": "质量检查"
+        },
+        {
+          "hex": "#ECECFF",
+          "role": "起止"
+        },
+        {
+          "hex": "#EAEAEA",
+          "role": "分支与传递条件"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 66.831
+        },
+        {
+          "hex": "#BBBBFF",
+          "pct": 4.579
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 4.334
+        },
+        {
+          "hex": "#FFDDDD",
+          "pct": 3.926
+        },
+        {
+          "hex": "#DDFFDD",
+          "pct": 3.876
+        },
+        {
+          "hex": "#FF99FF",
+          "pct": 3.715
+        },
+        {
+          "hex": "#ECECFF",
+          "pct": 1.111
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 0.338
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.218
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.159
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Conditional Parallelism.",
+    "page_link": "index.html#mas-parallel",
+    "copyright": "© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu"
+  },
+  {
+    "id": "mas-domain",
+    "name": "Domain-Specific Adaptation.",
+    "title": "MAS-Architect: Declarative Multi-Agent System Design via Separation of Concerns",
+    "year": 2026,
+    "authors": "Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu",
+    "edition": "ICML 2026 · PMLR 306, pp. 48248–48273",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26by.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26by/huang26by.pdf",
+    "page": 16,
+    "section": "Appendix D.3 · Emergent Pattern III, Fig. 10",
+    "figure": "10",
+    "type": "推理流程图",
+    "layout": "菱形路由器有三个出口。右侧回到地点调查，左侧绕过答案生成结束，下方进入导演资料查询。终点保留两条独立入边。",
+    "function": "智能体按地点和年份查找影片。路由器在找到影片后转向导演信息与答案生成，未找到且步数少于四步时重新查找，达到上限时直接结束。",
+    "transfer": "替换角色时保留下划线分隔的节点名，按实际任务修改条件与步数，并检查直接终止路径。",
+    "keywords": [
+      "任务路由",
+      "角色分工",
+      "领域适配",
+      "HotpotQA",
+      "MAS-Architect"
+    ],
+    "changes": "重建四个专职节点及菱形路由。去掉年份核验框的重复描边，移开灰底标签，保留步骤阈值和三条分支。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 23,
+      "texts": 13,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mas-domain/thumb.png",
+      "reference": "figures/mas-domain/reference.png",
+      "ppt": "figures/mas-domain/ppt.png",
+      "drawing": "figures/mas-domain/drawio.png",
+      "pptx": "figures/mas-domain/mas-domain.pptx",
+      "drawio": "figures/mas-domain/mas-domain.drawio"
+    },
+    "palette": {
+      "name": "浅蓝角色与浅黄路由",
+      "roles": [
+        {
+          "hex": "#E1F5FE",
+          "role": "专职智能体"
+        },
+        {
+          "hex": "#FFF4DD",
+          "role": "条件路由"
+        },
+        {
+          "hex": "#FF99FF",
+          "role": "起止"
+        },
+        {
+          "hex": "#EAEAEA",
+          "role": "分支与传递条件"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 73.446
+        },
+        {
+          "hex": "#E1F5FE",
+          "pct": 8.881
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 4.444
+        },
+        {
+          "hex": "#FFF4DD",
+          "pct": 2.9
+        },
+        {
+          "hex": "#FF99FF",
+          "pct": 0.809
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.301
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 0.24
+        },
+        {
+          "hex": "#EBEBEB",
+          "pct": 0.139
+        },
+        {
+          "hex": "#E2F6FE",
+          "pct": 0.125
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.103
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Domain-Specific Adaptation.",
+    "page_link": "index.html#mas-domain",
+    "copyright": "© 2026 Jing Huang, Lidong Zhang, Mutian Bao, Yadong Li, Xingzhong Xu, Jinjian Zhang, Jie Liu, Ming Kong, Qiang Zhu"
+  },
+  {
+    "id": "dp-cache",
+    "name": "Bottom: Schematic illustration of the DP-Cache mechanism.",
+    "title": "Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment",
+    "year": 2026,
+    "authors": "Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu",
+    "edition": "ICML 2026 · PMLR 306, pp. 164773–164786",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/zhou26e.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26e/zhou26e.pdf",
+    "page": 7,
+    "section": "§5.2.2 · DP-Cache, Fig. 7 (bottom)",
+    "figure": "7",
+    "type": "算法机制图",
+    "layout": "横向虚线标出扩散步，绿色实线从第一次缓存跨到更新位置。图题和完整图注按整幅图存档，仅重绘图 7 下半部分。",
+    "function": "DP-Cache 在稳定扩散区间缓存计算结果，中间三个示意步复用缓存，到下一个绿色节点才更新。",
+    "transfer": "可改每步的变量与下标。改变复用步数后，还要移动下方绿色跨步箭头的终点。",
+    "keywords": [
+      "DP-Cache",
+      "缓存复用",
+      "扩散策略",
+      "VLA",
+      "动作推断"
+    ],
+    "changes": "重绘下部缓存机制，移除上方统计曲线及轴标题。分开变量和下标，保留三段灰色虚线框与两端绿色缓存。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 23,
+      "texts": 17,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dp-cache/thumb.png",
+      "reference": "figures/dp-cache/reference.png",
+      "ppt": "figures/dp-cache/ppt.png",
+      "drawing": "figures/dp-cache/drawio.png",
+      "pptx": "figures/dp-cache/dp-cache.pptx",
+      "drawio": "figures/dp-cache/dp-cache.drawio"
+    },
+    "palette": {
+      "name": "绿灰缓存与蓝色扩散步",
+      "roles": [
+        {
+          "hex": "#CBDFB9",
+          "role": "首次缓存"
+        },
+        {
+          "hex": "#D0CECE",
+          "role": "首次复用"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "继续复用"
+        },
+        {
+          "hex": "#CADFB8",
+          "role": "更新缓存"
+        },
+        {
+          "hex": "#4F71BE",
+          "role": "扩散步"
+        },
+        {
+          "hex": "#7EAB55",
+          "role": "跨步复用"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 76.965
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 6.031
+        },
+        {
+          "hex": "#CBDFB9",
+          "pct": 3.289
+        },
+        {
+          "hex": "#D0CECE",
+          "pct": 2.982
+        },
+        {
+          "hex": "#CADFB8",
+          "pct": 2.958
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.66
+        },
+        {
+          "hex": "#7EAB55",
+          "pct": 0.581
+        },
+        {
+          "hex": "#1C2B4E",
+          "pct": 0.421
+        },
+        {
+          "hex": "#4F71BE",
+          "pct": 0.203
+        },
+        {
+          "hex": "#A9C78D",
+          "pct": 0.128
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Bottom: Schematic illustration of the DP-Cache mechanism.",
+    "page_link": "index.html#dp-cache",
+    "copyright": "© 2026 Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu"
+  },
+  {
+    "id": "vaefusion",
+    "name": "VLM-Action Expert Pipeline Parallelism based on Observation Similarity",
+    "title": "Characterizing Vision-Language-Action Models across XPUs: Constraints and Acceleration for On-Robot Deployment",
+    "year": 2026,
+    "authors": "Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu",
+    "edition": "ICML 2026 · PMLR 306, pp. 164773–164786",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/zhou26e.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26e/zhou26e.pdf",
+    "page": 8,
+    "section": "§5.3.1 · V-AEFusion, Fig. 9",
+    "figure": "9",
+    "type": "技术路线图",
+    "layout": "上方为顺序执行，下方为并行时序。两条竖虚线分别表示机器人停止和原流程恢复动作的时刻，红色双箭头标出缩短的等待时间。",
+    "function": "V-AEFusion 用先前观测启动前五步扩散，同时为最新观测做预填充。两条路径在第 6 至 10 步会合。",
+    "transfer": "修改阶段时按列一起调整。保留先前观测到后五步扩散的弧线，防止误读为两次独立推断。",
+    "keywords": [
+      "V-AEFusion",
+      "VLA",
+      "流水线并行",
+      "观测相似性",
+      "动作推断"
+    ],
+    "changes": "去除页眉，分开观测、预填充和扩散步骤。浅色渐变改为实色，恢复并行汇合弧线、事件标记与红色双向时差。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 46,
+      "texts": 27,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/vaefusion/thumb.png",
+      "reference": "figures/vaefusion/reference.png",
+      "ppt": "figures/vaefusion/ppt.png",
+      "drawing": "figures/vaefusion/drawio.png",
+      "pptx": "figures/vaefusion/vaefusion.pptx",
+      "drawio": "figures/vaefusion/vaefusion.drawio"
+    },
+    "palette": {
+      "name": "深浅蓝时序与绿色预填充",
+      "roles": [
+        {
+          "hex": "#235577",
+          "role": "观测"
+        },
+        {
+          "hex": "#459D27",
+          "role": "视觉语言模型预填充"
+        },
+        {
+          "hex": "#3E94CF",
+          "role": "扩散动作推断"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.415
+        },
+        {
+          "hex": "#3E94CF",
+          "pct": 3.544
+        },
+        {
+          "hex": "#459D27",
+          "pct": 2.57
+        },
+        {
+          "hex": "#235577",
+          "pct": 2.477
+        },
+        {
+          "hex": "#3E95D0",
+          "pct": 0.168
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.148
+        },
+        {
+          "hex": "#459E27",
+          "pct": 0.138
+        },
+        {
+          "hex": "#E7E7E7",
+          "pct": 0.086
+        },
+        {
+          "hex": "#555555",
+          "pct": 0.085
+        },
+        {
+          "hex": "#93C589",
+          "pct": 0.083
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "VLM-Action Expert Pipeline Parallelism based on Observation Similarity",
+    "page_link": "index.html#vaefusion",
+    "copyright": "© 2026 Kaijun Zhou, Qiwei Chen, Da Peng, Zhiyang Li, Xijun Li, Jinyu Gu"
   }
 ]

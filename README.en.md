@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->118 diagrams · 93 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->124 diagrams · 96 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**118 diagrams from 93 papers.** Select a caption to view the original figure.
+**124 diagrams from 96 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -228,6 +228,12 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Two-stage training of Gated Selective Attention (GSA).](figures/gsa-training/reference.png) | Training workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1631/) | [PPTX](figures/gsa-training/gsa-training.pptx) · [draw.io](figures/gsa-training/gsa-training.drawio) |
 | [Inference with a budgeted KV cache.](figures/gsa-cache/reference.png) | Inference workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1631/) | [PPTX](figures/gsa-cache/gsa-cache.pptx) · [draw.io](figures/gsa-cache/gsa-cache.drawio) |
 | [Schematic of Code Topology: Layout of the Toric code (L = 4).](figures/toric-layout/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/peled26a.html) | [PPTX](figures/toric-layout/toric-layout.pptx) · [draw.io](figures/toric-layout/toric-layout.drawio) |
+| [Gantt chart illustrating the k-step-off pipeline.](figures/comem-schedule/reference.png) | Technical workflow | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/zhang26ai.html) | [PPTX](figures/comem-schedule/comem-schedule.pptx) · [draw.io](figures/comem-schedule/comem-schedule.drawio) |
+| [Recursive Audit Chain.](figures/mas-audit/reference.png) | Inference workflow | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-audit/mas-audit.pptx) · [draw.io](figures/mas-audit/mas-audit.drawio) |
+| [Conditional Parallelism.](figures/mas-parallel/reference.png) | Module interaction | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-parallel/mas-parallel.pptx) · [draw.io](figures/mas-parallel/mas-parallel.drawio) |
+| [Domain-Specific Adaptation.](figures/mas-domain/reference.png) | Inference workflow | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-domain/mas-domain.pptx) · [draw.io](figures/mas-domain/mas-domain.drawio) |
+| [Bottom: Schematic illustration of the DP-Cache mechanism.](figures/dp-cache/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/dp-cache/dp-cache.pptx) · [draw.io](figures/dp-cache/dp-cache.drawio) |
+| [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | Technical workflow | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->118 张机制图 · 93 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->124 张机制图 · 96 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **93 篇论文中的 118 张机制图**。点击图注标题可核对论文原图。
+已收录 **96 篇论文中的 124 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -229,6 +229,12 @@
 | [Two-stage training of Gated Selective Attention (GSA).](figures/gsa-training/reference.png) | 训练流程图，冻结预训练主干，先把门控选择注意力的输出与教师注意力对齐，再用下一词元预测微调门控。两个阶段都保留门控正则项。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1631/) | [PPTX](figures/gsa-training/gsa-training.pptx) · [draw.io](figures/gsa-training/gsa-training.drawio) |
 | [Inference with a budgeted KV cache.](figures/gsa-cache/reference.png) | 推理流程图，将当前的键、值和门控分数组成缓存状态。示例保留一个起始位置、四个按分数选出的位置和两个最近位置。查询绕过缓存，直接进入注意力模块。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1631/) | [PPTX](figures/gsa-cache/gsa-cache.pptx) · [draw.io](figures/gsa-cache/gsa-cache.drawio) |
 | [Schematic of Code Topology: Layout of the Toric code (L = 4).](figures/toric-layout/reference.png) | 模型结构图，用边长为 4 的网格说明环面码的量子比特位置。白色圆点位于边上，右侧和底部的灰点重复表示周期连接。蓝色十字和紫色方格分别标记顶点与面上的稳定子示例。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/peled26a.html) | [PPTX](figures/toric-layout/toric-layout.pptx) · [draw.io](figures/toric-layout/toric-layout.drawio) |
+| [Gantt chart illustrating the k-step-off pipeline.](figures/comem-schedule/reference.png) | 技术路线图，比较全上下文推理与两种异步记忆更新方式。浅蓝实色表示复用前缀后的增量预填充，斜纹表示摘要变化后需要重新编码，绿色表示解码。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/zhang26ai.html) | [PPTX](figures/comem-schedule/comem-schedule.pptx) · [draw.io](figures/comem-schedule/comem-schedule.drawio) |
+| [Recursive Audit Chain.](figures/mas-audit/reference.png) | 推理流程图，规划后由求解器生成代码。工具执行和结果解析完成后，审查节点把结论交给路由器。批准和重试达限分别结束，拒绝且重试少于三次时反馈给求解器。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-audit/mas-audit.pptx) · [draw.io](figures/mas-audit/mas-audit.drawio) |
+| [Conditional Parallelism.](figures/mas-parallel/reference.png) | 模块交互图，规划智能体拆分问题，研究智能体并行检索。汇总后经质量检查，无效时返回分解步骤，有效或达到重试上限时结束。 | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-parallel/mas-parallel.pptx) · [draw.io](figures/mas-parallel/mas-parallel.drawio) |
+| [Domain-Specific Adaptation.](figures/mas-domain/reference.png) | 推理流程图，智能体按地点和年份查找影片。路由器在找到影片后转向导演信息与答案生成，未找到且步数少于四步时重新查找，达到上限时直接结束。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/huang26by.html) | [PPTX](figures/mas-domain/mas-domain.pptx) · [draw.io](figures/mas-domain/mas-domain.drawio) |
+| [Bottom: Schematic illustration of the DP-Cache mechanism.](figures/dp-cache/reference.png) | 算法机制图，DP-Cache 在稳定扩散区间缓存计算结果，中间三个示意步复用缓存，到下一个绿色节点才更新。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/dp-cache/dp-cache.pptx) · [draw.io](figures/dp-cache/dp-cache.drawio) |
+| [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | 技术路线图，V-AEFusion 用先前观测启动前五步扩散，同时为最新观测做预填充。两条路径在第 6 至 10 步会合。 | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
