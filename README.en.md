@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->126 diagrams · 97 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->129 diagrams · 99 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**126 diagrams from 97 papers.** Select a caption to view the original figure.
+**129 diagrams from 99 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -236,6 +236,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | Technical workflow | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
 | [The PRISM Architecture.](figures/prism-block/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-block/prism-block.pptx) · [draw.io](figures/prism-block/prism-block.drawio) |
 | [Hybrid architecture designs.](figures/prism-hybrids/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-hybrids/prism-hybrids.pptx) · [draw.io](figures/prism-hybrids/prism-hybrids.drawio) |
+| [Schematic comparison of training pipelines.](figures/solver-free/reference.png) | Training workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wan26i.html) | [PPTX](figures/solver-free/solver-free.pptx) · [draw.io](figures/solver-free/solver-free.drawio) |
+| [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-math/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-math/stopping-math.pptx) · [draw.io](figures/stopping-math/stopping-math.drawio) |
+| [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-science/reference.png) | Technical workflow | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-science/stopping-science.pptx) · [draw.io](figures/stopping-science/stopping-science.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

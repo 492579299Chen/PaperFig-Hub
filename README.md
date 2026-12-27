@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->126 张机制图 · 97 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->129 张机制图 · 99 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **97 篇论文中的 126 张机制图**。点击图注标题可核对论文原图。
+已收录 **99 篇论文中的 129 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -237,6 +237,9 @@
 | [VLM-Action Expert Pipeline Parallelism based on Observation Similarity](figures/vaefusion/reference.png) | 技术路线图，V-AEFusion 用先前观测启动前五步扩散，同时为最新观测做预填充。两条路径在第 6 至 10 步会合。 | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/zhou26e.html) | [PPTX](figures/vaefusion/vaefusion.pptx) · [draw.io](figures/vaefusion/vaefusion.drawio) |
 | [The PRISM Architecture.](figures/prism-block/reference.png) | 模型结构图，RoSE 将输入词元编码成复数相量。FFT 将表示转入频域，门控谐波卷积应用掩码和滤波器，再经 IFFT 与归一化输出。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-block/prism-block.pptx) · [draw.io](figures/prism-block/prism-block.drawio) |
 | [Hybrid architecture designs.](figures/prism-hybrids/reference.png) | 模型结构图，左图的 WPT 把两路特征分别投影到 256 维再合并。右图的 PRISM Hybrid 保留 512 维的原始嵌入，经旁路与编码结果拼接后投影。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/yildirim26a.html) | [PPTX](figures/prism-hybrids/prism-hybrids.pptx) · [draw.io](figures/prism-hybrids/prism-hybrids.drawio) |
+| [Schematic comparison of training pipelines.](figures/solver-free/reference.png) | 训练流程图，对比三种预测后优化的训练方式。中栏先变换数据分布，再训练预测模型。右栏把优化求解器放在训练回路中。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wan26i.html) | [PPTX](figures/solver-free/solver-free.pptx) · [draw.io](figures/solver-free/solver-free.drawio) |
+| [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-math/reference.png) | 技术路线图，用 GSM8K 训练集提取不确定性关键词，在校准集确定早停规则，最后在四个数据集上评测。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-math/stopping-math.pptx) · [draw.io](figures/stopping-math/stopping-math.drawio) |
+| [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-science/reference.png) | 技术路线图，用 GSM8K 提取关键词并校准早停规则，在 GPQA 测试集和 HLE 上评估科学推理表现。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-science/stopping-science.pptx) · [draw.io](figures/stopping-science/stopping-science.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

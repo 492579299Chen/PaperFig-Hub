@@ -1286,3 +1286,33 @@ Alper Yildirim, İbrahim Yücedağ，《Language as a Wave Phenomenon: Semantic 
 
 **重绘改动**　去掉页眉，重绘两个子图。按图注将原图分段的感知支路和虚线旁路分别接成一条连接，移开压在线上的标注。补充出处与许可。
 
+## Schematic comparison of training pipelines.
+
+Beichen Wan, Mo Liu，《A Solver-Free Training Method for Predict-then-Optimize》。ICML 2026 · PMLR 306, pp. 124580–124606，Fig. 1。
+
+© 2026 Beichen Wan, Mo Liu
+
+[论文](https://proceedings.mlr.press/v306/wan26i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#solver-free) · [本地图条目](index.html#solver-free) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉，补齐变换数据框中的文字，恢复三种训练方式的分栏底色和四对反向连接。补充出处与许可。
+
+## Workflow for extraction, calibration, and testing of the stopping rule.
+
+Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanwi Mallick, Edgar Dobriban，《Statistical Early Stopping for Reasoning Models》。ICML 2026 · PMLR 306, pp. 139759–139785，Fig. 2。
+
+© 2026 Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanwi Mallick, Edgar Dobriban
+
+[论文](https://proceedings.mlr.press/v306/xie26z.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#stopping-math) · [本地图条目](index.html#stopping-math) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉黑色底框，按原图两种浅紫色重画。用五层可编辑灰色圆角矩形近似右下投影，保留加宽的评测框和两个连接符。补充出处与许可。
+
+## Workflow for extraction, calibration, and testing of the stopping rule.
+
+Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanwi Mallick, Edgar Dobriban，《Statistical Early Stopping for Reasoning Models》。ICML 2026 · PMLR 306, pp. 139759–139785，Fig. 6。
+
+© 2026 Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanwi Mallick, Edgar Dobriban
+
+[论文](https://proceedings.mlr.press/v306/xie26z.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#stopping-science) · [本地图条目](index.html#stopping-science) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三个等宽模块、两个连接符以及两个独立文本行。去掉黑色底框，用五层可编辑灰色圆角矩形近似原投影。补充出处与许可。
+
