@@ -50,7 +50,7 @@ Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj
 
 [论文](https://www.jmlr.org/papers/v27/25-1557.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#uqlm) · [本地图条目](index.html#uqlm) · [许可依据](https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　调整行距和支线路径，加深输出数字的绿色以提高对比度。draw.io 以菱形简化装饰星标。
+**重绘改动**　调整问答回路和分支间距，保留 0.67 的置信度并加深绿色。模型与四角星分组。 组内对象可分别编辑。
 
 **提取组件**　[多模型评审打分](https://492579299chen.github.io/PaperFig-Hub/#asset-judge-verdict)　抽取前两位评审、判断和分值，去除装饰及聚合分数，保留两路原始示例。
 
@@ -62,7 +62,7 @@ Yijie Huang, Xiaocui Yang, Shi Feng, Wen Zhang, Kaisong Song, Yifei Zhang, Dalin
 
 [论文](https://aclanthology.org/2026.acl-long.1213/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#catmod) · [本地图条目](index.html#catmod) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　用统一字体重绘两条路径。虚线框和淡化模块保留，右侧旁路由四个相接的连接段组成，调整形状时可分别移动拐点。
+**重绘改动**　用统一字体重绘两条路径。虚线框和淡化模块保留，右侧旁路由四个相接的连接段组成，调整形状时可分别移动拐点。 组内对象可分别编辑。
 
 **提取组件**　[交叉注意力旁路](https://492579299chen.github.io/PaperFig-Hub/#asset-attention-bypass)　提取路径 B，移除词元行，简化转折点，用虚线框标记未启用的交叉注意力层。
 
@@ -86,7 +86,7 @@ Runsong Zhao, Shilei Liu, Jiwei Tang, Langming Liu, Haibin Chen, Weidong Zhang, 
 
 [论文](https://aclanthology.org/2026.acl-long.1779/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#comet-global) · [本地图条目](index.html#comet-global) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留四组记忆、读出状态和跨块递推。数学上下标拆为可编辑文字，虚线间隔略有差异。
+**重绘改动**　保留四组记忆、读出状态和跨块递推。数学上下标拆为可编辑文字，虚线间隔略有差异。 组内对象可分别编辑。
 
 ## The architecture of the temporary memory mechanism.
 
@@ -96,7 +96,7 @@ Runsong Zhao, Shilei Liu, Jiwei Tang, Langming Liu, Haibin Chen, Weidong Zhang, 
 
 [论文](https://aclanthology.org/2026.acl-long.1779/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#comet-fifo) · [本地图条目](index.html#comet-fifo) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留 FIFO 的三幅快照。上标与下标分别可编辑，连接线指向最新写入的位置。
+**重绘改动**　保留 FIFO 的三幅快照。上标与下标分别可编辑，连接线指向最新写入的位置。 已补回被移出队列的块编号 0。 组内对象可分别编辑。
 
 ## Our proposed layer-level pipeline parallelism.
 
@@ -106,7 +106,7 @@ Runsong Zhao, Shilei Liu, Jiwei Tang, Langming Liu, Haibin Chen, Weidong Zhang, 
 
 [论文](https://aclanthology.org/2026.acl-long.1779/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#comet-parallel) · [本地图条目](index.html#comet-parallel) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留全部 18 个层块和通信方向。底部进程分组用直角括线表示，PPT 和 draw.io 的虚线长度略有差异。
+**重绘改动**　保留全部 18 个层块和通信方向。底部进程分组用直角括线表示，PPT 和 draw.io 的虚线长度略有差异。 组内对象可分别编辑。
 
 **提取组件**　[分层流水线时序](https://492579299chen.github.io/PaperFig-Hub/#asset-pipeline-timing)　截取前三层和前四个分块，保留跨进程通信的虚线，将工作进程名放在分块下方。
 
@@ -118,7 +118,7 @@ Michele Joshua Maggini, Søren Fomsgaard, Michele Maestroni, Gaël Dias, Pablo G
 
 [论文](https://aclanthology.org/2026.acl-long.253/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#parita) · [本地图条目](index.html#parita) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　字段与内容分别可编辑。保留原始缩写、样本数和阶段顺序，调整卡片内边距并增加署名。
+**重绘改动**　字段与内容分别可编辑。保留原始缩写、样本数和阶段顺序，调整卡片内边距并增加署名。 组内对象可分别编辑。
 
 ## Illustration of a Black-Box Scorer Workflow
 
@@ -128,7 +128,7 @@ Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj
 
 [论文](https://www.jmlr.org/papers/v27/25-1557.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#uqlm-black) · [本地图条目](index.html#uqlm-black) · [许可依据](https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留示例问答和成对相似度。draw.io 用菱形表示装饰星，分支转角经微调。
+**重绘改动**　保留问答和成对相似度示例，将模型、候选回答和相似度区域分别分组。 组内对象可分别编辑。
 
 **提取组件**　[候选回答相似度](https://492579299chen.github.io/PaperFig-Hub/#asset-pairwise-similarity)　提取三组逐对比较的输入，保留参考回答和候选回答，移除省略号与总置信度。
 
@@ -140,7 +140,7 @@ Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj
 
 [论文](https://www.jmlr.org/papers/v27/25-1557.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#uqlm-white) · [本地图条目](index.html#uqlm-white) · [许可依据](https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留原图中用于演示低置信度的错误回答及数值，draw.io 用菱形表示装饰星。
+**重绘改动**　保留低置信度示例。将模型与四角星分组，将词元与对应概率分组。 组内对象可分别编辑。
 
 **提取组件**　[逐词元概率标注](https://492579299chen.github.io/PaperFig-Hub/#asset-token-probabilities)　保留原图中的示例生成文本和概率，增加概率底色并加深文字。示例为模型输出，不作事实陈述。
 
@@ -162,7 +162,7 @@ Huanran Zheng, Xiaoling Wang，《Faster Speculative Decoding via Effective Draf
 
 [论文](https://aclanthology.org/2025.acl-long.486/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#edd) · [本地图条目](index.html#edd) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-**重绘改动**　保留双栏层次、状态传递和词元次序。用可编辑下标和符号表示词元及判断。PPT 中同一层的多条竖箭头是独立线条。
+**重绘改动**　按原图统一双栏层次与词元次序。六个主模块设置分列连接点，41 条竖箭头与一条隐藏状态折线均可随节点移动。保留可编辑下标与判断符号。
 
 **提取组件**　[草稿词元验证](https://492579299chen.github.io/PaperFig-Hub/#asset-draft-verification)　提取验证行和对应的四个判定标记，将被拒绝位置的斜杠改成短横线，保留原始顺序和颜色。
 

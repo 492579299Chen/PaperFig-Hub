@@ -1,7 +1,7 @@
 [
   {
     "id": "nha",
-    "name": "NHA · 一个模型，多种层配置",
+    "name": "NHA Architectural Duality.",
     "title": "Native Hybrid Attention for Efficient Sequence Modeling",
     "year": 2026,
     "authors": "Jusen Du, Jiaxi Hu, Tao Zhang, Weigao Sun, Yu Cheng",
@@ -376,7 +376,7 @@
   },
   {
     "id": "uqlm",
-    "name": "UQLM · 多模型评审与汇总",
+    "name": "Illustration of LLM-as-a-Judge Workflow",
     "title": "UQLM: A Python Package for Uncertainty Quantification in Large Language Models",
     "year": 2026,
     "authors": "Dylan Bouchard, Mohit Singh Chauhan, David Skarbrevik, Ho-Kyeong Ra, Viren Bajaj, Zeya Ahmad",
@@ -403,13 +403,13 @@
       "蓝色",
       "绿色"
     ],
-    "changes": "调整行距和支线路径，加深输出数字的绿色以提高对比度。draw.io 以菱形简化装饰星标。",
+    "changes": "调整问答回路和分支间距，保留 0.67 的置信度并加深绿色。模型与四角星分组。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1",
     "objects": {
-      "nodes": 34,
-      "texts": 22,
+      "nodes": 38,
+      "texts": 34,
       "drawio_edges": 16,
       "ppt_attached": 16,
       "ppt_free": 0,
@@ -520,7 +520,7 @@
       "交叉注意力",
       "稀疏计算"
     ],
-    "changes": "用统一字体重绘两条路径。虚线框和淡化模块保留，右侧旁路由四个相接的连接段组成，调整形状时可分别移动拐点。",
+    "changes": "用统一字体重绘两条路径。虚线框和淡化模块保留，右侧旁路由四个相接的连接段组成，调整形状时可分别移动拐点。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
@@ -766,7 +766,7 @@
       "粉色",
       "黄色"
     ],
-    "changes": "保留四组记忆、读出状态和跨块递推。数学上下标拆为可编辑文字，虚线间隔略有差异。",
+    "changes": "保留四组记忆、读出状态和跨块递推。数学上下标拆为可编辑文字，虚线间隔略有差异。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
@@ -881,13 +881,13 @@
       "压缩",
       "蓝色"
     ],
-    "changes": "保留 FIFO 的三幅快照。上标与下标分别可编辑，连接线指向最新写入的位置。",
+    "changes": "保留 FIFO 的三幅快照。上标与下标分别可编辑，连接线指向最新写入的位置。 已补回被移出队列的块编号 0。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
     "objects": {
-      "nodes": 59,
-      "texts": 30,
+      "nodes": 60,
+      "texts": 31,
       "drawio_edges": 6,
       "ppt_attached": 6,
       "ppt_free": 0,
@@ -995,7 +995,7 @@
       "点对点通信",
       "长上下文"
     ],
-    "changes": "保留全部 18 个层块和通信方向。底部进程分组用直角括线表示，PPT 和 draw.io 的虚线长度略有差异。",
+    "changes": "保留全部 18 个层块和通信方向。底部进程分组用直角括线表示，PPT 和 draw.io 的虚线长度略有差异。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
@@ -1118,7 +1118,7 @@
       "语料库",
       "灰阶"
     ],
-    "changes": "字段与内容分别可编辑。保留原始缩写、样本数和阶段顺序，调整卡片内边距并增加署名。",
+    "changes": "字段与内容分别可编辑。保留原始缩写、样本数和阶段顺序，调整卡片内边距并增加署名。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
@@ -1236,13 +1236,13 @@
       "语义一致性",
       "LLM"
     ],
-    "changes": "保留示例问答和成对相似度。draw.io 用菱形表示装饰星，分支转角经微调。",
+    "changes": "保留问答和成对相似度示例，将模型、候选回答和相似度区域分别分组。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1",
     "objects": {
       "nodes": 37,
-      "texts": 31,
+      "texts": 34,
       "drawio_edges": 6,
       "ppt_attached": 6,
       "ppt_free": 0,
@@ -1354,13 +1354,13 @@
       "单次生成",
       "LLM"
     ],
-    "changes": "保留原图中用于演示低置信度的错误回答及数值，draw.io 用菱形表示装饰星。",
+    "changes": "保留低置信度示例。将模型与四角星分组，将词元与对应概率分组。 组内对象可分别编辑。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://www.jmlr.org/papers/volume27/25-1557/25-1557.pdf#page=1",
     "objects": {
       "nodes": 21,
-      "texts": 16,
+      "texts": 19,
       "drawio_edges": 7,
       "ppt_attached": 7,
       "ppt_free": 0,
@@ -1573,7 +1573,7 @@
   },
   {
     "id": "edd",
-    "name": "EDD · 目标模型与草稿模型",
+    "name": "Overview of our proposed Effective Draft Decoder.",
     "title": "Faster Speculative Decoding via Effective Draft Decoder with Pruned Candidate Tree",
     "year": 2025,
     "authors": "Huanran Zheng, Xiaoling Wang",
@@ -1600,7 +1600,7 @@
       "蓝色",
       "模型结构图"
     ],
-    "changes": "保留双栏层次、状态传递和词元次序。用可编辑下标和符号表示词元及判断。PPT 中同一层的多条竖箭头是独立线条。",
+    "changes": "按原图统一双栏层次与词元次序。六个主模块设置分列连接点，41 条竖箭头与一条隐藏状态折线均可随节点移动。保留可编辑下标与判断符号。",
     "license": "CC BY 4.0",
     "license_link": "https://creativecommons.org/licenses/by/4.0/",
     "license_evidence": "https://aclanthology.org/faq/copyright/",
@@ -1608,8 +1608,8 @@
       "nodes": 43,
       "texts": 38,
       "drawio_edges": 42,
-      "ppt_attached": 1,
-      "ppt_free": 41,
+      "ppt_attached": 42,
+      "ppt_free": 0,
       "images": 0
     },
     "files": {
