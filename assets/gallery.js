@@ -284,9 +284,91 @@ for (const type of ['', ...figureTypes]) {
   get('types').append(button);
 }
 
+/** Resolve file-stem collisions without changing the caller's items or output spelling. */
+function safeStems(items, initial, withId) {
+  "use strict";
+  if (!Array.isArray(items) || typeof initial !== "function" || typeof withId !== "function") {
+    throw new TypeError("Expected an array and two naming functions");
+  }
+
+  function key(stem) {
+    if (typeof stem !== "string" || stem.length > 138 || /[\x00-\x1f<>:"/\\|?*]/.test(stem)) {
+      throw new Error("Invalid file stem");
+    }
+    const trimmed = stem.replace(/[ .]+$/, "");
+    if (!trimmed.trim()) throw new Error("Empty file stem");
+    // Each escape represents one byte. This also rejects unpaired surrogates.
+    if (encodeURIComponent(stem).replace(/%[0-9A-F]{2}/g, "_").length > 138) {
+      throw new Error("File stem exceeds 138 UTF-8 bytes");
+    }
+    // Fold case variants such as final sigma and sharp S, preserving dotless i.
+    return trimmed.normalize("NFC")
+      .replace(/[^\u0131]+/gu, s => s.toLowerCase().toUpperCase())
+      .normalize("NFC");
+  }
+
+  const originals = new Map();
+  const result = new Map();
+  const firstOwner = new Map();
+  const pending = new Set();
+  for (const item of items) {
+    const id = item && item.id;
+    if (typeof id !== "string" || !/^[a-z0-9-]+$/.test(id) || originals.has(id)) {
+      throw new Error("Invalid or duplicate ID");
+    }
+    originals.set(id, item);
+    const stem = initial(item);
+    const name = key(stem);
+    result.set(id, stem);
+    if (firstOwner.has(name)) {
+      pending.add(firstOwner.get(name));
+      pending.add(id);
+    } else {
+      firstOwner.set(name, id);
+    }
+  }
+
+  // A Set iterator visits newly added IDs as well. Each ID moves at most once.
+  const replacements = new Set();
+  for (const id of pending) {
+    const stem = withId(originals.get(id));
+    const name = key(stem);
+    if (replacements.has(name)) throw new Error("Conflicting replacement stems");
+    replacements.add(name);
+    result.set(id, stem);
+    // Every other original owner of this name was already queued as a duplicate.
+    if (firstOwner.has(name)) pending.add(firstOwner.get(name));
+  }
+  return result;
+}
+
+function downloadStem(figure, tag) {
+  // Keep the full caption in the catalog. Leave space for the Windows download directory.
+  const clean = text => String(text).replace(/[\u0000-\u001f\\/:*?"<>|]/g, '-').replace(/[. ]+$/, '');
+  const title = clean(originalTitle(figure));
+  const prefix = clean(figure.year + '_' + figure.venue + '_Fig' + String(figure.figure).padStart(2, '0')) + '_';
+  const id = clean(figure.id);
+  const bytes = s => new TextEncoder().encode(s).length;
+  // Use the longer extension when sizing both formats, so their stems always agree.
+  const fits = stem => bytes(prefix + stem + '.drawio') <= 145;
+  if (!tag && title && fits(title)) return prefix + title;
+  const suffix = '_' + id;
+  let short = '';
+  for (const character of title) {
+    if (!fits(short + character + suffix)) break;
+    short += character;
+  }
+  short = short.replace(/[. ,_-]+$/, '');
+  return prefix + (short ? short + suffix : id);
+}
+let downloadStems;
 function filename(figure, extension) {
-  const title = originalTitle(figure).replace(/[\\/:*?"<>|]/g, '-').replace(/[. ]+$/, '');
-  return figure.year + '_' + figure.venue + '_Fig' + String(figure.figure).padStart(2, '0') + '_' + title + '.' + extension;
+  if (!downloadStems) {
+    downloadStems = safeStems(figures, item => downloadStem(item, false), item => downloadStem(item, true));
+  }
+  const stem = downloadStems.get(figure.id);
+  if (!stem || !['drawio','pptx'].includes(extension)) throw Error('Missing download');
+  return stem + '.' + extension;
 }
 
 function downloads(figure) {

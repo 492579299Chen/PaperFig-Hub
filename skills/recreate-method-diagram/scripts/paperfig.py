@@ -59,6 +59,7 @@ def parts(text):
 def find(rows, query, kind, limit):
     query = query.strip().casefold()
     keys = parts(query)
+    han_pairs = {word for word in keys if re.fullmatch(r'[\u3400-\u9fff]{2}', word)}
     matches = []
     for row in rows:
         if kind and row['type'] != kind:
@@ -79,6 +80,10 @@ def find(rows, query, kind, limit):
         same_type = row['type'] in query or query == TYPE_NAMES.get(row['type'])
         if not (exact or hits or same_type or (kind and not query)):
             continue
+        # A single shared pair of characters is weak evidence in a longer Chinese query.
+        if len(han_pairs) >= 4 and len(hits) == 1 and not (exact or same_type):
+            if next(iter(hits)) in han_pairs:
+                continue
         score = sum(hits.values()) + 5 * same_type + 1000 * exact
         matches.append((score, row, sorted(hits)))
     return sorted(matches, key=lambda x: -x[0])[:limit]

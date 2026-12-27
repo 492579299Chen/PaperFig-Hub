@@ -112,7 +112,11 @@ def read_drawio(path, page):
         if cell.get('vertex') == '1':
             style = cell.get('style', '')
             vertices[key] = style
-            labels[key] = entry.get('label', cell.get('value', ''))
+            # Plain-text token labels such as <bos> and <pad> are visible text.
+            label = entry.get('label', cell.get('value', ''))
+            if 'html=1' in style.split(';'):
+                label = re.sub(r'<[^>]*>', '', label)
+            labels[key] = label
             if re.search(r'(?:^|;)(?:shape=image(?:;|$)|image=)', style):
                 pictures += 1
         if cell.get('edge') == '1':
@@ -121,7 +125,7 @@ def read_drawio(path, page):
     return {
         'vertices': len(vertices),
         'pictures': pictures,
-        'editable_labels': sum(bool(re.sub(r'<[^>]*>', '', label).strip()) for label in labels.values()),
+        'editable_labels': sum(bool(label.strip()) for label in labels.values()),
         'edges': len(edges),
         'both_ends_resolved': len(pairs),
         'broken_endpoint_references': sum(any(end and end not in vertices for end in edge) for edge in edges),
