@@ -16390,5 +16390,628 @@ window.FIGURES = [
     "caption_title": "A general framework of continual learning.",
     "page_link": "index.html#continual-learning",
     "copyright": "© 2025 Rui Gao, Weiwei Liu"
+  },
+  {
+    "id": "lfss",
+    "name": "The network architecture of LFSS.",
+    "title": "Learning from Sample Stability for Deep Clustering",
+    "year": 2025,
+    "authors": "Zhixin Li, Yuheng Jia, Hui Liu, Junhui Hou",
+    "edition": "ICML 2025 · PMLR 267, pp. 34904–34919",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/li25am.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25am/li25am.pdf",
+    "page": 5,
+    "section": "LFSS · Fig. 3, p. 5",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "下方括号把三个输入标注归到同一样本。橙色箭头表示从上一轮复制，灰色箭头表示动量更新。蓝线分别标出实例、聚类与加噪自蒸馏损失。",
+    "function": "用前一轮网络与当前目标网络的表示衡量样本稳定性。在线网络与预测头参与梯度反传，目标网络通过动量更新。",
+    "transfer": "按组移动网络及输入标记，进入组内可单独改上下标。调整间距后检查上方折线和底部括号的位置。",
+    "keywords": [
+      "LFSS",
+      "深度聚类",
+      "样本稳定性",
+      "动量更新",
+      "自蒸馏"
+    ],
+    "changes": "重建三个网络、预测头、输入括号及更新图例，校正损失和输入的上下标，略调间距并补录印刷图注。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 42,
+      "texts": 29,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/lfss/thumb.png",
+      "reference": "figures/lfss/reference.png",
+      "ppt": "figures/lfss/ppt.png",
+      "drawing": "figures/lfss/drawio.png",
+      "pptx": "figures/lfss/lfss.pptx",
+      "drawio": "figures/lfss/lfss.drawio"
+    },
+    "palette": {
+      "name": "浅蓝网络与橙色前一轮网络",
+      "roles": [
+        {
+          "hex": "#C8EAF5",
+          "role": "目标网络与在线网络"
+        },
+        {
+          "hex": "#ED7D31",
+          "role": "前一轮网络与复制箭头"
+        },
+        {
+          "hex": "#FFEAD0",
+          "role": "预测头"
+        },
+        {
+          "hex": "#5B9BD5",
+          "role": "损失及输入分组"
+        },
+        {
+          "hex": "#A50021",
+          "role": "样本稳定性"
+        },
+        {
+          "hex": "#A5A5A5",
+          "role": "动量更新"
+        },
+        {
+          "hex": "#000000",
+          "role": "变量与图例"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 82.51
+        },
+        {
+          "hex": "#C8EAF5",
+          "pct": 5.822
+        },
+        {
+          "hex": "#ED7D31",
+          "pct": 2.99
+        },
+        {
+          "hex": "#FFEAD0",
+          "pct": 1.277
+        },
+        {
+          "hex": "#5B9BD5",
+          "pct": 1.16
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.285
+        },
+        {
+          "hex": "#A50021",
+          "pct": 0.232
+        },
+        {
+          "hex": "#CDE0F2",
+          "pct": 0.1
+        },
+        {
+          "hex": "#F4F8FC",
+          "pct": 0.099
+        },
+        {
+          "hex": "#DCE9F6",
+          "pct": 0.099
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The network architecture of LFSS.",
+    "page_link": "index.html#lfss",
+    "copyright": "© 2025 Zhixin Li, Yuheng Jia, Hui Liu, Junhui Hou"
+  },
+  {
+    "id": "jea-notation",
+    "name": "The basic notations for joint embedding architectures (JEA) in SSL.",
+    "title": "Clustering Properties of Self-Supervised Learning",
+    "year": 2025,
+    "authors": "Xi Weng, Jianing An, Xudong Ma, Binhang Qi, Jie Luo, Xi Yang, Jin Song Dong, Lei Huang",
+    "edition": "ICML 2025 · PMLR 267, pp. 66597–66616",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/weng25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/weng25a/weng25a.pdf",
+    "page": 2,
+    "section": "§2.1 · Self-Supervised Learning · Fig. 2, p. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧批数据分成两路，蓝色编码器与橙色投影器分别产生 H 与 Z。下排用撇号区分第二个视图，右侧大括号标出配对损失。",
+    "function": "解释自监督学习中联合嵌入架构的通用记号。同一批输入经过两种变换、编码与投影后，用损失函数比较两个嵌入。",
+    "transfer": "编码器和投影器均可独立调整渐变。上下两排的撇号随变量编辑。改变两路间距后可单独调整损失括号高度。",
+    "keywords": [
+      "联合嵌入",
+      "JEA",
+      "自监督学习",
+      "编码器",
+      "投影器",
+      "多视图"
+    ],
+    "changes": "剔除小节标题和邻近正文。恢复两路变换与变量撇号，用原生渐变矩形重建四个模块，省略编码器阴影，箭头改为吸附连接。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 26,
+      "texts": 19,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/jea-notation/thumb.png",
+      "reference": "figures/jea-notation/reference.png",
+      "ppt": "figures/jea-notation/ppt.png",
+      "drawing": "figures/jea-notation/drawio.png",
+      "pptx": "figures/jea-notation/jea-notation.pptx",
+      "drawio": "figures/jea-notation/jea-notation.drawio"
+    },
+    "palette": {
+      "name": "浅蓝与杏橙渐变",
+      "roles": [
+        {
+          "hex": "#E1E9FE",
+          "role": "编码器浅蓝"
+        },
+        {
+          "hex": "#A5C3FF",
+          "role": "编码器深蓝"
+        },
+        {
+          "hex": "#FFBF88",
+          "role": "投影器深橙"
+        },
+        {
+          "hex": "#FFEAD9",
+          "role": "投影器浅橙"
+        },
+        {
+          "hex": "#8EB4E2",
+          "role": "两路输入和编码输出"
+        },
+        {
+          "hex": "#4F81BC",
+          "role": "虚线框"
+        },
+        {
+          "hex": "#000000",
+          "role": "符号与标签"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 72.963
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.676
+        },
+        {
+          "hex": "#8EB4E2",
+          "pct": 0.598
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.594
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.346
+        },
+        {
+          "hex": "#D7E5FF",
+          "pct": 0.249
+        },
+        {
+          "hex": "#E1E9FE",
+          "pct": 0.248
+        },
+        {
+          "hex": "#BCD4FF",
+          "pct": 0.248
+        },
+        {
+          "hex": "#D3E2FF",
+          "pct": 0.187
+        },
+        {
+          "hex": "#DFEBFF",
+          "pct": 0.186
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The basic notations for joint embedding architectures (JEA) in SSL.",
+    "page_link": "index.html#jea-notation",
+    "copyright": "© 2025 Xi Weng, Jianing An, Xudong Ma, Binhang Qi, Jie Luo, Xi Yang, Jin Song Dong, Lei Huang"
+  },
+  {
+    "id": "zero-flow",
+    "name": "The neural network architecture for learning Markov blanket Section 6.1 during inference time.",
+    "title": "Zero-Flow Encoders",
+    "year": 2026,
+    "authors": "Yakun Wang, Leyang Wang, Song Liu, Taiji Suzuki",
+    "edition": "ICML 2026 · PMLR 306, pp. 130641–130664",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/wang26ie.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26ie/wang26ie.pdf",
+    "page": 17,
+    "section": "Appendix D · Model architecture, §6.1",
+    "figure": "10",
+    "type": "模型结构图",
+    "layout": "红虚线分开训练与推理。两侧的四路输入都汇入速度场模型，只有右侧的编码器向下连至特征节点。",
+    "function": "对比马尔可夫毯学习时速度场模型在训练和推理中接收的输入。训练用 Y′ 的编码，推理时编码器直接处理 Y。",
+    "transfer": "按组移动各个输入、编码器和速度场模型。分隔虚线为独立图元，调整两栏宽度后需对齐。",
+    "keywords": [
+      "Zero-Flow Encoders",
+      "零流编码器",
+      "马尔可夫毯",
+      "训练与推理",
+      "速度场"
+    ],
+    "changes": "补回左侧编码器名称，修正右侧 f(Y) 与两侧速度下标。保留原图的非对称连线，略调箭尖与文字宽度。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 48,
+      "texts": 21,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/zero-flow/thumb.png",
+      "reference": "figures/zero-flow/reference.png",
+      "ppt": "figures/zero-flow/ppt.png",
+      "drawing": "figures/zero-flow/drawio.png",
+      "pptx": "figures/zero-flow/zero-flow.pptx",
+      "drawio": "figures/zero-flow/zero-flow.drawio"
+    },
+    "palette": {
+      "name": "深青蓝网络与红色分界",
+      "roles": [
+        {
+          "hex": "#156082",
+          "role": "网络、变量及箭头"
+        },
+        {
+          "hex": "#042433",
+          "role": "深蓝轮廓"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "训练与推理分界"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "节点文字"
+        },
+        {
+          "hex": "#000000",
+          "role": "阶段标题"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.04
+        },
+        {
+          "hex": "#156082",
+          "pct": 18.685
+        },
+        {
+          "hex": "#042433",
+          "pct": 0.648
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.186
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.167
+        },
+        {
+          "hex": "#052737",
+          "pct": 0.152
+        },
+        {
+          "hex": "#809097",
+          "pct": 0.138
+        },
+        {
+          "hex": "#083144",
+          "pct": 0.134
+        },
+        {
+          "hex": "#526873",
+          "pct": 0.127
+        },
+        {
+          "hex": "#155F81",
+          "pct": 0.093
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The neural network architecture for learning Markov blanket Section 6.1 during inference time.",
+    "page_link": "index.html#zero-flow",
+    "copyright": "© 2026 Yakun Wang, Leyang Wang, Song Liu, Taiji Suzuki"
+  },
+  {
+    "id": "mfh-fusion",
+    "name": "Three fusion architectures.",
+    "title": "MFH-NAS:A Hybrid Neural Architecture Search Framework for Multimodal Fusion Object Detection",
+    "year": 2026,
+    "authors": "Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo",
+    "edition": "ICML 2026 · PMLR 306, pp. 33985–33996",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/gao26an.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26an/gao26an.pdf",
+    "page": 1,
+    "section": "§1 · Introduction, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上排黄色为可见光，下排粉色为红外。F 汇合特征，蓝色阶段处理融合特征，绿色 N&H 表示颈部网络和检测头。",
+    "function": "对比可见光和红外特征的三种融合架构。(a) 各阶段都融合，(b) 在中间阶段融合，(c) 两路使用不同深度的特征。",
+    "transfer": "保留上下两路的平行布局。旋转文字和底框按阶段分组，调整支路后检查共用的水平线段。",
+    "keywords": [
+      "MFH-NAS",
+      "多模态检测",
+      "特征融合",
+      "红外",
+      "非对称融合",
+      "跨阶段"
+    ],
+    "changes": "剔除标题与作者，恢复三组对照的竖排标签及阶段连线。分支使用独立连接符，统一间距和箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 56,
+      "texts": 30,
+      "drawio_edges": 30,
+      "ppt_attached": 30,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mfh-fusion/thumb.png",
+      "reference": "figures/mfh-fusion/reference.png",
+      "ppt": "figures/mfh-fusion/ppt.png",
+      "drawing": "figures/mfh-fusion/drawio.png",
+      "pptx": "figures/mfh-fusion/mfh-fusion.pptx",
+      "drawio": "figures/mfh-fusion/mfh-fusion.drawio"
+    },
+    "palette": {
+      "name": "浅黄与粉色双路，橙色融合点",
+      "roles": [
+        {
+          "hex": "#FFF2CC",
+          "role": "可见光阶段"
+        },
+        {
+          "hex": "#F2DCDA",
+          "role": "红外阶段"
+        },
+        {
+          "hex": "#FBD7BB",
+          "role": "融合操作"
+        },
+        {
+          "hex": "#B7DDE8",
+          "role": "融合特征处理"
+        },
+        {
+          "hex": "#EBF1DF",
+          "role": "颈部网络与检测头"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与数据流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.976
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 3.786
+        },
+        {
+          "hex": "#F2DCDA",
+          "pct": 3.419
+        },
+        {
+          "hex": "#EBF1DF",
+          "pct": 2.044
+        },
+        {
+          "hex": "#FBD7BB",
+          "pct": 0.726
+        },
+        {
+          "hex": "#B7DDE8",
+          "pct": 0.559
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.27
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.093
+        },
+        {
+          "hex": "#FEEBB0",
+          "pct": 0.08
+        },
+        {
+          "hex": "#FFFDF9",
+          "pct": 0.079
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Three fusion architectures.",
+    "page_link": "index.html#mfh-fusion",
+    "copyright": "© 2026 Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo"
+  },
+  {
+    "id": "mfh-gate",
+    "name": "Architecture of the Gated Fusion Strategy (GFS) module.",
+    "title": "MFH-NAS:A Hybrid Neural Architecture Search Framework for Multimodal Fusion Object Detection",
+    "year": 2026,
+    "authors": "Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo",
+    "edition": "ICML 2026 · PMLR 306, pp. 33985–33996",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/gao26an.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26an/gao26an.pdf",
+    "page": 3,
+    "section": "§3.1 · Fusion Architecture Search Space Definition",
+    "figure": "3",
+    "type": "模块交互图",
+    "layout": "左侧分别输入可见光与红外特征。开关后每路经虚线分到五个示例操作，中间省略号表示其余候选，右侧合并为一个输出。",
+    "function": "门控融合策略用 β 控制当前阶段是否参与融合，再用 α 为候选操作分配权重，将两路特征组合为融合特征。",
+    "transfer": "操作和权重成组，可进入组内改下标。调整算子列时，检查省略号、外框和开关的相对位置。",
+    "keywords": [
+      "MFH-NAS",
+      "GFS",
+      "门控融合",
+      "架构搜索",
+      "多模态",
+      "候选算子"
+    ],
+    "changes": "分离上方搜索流程与图注，仅保留图 3。重建门控开关、上下标和 15 条候选路径，统一箭头、分割线与间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 63,
+      "texts": 32,
+      "drawio_edges": 25,
+      "ppt_attached": 25,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mfh-gate/thumb.png",
+      "reference": "figures/mfh-gate/reference.png",
+      "ppt": "figures/mfh-gate/ppt.png",
+      "drawing": "figures/mfh-gate/drawio.png",
+      "pptx": "figures/mfh-gate/mfh-gate.pptx",
+      "drawio": "figures/mfh-gate/mfh-gate.drawio"
+    },
+    "palette": {
+      "name": "浅黄粉色输入与五色候选操作",
+      "roles": [
+        {
+          "hex": "#FFE9A6",
+          "role": "可见光特征"
+        },
+        {
+          "hex": "#F2DCDA",
+          "role": "红外特征"
+        },
+        {
+          "hex": "#FFD9EC",
+          "role": "第一候选"
+        },
+        {
+          "hex": "#FBD7BB",
+          "role": "第二候选"
+        },
+        {
+          "hex": "#DBEEF3",
+          "role": "第三候选"
+        },
+        {
+          "hex": "#EEEAF2",
+          "role": "倒数第二候选"
+        },
+        {
+          "hex": "#FFF3D0",
+          "role": "最后候选"
+        },
+        {
+          "hex": "#FFD7AE",
+          "role": "融合输出"
+        },
+        {
+          "hex": "#A5A5A5",
+          "role": "门控范围"
+        },
+        {
+          "hex": "#000000",
+          "role": "开关与变量"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FDFDFD",
+          "pct": 46.495
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 37.229
+        },
+        {
+          "hex": "#FBD7BB",
+          "pct": 1.682
+        },
+        {
+          "hex": "#FFD9EC",
+          "pct": 1.664
+        },
+        {
+          "hex": "#DBEEF3",
+          "pct": 1.661
+        },
+        {
+          "hex": "#FFF3D0",
+          "pct": 1.627
+        },
+        {
+          "hex": "#EEEAF2",
+          "pct": 1.623
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 0.922
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.822
+        },
+        {
+          "hex": "#FFE9A6",
+          "pct": 0.764
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of the Gated Fusion Strategy (GFS) module.",
+    "page_link": "index.html#mfh-gate",
+    "copyright": "© 2026 Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo"
   }
 ];

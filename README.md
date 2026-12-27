@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->134 张机制图 · 103 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->139 张机制图 · 107 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **103 篇论文中的 134 张机制图**。点击图注标题可核对论文原图。
+已收录 **107 篇论文中的 139 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -245,6 +245,11 @@
 | [Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).](figures/linconlayer/reference.png) | 模型结构图，说明如何将神经网络的无约束输出 y 经线性约束层变成满足约束的输出 x。上方列出线性条件与可选距离。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yan26m.html) | [PPTX](figures/linconlayer/linconlayer.pptx) · [draw.io](figures/linconlayer/linconlayer.drawio) |
 | [Workflow of Fourier filter layer.](figures/fourier-filter/reference.png) | 模块交互图，说明 LipsNet++ 怎样把历史观测变换到频域，选取半谱与可训练矩阵逐元素相乘，再恢复共轭对称频谱并变回时域。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/song25a.html) | [PPTX](figures/fourier-filter/fourier-filter.pptx) · [draw.io](figures/fourier-filter/fourier-filter.drawio) |
 | [A general framework of continual learning.](figures/continual-learning/reference.png) | 技术路线图，展示持续学习的一般设定。各阶段依次接收任务数据，访问旧数据受限，最后用合并任务测试已学知识。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/gao25i.html) | [PPTX](figures/continual-learning/continual-learning.pptx) · [draw.io](figures/continual-learning/continual-learning.drawio) |
+| [The network architecture of LFSS.](figures/lfss/reference.png) | 模型结构图，用前一轮网络与当前目标网络的表示衡量样本稳定性。在线网络与预测头参与梯度反传，目标网络通过动量更新。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/li25am.html) | [PPTX](figures/lfss/lfss.pptx) · [draw.io](figures/lfss/lfss.drawio) |
+| [The basic notations for joint embedding architectures (JEA) in SSL.](figures/jea-notation/reference.png) | 模型结构图，解释自监督学习中联合嵌入架构的通用记号。同一批输入经过两种变换、编码与投影后，用损失函数比较两个嵌入。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/weng25a.html) | [PPTX](figures/jea-notation/jea-notation.pptx) · [draw.io](figures/jea-notation/jea-notation.drawio) |
+| [The neural network architecture for learning Markov blanket Section 6.1 during inference time.](figures/zero-flow/reference.png) | 模型结构图，对比马尔可夫毯学习时速度场模型在训练和推理中接收的输入。训练用 Y′ 的编码，推理时编码器直接处理 Y。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/wang26ie.html) | [PPTX](figures/zero-flow/zero-flow.pptx) · [draw.io](figures/zero-flow/zero-flow.drawio) |
+| [Three fusion architectures.](figures/mfh-fusion/reference.png) | 模型结构图，对比可见光和红外特征的三种融合架构。(a) 各阶段都融合，(b) 在中间阶段融合，(c) 两路使用不同深度的特征。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-fusion/mfh-fusion.pptx) · [draw.io](figures/mfh-fusion/mfh-fusion.drawio) |
+| [Architecture of the Gated Fusion Strategy (GFS) module.](figures/mfh-gate/reference.png) | 模块交互图，门控融合策略用 β 控制当前阶段是否参与融合，再用 α 为候选操作分配权重，将两路特征组合为融合特征。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-gate/mfh-gate.pptx) · [draw.io](figures/mfh-gate/mfh-gate.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

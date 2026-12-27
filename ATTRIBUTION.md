@@ -1366,3 +1366,53 @@ Rui Gao, Weiwei Liu，《Model Uncertainty Quantification by Conformal Predictio
 
 **重绘改动**　保留黑红配色、三列阶段与底部汇合，省去行标题末的冒号，放宽后两列间距，将红色斜排说明改为横排。三个帽号和两处红叉均为可编辑形状。补充出处与许可。
 
+## The network architecture of LFSS.
+
+Zhixin Li, Yuheng Jia, Hui Liu, Junhui Hou，《Learning from Sample Stability for Deep Clustering》。ICML 2025 · PMLR 267, pp. 34904–34919，Fig. 3。
+
+© 2025 Zhixin Li, Yuheng Jia, Hui Liu, Junhui Hou
+
+[论文](https://proceedings.mlr.press/v267/li25am.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lfss) · [本地图条目](index.html#lfss) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三个网络、预测头、输入括号及更新图例，校正损失和输入的上下标，略调间距并补录印刷图注。补充出处与许可。
+
+## The basic notations for joint embedding architectures (JEA) in SSL.
+
+Xi Weng, Jianing An, Xudong Ma, Binhang Qi, Jie Luo, Xi Yang, Jin Song Dong, Lei Huang，《Clustering Properties of Self-Supervised Learning》。ICML 2025 · PMLR 267, pp. 66597–66616，Fig. 2。
+
+© 2025 Xi Weng, Jianing An, Xudong Ma, Binhang Qi, Jie Luo, Xi Yang, Jin Song Dong, Lei Huang
+
+[论文](https://proceedings.mlr.press/v267/weng25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#jea-notation) · [本地图条目](index.html#jea-notation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　剔除小节标题和邻近正文。恢复两路变换与变量撇号，用原生渐变矩形重建四个模块，省略编码器阴影，箭头改为吸附连接。补充出处与许可。
+
+## The neural network architecture for learning Markov blanket Section 6.1 during inference time.
+
+Yakun Wang, Leyang Wang, Song Liu, Taiji Suzuki，《Zero-Flow Encoders》。ICML 2026 · PMLR 306, pp. 130641–130664，Fig. 10。
+
+© 2026 Yakun Wang, Leyang Wang, Song Liu, Taiji Suzuki
+
+[论文](https://proceedings.mlr.press/v306/wang26ie.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#zero-flow) · [本地图条目](index.html#zero-flow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回左侧编码器名称，修正右侧 f(Y) 与两侧速度下标。保留原图的非对称连线，略调箭尖与文字宽度。补充出处与许可。
+
+## Three fusion architectures.
+
+Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo，《MFH-NAS:A Hybrid Neural Architecture Search Framework for Multimodal Fusion Object Detection》。ICML 2026 · PMLR 306, pp. 33985–33996，Fig. 1。
+
+© 2026 Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo
+
+[论文](https://proceedings.mlr.press/v306/gao26an.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mfh-fusion) · [本地图条目](index.html#mfh-fusion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　剔除标题与作者，恢复三组对照的竖排标签及阶段连线。分支使用独立连接符，统一间距和箭头。补充出处与许可。
+
+## Architecture of the Gated Fusion Strategy (GFS) module.
+
+Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo，《MFH-NAS:A Hybrid Neural Architecture Search Framework for Multimodal Fusion Object Detection》。ICML 2026 · PMLR 306, pp. 33985–33996，Fig. 3。
+
+© 2026 Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo
+
+[论文](https://proceedings.mlr.press/v306/gao26an.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mfh-gate) · [本地图条目](index.html#mfh-gate) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分离上方搜索流程与图注，仅保留图 3。重建门控开关、上下标和 15 条候选路径，统一箭头、分割线与间距。补充出处与许可。
+
