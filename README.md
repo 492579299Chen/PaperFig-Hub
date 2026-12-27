@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->91 张机制图 · 71 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->92 张机制图 · 71 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **71 篇论文中的 91 张机制图**。点击图注标题可核对论文原图。
+已收录 **71 篇论文中的 92 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -202,6 +202,7 @@
 | [Illustration of token-level attention and information flow in the theoretical model, which first performs progressive local aggregation (blue) and then carries out Earley-style global prefix parsing (green).](figures/prefix-parse/reference.png) | 算法机制图，蓝色词元由下向上逐层聚合局部信息，绿色的 P7 和 P12 查询已聚合的区间与初始状态 \[BOS\]。箭头从查询指向被关注的位置。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/zhou26at.html) | [PPTX](figures/prefix-parse/prefix-parse.pptx) · [draw.io](figures/prefix-parse/prefix-parse.drawio) |
 | [Two network architectures: master-worker and mesh networks.](figures/communication-mesh/reference.png) | 模块交互图，对比稀疏线性回归的两种通信架构。左边每个工作节点与主节点双向交换信息，右边各节点只与相连的邻居交换信息。 | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-1168.html) | [PPTX](figures/communication-mesh/communication-mesh.pptx) · [draw.io](figures/communication-mesh/communication-mesh.drawio) |
 | [Scheme of CBM (left) and CEM (right) architectures.](figures/concept-paths/reference.png) | 模型结构图，对比概念瓶颈模型与概念嵌入模型。左侧用预测概念标量生成输出。右侧从正负概念向量估计标量并构造加权向量，红色路径显示信息可经向量传给预测头。 | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1121.html) | [PPTX](figures/concept-paths/concept-paths.pptx) · [draw.io](figures/concept-paths/concept-paths.drawio) |
+| [Schematic of the memory-augmented module.](figures/takin-memory/reference.png) | 模块交互图，Takin-VC 用记忆增强模块提取目标音色条件。投影后的特征经过自注意力模块和 FiLM 层，右侧展开单个模块内的分组归一化、自注意力、卷积投影和残差相加。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-memory/takin-memory.pptx) · [draw.io](figures/takin-memory/takin-memory.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

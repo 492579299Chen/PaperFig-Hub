@@ -11305,5 +11305,135 @@ window.FIGURES = [
     "caption_title": "Scheme of CBM (left) and CEM (right) architectures.",
     "page_link": "index.html#concept-paths",
     "copyright": "© 2026 Enrico Parisini, Tapabrata Chakraborti, Chris Harbron, Ben D. MacArthur, Christopher R.S. Banerji"
+  },
+  {
+    "id": "takin-memory",
+    "name": "Schematic of the memory-augmented module.",
+    "title": "Takin-VC: Expressive Zero-Shot Voice Conversion via Adaptive Hybrid Content Encoding and Enhanced Timbre Modeling",
+    "year": 2025,
+    "authors": "Yang Yuguang, Yu Pan, Jixun Yao, Xiang Zhang, Jianhao Ye, Hongbin Zhou, Lei Xie, Lei Ma, Jianjun Zhao",
+    "edition": "ACL 2025 · Long Papers, pp. 1731–1742",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.87/",
+    "pdf": "https://aclanthology.org/2025.acl-long.87.pdf",
+    "page": 4,
+    "section": "§3.3.1 · Memory-augmented Timbre Modeling",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "沿左侧从下往上读。沿两条斜虚线定位右侧放大图，跟随归一化后的两条路径，在加号处读出合并结果。",
+    "function": "Takin-VC 用记忆增强模块提取目标音色条件。投影后的特征经过自注意力模块和 FiLM 层，右侧展开单个模块内的分组归一化、自注意力、卷积投影和残差相加。",
+    "transfer": "适合在主干旁展开重复模块。可成组替换层名称和输入输出变量，保留归一化后分出的旁路，避免跳过归一化本身。",
+    "keywords": [
+      "语音转换",
+      "Takin-VC",
+      "音色建模",
+      "分组归一化",
+      "自注意力",
+      "残差连接",
+      "局部放大"
+    ],
+    "changes": "恢复两组音色下标和 Conv1d 原文，重画放大区域与残差分支。增大求和圆和两行标签间距，调整输出箭头位置并在底部补署名。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 32,
+      "texts": 16,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/takin-memory/thumb.png",
+      "reference": "figures/takin-memory/reference.png",
+      "ppt": "figures/takin-memory/ppt.png",
+      "drawing": "figures/takin-memory/drawio.png",
+      "pptx": "figures/takin-memory/takin-memory.pptx",
+      "drawio": "figures/takin-memory/takin-memory.drawio"
+    },
+    "palette": {
+      "name": "浅绿主干与淡蓝放大区",
+      "roles": [
+        {
+          "hex": "#E1EFD8",
+          "role": "投影、FiLM 与内部处理层"
+        },
+        {
+          "hex": "#C4DFB3",
+          "role": "自注意力模块"
+        },
+        {
+          "hex": "#EDEDED",
+          "role": "主干底色"
+        },
+        {
+          "hex": "#E0F5FF",
+          "role": "放大区域"
+        },
+        {
+          "hex": "#E0ECF2",
+          "role": "放大区域与底板交叠"
+        },
+        {
+          "hex": "#6E6E6E",
+          "role": "细节框"
+        },
+        {
+          "hex": "#19191A",
+          "role": "文字与模块轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "信息流与变量"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 49.576
+        },
+        {
+          "hex": "#E1EFD8",
+          "pct": 15.999
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 11.502
+        },
+        {
+          "hex": "#C4DFB3",
+          "pct": 4.592
+        },
+        {
+          "hex": "#E0F5FF",
+          "pct": 2.781
+        },
+        {
+          "hex": "#E0EFD7",
+          "pct": 2.626
+        },
+        {
+          "hex": "#E0ECF2",
+          "pct": 2.592
+        },
+        {
+          "hex": "#19191A",
+          "pct": 0.369
+        },
+        {
+          "hex": "#6E6E6E",
+          "pct": 0.33
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.282
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Schematic of the memory-augmented module.",
+    "page_link": "index.html#takin-memory",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   }
 ];

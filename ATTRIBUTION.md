@@ -936,3 +936,13 @@ Enrico Parisini, Tapabrata Chakraborti, Chris Harbron, Ben D. MacArthur, Christo
 
 **重绘改动**　恢复两个梯形编码器、正负概念向量与上下两路 MLP。预测头的共用入口分开，避免箭头重合。省略支路保留短线，变量和上下标分件组合。红色说明采用统一字体。补充出处与许可。
 
+## Schematic of the memory-augmented module.
+
+Yang Yuguang, Yu Pan, Jixun Yao, Xiang Zhang, Jianhao Ye, Hongbin Zhou, Lei Xie, Lei Ma, Jianjun Zhao，《Takin-VC: Expressive Zero-Shot Voice Conversion via Adaptive Hybrid Content Encoding and Enhanced Timbre Modeling》。ACL 2025 · Long Papers, pp. 1731–1742，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.87/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#takin-memory) · [本地图条目](index.html#takin-memory) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两组音色下标和 Conv1d 原文，重画放大区域与残差分支。增大求和圆和两行标签间距，调整输出箭头位置并在底部补署名。补充出处与许可。
+

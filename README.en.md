@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->91 diagrams · 71 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->92 diagrams · 71 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**91 diagrams from 71 papers.** Select a caption to view the original figure.
+**92 diagrams from 71 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -201,6 +201,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustration of token-level attention and information flow in the theoretical model, which first performs progressive local aggregation (blue) and then carries out Earley-style global prefix parsing (green).](figures/prefix-parse/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/zhou26at.html) | [PPTX](figures/prefix-parse/prefix-parse.pptx) · [draw.io](figures/prefix-parse/prefix-parse.drawio) |
 | [Two network architectures: master-worker and mesh networks.](figures/communication-mesh/reference.png) | Module interaction | [JMLR 2025 · Fig. 1](https://www.jmlr.org/papers/v26/23-1168.html) | [PPTX](figures/communication-mesh/communication-mesh.pptx) · [draw.io](figures/communication-mesh/communication-mesh.drawio) |
 | [Scheme of CBM (left) and CEM (right) architectures.](figures/concept-paths/reference.png) | Model architecture | [JMLR 2026 · Fig. 1](https://www.jmlr.org/papers/v27/25-1121.html) | [PPTX](figures/concept-paths/concept-paths.pptx) · [draw.io](figures/concept-paths/concept-paths.drawio) |
+| [Schematic of the memory-augmented module.](figures/takin-memory/reference.png) | Module interaction | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.87/) | [PPTX](figures/takin-memory/takin-memory.pptx) · [draw.io](figures/takin-memory/takin-memory.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
