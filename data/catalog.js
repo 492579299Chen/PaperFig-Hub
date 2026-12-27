@@ -15806,5 +15806,354 @@ window.FIGURES = [
     "caption_title": "Workflow for extraction, calibration, and testing of the stopping rule.",
     "page_link": "index.html#stopping-science",
     "copyright": "© 2026 Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanwi Mallick, Edgar Dobriban"
+  },
+  {
+    "id": "vjepa",
+    "name": "VJEPA architecture.",
+    "title": "VJEPA: Variational Joint Embedding Predictive Architectures as Probabilistic World Models",
+    "year": 2026,
+    "authors": "Yongchao Huang",
+    "edition": "ICML 2026 · PMLR 306, pp. 47703–47731",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26ba.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26ba/huang26ba.pdf",
+    "page": 3,
+    "section": "VJEPA · Fig. 1, p. 3",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从底部两个圆形输入向上读。左侧编码结果接概率预测器，右侧目标分布分别接采样和蓝色正则项。",
+    "function": "从历史上下文估计目标隐变量的分布。采样支路汇入负对数似然，目标分布另接 KL 正则项。",
+    "transfer": "用两个分支区分上下文与训练目标。公式按可编辑文本分组，移动模块时选中组，红色汇合点随预测器移动。",
+    "keywords": [
+      "VJEPA",
+      "概率世界模型",
+      "联合嵌入",
+      "目标编码器",
+      "负对数似然",
+      "KL 正则"
+    ],
+    "changes": "剔除顶部两行正文。恢复条件符、下标、采样汇合点与蓝色折线。图内保留 θ′，图注保留原印刷的 θ̄。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 69,
+      "texts": 57,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/vjepa/thumb.png",
+      "reference": "figures/vjepa/reference.png",
+      "ppt": "figures/vjepa/ppt.png",
+      "drawing": "figures/vjepa/drawio.png",
+      "pptx": "figures/vjepa/vjepa.pptx",
+      "drawio": "figures/vjepa/vjepa.drawio"
+    },
+    "palette": {
+      "name": "红色似然与蓝色正则",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "变量、模块文字与主路径"
+        },
+        {
+          "hex": "#828282",
+          "role": "编码器与变量边框"
+        },
+        {
+          "hex": "#CC0000",
+          "role": "负对数似然"
+        },
+        {
+          "hex": "#0000CC",
+          "role": "KL 正则项"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.759
+        },
+        {
+          "hex": "#CC0000",
+          "pct": 0.174
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.168
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.148
+        },
+        {
+          "hex": "#858585",
+          "pct": 0.122
+        },
+        {
+          "hex": "#828282",
+          "pct": 0.117
+        },
+        {
+          "hex": "#B0B0B0",
+          "pct": 0.108
+        },
+        {
+          "hex": "#ACACAC",
+          "pct": 0.107
+        },
+        {
+          "hex": "#0000CC",
+          "pct": 0.105
+        },
+        {
+          "hex": "#F8F8F8",
+          "pct": 0.094
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "VJEPA architecture.",
+    "page_link": "index.html#vjepa",
+    "copyright": "© 2026 Yongchao Huang"
+  },
+  {
+    "id": "bjepa",
+    "name": "BJEPA Architecture.",
+    "title": "VJEPA: Variational Joint Embedding Predictive Architectures as Probabilistic World Models",
+    "year": 2026,
+    "authors": "Yongchao Huang",
+    "edition": "ICML 2026 · PMLR 306, pp. 47703–47731",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26ba.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26ba/huang26ba.pdf",
+    "page": 7,
+    "section": "BJEPA · Fig. 2, p. 7",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左、中两支汇入 Product of Experts，向上经后验预测和推断得到估计值。右侧虚线把训练目标送至顶端匹配框。",
+    "function": "将似然与先验按专家乘积合并，用后验推断目标隐变量。训练目标只沿右侧红色虚线进入匹配损失。",
+    "transfer": "可将先验分支改成任务约束。保留预测值上方的帽号和右侧虚线，区分推断路径与训练目标。",
+    "keywords": [
+      "BJEPA",
+      "贝叶斯推断",
+      "专家乘积",
+      "先验",
+      "似然",
+      "后验预测",
+      "目标匹配"
+    ],
+    "changes": "去掉页眉线，恢复三个输入、两条专家支路、带帽预测值与两段红色虚线。匹配框按原图保留 VJEPA Loss。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 87,
+      "texts": 70,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bjepa/thumb.png",
+      "reference": "figures/bjepa/reference.png",
+      "ppt": "figures/bjepa/ppt.png",
+      "drawing": "figures/bjepa/drawio.png",
+      "pptx": "figures/bjepa/bjepa.pptx",
+      "drawio": "figures/bjepa/bjepa.drawio"
+    },
+    "palette": {
+      "name": "黑色推断与红色训练匹配",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "变量、模块文字与主路径"
+        },
+        {
+          "hex": "#828282",
+          "role": "编码器与变量边框"
+        },
+        {
+          "hex": "#CC0000",
+          "role": "训练匹配与损失"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模块底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.986
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.254
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 0.103
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.101
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.098
+        },
+        {
+          "hex": "#DADADA",
+          "pct": 0.087
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.08
+        },
+        {
+          "hex": "#7C7C7C",
+          "pct": 0.079
+        },
+        {
+          "hex": "#929292",
+          "pct": 0.078
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.078
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "BJEPA Architecture.",
+    "page_link": "index.html#bjepa",
+    "copyright": "© 2026 Yongchao Huang"
+  },
+  {
+    "id": "linconlayer",
+    "name": "Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).",
+    "title": "Design Linear Constrained Neural Layers with Implicit Convex Optimization",
+    "year": 2026,
+    "authors": "Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi",
+    "edition": "ICML 2026 · PMLR 306, pp. 143861–143885",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/yan26m.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yan26m/yan26m.pdf",
+    "page": 4,
+    "section": "§2 · Fig. 1, p. 4",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左向右读主流程。上方的 KL 散度、欧氏距离等选项指向 LinConLayer，框内列出 BLCNet 与 GLCNet。",
+    "function": "说明如何将神经网络的无约束输出 y 经线性约束层变成满足约束的输出 x。上方列出线性条件与可选距离。",
+    "transfer": "可替换输入、约束条件和两个网络名。需要改公式时单独选择指数 y 或范数下标 2。移动整组时保留箭头端点。",
+    "keywords": [
+      "LinConLayer",
+      "线性约束",
+      "神经网络",
+      "KL 散度",
+      "欧氏距离",
+      "BLCNet",
+      "GLCNet"
+    ],
+    "changes": "去页眉线，将网络标签移到节点上方，渐变改为浅色填充，空心箭头改成可连接实线。恢复上标、下标及切角输出框。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 85,
+      "texts": 25,
+      "drawio_edges": 28,
+      "ppt_attached": 28,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/linconlayer/thumb.png",
+      "reference": "figures/linconlayer/reference.png",
+      "ppt": "figures/linconlayer/ppt.png",
+      "drawing": "figures/linconlayer/drawio.png",
+      "pptx": "figures/linconlayer/linconlayer.pptx",
+      "drawio": "figures/linconlayer/linconlayer.drawio"
+    },
+    "palette": {
+      "name": "浅蓝约束与粉色输出",
+      "roles": [
+        {
+          "hex": "#DCEAF7",
+          "role": "问题输入"
+        },
+        {
+          "hex": "#F2CFEE",
+          "role": "约束前与约束后输出"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "线性约束层"
+        },
+        {
+          "hex": "#CAEEFB",
+          "role": "线性约束与可选距离"
+        },
+        {
+          "hex": "#042433",
+          "role": "主流程与条件输入"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和数学符号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 64.63
+        },
+        {
+          "hex": "#CAEEFB",
+          "pct": 10.629
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 6.402
+        },
+        {
+          "hex": "#F2CFEE",
+          "pct": 5.288
+        },
+        {
+          "hex": "#DCEAF7",
+          "pct": 1.955
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.606
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 1.406
+        },
+        {
+          "hex": "#999999",
+          "pct": 1.27
+        },
+        {
+          "hex": "#042433",
+          "pct": 0.504
+        },
+        {
+          "hex": "#BFBFBF",
+          "pct": 0.407
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).",
+    "page_link": "index.html#linconlayer",
+    "copyright": "© 2026 Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi"
   }
 ];

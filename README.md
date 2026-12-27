@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->129 张机制图 · 99 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->132 张机制图 · 101 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **99 篇论文中的 129 张机制图**。点击图注标题可核对论文原图。
+已收录 **101 篇论文中的 132 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -240,6 +240,9 @@
 | [Schematic comparison of training pipelines.](figures/solver-free/reference.png) | 训练流程图，对比三种预测后优化的训练方式。中栏先变换数据分布，再训练预测模型。右栏把优化求解器放在训练回路中。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wan26i.html) | [PPTX](figures/solver-free/solver-free.pptx) · [draw.io](figures/solver-free/solver-free.drawio) |
 | [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-math/reference.png) | 技术路线图，用 GSM8K 训练集提取不确定性关键词，在校准集确定早停规则，最后在四个数据集上评测。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-math/stopping-math.pptx) · [draw.io](figures/stopping-math/stopping-math.drawio) |
 | [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-science/reference.png) | 技术路线图，用 GSM8K 提取关键词并校准早停规则，在 GPQA 测试集和 HLE 上评估科学推理表现。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-science/stopping-science.pptx) · [draw.io](figures/stopping-science/stopping-science.drawio) |
+| [VJEPA architecture.](figures/vjepa/reference.png) | 模型结构图，从历史上下文估计目标隐变量的分布。采样支路汇入负对数似然，目标分布另接 KL 正则项。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/vjepa/vjepa.pptx) · [draw.io](figures/vjepa/vjepa.drawio) |
+| [BJEPA Architecture.](figures/bjepa/reference.png) | 模型结构图，将似然与先验按专家乘积合并，用后验推断目标隐变量。训练目标只沿右侧红色虚线进入匹配损失。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/bjepa/bjepa.pptx) · [draw.io](figures/bjepa/bjepa.drawio) |
+| [Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).](figures/linconlayer/reference.png) | 模型结构图，说明如何将神经网络的无约束输出 y 经线性约束层变成满足约束的输出 x。上方列出线性条件与可选距离。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yan26m.html) | [PPTX](figures/linconlayer/linconlayer.pptx) · [draw.io](figures/linconlayer/linconlayer.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -1316,3 +1316,33 @@ Yangxinyu Xie, Tao Wang, Soham Mallick, Yan Sun, Georgy Noarov, Mengxin Yu, Tanw
 
 **重绘改动**　恢复三个等宽模块、两个连接符以及两个独立文本行。去掉黑色底框，用五层可编辑灰色圆角矩形近似原投影。补充出处与许可。
 
+## VJEPA architecture.
+
+Yongchao Huang，《VJEPA: Variational Joint Embedding Predictive Architectures as Probabilistic World Models》。ICML 2026 · PMLR 306, pp. 47703–47731，Fig. 1。
+
+© 2026 Yongchao Huang
+
+[论文](https://proceedings.mlr.press/v306/huang26ba.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#vjepa) · [本地图条目](index.html#vjepa) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　剔除顶部两行正文。恢复条件符、下标、采样汇合点与蓝色折线。图内保留 θ′，图注保留原印刷的 θ̄。补充出处与许可。
+
+## BJEPA Architecture.
+
+Yongchao Huang，《VJEPA: Variational Joint Embedding Predictive Architectures as Probabilistic World Models》。ICML 2026 · PMLR 306, pp. 47703–47731，Fig. 2。
+
+© 2026 Yongchao Huang
+
+[论文](https://proceedings.mlr.press/v306/huang26ba.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bjepa) · [本地图条目](index.html#bjepa) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉线，恢复三个输入、两条专家支路、带帽预测值与两段红色虚线。匹配框按原图保留 VJEPA Loss。补充出处与许可。
+
+## Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).
+
+Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi，《Design Linear Constrained Neural Layers with Implicit Convex Optimization》。ICML 2026 · PMLR 306, pp. 143861–143885，Fig. 1。
+
+© 2026 Junchi Yan, Jiaxi Liu, Yihui Tu, Fangyuan Zhou, Wenzheng Pan, Zhongteng Gui, Liangliang Shi
+
+[论文](https://proceedings.mlr.press/v306/yan26m.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#linconlayer) · [本地图条目](index.html#linconlayer) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去页眉线，将网络标签移到节点上方，渐变改为浅色填充，空心箭头改成可连接实线。恢复上标、下标及切角输出框。补充出处与许可。
+

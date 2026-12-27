@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->129 diagrams · 99 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->132 diagrams · 101 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**129 diagrams from 99 papers.** Select a caption to view the original figure.
+**132 diagrams from 101 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -239,6 +239,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Schematic comparison of training pipelines.](figures/solver-free/reference.png) | Training workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wan26i.html) | [PPTX](figures/solver-free/solver-free.pptx) · [draw.io](figures/solver-free/solver-free.drawio) |
 | [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-math/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-math/stopping-math.pptx) · [draw.io](figures/stopping-math/stopping-math.drawio) |
 | [Workflow for extraction, calibration, and testing of the stopping rule.](figures/stopping-science/reference.png) | Technical workflow | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/xie26z.html) | [PPTX](figures/stopping-science/stopping-science.pptx) · [draw.io](figures/stopping-science/stopping-science.drawio) |
+| [VJEPA architecture.](figures/vjepa/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/vjepa/vjepa.pptx) · [draw.io](figures/vjepa/vjepa.drawio) |
+| [BJEPA Architecture.](figures/bjepa/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/huang26ba.html) | [PPTX](figures/bjepa/bjepa.pptx) · [draw.io](figures/bjepa/bjepa.drawio) |
+| [Pipeline: i) binary positive linear constraint version (BLC) and ii) general version (GLC).](figures/linconlayer/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yan26m.html) | [PPTX](figures/linconlayer/linconlayer.pptx) · [draw.io](figures/linconlayer/linconlayer.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
