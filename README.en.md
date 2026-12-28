@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->179 diagrams · 145 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->192 diagrams · 158 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**179 diagrams from 145 papers.** Select a caption to view the original figure.
+**192 diagrams from 158 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -289,6 +289,19 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The overall architecture of Dynamic Fractal Mamba (DF-Mamba).](figures/fractal-flow/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/fang26p.html) | [PPTX](figures/fractal-flow/fractal-flow.pptx) · [draw.io](figures/fractal-flow/fractal-flow.drawio) |
 | [The architecture of the Cross-Modal Alignment Module (CAM).](figures/cam-alignment/reference.png) | Module interaction | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/qi26l.html) | [PPTX](figures/cam-alignment/cam-alignment.pptx) · [draw.io](figures/cam-alignment/cam-alignment.drawio) |
 | [A representative pipeline in modern LLM tokenization.](figures/bpe-pipeline/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/jiang26l.html) | [PPTX](figures/bpe-pipeline/bpe-pipeline.pptx) · [draw.io](figures/bpe-pipeline/bpe-pipeline.drawio) |
+| [Decoupled Self-Cross Attention.](figures/dual-attention/reference.png) | Module interaction | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/jang26f.html) | [PPTX](figures/dual-attention/dual-attention.pptx) · [draw.io](figures/dual-attention/dual-attention.drawio) |
+| [Attention normalization variants.](figures/norm-paths/reference.png) | Model architecture | [ICML 2026 · Fig. 11](https://proceedings.mlr.press/v306/choy26a.html) | [PPTX](figures/norm-paths/norm-paths.pptx) · [draw.io](figures/norm-paths/norm-paths.drawio) |
+| [Complete recurrent architecture.](figures/iru-policy/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/ghugare26a.html) | [PPTX](figures/iru-policy/iru-policy.pptx) · [draw.io](figures/iru-policy/iru-policy.drawio) |
+| [Architecture of boundary predictor, consisting of a shared encoder, a feature fusion layer, and an MLP.](figures/boundary-predictor/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/xiong26q.html) | [PPTX](figures/boundary-predictor/boundary-predictor.pptx) · [draw.io](figures/boundary-predictor/boundary-predictor.drawio) |
+| [MOSAIC System design.](figures/mosaic-policy/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/agarwal26e.html) | [PPTX](figures/mosaic-policy/mosaic-policy.pptx) · [draw.io](figures/mosaic-policy/mosaic-policy.drawio) |
+| [Overview of study.](figures/multimodal-pretraining/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/tong26c.html) | [PPTX](figures/multimodal-pretraining/multimodal-pretraining.pptx) · [draw.io](figures/multimodal-pretraining/multimodal-pretraining.drawio) |
+| [Map-in-the-Loop Architecture.](figures/map-policy/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/lian26c.html) | [PPTX](figures/map-policy/map-policy.pptx) · [draw.io](figures/map-policy/map-policy.drawio) |
+| [Modified Transformer architecture with downward connections (orange arrows) from higher to lower decoder layers.](figures/turbo-connection/reference.png) | Module interaction | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/mohan26b.html) | [PPTX](figures/turbo-connection/turbo-connection.pptx) · [draw.io](figures/turbo-connection/turbo-connection.drawio) |
+| [DAPPr pipeline.](figures/dappr-pipeline/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ni26b.html) | [PPTX](figures/dappr-pipeline/dappr-pipeline.pptx) · [draw.io](figures/dappr-pipeline/dappr-pipeline.drawio) |
+| [The detailed structures of (a) Multi-Kernel Perception Token Mixing (MK-PTM), (b) Latent Window Interaction Module (LWIM), and (c) Hierarchical Multi-Granularity Spatially-Shifted Attention (HM-SSA).](figures/spatial-mixers/reference.png) | Module interaction | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/han26c.html) | [PPTX](figures/spatial-mixers/spatial-mixers.pptx) · [draw.io](figures/spatial-mixers/spatial-mixers.drawio) |
+| [The SleepLM architecture, pretraining objectives, and variants.](figures/sleep-objectives/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26at.html) | [PPTX](figures/sleep-objectives/sleep-objectives.pptx) · [draw.io](figures/sleep-objectives/sleep-objectives.drawio) |
+| [Architecture of ReToken/MoRT.](figures/token-modulation/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yang26cj.html) | [PPTX](figures/token-modulation/token-modulation.pptx) · [draw.io](figures/token-modulation/token-modulation.drawio) |
+| [Overview of the Stochastic Attention Noise Injection (SANI) module with recursive RecRAN and non-recursive NoRAN branches for feature-space noise injection.](figures/sani-branches/reference.png) | Module interaction | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/dhar26a.html) | [PPTX](figures/sani-branches/sani-branches.pptx) · [draw.io](figures/sani-branches/sani-branches.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

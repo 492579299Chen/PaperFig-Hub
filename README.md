@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->179 张机制图 · 145 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->192 张机制图 · 158 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **145 篇论文中的 179 张机制图**。点击图注标题可核对论文原图。
+已收录 **158 篇论文中的 192 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -290,6 +290,19 @@
 | [The overall architecture of Dynamic Fractal Mamba (DF-Mamba).](figures/fractal-flow/reference.png) | 模型结构图，DF-Mamba 逐级放大时间步长并提取局部特征。由最粗层逐级反演尺度，最后将全局上下文和第 0 层特征送入门控融合。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/fang26p.html) | [PPTX](figures/fractal-flow/fractal-flow.pptx) · [draw.io](figures/fractal-flow/fractal-flow.drawio) |
 | [The architecture of the Cross-Modal Alignment Module (CAM).](figures/cam-alignment/reference.png) | 模块交互图，近红外和热红外序列拼接后提供键和值，RGB 序列提供查询。多头交叉注意力对齐三路信息，产生 RGB 模态的表示。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/qi26l.html) | [PPTX](figures/cam-alignment/cam-alignment.pptx) · [draw.io](figures/cam-alignment/cam-alignment.drawio) |
 | [A representative pipeline in modern LLM tokenization.](figures/bpe-pipeline/reference.png) | 技术路线图，展示常见语言模型的分词预处理顺序。论文的增量方法针对最后的逐块 BPE 环节。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/jiang26l.html) | [PPTX](figures/bpe-pipeline/bpe-pipeline.pptx) · [draw.io](figures/bpe-pipeline/bpe-pipeline.drawio) |
+| [Decoupled Self-Cross Attention.](figures/dual-attention/reference.png) | 模块交互图，视频与射线分支各自执行自注意力，再以本分支的查询匹配另一分支的键和值。前馈层的结果与分支输入相加。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/jang26f.html) | [PPTX](figures/dual-attention/dual-attention.pptx) · [draw.io](figures/dual-attention/dual-attention.drawio) |
+| [Attention normalization variants.](figures/norm-paths/reference.png) | 模型结构图，比较三种归一化顺序。Default 从归一化后的值引出残差，PreNorm 从归一化之前引出残差，PostNorm 在残差相加后归一化。 | [ICML 2026 · Fig. 11](https://proceedings.mlr.press/v306/choy26a.html) | [PPTX](figures/norm-paths/norm-paths.pptx) · [draw.io](figures/norm-paths/norm-paths.drawio) |
+| [Complete recurrent architecture.](figures/iru-policy/reference.png) | 模型结构图，输入经过线性层和层归一化，插值循环单元反复更新状态。最终状态经过双曲正切和线性层，用于预测动作与价值。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/ghugare26a.html) | [PPTX](figures/iru-policy/iru-policy.pptx) · [draw.io](figures/iru-policy/iru-policy.drawio) |
+| [Architecture of boundary predictor, consisting of a shared encoder, a feature fusion layer, and an MLP.](figures/boundary-predictor/reference.png) | 模型结构图，候选位置两侧的键向量分别经过共享编码器和池化。多层感知机根据融合特征预测分块边界概率。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/xiong26q.html) | [PPTX](figures/boundary-predictor/boundary-predictor.pptx) · [draw.io](figures/boundary-predictor/boundary-predictor.drawio) |
+| [MOSAIC System design.](figures/mosaic-policy/reference.png) | 技术路线图，策略模型按任务与工具生成多条轨迹。语言模型逐对比较轨迹，行得分汇总后形成组优势，供策略更新。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/agarwal26e.html) | [PPTX](figures/mosaic-policy/mosaic-policy.pptx) · [draw.io](figures/mosaic-policy/mosaic-policy.drawio) |
+| [Overview of study.](figures/multimodal-pretraining/reference.png) | 模型结构图，文本分词器与视觉编码器接入同一自回归模型，分别预测下一个文本词元和视觉状态。下排概括五个研究维度。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/tong26c.html) | [PPTX](figures/multimodal-pretraining/multimodal-pretraining.pptx) · [draw.io](figures/multimodal-pretraining/multimodal-pretraining.drawio) |
+| [Map-in-the-Loop Architecture.](figures/map-policy/reference.png) | 模型结构图，比较三种视觉语言导航策略。任务驱动策略让指令和观测共同参与地图生成，并将训练梯度传回地图模块。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/lian26c.html) | [PPTX](figures/map-policy/map-policy.pptx) · [draw.io](figures/map-policy/map-policy.drawio) |
+| [Modified Transformer architecture with downward connections (orange arrows) from higher to lower decoder layers.](figures/turbo-connection/reference.png) | 模块交互图，三个解码步依次生成下一词元。橙色斜线将上一步的高层表示传到下一步的低层。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/mohan26b.html) | [PPTX](figures/turbo-connection/turbo-connection.pptx) · [draw.io](figures/turbo-connection/turbo-connection.drawio) |
+| [DAPPr pipeline.](figures/dappr-pipeline/reference.png) | 技术路线图，网络得到 logits，经过 softplus 加一得到每个分量大于一的狄利克雷参数，再用于式（17）的损失。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ni26b.html) | [PPTX](figures/dappr-pipeline/dappr-pipeline.pptx) · [draw.io](figures/dappr-pipeline/dappr-pipeline.drawio) |
+| [The detailed structures of (a) Multi-Kernel Perception Token Mixing (MK-PTM), (b) Latent Window Interaction Module (LWIM), and (c) Hierarchical Multi-Granularity Spatially-Shifted Attention (HM-SSA).](figures/spatial-mixers/reference.png) | 模块交互图，三种模块分别从局部卷积、窗口交互和分层移位注意力提取信息。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/han26c.html) | [PPTX](figures/spatial-mixers/spatial-mixers.pptx) · [draw.io](figures/spatial-mixers/spatial-mixers.drawio) |
+| [The SleepLM architecture, pretraining objectives, and variants.](figures/sleep-objectives/reference.png) | 模型结构图，SleepLM 的信号和文本编码器联合支持重建、对比学习与描述生成。不同的目标组合形成三种变体。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26at.html) | [PPTX](figures/sleep-objectives/sleep-objectives.pptx) · [draw.io](figures/sleep-objectives/sleep-objectives.drawio) |
+| [Architecture of ReToken/MoRT.](figures/token-modulation/reference.png) | 模型结构图，ReToken 查表产生乘性门控。MoRT 用路由器选择多个调制向量，经加权和归一化后送入残差支路。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yang26cj.html) | [PPTX](figures/token-modulation/token-modulation.pptx) · [draw.io](figures/token-modulation/token-modulation.drawio) |
+| [Overview of the Stochastic Attention Noise Injection (SANI) module with recursive RecRAN and non-recursive NoRAN branches for feature-space noise injection.](figures/sani-branches/reference.png) | 模块交互图，SANI 将递归与非递归支路得到的差值加权，归一化后把注意力噪声加入原表示。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/dhar26a.html) | [PPTX](figures/sani-branches/sani-branches.pptx) · [draw.io](figures/sani-branches/sani-branches.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

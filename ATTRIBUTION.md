@@ -1816,3 +1816,133 @@ Shenghu Jiang, Ruihao Gong，《Incremental BPE Tokenization》。ICML 2026 · P
 
 **重绘改动**　重新排布四行八个步骤，补回三处可编辑跨行箭头，突出最后一步，修正图注断词。补充出处与许可。
 
+## Decoupled Self-Cross Attention.
+
+Wonbong Jang, Shikun Liu, Soubhik Sanyal, Juan Camilo Perez, Kam Woh Ng, Sanskar Agrawal, Juan-Manuel Perez-Rua, Yiannis Douratsos, Tao Xiang，《Rays as Pixels: Learning A Joint Distribution of Videos and Camera Trajectories》。ICML 2026 · PMLR 306, pp. 50718–50731，Fig. 4。
+
+© 2026 Wonbong Jang, Shikun Liu, Soubhik Sanyal, Juan Camilo Perez, Kam Woh Ng, Sanskar Agrawal, Juan-Manuel Perez-Rua, Yiannis Douratsos, Tao Xiang
+
+[论文](https://proceedings.mlr.press/v306/jang26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dual-attention) · [本地图条目](index.html#dual-attention) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉，重建双行自注意力与交叉注意力，移入角标，复原两条残差和分隔虚线，按原页补全截断图注。补充出处与许可。
+
+## Attention normalization variants.
+
+Chris Choy, Junha Lee, Chunghyun Park, Minsu Cho, Jan Kautz，《SpaCeFormer: Fast Proposal-Free Open-Vocabulary 3D Instance Segmentation》。ICML 2026 · PMLR 306, pp. 20625–20659，Fig. 11。
+
+© 2026 Chris Choy, Junha Lee, Chunghyun Park, Minsu Cho, Jan Kautz
+
+[论文](https://proceedings.mlr.press/v306/choy26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#norm-paths) · [本地图条目](index.html#norm-paths) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉，将三列共十八个节点分别分组，拉开相邻的旁路线和箭头，恢复六条有向残差连接。补充出处与许可。
+
+## Complete recurrent architecture.
+
+Raj Ghugare, Michał Bortkiewicz, Alicja Ziarko, Benjamin Eysenbach，《On the Role of Computation in Reinforcement Learning》。ICML 2026 · PMLR 306, pp. 34884–34898，Fig. 1。
+
+© 2026 Raj Ghugare, Michał Bortkiewicz, Alicja Ziarko, Benjamin Eysenbach
+
+[论文](https://proceedings.mlr.press/v306/ghugare26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#iru-policy) · [本地图条目](index.html#iru-policy) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　复原状态记号和双端箭头、调整读出层间距，将动作和价值分开编组。合并原图注中的跨行断词。补充出处与许可。
+
+## Architecture of boundary predictor, consisting of a shared encoder, a feature fusion layer, and an MLP.
+
+Siheng Xiong, Joe Zou, Faramarz Fekri, Yae Jee Cho，《Long-Context Modeling with Dynamic Hierarchical Sparse Attention for Memory-Constrained LLM Inference》。ICML 2026 · PMLR 306, pp. 140587–140612，Fig. 4。
+
+© 2026 Siheng Xiong, Joe Zou, Faramarz Fekri, Yae Jee Cho
+
+[论文](https://proceedings.mlr.press/v306/xiong26q.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#boundary-predictor) · [本地图条目](index.html#boundary-predictor) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉，重排两侧窗口索引和表示下标，按原文复原共享编码器虚框、池化、汇合线与概率式。补充出处与许可。
+
+## MOSAIC System design.
+
+Aradhye Agarwal, Gurdit Siyan, Yash Pandya, Joykirat Singh, Akshay Nambi, Ahmed Hassan Awadallah，《Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use》。ICML 2026 · PMLR 306, pp. 900–921，Fig. 2。
+
+© 2026 Aradhye Agarwal, Gurdit Siyan, Yash Pandya, Joykirat Singh, Akshay Nambi, Ahmed Hassan Awadallah
+
+[论文](https://proceedings.mlr.press/v306/agarwal26e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mosaic-policy) · [本地图条目](index.html#mosaic-policy) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排轨迹色块、偏好格和合计列，恢复组优势到策略的反馈。行标按原图转录。补充出处与许可。
+
+## Overview of study.
+
+Shengbang Tong, David Fan, John Nguyen, Ellis L Brown Ii, Gaoyue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Rob Fergus, Naila Murray, Marjan Ghazvininejad, Mike Lewis, Nicolas Ballas, Amir Bar, Michael Rabbat, Jakob Verbeek, Luke Zettlemoyer, Koustuv Sinha, Yann Lecun, Saining Xie，《Beyond Language Modeling: An Exploration of Multimodal Pretraining》。ICML 2026 · PMLR 306, pp. 121519–121546，Fig. 1。
+
+© 2026 Shengbang Tong, David Fan, John Nguyen, Ellis L Brown Ii, Gaoyue Zhou, Shengyi Qian, Boyang Zheng, Théophane Vallaeys, Rob Fergus, Naila Murray, Marjan Ghazvininejad, Mike Lewis, Nicolas Ballas, Amir Bar, Michael Rabbat, Jakob Verbeek, Luke Zettlemoyer, Koustuv Sinha, Yann Lecun, Saining Xie
+
+[论文](https://proceedings.mlr.press/v306/tong26c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#multimodal-pretraining) · [本地图条目](index.html#multimodal-pretraining) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉线，拆分输入和目标，校正共享模型、虚框与底栏间距。底栏箭头改用独立色带和连接线。补充出处与许可。
+
+## Map-in-the-Loop Architecture.
+
+Guoxin Lian, Shuo Wang, Yucheng Wang, Yongcai Wang, Maiyue Chen, Kaihui Wang, Bo Zhang, Zhizhong Su, Deying Li, Zhaoxin Fan，《MapDream: Task-Driven Map Learning for Vision-Language Navigation》。ICML 2026 · PMLR 306, pp. 72966–72976，Fig. 1。
+
+© 2026 Guoxin Lian, Shuo Wang, Yucheng Wang, Yongcai Wang, Maiyue Chen, Kaihui Wang, Bo Zhang, Zhizhong Su, Deying Li, Zhaoxin Fan
+
+[论文](https://proceedings.mlr.press/v306/lian26c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#map-policy) · [本地图条目](index.html#map-policy) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除作者行，重建三列动作回路、地图分支及五条红色梯度箭头。弧形转角改用直角。补充出处与许可。
+
+## Modified Transformer architecture with downward connections (orange arrows) from higher to lower decoder layers.
+
+Tang Mohan, Sidi Lu，《Turbo Connection: Reasoning as Information Flow from Higher to Lower Layers》。ICML 2026 · PMLR 306, pp. 89796–89815，Fig. 1。
+
+© 2026 Tang Mohan, Sidi Lu
+
+[论文](https://proceedings.mlr.press/v306/mohan26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#turbo-connection) · [本地图条目](index.html#turbo-connection) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三列词元、两级输出、层间虚线和橙色连线，合并题注断词。补充出处与许可。
+
+## DAPPr pipeline.
+
+Yao Ni, Jeremie Houssineau, Yew-Soon Ong, Piotr Koniusz，《Possibilistic Predictive Uncertainty for Deep Learning》。ICML 2026 · PMLR 306, pp. 92925–92944，Fig. 3。
+
+© 2026 Yao Ni, Jeremie Houssineau, Yew-Soon Ong, Piotr Koniusz
+
+[论文](https://proceedings.mlr.press/v306/ni26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dappr-pipeline) · [本地图条目](index.html#dappr-pipeline) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　清除误入的结果表，按原页恢复单行流程、可编辑梯形和分离的公式下标。补充出处与许可。
+
+## The detailed structures of (a) Multi-Kernel Perception Token Mixing (MK-PTM), (b) Latent Window Interaction Module (LWIM), and (c) Hierarchical Multi-Granularity Spatially-Shifted Attention (HM-SSA).
+
+Xian-Hua Han，《Bridging Local–Global Dissonance: Learning from Compressive Measurements for Hyperspectral Reconstruction》。ICML 2026 · PMLR 306, pp. 39603–39621，Fig. 2。
+
+© 2026 Xian-Hua Han
+
+[论文](https://proceedings.mlr.press/v306/han26c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spatial-mixers) · [本地图条目](index.html#spatial-mixers) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排三列字号，单列分数、上下标和竖排掩码标签，恢复两路卷积汇合。补充出处与许可。
+
+## The SleepLM architecture, pretraining objectives, and variants.
+
+Zongzhe Xu, Zitao Shuai, Eideen Mozaffari, Ravi Shankar Aysola, Rajesh Kumar, Yuzhe Yang，《SleepLM: Natural-Language Intelligence for Human Sleep》。ICML 2026 · PMLR 306, pp. 141707–141738，Fig. 3。
+
+© 2026 Zongzhe Xu, Zitao Shuai, Eideen Mozaffari, Ravi Shankar Aysola, Rajesh Kumar, Yuzhe Yang
+
+[论文](https://proceedings.mlr.press/v306/xu26at.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sleep-objectives) · [本地图条目](index.html#sleep-objectives) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两处竖排标注、各行词元和四种目标组合。交叉注意力用折线，训练目标上方的分支改用直线。补充出处与许可。
+
+## Architecture of ReToken/MoRT.
+
+Yebin Yang, Huaijin Wu, Jingtao Han, Yu Wang, Xiaohan Qin, Jingzhi Wang, Debing Zhang, Junchi Yan，《Inner-layer Token Self-modulation as Another Scaling Axis for LLMs》。ICML 2026 · PMLR 306, pp. 146383–146402，Fig. 1。
+
+© 2026 Yebin Yang, Huaijin Wu, Jingtao Han, Yu Wang, Xiaohan Qin, Jingzhi Wang, Debing Zhang, Junchi Yan
+
+[论文](https://proceedings.mlr.press/v306/yang26cj.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#token-modulation) · [本地图条目](index.html#token-modulation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补齐门控和残差旁路，将放大示意改为绿色引线。用折线和分段虚线区分选中项与对应权重。补充出处与许可。
+
+## Overview of the Stochastic Attention Noise Injection (SANI) module with recursive RecRAN and non-recursive NoRAN branches for feature-space noise injection.
+
+Joy Dhar, Manish Kumar Pandey, Behzad Bozorgtabar, Nayyar Zaidi, Wenyu Zhang, Wei-Hong Li, Tingting Mu, Dwarikanath Mahapatra, Mahsa Baktashmotlagh, Trung Le, Chen Chen, Sajib Mistry, Camila Gonzalez, Samira Ebrahimi Kahou, Lina Yao, Piotr Koniusz, Robert Burns Fisher, Dinh Phung, Bohyung Han, Nuno Vasconcelos, Pietro Lio，《Does a Hybrid Space-Aware Randomized Defense Improve Empirical and Certified Adversarial Robustness?》。ICML 2026 · PMLR 306, pp. 24537–24575，Fig. 2。
+
+© 2026 Joy Dhar, Manish Kumar Pandey, Behzad Bozorgtabar, Nayyar Zaidi, Wenyu Zhang, Wei-Hong Li, Tingting Mu, Dwarikanath Mahapatra, Mahsa Baktashmotlagh, Trung Le, Chen Chen, Sajib Mistry, Camila Gonzalez, Samira Ebrahimi Kahou, Lina Yao, Piotr Koniusz, Robert Burns Fisher, Dinh Phung, Bohyung Han, Nuno Vasconcelos, Pietro Lio
+
+[论文](https://proceedings.mlr.press/v306/dhar26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sani-branches) · [本地图条目](index.html#sani-branches) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将渐变色换为原图中的纯色色值，拆分上下标与运算符，恢复输入旁路和噪声连接。补充出处与许可。
+
