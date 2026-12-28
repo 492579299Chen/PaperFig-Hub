@@ -1736,3 +1736,83 @@ Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Rich
 
 **重绘改动**　恢复花体分布下标、希腊字母、任务上标与样本下标，补全原图注并重绘两级边框和六条依赖线。字体和箭头略有调整。补充出处与许可。
 
+## Encoder–decoder architecture design.
+
+Zhan Tong, Tinne Tuytelaars，《VideoMAETok: Boosting Video Diffusion Models via Masked Autoencoders as Tokenizers》。ICML 2026 · PMLR 306, pp. 121691–121705，Fig. 3。
+
+© 2026 Zhan Tong, Tinne Tuytelaars
+
+[论文](https://proceedings.mlr.press/v306/tong26i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tokenizer-pair) · [本地图条目](index.html#tokenizer-pair) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从论文同页重取完整图幅，去除正文。恢复两排容量对比、任务列表和六条数据流箭头，重排字体及右侧留白。补充出处与许可。
+
+## The SSL pipeline with a projection head.
+
+Faris Chaudhry，《The Geometry of Projection Heads: Conditioning, Invariance, and Collapse》。ICML 2026 · PMLR 306, pp. 13184–13212，Fig. 1。
+
+© 2026 Faris Chaudhry
+
+[论文](https://proceedings.mlr.press/v306/chaudhry26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#projection-bypass) · [本地图条目](index.html#projection-bypass) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复花体空间符号、可编辑的参数下标、目标虚线圈和下游虚线箭头。调开表征公式与骨干网络标签，调整曲线弯度。补充出处与许可。
+
+## Detailed Architecture of Multi-Treatment CausalEGM.
+
+Wanting Liang, Haoang Chi, Zhiheng Zhang，《Causal Representation Learning with Optimal Compression under Complex Treatments》。ICML 2026 · PMLR 306, pp. 73142–73170，Fig. 4。
+
+© 2026 Wanting Liang, Haoang Chi, Zhiheng Zhang
+
+[论文](https://proceedings.mlr.press/v306/liang26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#treatment-paths) · [本地图条目](index.html#treatment-paths) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两列和两条跨层曲线，移开覆盖左栏公式的原图曲线。保留原图两处 TT 写法、潜变量下标和红色说明，分隔线可独立编辑。补充出处与许可。
+
+## The ParPIC pipeline.
+
+Gwendal Debaussart-Joniec, Harry Sevi, Matthieu Jonckheere, Argyris Kalogeratos，《Parametrized Power-Iteration Clustering for Directed Graphs》。ICML 2026 · PMLR 306, pp. 23432–23455，Fig. 1。
+
+© 2026 Gwendal Debaussart-Joniec, Harry Sevi, Matthieu Jonckheere, Argyris Kalogeratos
+
+[论文](https://proceedings.mlr.press/v306/debaussart-joniec26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#parpic) · [本地图条目](index.html#parpic) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页重建 48 个矩阵格和 4 个聚类色块，恢复测度下标和时间上标。核对并补齐截断图注，调整箭头和字距。补充出处与许可。
+
+## Illustration of the Tree Attention mechanism.
+
+Junxiong Wang, Fengxiang Bie, Jisen Li, Zelei Shao, Qingyang Wu, Yinghui Liu, Yubo Wang, Avner May, Ben Athiwaratkun, Yineng Zhang, Shuaiwen Leon Song, Zhongzhu Zhou, Chenfeng Xu, Xiaoxia Wu，《When RL Meets Adaptive Speculative Training: A Unified Training-Serving System》。ICML 2026 · PMLR 306, pp. 125051–125066，Fig. 2。
+
+© 2026 Junxiong Wang, Fengxiang Bie, Jisen Li, Zelei Shao, Qingyang Wu, Yinghui Liu, Yubo Wang, Avner May, Ben Athiwaratkun, Yineng Zhang, Shuaiwen Leon Song, Zhongzhu Zhou, Chenfeng Xu, Xiaoxia Wu
+
+[论文](https://proceedings.mlr.press/v306/wang26j.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tree-mask) · [本地图条目](index.html#tree-mask) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补齐纵轴序号并改为水平排字，恢复九个未编号目标、三个接受草稿、六个拒绝草稿和分支连线。逐格重建掩码并合并图注断词。补充出处与许可。
+
+## The overall architecture of Dynamic Fractal Mamba (DF-Mamba).
+
+Shenglei Fang, Xianfang Sun, You Zhou，《Dynamic Fractal Mamba: A Neural Renormalization Group Flow for Scale-Invariant Sequence Modeling》。ICML 2026 · PMLR 306, pp. 29318–29346，Fig. 1。
+
+© 2026 Shenglei Fang, Xianfang Sun, You Zhou
+
+[论文](https://proceedings.mlr.press/v306/fang26p.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#fractal-flow) · [本地图条目](index.html#fractal-flow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复时间倍率和指数，重建四个可见层及省略段，补回最底层折返箭头与门控输入。调整虚线间距和多行文字。补充出处与许可。
+
+## The architecture of the Cross-Modal Alignment Module (CAM).
+
+Xuanhao Qi, Tom H. Luan, Yukang Zhang, Jinkai Zheng, Zhou Su, Shuwei Li, Lei Tan，《FUSE: Frequency-domain Unification and Spectral Energy Alignment for Multi-modal Object Re-Identification》。ICML 2026 · PMLR 306, pp. 100479–100490，Fig. 3。
+
+© 2026 Xuanhao Qi, Tom H. Luan, Yukang Zhang, Jinkai Zheng, Zhou Su, Shuwei Li, Lei Tan
+
+[论文](https://proceedings.mlr.press/v306/qi26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cam-alignment) · [本地图条目](index.html#cam-alignment) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉，分离五个可编辑下标，调整拼接箭头和归一化层间距，重接左右残差支路，合并图注断词。补充出处与许可。
+
+## A representative pipeline in modern LLM tokenization.
+
+Shenghu Jiang, Ruihao Gong，《Incremental BPE Tokenization》。ICML 2026 · PMLR 306, pp. 52312–52342，Fig. 1。
+
+© 2026 Shenghu Jiang, Ruihao Gong
+
+[论文](https://proceedings.mlr.press/v306/jiang26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bpe-pipeline) · [本地图条目](index.html#bpe-pipeline) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重新排布四行八个步骤，补回三处可编辑跨行箭头，突出最后一步，修正图注断词。补充出处与许可。
+

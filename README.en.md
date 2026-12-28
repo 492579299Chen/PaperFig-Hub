@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->171 diagrams · 137 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->179 diagrams · 145 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**171 diagrams from 137 papers.** Select a caption to view the original figure.
+**179 diagrams from 145 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -281,6 +281,14 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [WarmServe system architecture.](figures/warmserve/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lou26f.html) | [PPTX](figures/warmserve/warmserve.pptx) · [draw.io](figures/warmserve/warmserve.drawio) |
 | [A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.](figures/rowwise-ffn/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/rowwise-ffn/rowwise-ffn.pptx) · [draw.io](figures/rowwise-ffn/rowwise-ffn.drawio) |
 | [Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.](figures/regression-plates/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/regression-plates/regression-plates.pptx) · [draw.io](figures/regression-plates/regression-plates.drawio) |
+| [Encoder–decoder architecture design.](figures/tokenizer-pair/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/tong26i.html) | [PPTX](figures/tokenizer-pair/tokenizer-pair.pptx) · [draw.io](figures/tokenizer-pair/tokenizer-pair.drawio) |
+| [The SSL pipeline with a projection head.](figures/projection-bypass/reference.png) | Module interaction | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/chaudhry26a.html) | [PPTX](figures/projection-bypass/projection-bypass.pptx) · [draw.io](figures/projection-bypass/projection-bypass.drawio) |
+| [Detailed Architecture of Multi-Treatment CausalEGM.](figures/treatment-paths/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/liang26f.html) | [PPTX](figures/treatment-paths/treatment-paths.pptx) · [draw.io](figures/treatment-paths/treatment-paths.drawio) |
+| [The ParPIC pipeline.](figures/parpic/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/debaussart-joniec26a.html) | [PPTX](figures/parpic/parpic.pptx) · [draw.io](figures/parpic/parpic.drawio) |
+| [Illustration of the Tree Attention mechanism.](figures/tree-mask/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/wang26j.html) | [PPTX](figures/tree-mask/tree-mask.pptx) · [draw.io](figures/tree-mask/tree-mask.drawio) |
+| [The overall architecture of Dynamic Fractal Mamba (DF-Mamba).](figures/fractal-flow/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/fang26p.html) | [PPTX](figures/fractal-flow/fractal-flow.pptx) · [draw.io](figures/fractal-flow/fractal-flow.drawio) |
+| [The architecture of the Cross-Modal Alignment Module (CAM).](figures/cam-alignment/reference.png) | Module interaction | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/qi26l.html) | [PPTX](figures/cam-alignment/cam-alignment.pptx) · [draw.io](figures/cam-alignment/cam-alignment.drawio) |
+| [A representative pipeline in modern LLM tokenization.](figures/bpe-pipeline/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/jiang26l.html) | [PPTX](figures/bpe-pipeline/bpe-pipeline.pptx) · [draw.io](figures/bpe-pipeline/bpe-pipeline.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

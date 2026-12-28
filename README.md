@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->171 张机制图 · 137 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->179 张机制图 · 145 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **137 篇论文中的 171 张机制图**。点击图注标题可核对论文原图。
+已收录 **145 篇论文中的 179 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -282,6 +282,14 @@
 | [WarmServe system architecture.](figures/warmserve/reference.png) | 模型结构图，WarmServe 利用调用历史预测负载，为多个语言模型预热显存并在不同工作节点之间切换。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lou26f.html) | [PPTX](figures/warmserve/warmserve.pptx) · [draw.io](figures/warmserve/warmserve.drawio) |
 | [A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.](figures/rowwise-ffn/reference.png) | 模型结构图，一个变换器块先通过单头线性注意力处理序列，再对每一行应用同一个单层前馈网络。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/rowwise-ffn/rowwise-ffn.pptx) · [draw.io](figures/rowwise-ffn/rowwise-ffn.drawio) |
 | [Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.](figures/regression-plates/reference.png) | 模型结构图，嵌套板图展示上下文非参数回归的数据生成过程。每个预训练序列抽取一个回归函数，逐样本生成协变量、误差和响应。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/regression-plates/regression-plates.pptx) · [draw.io](figures/regression-plates/regression-plates.drawio) |
+| [Encoder–decoder architecture design.](figures/tokenizer-pair/reference.png) | 模型结构图，比较两种视频编码器与解码器的容量分配。上排为侧重分类和动作理解的 MAE，下排为侧重重建与生成的 VideoMAETok。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/tong26i.html) | [PPTX](figures/tokenizer-pair/tokenizer-pair.pptx) · [draw.io](figures/tokenizer-pair/tokenizer-pair.drawio) |
+| [The SSL pipeline with a projection head.](figures/projection-bypass/reference.png) | 模块交互图，自监督预训练时，增强输入经骨干网络生成表征，再通过投影头计算目标。下游任务直接使用投影前的表征。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/chaudhry26a.html) | [PPTX](figures/projection-bypass/projection-bypass.pptx) · [draw.io](figures/projection-bypass/projection-bypass.drawio) |
+| [Detailed Architecture of Multi-Treatment CausalEGM.](figures/treatment-paths/reference.png) | 模型结构图，对照二元处理和多元处理的 CausalEGM。多元分支使用 Softmax 和嵌入层，将离散处理映射成供结果网络使用的向量。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/liang26f.html) | [PPTX](figures/treatment-paths/treatment-paths.pptx) · [draw.io](figures/treatment-paths/treatment-paths.drawio) |
+| [The ParPIC pipeline.](figures/parpic/reference.png) | 算法机制图，ParPIC 将有向图上的随机游走转换成可逆算子，选定扩散时间后做幂迭代，再对矩阵各行聚类。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/debaussart-joniec26a.html) | [PPTX](figures/parpic/parpic.pptx) · [draw.io](figures/parpic/parpic.drawio) |
+| [Illustration of the Tree Attention mechanism.](figures/tree-mask/reference.png) | 算法机制图，树注意力用一个掩码批量处理推测树。每个有编号的词元只能访问它自身及其祖先，其他分支的词元被屏蔽。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/wang26j.html) | [PPTX](figures/tree-mask/tree-mask.pptx) · [draw.io](figures/tree-mask/tree-mask.drawio) |
+| [The overall architecture of Dynamic Fractal Mamba (DF-Mamba).](figures/fractal-flow/reference.png) | 模型结构图，DF-Mamba 逐级放大时间步长并提取局部特征。由最粗层逐级反演尺度，最后将全局上下文和第 0 层特征送入门控融合。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/fang26p.html) | [PPTX](figures/fractal-flow/fractal-flow.pptx) · [draw.io](figures/fractal-flow/fractal-flow.drawio) |
+| [The architecture of the Cross-Modal Alignment Module (CAM).](figures/cam-alignment/reference.png) | 模块交互图，近红外和热红外序列拼接后提供键和值，RGB 序列提供查询。多头交叉注意力对齐三路信息，产生 RGB 模态的表示。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/qi26l.html) | [PPTX](figures/cam-alignment/cam-alignment.pptx) · [draw.io](figures/cam-alignment/cam-alignment.drawio) |
+| [A representative pipeline in modern LLM tokenization.](figures/bpe-pipeline/reference.png) | 技术路线图，展示常见语言模型的分词预处理顺序。论文的增量方法针对最后的逐块 BPE 环节。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/jiang26l.html) | [PPTX](figures/bpe-pipeline/bpe-pipeline.pptx) · [draw.io](figures/bpe-pipeline/bpe-pipeline.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
