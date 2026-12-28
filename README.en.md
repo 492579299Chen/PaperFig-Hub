@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->152 diagrams · 120 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->162 diagrams · 130 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**152 diagrams from 120 papers.** Select a caption to view the original figure.
+**162 diagrams from 130 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -262,6 +262,16 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
 | [Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.](figures/dag-moe/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/feng26v.html) | [PPTX](figures/dag-moe/dag-moe.pptx) · [draw.io](figures/dag-moe/dag-moe.drawio) |
 | [Overall Architecture.](figures/sketch-ais/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gan26b.html) | [PPTX](figures/sketch-ais/sketch-ais.pptx) · [draw.io](figures/sketch-ais/sketch-ais.drawio) |
+| [The CAD-Coder pipeline processes multimodal inputs (text prompts and images) to generate executable CAD code.](figures/cad-coder/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/giannone26a.html) | [PPTX](figures/cad-coder/cad-coder.pptx) · [draw.io](figures/cad-coder/cad-coder.drawio) |
+| [Overview of MATHLIBLEMMA.](figures/mathlib-lemma/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26ez.html) | [PPTX](figures/mathlib-lemma/mathlib-lemma.pptx) · [draw.io](figures/mathlib-lemma/mathlib-lemma.drawio) |
+| [Width-Agnostic Synthesis via Multimodal Tokenization.](figures/nnit-widths/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/kim26ay.html) | [PPTX](figures/nnit-widths/nnit-widths.pptx) · [draw.io](figures/nnit-widths/nnit-widths.drawio) |
+| [Discriminator Architecture Comparison.](figures/aad-discriminator/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/li26iw.html) | [PPTX](figures/aad-discriminator/aad-discriminator.pptx) · [draw.io](figures/aad-discriminator/aad-discriminator.drawio) |
+| [(Top) Conventional decoding incurs CPU–GPU stalls from per-step synchronization.](figures/duet-dispatch/reference.png) | Inference workflow | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/gao26m.html) | [PPTX](figures/duet-dispatch/duet-dispatch.pptx) · [draw.io](figures/duet-dispatch/duet-dispatch.drawio) |
+| [Description of SH2RFSSM model.](figures/sh2rfssm/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/agrawal26c.html) | [PPTX](figures/sh2rfssm/sh2rfssm.pptx) · [draw.io](figures/sh2rfssm/sh2rfssm.drawio) |
+| [Overall framework of PolyFlow.](figures/polyflow/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/ma26ar.html) | [PPTX](figures/polyflow/polyflow.pptx) · [draw.io](figures/polyflow/polyflow.drawio) |
+| [The architecture decoupling generation and retrieval.](figures/prefetch/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhang26eu.html) | [PPTX](figures/prefetch/prefetch.pptx) · [draw.io](figures/prefetch/prefetch.drawio) |
+| [Multi-island evolutionary architecture.](figures/multi-island/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/kumar26f.html) | [PPTX](figures/multi-island/multi-island.pptx) · [draw.io](figures/multi-island/multi-island.drawio) |
+| [Distractor Insertion Flow Chart.](figures/distractor-insertion/reference.png) | Technical workflow | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/distractor-insertion/distractor-insertion.pptx) · [draw.io](figures/distractor-insertion/distractor-insertion.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

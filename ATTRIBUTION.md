@@ -1546,3 +1546,103 @@ Linyong Gan, Zimo Li, Wenxin Xu, Xingjian Li, Jianhua Z. Huang, Enmei Tu, Shuhan
 
 **重绘改动**　按原图恢复绿、蓝分区与反向梯形，分开两条汇合箭头。保留采集记录，按同版论文原页扩边后的参考图核对画面。补充出处与许可。
 
+## The CAD-Coder pipeline processes multimodal inputs (text prompts and images) to generate executable CAD code.
+
+Giorgio Giannone, Anna C. Doris, Amin Heyrani Nobari, Kai Xu, Akash Srivastava, Faez Ahmed，《GIFT: Bootstrapping Image-to-CAD Program Synthesis via Geometric Feedback》。ICML 2026 · PMLR 306, pp. 34961–34995，Fig. 3。
+
+© 2026 Giorgio Giannone, Anna C. Doris, Amin Heyrani Nobari, Kai Xu, Akash Srivastava, Faez Ahmed
+
+[论文](https://proceedings.mlr.press/v306/giannone26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cad-coder) · [本地图条目](index.html#cad-coder) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两路输入的折线汇合、两段虚线框及 IoU 菱形。补充出处与许可。
+
+## Overview of MATHLIBLEMMA.
+
+Xinyu Liu, Zixuan Xie, Amir Moeini, Claire Chen, Shuze Daniel Liu, Yu Meng, Aidong Zhang, Shangtong Zhang，《MathlibLemma: Folklore Lemma Generation and Benchmark for Formal Mathematics》。ICML 2026 · PMLR 306, pp. 79178–79197，Fig. 1。
+
+© 2026 Xinyu Liu, Zixuan Xie, Amir Moeini, Claire Chen, Shuze Daniel Liu, Yu Meng, Aidong Zhang, Shangtong Zhang
+
+[论文](https://proceedings.mlr.press/v306/liu26ez.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mathlib-lemma) · [本地图条目](index.html#mathlib-lemma) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建任务队列、七个分层圆柱、图例和两条验证线。调整成功标签与箭头的间距。补充出处与许可。
+
+## Width-Agnostic Synthesis via Multimodal Tokenization.
+
+Jiwoo Kim, Swarajh Mehta, Hao-Lun Hsu, Hyunwoo Ryu, Yudong Liu, Miroslav Pajic，《NNiT: Width-Agnostic Neural Network Generation with Structurally Aligned Weight Spaces》。ICML 2026 · PMLR 306, pp. 58529–58548，Fig. 1。
+
+© 2026 Jiwoo Kim, Swarajh Mehta, Hao-Lun Hsu, Hyunwoo Ryu, Yudong Liu, Miroslav Pajic
+
+[论文](https://proceedings.mlr.press/v306/kim26ay.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#nnit-widths) · [本地图条目](index.html#nnit-widths) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复架构与权重下标，按三栏分别重建 23、17、7 条神经元连线。补充出处与许可。
+
+## Discriminator Architecture Comparison.
+
+Haobo Li, Yanhong Zeng, Yunhong Lu, Jiapeng Zhu, Hao Ouyang, Qiuyu Wang, Ka Leong Cheng, Yujun Shen, Zhipeng Zhang，《AAD-1: Asymmetric Adversarial Distillation for One-Step Autoregressive Video Generation》。ICML 2026 · PMLR 306, pp. 72157–72170，Fig. 2。
+
+© 2026 Haobo Li, Yanhong Zeng, Yunhong Lu, Jiapeng Zhu, Hao Ouyang, Qiuyu Wang, Ka Leong Cheng, Yujun Shen, Zhipeng Zhang
+
+[论文](https://proceedings.mlr.press/v306/li26iw.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#aad-discriminator) · [本地图条目](index.html#aad-discriminator) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从同版论文第 2 页补回采集时裁掉的图例，重建三种主干的输入和查询输出，校正数字与连线间距。补充出处与许可。
+
+## (Top) Conventional decoding incurs CPU–GPU stalls from per-step synchronization.
+
+Lei Gao, Chaoyi Jiang, Hossein Entezari Zarch, Daniel Wong, Mark D. Hill, Murali Annavaram，《DuetServe: Harmonizing Prefill and Decode for LLM Serving via Adaptive GPU Multiplexing》。ICML 2026 · PMLR 306, pp. 33270–33284，Fig. 5。
+
+© 2026 Lei Gao, Chaoyi Jiang, Hossein Entezari Zarch, Daniel Wong, Mark D. Hill, Murali Annavaram
+
+[论文](https://proceedings.mlr.press/v306/gao26m.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#duet-dispatch) · [本地图条目](index.html#duet-dispatch) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两套时间块与蓝绿渐变，恢复指令符号、同步双箭头和调度曲线。错开调度说明与绿箭头，省去阴影。补充出处与许可。
+
+## Description of SH2RFSSM model.
+
+Kartikay Agrawal, Vaishnavi Nagabhushana, Abhijeet Vikram, Vedant Sharma, Ayon Borthakur，《A Spiking Heterogeneous Harmonic Resonate-and-Fire State Space Model for Time Series》。ICML 2026 · PMLR 306, pp. 1033–1060，Fig. 1。
+
+© 2026 Kartikay Agrawal, Vaishnavi Nagabhushana, Abhijeet Vikram, Vedant Sharma, Ayon Borthakur
+
+[论文](https://proceedings.mlr.press/v306/agrawal26c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sh2rfssm) · [本地图条目](index.html#sh2rfssm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘八个竖排模块、五个脉冲曲线和双积分符号，恢复浅黄渐变、D 支路及负 Ω 反馈。补充出处与许可。
+
+## Overall framework of PolyFlow.
+
+Jianming Ma, Qiyue Yang, Yang Zhang, Liyun Yan, Zhanxiang Cao, Yazhou Zhang, Yue Gao，《PolyFlow: Safe and Efficient Polytope-Constrained Flow Matching with Constraint Embedding and Projection-free Update》。ICML 2026 · PMLR 306, pp. 85208–85237，Fig. 2。
+
+© 2026 Jianming Ma, Qiyue Yang, Yang Zhang, Liyun Yan, Zhanxiang Cao, Yazhou Zhang, Yue Gao
+
+[论文](https://proceedings.mlr.press/v306/ma26ar.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#polyflow) · [本地图条目](index.html#polyflow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按三分区重绘编码与预测模块，恢复条件合流、约束旁路和拼接顺序。上下标使用可编辑文字。补充出处与许可。
+
+## The architecture decoupling generation and retrieval.
+
+Wuyang Zhang, Shichao Pei，《Predictive Prefetching for Retrieval-Augmented Generation》。ICML 2026 · PMLR 306, pp. 158045–158079，Fig. 2。
+
+© 2026 Wuyang Zhang, Shichao Pei
+
+[论文](https://proceedings.mlr.press/v306/zhang26eu.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#prefetch) · [本地图条目](index.html#prefetch) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按模块底色重绘，保留红色在线学习括号、两个回流端口和共享缓存双向箭头。用实色替代原图压缩纹理。补充出处与许可。
+
+## Multi-island evolutionary architecture.
+
+Ujwal Kumar, Alice Saito, Hershraj Niranjani, Rayan Yessou, Phan Xuan Tan，《Evolving Interpretable Constitutions for Multi-Agent Coordination》。ICML 2026 · PMLR 306, pp. 61578–61601，Fig. 3。
+
+© 2026 Ujwal Kumar, Alice Saito, Hershraj Niranjani, Rayan Yessou, Phan Xuan Tan
+
+[论文](https://proceedings.mlr.press/v306/kumar26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#multi-island) · [本地图条目](index.html#multi-island) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建六条分支和一条虚线，修正岛名、代次和规则集字号。调整红黑分支在共用起点处的叠放顺序。补充出处与许可。
+
+## Distractor Insertion Flow Chart.
+
+Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan，《Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models》。ICML 2026 · PMLR 306, pp. 120838–120872，Fig. 7。
+
+© 2026 Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan
+
+[论文](https://proceedings.mlr.press/v306/tian26d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#distractor-insertion) · [本地图条目](index.html#distractor-insertion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留三行的输入条件及原始配色，收窄两侧空白。将圆角分支线改为可跟随节点的直角连接，调整示例行距和首行上支路的出口。补充出处与许可。
+

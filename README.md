@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->152 张机制图 · 120 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->162 张机制图 · 130 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **120 篇论文中的 152 张机制图**。点击图注标题可核对论文原图。
+已收录 **130 篇论文中的 162 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -263,6 +263,16 @@
 | [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | 算法机制图，比较拟合缩放律时如何在不同规模的模型上分配训练配置。每个圆代表一个采样点，面积与模型规模成正比。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
 | [Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.](figures/dag-moe/reference.png) | 模型结构图，路由器选择专家后，DAG 学习模块估计专家之间的有向关系，聚合各路信息，再将专家表示求和得到输出。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/feng26v.html) | [PPTX](figures/dag-moe/dag-moe.pptx) · [draw.io](figures/dag-moe/dag-moe.drawio) |
 | [Overall Architecture.](figures/sketch-ais/reference.png) | 模型结构图，SKETCH 根据历史船舶自动识别系统（AIS）数据估计下一关键点位置，再结合历史状态和关键点编码预测对地航速与对地航向。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gan26b.html) | [PPTX](figures/sketch-ais/sketch-ais.pptx) · [draw.io](figures/sketch-ais/sketch-ais.drawio) |
+| [The CAD-Coder pipeline processes multimodal inputs (text prompts and images) to generate executable CAD code.](figures/cad-coder/reference.png) | 技术路线图，GIFT 论文用此图说明 CAD-Coder 如何把提示和图像转为 CAD 代码，再用交并比评估几何匹配程度。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/giannone26a.html) | [PPTX](figures/cad-coder/cad-coder.pptx) · [draw.io](figures/cad-coder/cad-coder.drawio) |
+| [Overview of MATHLIBLEMMA.](figures/mathlib-lemma/reference.png) | 技术路线图，MathlibLemma 从 Mathlib 文件中发现候选引理，经语义筛选、形式化修复和证明，得到已验证的证明。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26ez.html) | [PPTX](figures/mathlib-lemma/mathlib-lemma.pptx) · [draw.io](figures/mathlib-lemma/mathlib-lemma.drawio) |
+| [Width-Agnostic Synthesis via Multimodal Tokenization.](figures/nnit-widths/reference.png) | 模型结构图，NNiT 将网络架构和权重表示为两类词元，说明同一生成器如何得到不同宽度的多层感知机。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/kim26ay.html) | [PPTX](figures/nnit-widths/nnit-widths.pptx) · [draw.io](figures/nnit-widths/nnit-widths.drawio) |
+| [Discriminator Architecture Comparison.](figures/aad-discriminator/reference.png) | 模型结构图，AAD-1 对比逐帧因果判别、整段因果判别和整段双向判别。最后一种通过双向主干利用完整视频上下文。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/li26iw.html) | [PPTX](figures/aad-discriminator/aad-discriminator.pptx) · [draw.io](figures/aad-discriminator/aad-discriminator.drawio) |
+| [(Top) Conventional decoding incurs CPU–GPU stalls from per-step synchronization.](figures/duet-dispatch/reference.png) | 推理流程图，DuetServe 对比逐步同步和预先调度多次解码。下半部分先发出两次解码指令，减少等待。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/gao26m.html) | [PPTX](figures/duet-dispatch/duet-dispatch.pptx) · [draw.io](figures/duet-dispatch/duet-dispatch.drawio) |
+| [Description of SH2RFSSM model.](figures/sh2rfssm/reference.png) | 模型结构图，SH²RFSSM 先对时间序列做脉冲编码，经过重复的状态空间块后由解码器输出序列。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/agrawal26c.html) | [PPTX](figures/sh2rfssm/sh2rfssm.pptx) · [draw.io](figures/sh2rfssm/sh2rfssm.drawio) |
+| [Overall framework of PolyFlow.](figures/polyflow/reference.png) | 模型结构图，PolyFlow 由 DiT 输出无约束增量，融合约束后预测权重与方向，最后拼接两类增量。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/ma26ar.html) | [PPTX](figures/polyflow/polyflow.pptx) · [draw.io](figures/polyflow/polyflow.drawio) |
+| [The architecture decoupling generation and retrieval.](figures/prefetch/reference.png) | 技术路线图，预测器根据生成信号决定是否触发检索。上下文就绪时发出查询，生成端可直接读取异步缓存。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhang26eu.html) | [PPTX](figures/prefetch/prefetch.pptx) · [draw.io](figures/prefetch/prefetch.drawio) |
+| [Multi-island evolutionary architecture.](figures/multi-island/reference.png) | 算法机制图，三组规则集并行演化，每隔五轮迁移优胜者。图中以两代为例，右侧虚线表示迭代至 30 轮并选出 C*。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/kumar26f.html) | [PPTX](figures/multi-island/multi-island.pptx) · [draw.io](figures/multi-island/multi-island.drawio) |
+| [Distractor Insertion Flow Chart.](figures/distractor-insertion/reference.png) | 技术路线图，语言模型根据给定问题与示例，分别插入与上下文无关、解释性或误导性的信息，用于检验评测结果是否受到冗余信息的影响。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/distractor-insertion/distractor-insertion.pptx) · [draw.io](figures/distractor-insertion/distractor-insertion.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
