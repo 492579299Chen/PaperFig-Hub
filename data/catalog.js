@@ -17986,5 +17986,388 @@ window.FIGURES = [
     "caption_title": "Illustration of our pseudo-labeling data synthesis pipeline.",
     "page_link": "index.html#sam-audio",
     "copyright": "© 2026 Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Julius Richter, Matthew Le, Apoorv Vyas, Sanyuan Chen, Christoph Feichtenhofer, Piotr Dollár, Wei-Ning Hsu, Ann Lee"
+  },
+  {
+    "id": "cdal",
+    "name": "Illustration of the causal disentanglement mechanism versus the entangled data generation process.",
+    "title": "Causal Disentangled Anchor Learning for Scalable Fair Multi-view Clustering",
+    "year": 2026,
+    "authors": "Suyuan Liu, Shengfei Wei, Wenjing Yang, Shengju Yu, Siwei Wang, Xueqiong Li, Wenpeng Lu, Xinwang Liu",
+    "edition": "ICML 2026 · PMLR 306, pp. 78968–78983",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/liu26eq.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/liu26eq/liu26eq.pdf",
+    "page": 1,
+    "section": "§3.2–3.3 · Structural Causal Disentanglement and HSIC, Fig. 1",
+    "figure": "1",
+    "type": "算法机制图",
+    "layout": "从左侧的红色双向弧线读到右侧被叉号阻断的路径。下方两种表示分别连到重构数据。",
+    "function": "左图展示语义和敏感因素如何共同生成观测数据。右图中 CDAL 以 HSIC 约束抑制敏感因素对语义表示的影响，再用正交约束分开两种表示。",
+    "transfer": "每组因素和表示可独立移动。改动虚线时保留伪相关和正交约束的双向箭头，阻断路径仅指向语义表示。",
+    "keywords": [
+      "CDAL",
+      "因果解耦",
+      "HSIC",
+      "公平聚类",
+      "正交约束",
+      "多视图学习"
+    ],
+    "changes": "按出版页复原两个子图，补齐标签和下标。用平涂替代阴影，重建双向虚线弧、正交箭头与阻断标记。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 53,
+      "texts": 32,
+      "drawio_edges": 9,
+      "ppt_attached": 9,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cdal/thumb.png",
+      "reference": "figures/cdal/reference.png",
+      "ppt": "figures/cdal/ppt.png",
+      "drawing": "figures/cdal/drawio.png",
+      "pptx": "figures/cdal/cdal.pptx",
+      "drawio": "figures/cdal/cdal.drawio"
+    },
+    "palette": {
+      "name": "蓝色语义因素、棕红敏感因素与红色干预路径",
+      "roles": [
+        {
+          "hex": "#2E7093",
+          "role": "语义因素与语义表示"
+        },
+        {
+          "hex": "#BF604B",
+          "role": "敏感因素与敏感表示"
+        },
+        {
+          "hex": "#979EA4",
+          "role": "观测和重构数据"
+        },
+        {
+          "hex": "#C35346",
+          "role": "伪相关"
+        },
+        {
+          "hex": "#C00000",
+          "role": "待阻断的影响"
+        },
+        {
+          "hex": "#92989C",
+          "role": "正交约束"
+        },
+        {
+          "hex": "#BF2223",
+          "role": "阻断标记"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "节点内文字"
+        },
+        {
+          "hex": "#000000",
+          "role": "约束说明"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 78.287
+        },
+        {
+          "hex": "#2E7093",
+          "pct": 5.01
+        },
+        {
+          "hex": "#BF604B",
+          "pct": 4.999
+        },
+        {
+          "hex": "#979EA4",
+          "pct": 4.204
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.712
+        },
+        {
+          "hex": "#C35346",
+          "pct": 0.196
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.163
+        },
+        {
+          "hex": "#92989C",
+          "pct": 0.15
+        },
+        {
+          "hex": "#C00000",
+          "pct": 0.144
+        },
+        {
+          "hex": "#BF2223",
+          "pct": 0.131
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the causal disentanglement mechanism versus the entangled data generation process.",
+    "page_link": "index.html#cdal",
+    "copyright": "© 2026 Suyuan Liu, Shengfei Wei, Wenjing Yang, Shengju Yu, Siwei Wang, Xueqiong Li, Wenpeng Lu, Xinwang Liu"
+  },
+  {
+    "id": "dual-pass",
+    "name": "Overview of the proposed framework.",
+    "title": "Graph Alignment via Dual-Pass Spectral Encoding and Latent Space Communication",
+    "year": 2026,
+    "authors": "Maysam Behmanesh, Erkan Turan, Maks Ovsjanikov",
+    "edition": "ICML 2026 · PMLR 306, pp. 7287–7313",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/behmanesh26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/behmanesh26a/behmanesh26a.pdf",
+    "page": 4,
+    "section": "§3.1 · Overall framework, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "沿上下两路查看两种图的节点和边。中部的双向虚线表示双射与正交约束。右侧上框汇总损失，下框给出节点匹配矩阵。",
+    "function": "源图和目标图共享双通道谱编码器。函数映射使两组节点表示在潜空间中对齐，解码器重建输入图，最后根据余弦相似度进行贪心匹配。",
+    "transfer": "源图、目标图、编码器、潜空间、解码器、总损失和匹配矩阵可分别移动。矩阵逐格可改，修改节点时同步调整行列标签。",
+    "keywords": [
+      "图对齐",
+      "双通道谱编码",
+      "函数映射",
+      "节点匹配",
+      "双射约束",
+      "图重构"
+    ],
+    "changes": "恢复两组输入图、双层下标、上标、帽符和逐格匹配矩阵。波形曲面改为纯色矢量轮廓，约束标签改横排，两条损失输入分别接入。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 245,
+      "texts": 128,
+      "drawio_edges": 35,
+      "ppt_attached": 35,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dual-pass/thumb.png",
+      "reference": "figures/dual-pass/reference.png",
+      "ppt": "figures/dual-pass/ppt.png",
+      "drawing": "figures/dual-pass/drawio.png",
+      "pptx": "figures/dual-pass/dual-pass.pptx",
+      "drawio": "figures/dual-pass/dual-pass.drawio"
+    },
+    "palette": {
+      "name": "绿色源图与深蓝目标图，浅蓝和金黄潜空间",
+      "roles": [
+        {
+          "hex": "#385622",
+          "role": "源图节点与边"
+        },
+        {
+          "hex": "#001F5F",
+          "role": "目标图节点与边"
+        },
+        {
+          "hex": "#172C51",
+          "role": "分区轮廓"
+        },
+        {
+          "hex": "#A5C6E7",
+          "role": "源图潜空间"
+        },
+        {
+          "hex": "#FDCF42",
+          "role": "目标图潜空间"
+        },
+        {
+          "hex": "#D5DCE4",
+          "role": "总损失区域"
+        },
+        {
+          "hex": "#929292",
+          "role": "深灰匹配单元"
+        },
+        {
+          "hex": "#000000",
+          "role": "编码公式和主干箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 77.355
+        },
+        {
+          "hex": "#D5DCE4",
+          "pct": 3.07
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.253
+        },
+        {
+          "hex": "#172C51",
+          "pct": 0.6
+        },
+        {
+          "hex": "#CACACA",
+          "pct": 0.314
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.223
+        },
+        {
+          "hex": "#E0E0E0",
+          "pct": 0.215
+        },
+        {
+          "hex": "#929292",
+          "pct": 0.209
+        },
+        {
+          "hex": "#C4C4C4",
+          "pct": 0.172
+        },
+        {
+          "hex": "#001F5F",
+          "pct": 0.162
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed framework.",
+    "page_link": "index.html#dual-pass",
+    "copyright": "© 2026 Maysam Behmanesh, Erkan Turan, Maks Ovsjanikov"
+  },
+  {
+    "id": "sampling-plans",
+    "name": "Sampling strategies for fitting the scaling law.",
+    "title": "Capacity-Aware Mixture Law Enables Efficient LLM Data Optimization",
+    "year": 2026,
+    "authors": "Jingwei Li, Xinran Gu, Jingzhao Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 66977–66994",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/li26av.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26av/li26av.pdf",
+    "page": 6,
+    "section": "§2.3 · Sampling Strategies, Fig. 6",
+    "figure": "6",
+    "type": "算法机制图",
+    "layout": "从左到右依次是均匀、三角、倒三角、菱形和沙漏形分配。每组沿箭头方向增大模型规模，同一列的圆点数代表采样点数。",
+    "function": "比较拟合缩放律时如何在不同规模的模型上分配训练配置。每个圆代表一个采样点，面积与模型规模成正比。",
+    "transfer": "五种策略可分别移动。调整样本的数量时复制同列圆点，修改模型规模时按面积比例改变圆的大小，并同步更新色阶。",
+    "keywords": [
+      "缩放律",
+      "采样策略",
+      "数据混合",
+      "训练配置",
+      "模型规模",
+      "采样点"
+    ],
+    "changes": "按出版页去除页眉线。保留五组采样点的相对位置和四档原色，分别重建五个方向箭头，增加箭头与说明文字的间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 61,
+      "texts": 11,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sampling-plans/thumb.png",
+      "reference": "figures/sampling-plans/reference.png",
+      "ppt": "figures/sampling-plans/ppt.png",
+      "drawing": "figures/sampling-plans/drawio.png",
+      "pptx": "figures/sampling-plans/sampling-plans.pptx",
+      "drawio": "figures/sampling-plans/sampling-plans.drawio"
+    },
+    "palette": {
+      "name": "从浅蓝到深蓝的四档模型规模",
+      "roles": [
+        {
+          "hex": "#CAEDFB",
+          "role": "最小规模"
+        },
+        {
+          "hex": "#45B1E0",
+          "role": "第二档模型规模"
+        },
+        {
+          "hex": "#0B76A0",
+          "role": "第三档模型规模"
+        },
+        {
+          "hex": "#084E6A",
+          "role": "最大规模"
+        },
+        {
+          "hex": "#042433",
+          "role": "采样点轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "标题与模型规模方向"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.321
+        },
+        {
+          "hex": "#084E6A",
+          "pct": 4.228
+        },
+        {
+          "hex": "#0B76A0",
+          "pct": 2.451
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.408
+        },
+        {
+          "hex": "#45B1E0",
+          "pct": 1.0
+        },
+        {
+          "hex": "#042433",
+          "pct": 0.723
+        },
+        {
+          "hex": "#CAEDFB",
+          "pct": 0.38
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.116
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.116
+        },
+        {
+          "hex": "#C0C0C0",
+          "pct": 0.065
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Sampling strategies for fitting the scaling law.",
+    "page_link": "index.html#sampling-plans",
+    "copyright": "© 2026 Jingwei Li, Xinran Gu, Jingzhao Zhang"
   }
 ];

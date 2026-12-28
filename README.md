@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->147 张机制图 · 115 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->150 张机制图 · 118 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **115 篇论文中的 147 张机制图**。点击图注标题可核对论文原图。
+已收录 **118 篇论文中的 150 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -258,6 +258,9 @@
 | [Conceptual Architecture of the Modular Gated Solution.](figures/modular-gate/reference.png) | 模型结构图，自适应门根据输入给出专家权重。预训练专家保持冻结，各自的输出按门控权重相加，得到混合模型的输出。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/cortes26c.html) | [PPTX](figures/modular-gate/modular-gate.pptx) · [draw.io](figures/modular-gate/modular-gate.drawio) |
 | [IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.](figures/ibma/reference.png) | 模型结构图，图像和文本各自编码。跨模态注意力融合两路表示，模型同时优化融合表示的信息瓶颈损失和两路表示之间的对齐。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/wang26at.html) | [PPTX](figures/ibma/ibma.pptx) · [draw.io](figures/ibma/ibma.drawio) |
 | [Illustration of our pseudo-labeling data synthesis pipeline.](figures/sam-audio/reference.png) | 技术路线图，PLM-Audio 根据混合音频生成文本提示。SAM Audio 按提示分离目标和剩余音频，筛选器再挑选可用于训练的伪标签。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/shi26u.html) | [PPTX](figures/sam-audio/sam-audio.pptx) · [draw.io](figures/sam-audio/sam-audio.drawio) |
+| [Illustration of the causal disentanglement mechanism versus the entangled data generation process.](figures/cdal/reference.png) | 算法机制图，左图展示语义和敏感因素如何共同生成观测数据。右图中 CDAL 以 HSIC 约束抑制敏感因素对语义表示的影响，再用正交约束分开两种表示。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26eq.html) | [PPTX](figures/cdal/cdal.pptx) · [draw.io](figures/cdal/cdal.drawio) |
+| [Overview of the proposed framework.](figures/dual-pass/reference.png) | 模型结构图，源图和目标图共享双通道谱编码器。函数映射使两组节点表示在潜空间中对齐，解码器重建输入图，最后根据余弦相似度进行贪心匹配。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/behmanesh26a.html) | [PPTX](figures/dual-pass/dual-pass.pptx) · [draw.io](figures/dual-pass/dual-pass.drawio) |
+| [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | 算法机制图，比较拟合缩放律时如何在不同规模的模型上分配训练配置。每个圆代表一个采样点，面积与模型规模成正比。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

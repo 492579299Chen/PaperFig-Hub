@@ -1496,3 +1496,33 @@ Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Juli
 
 **重绘改动**　用矢量形状重建勾叉和音频示意波形。上下绕线改为直角连接，剩余音频细条统一为从原图取样的 #AFC85C，筛选标记的渐变改为纯色。补充出处与许可。
 
+## Illustration of the causal disentanglement mechanism versus the entangled data generation process.
+
+Suyuan Liu, Shengfei Wei, Wenjing Yang, Shengju Yu, Siwei Wang, Xueqiong Li, Wenpeng Lu, Xinwang Liu，《Causal Disentangled Anchor Learning for Scalable Fair Multi-view Clustering》。ICML 2026 · PMLR 306, pp. 78968–78983，Fig. 1。
+
+© 2026 Suyuan Liu, Shengfei Wei, Wenjing Yang, Shengju Yu, Siwei Wang, Xueqiong Li, Wenpeng Lu, Xinwang Liu
+
+[论文](https://proceedings.mlr.press/v306/liu26eq.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cdal) · [本地图条目](index.html#cdal) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页复原两个子图，补齐标签和下标。用平涂替代阴影，重建双向虚线弧、正交箭头与阻断标记。补充出处与许可。
+
+## Overview of the proposed framework.
+
+Maysam Behmanesh, Erkan Turan, Maks Ovsjanikov，《Graph Alignment via Dual-Pass Spectral Encoding and Latent Space Communication》。ICML 2026 · PMLR 306, pp. 7287–7313，Fig. 2。
+
+© 2026 Maysam Behmanesh, Erkan Turan, Maks Ovsjanikov
+
+[论文](https://proceedings.mlr.press/v306/behmanesh26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dual-pass) · [本地图条目](index.html#dual-pass) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两组输入图、双层下标、上标、帽符和逐格匹配矩阵。波形曲面改为纯色矢量轮廓，约束标签改横排，两条损失输入分别接入。补充出处与许可。
+
+## Sampling strategies for fitting the scaling law.
+
+Jingwei Li, Xinran Gu, Jingzhao Zhang，《Capacity-Aware Mixture Law Enables Efficient LLM Data Optimization》。ICML 2026 · PMLR 306, pp. 66977–66994，Fig. 6。
+
+© 2026 Jingwei Li, Xinran Gu, Jingzhao Zhang
+
+[论文](https://proceedings.mlr.press/v306/li26av.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sampling-plans) · [本地图条目](index.html#sampling-plans) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页去除页眉线。保留五组采样点的相对位置和四档原色，分别重建五个方向箭头，增加箭头与说明文字的间距。补充出处与许可。
+

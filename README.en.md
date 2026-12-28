@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->147 diagrams · 115 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->150 diagrams · 118 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**147 diagrams from 115 papers.** Select a caption to view the original figure.
+**150 diagrams from 118 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -257,6 +257,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Conceptual Architecture of the Modular Gated Solution.](figures/modular-gate/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/cortes26c.html) | [PPTX](figures/modular-gate/modular-gate.pptx) · [draw.io](figures/modular-gate/modular-gate.drawio) |
 | [IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.](figures/ibma/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/wang26at.html) | [PPTX](figures/ibma/ibma.pptx) · [draw.io](figures/ibma/ibma.drawio) |
 | [Illustration of our pseudo-labeling data synthesis pipeline.](figures/sam-audio/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/shi26u.html) | [PPTX](figures/sam-audio/sam-audio.pptx) · [draw.io](figures/sam-audio/sam-audio.drawio) |
+| [Illustration of the causal disentanglement mechanism versus the entangled data generation process.](figures/cdal/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26eq.html) | [PPTX](figures/cdal/cdal.pptx) · [draw.io](figures/cdal/cdal.drawio) |
+| [Overview of the proposed framework.](figures/dual-pass/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/behmanesh26a.html) | [PPTX](figures/dual-pass/dual-pass.pptx) · [draw.io](figures/dual-pass/dual-pass.drawio) |
+| [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
