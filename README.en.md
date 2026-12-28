@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->192 diagrams · 158 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->204 diagrams · 170 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**192 diagrams from 158 papers.** Select a caption to view the original figure.
+**204 diagrams from 170 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -302,6 +302,18 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The SleepLM architecture, pretraining objectives, and variants.](figures/sleep-objectives/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26at.html) | [PPTX](figures/sleep-objectives/sleep-objectives.pptx) · [draw.io](figures/sleep-objectives/sleep-objectives.drawio) |
 | [Architecture of ReToken/MoRT.](figures/token-modulation/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yang26cj.html) | [PPTX](figures/token-modulation/token-modulation.pptx) · [draw.io](figures/token-modulation/token-modulation.drawio) |
 | [Overview of the Stochastic Attention Noise Injection (SANI) module with recursive RecRAN and non-recursive NoRAN branches for feature-space noise injection.](figures/sani-branches/reference.png) | Module interaction | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/dhar26a.html) | [PPTX](figures/sani-branches/sani-branches.pptx) · [draw.io](figures/sani-branches/sani-branches.drawio) |
+| [Diagram of spaces in the architecture where steering is implemented.](figures/steering-spaces/reference.png) | Model architecture | [ICML 2025 · Fig. 9](https://proceedings.mlr.press/v267/rodriguez25a.html) | [PPTX](figures/steering-spaces/steering-spaces.pptx) · [draw.io](figures/steering-spaces/steering-spaces.drawio) |
+| [Illustration of a standard Transformer block (left) and a Ladder Residual block (right).](figures/ladder-residual/reference.png) | Model architecture | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25bg.html) | [PPTX](figures/ladder-residual/ladder-residual.pptx) · [draw.io](figures/ladder-residual/ladder-residual.drawio) |
+| [Computational graph of a LM, focusing on component C. Components in earlier and later layers are folded into W_early and W_late respectively.](figures/component-paths/reference.png) | Module interaction | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/feng25m.html) | [PPTX](figures/component-paths/component-paths.pptx) · [draw.io](figures/component-paths/component-paths.drawio) |
+| [Left: DEAL generates a sequence of reconstructions xₖ₊₁ via (6) from the inputs y and H, initalization x₀ = 0, and hyperparameters σ and λ.](figures/deal-iteration/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/pourya25a.html) | [PPTX](figures/deal-iteration/deal-iteration.pptx) · [draw.io](figures/deal-iteration/deal-iteration.drawio) |
+| [Illustration of our IBFS and related approaches.](figures/ibfs-search/reference.png) | Technical workflow | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/kang25e.html) | [PPTX](figures/ibfs-search/ibfs-search.pptx) · [draw.io](figures/ibfs-search/ibfs-search.drawio) |
+| [Overview of our proposed method ORIC.](figures/oric-transport/reference.png) | Model architecture | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/yan25a.html) | [PPTX](figures/oric-transport/oric-transport.pptx) · [draw.io](figures/oric-transport/oric-transport.drawio) |
+| [Overview of Latent Preference Coding.](figures/preference-codebook/reference.png) | Model architecture | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/gong25a.html) | [PPTX](figures/preference-codebook/preference-codebook.pptx) · [draw.io](figures/preference-codebook/preference-codebook.drawio) |
+| [A Flowchart of GS-PowerOpt](figures/gs-poweropt/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/xu25g.html) | [PPTX](figures/gs-poweropt/gs-poweropt.pptx) · [draw.io](figures/gs-poweropt/gs-poweropt.drawio) |
+| [The model architecture and design ideas of UBMoE-LLM.](figures/ubmoe-layers/reference.png) | Model architecture | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/li25y.html) | [PPTX](figures/ubmoe-layers/ubmoe-layers.pptx) · [draw.io](figures/ubmoe-layers/ubmoe-layers.drawio) |
+| [The proposed workflow guideline.](figures/switchback-design/reference.png) | Technical workflow | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/wen25d.html) | [PPTX](figures/switchback-design/switchback-design.pptx) · [draw.io](figures/switchback-design/switchback-design.drawio) |
+| [Illustration of the comprehensive supervised training process: The LP instance is encoded as a tripartite graph and solved by the LP solver.](figures/tripartite-lp/reference.png) | Technical workflow | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/lu25q.html) | [PPTX](figures/tripartite-lp/tripartite-lp.pptx) · [draw.io](figures/tripartite-lp/tripartite-lp.drawio) |
+| [Architecture of our method.](figures/temporal-geometry/reference.png) | Model architecture | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/sun25a.html) | [PPTX](figures/temporal-geometry/temporal-geometry.pptx) · [draw.io](figures/temporal-geometry/temporal-geometry.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

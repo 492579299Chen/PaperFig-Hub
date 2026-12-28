@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->192 张机制图 · 158 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->204 张机制图 · 170 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **158 篇论文中的 192 张机制图**。点击图注标题可核对论文原图。
+已收录 **170 篇论文中的 204 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -303,6 +303,18 @@
 | [The SleepLM architecture, pretraining objectives, and variants.](figures/sleep-objectives/reference.png) | 模型结构图，SleepLM 的信号和文本编码器联合支持重建、对比学习与描述生成。不同的目标组合形成三种变体。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26at.html) | [PPTX](figures/sleep-objectives/sleep-objectives.pptx) · [draw.io](figures/sleep-objectives/sleep-objectives.drawio) |
 | [Architecture of ReToken/MoRT.](figures/token-modulation/reference.png) | 模型结构图，ReToken 查表产生乘性门控。MoRT 用路由器选择多个调制向量，经加权和归一化后送入残差支路。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yang26cj.html) | [PPTX](figures/token-modulation/token-modulation.pptx) · [draw.io](figures/token-modulation/token-modulation.drawio) |
 | [Overview of the Stochastic Attention Noise Injection (SANI) module with recursive RecRAN and non-recursive NoRAN branches for feature-space noise injection.](figures/sani-branches/reference.png) | 模块交互图，SANI 将递归与非递归支路得到的差值加权，归一化后把注意力噪声加入原表示。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/dhar26a.html) | [PPTX](figures/sani-branches/sani-branches.pptx) · [draw.io](figures/sani-branches/sani-branches.drawio) |
+| [Diagram of spaces in the architecture where steering is implemented.](figures/steering-spaces/reference.png) | 模型结构图，对照两种干预位置，一处调整进入交叉注意力的提示表示，另一处调整 U-net 瓶颈中的特征。 | [ICML 2025 · Fig. 9](https://proceedings.mlr.press/v267/rodriguez25a.html) | [PPTX](figures/steering-spaces/steering-spaces.pptx) · [draw.io](figures/steering-spaces/steering-spaces.drawio) |
+| [Illustration of a standard Transformer block (left) and a Ladder Residual block (right).](figures/ladder-residual/reference.png) | 模型结构图，对照标准 Transformer 与 Ladder Residual 的输入依赖。右栏第 i 层从第 i−2 层读取输入，再与上一层残差相加。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25bg.html) | [PPTX](figures/ladder-residual/ladder-residual.pptx) · [draw.io](figures/ladder-residual/ladder-residual.drawio) |
+| [Computational graph of a LM, focusing on component C. Components in earlier and later layers are folded into W_early and W_late respectively.](figures/component-paths/reference.png) | 模块交互图，追踪语言模型中组件 C 对奖励的影响，将前层和后层的参数分别合并表示。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/feng25m.html) | [PPTX](figures/component-paths/component-paths.pptx) · [draw.io](figures/component-paths/component-paths.drawio) |
+| [Left: DEAL generates a sequence of reconstructions xₖ₊₁ via (6) from the inputs y and H, initalization x₀ = 0, and hyperparameters σ and λ.](figures/deal-iteration/reference.png) | 算法机制图，DEAL 根据当前重建生成掩码，求解加权线性系统，迭代更新重建结果。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/pourya25a.html) | [PPTX](figures/deal-iteration/deal-iteration.pptx) · [draw.io](figures/deal-iteration/deal-iteration.drawio) |
+| [Illustration of our IBFS and related approaches.](figures/ibfs-search/reference.png) | 技术路线图，并列比较三种架构搜索流程，展示 IBFS 如何在不同任务之间更新模型并用于测试。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/kang25e.html) | [PPTX](figures/ibfs-search/ibfs-search.pptx) · [draw.io](figures/ibfs-search/ibfs-search.drawio) |
+| [Overview of our proposed method ORIC.](figures/oric-transport/reference.png) | 模型结构图，ORIC 将表征和处理变量用于结果预测，并利用条件分布与边缘分布计算传输项。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/yan25a.html) | [PPTX](figures/oric-transport/oric-transport.pptx) · [draw.io](figures/oric-transport/oric-transport.drawio) |
+| [Overview of Latent Preference Coding.](figures/preference-codebook/reference.png) | 模型结构图，展示如何将偏好编码成离散潜变量，并用采样得到的编码控制语言模型的输出。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/gong25a.html) | [PPTX](figures/preference-codebook/preference-codebook.pptx) · [draw.io](figures/preference-codebook/preference-codebook.drawio) |
+| [A Flowchart of GS-PowerOpt](figures/gs-poweropt/reference.png) | 算法机制图，说明 GS-PowerOpt 如何用幂变换和高斯平滑构造适合梯度上升的目标。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/xu25g.html) | [PPTX](figures/gs-poweropt/gs-poweropt.pptx) · [draw.io](figures/gs-poweropt/gs-poweropt.drawio) |
+| [The model architecture and design ideas of UBMoE-LLM.](figures/ubmoe-layers/reference.png) | 模型结构图，解释 UBMoE-LLM 为什么采用双向专家，以及如何把它接入单向模型的混合前馈层。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/li25y.html) | [PPTX](figures/ubmoe-layers/ubmoe-layers.pptx) · [draw.io](figures/ubmoe-layers/ubmoe-layers.drawio) |
+| [The proposed workflow guideline.](figures/switchback-design/reference.png) | 技术路线图，根据马尔可夫假设、延续效应和奖励相关性选择交替实验设计。 | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/wen25d.html) | [PPTX](figures/switchback-design/switchback-design.pptx) · [draw.io](figures/switchback-design/switchback-design.drawio) |
+| [Illustration of the comprehensive supervised training process: The LP instance is encoded as a tripartite graph and solved by the LP solver.](figures/tripartite-lp/reference.png) | 技术路线图，说明线性规划初始基选择如何同时利用求解轨迹中的多组标签和三部图网络的预测。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/lu25q.html) | [PPTX](figures/tripartite-lp/tripartite-lp.pptx) · [draw.io](figures/tripartite-lp/tripartite-lp.drawio) |
+| [Architecture of our method.](figures/temporal-geometry/reference.png) | 模型结构图，展示动态链接预测中局部几何表示、历史状态聚合和门控更新如何共同产生预测。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/sun25a.html) | [PPTX](figures/temporal-geometry/temporal-geometry.pptx) · [draw.io](figures/temporal-geometry/temporal-geometry.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

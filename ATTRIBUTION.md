@@ -1946,3 +1946,123 @@ Joy Dhar, Manish Kumar Pandey, Behzad Bozorgtabar, Nayyar Zaidi, Wenyu Zhang, We
 
 **重绘改动**　将渐变色换为原图中的纯色色值，拆分上下标与运算符，恢复输入旁路和噪声连接。补充出处与许可。
 
+## Diagram of spaces in the architecture where steering is implemented.
+
+Marta Aparicio Rodriguez, Xenia Miscouridou, Anastasia Borovykh，《Concept Reachability in Diffusion Models: Beyond Dataset Constraints》。ICML 2025 · PMLR 267, pp. 51866–51889，Fig. 9。
+
+© 2025 Marta Aparicio Rodriguez, Xenia Miscouridou, Anastasia Borovykh
+
+[论文](https://proceedings.mlr.press/v267/rodriguez25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#steering-spaces) · [本地图条目](index.html#steering-spaces) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三条跳连、两处加法和可编辑示例图形。原图文字写红色圆形，画面为红三角，按原页分别保留。补充出处与许可。
+
+## Illustration of a standard Transformer block (left) and a Ladder Residual block (right).
+
+Muru Zhang, Mayank Mishra, Zhongzhu Zhou, William Brandon, Jue Wang, Yoon Kim, Jonathan Ragan-Kelley, Shuaiwen Leon Song, Ben Athiwaratkun, Tri Dao，《Ladder-Residual: Parallelism-Aware Architecture for Accelerating Large Model Inference with Communication Overlapping》。ICML 2025 · PMLR 267, pp. 75779–75792，Fig. 1。
+
+© 2025 Muru Zhang, Mayank Mishra, Zhongzhu Zhou, William Brandon, Jue Wang, Yoon Kim, Jonathan Ragan-Kelley, Shuaiwen Leon Song, Ben Athiwaratkun, Tri Dao
+
+[论文](https://proceedings.mlr.press/v267/zhang25bg.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ladder-residual) · [本地图条目](index.html#ladder-residual) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两列八个计算块和残差等式，逐层还原五条交替横向箭头。补充出处与许可。
+
+## Computational graph of a LM, focusing on component C. Components in earlier and later layers are folded into W_early and W_late respectively.
+
+Jiahai Feng, Stuart Russell, Jacob Steinhardt，《Extractive Structures Learned in Pretraining Enable Generalization on Finetuned Facts》。ICML 2025 · PMLR 267, pp. 16853–16883，Fig. 4。
+
+© 2025 Jiahai Feng, Stuart Russell, Jacob Steinhardt
+
+[论文](https://proceedings.mlr.press/v267/feng25m.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#component-paths) · [本地图条目](index.html#component-paths) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重接七条有向边，分开三个权重的下标并校正弧线端点。按原页合并图注跨行断词。补充出处与许可。
+
+## Left: DEAL generates a sequence of reconstructions xₖ₊₁ via (6) from the inputs y and H, initalization x₀ = 0, and hyperparameters σ and λ.
+
+Mehrsa Pourya, Erich Kobler, Michael Unser, Sebastian Neumayer，《DEALing with Image Reconstruction: Deep Attentive Least Squares》。ICML 2025 · PMLR 267, pp. 49689–49708，Fig. 1。
+
+© 2025 Mehrsa Pourya, Erich Kobler, Michael Unser, Sebastian Neumayer
+
+[论文](https://proceedings.mlr.press/v267/pourya25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#deal-iteration) · [本地图条目](index.html#deal-iteration) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排线性系统的转置、上下标和估计符号，恢复循环、分支及两级卷积。保留原图注的 initalization 拼写。补充出处与许可。
+
+## Illustration of our IBFS and related approaches.
+
+Haidong Kang，《Revisiting Neural Networks for Few-Shot Learning: A Zero-Cost NAS Perspective》。ICML 2025 · PMLR 267, pp. 28959–28976，Fig. 2。
+
+© 2025 Haidong Kang
+
+[论文](https://proceedings.mlr.press/v267/kang25e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ibfs-search) · [本地图条目](index.html#ibfs-search) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　还原三栏和图例。绿色更新箭头改为折线避开标签。原图第三栏前两个学习器均写 n+1，按原页保留。补充出处与许可。
+
+## Overview of our proposed method ORIC.
+
+Yuguang Yan, Zongyu Li, Haolin Yang, Zeqin Yang, Hao Zhou, Ruichu Cai, Zhifeng Hao，《Reducing Confounding Bias without Data Splitting for Causal Inference via Optimal Transport》。ICML 2025 · PMLR 267, pp. 70249–70267，Fig. 1。
+
+© 2025 Yuguang Yan, Zongyu Li, Haolin Yang, Zeqin Yang, Hao Zhou, Ruichu Cai, Zhifeng Hao
+
+[论文](https://proceedings.mlr.press/v267/yan25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#oric-transport) · [本地图条目](index.html#oric-transport) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分离两条分布连线，重建损失符号和估计帽。GPS Estimation 改为横排，避开竖向连线。补充出处与许可。
+
+## Overview of Latent Preference Coding.
+
+Zhuocheng Gong, Jian Guan, Wei Wu, Huishuai Zhang, Dongyan Zhao，《Latent Preference Coding: Aligning Large Language Models via Discrete Latent Codes》。ICML 2025 · PMLR 267, pp. 19897–19911，Fig. 1。
+
+© 2025 Zhuocheng Gong, Jian Guan, Wei Wu, Huishuai Zhang, Dongyan Zhao
+
+[论文](https://proceedings.mlr.press/v267/gong25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#preference-codebook) · [本地图条目](index.html#preference-codebook) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建共享层的虚线外框、码本条目、条件分布及偏好顺序。调整后验公式各下标的间距。补充出处与许可。
+
+## A Flowchart of GS-PowerOpt
+
+Chen Xu，《Global Optimization with a Power-Transformed Objective and Gaussian Smoothing》。ICML 2025 · PMLR 267, pp. 69189–69216，Fig. 2。
+
+© 2025 Chen Xu
+
+[论文](https://proceedings.mlr.press/v267/xu25g.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gs-poweropt) · [本地图条目](index.html#gs-poweropt) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将指数、下标和最优解星号拆成可编辑文字，末段箭头下移，避开 Ascent。补充出处与许可。
+
+## The model architecture and design ideas of UBMoE-LLM.
+
+Zuchao Li, Yonghua Hei, Qiwei Li, Lefei Zhang, Ping Wang, Hai Zhao, Baoyuan Qi, Liu Guoming，《What Limits Bidirectional Model’s Generative Capabilities? A Uni-Bi-Directional Mixture-of-Expert Method For Bidirectional Fine-tuning》。ICML 2025 · PMLR 267, pp. 34564–34577，Fig. 4。
+
+© 2025 Zuchao Li, Yonghua Hei, Qiwei Li, Lefei Zhang, Ping Wang, Hai Zhao, Baoyuan Qi, Liu Guoming
+
+[论文](https://proceedings.mlr.press/v267/li25y.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ubmoe-layers) · [本地图条目](index.html#ubmoe-layers) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘依赖矩阵、趋势示意和两套网络。斜排及竖排标签改为横排，柱内文字移至柱下，趋势线用分段线近似。补充出处与许可。
+
+## The proposed workflow guideline.
+
+Qianglin Wen, Chengchun Shi, Ying Yang, Niansheng Tang, Hongtu Zhu，《Unraveling the Interplay between Carryover Effects and Reward Autocorrelations in Switchback Experiments》。ICML 2025 · PMLR 267, pp. 66481–66519，Fig. 7。
+
+© 2025 Qianglin Wen, Chengchun Shi, Ying Yang, Niansheng Tang, Hongtu Zhu
+
+[论文](https://proceedings.mlr.press/v267/wen25d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#switchback-design) · [本地图条目](index.html#switchback-design) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将七个判断和建议框、六条方向箭头及分支说明分离，保留 SB 的上标。补充出处与许可。
+
+## Illustration of the comprehensive supervised training process: The LP instance is encoded as a tripartite graph and solved by the LP solver.
+
+Anqi Lu, Junchi Yan，《Learning Initial Basis Selection for Linear Programming via Duality-Inspired Tripartite Graph Representation and Comprehensive Supervision》。ICML 2025 · PMLR 267, pp. 40831–40847，Fig. 2。
+
+© 2025 Anqi Lu, Junchi Yan
+
+[论文](https://proceedings.mlr.press/v267/lu25q.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tripartite-lp) · [本地图条目](index.html#tripartite-lp) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将顶部弧线改为分层折线，按实线和虚线分开。恢复沿途基、成对上下标及三个损失输入。补充出处与许可。
+
+## Architecture of our method.
+
+Yadong Sun, Xiaofeng Cao, Ivor Tsang, Heng Tao Shen，《Analytical Construction on Geometric Architectures: Transitioning from Static to Temporal Link Prediction》。ICML 2025 · PMLR 267, pp. 57336–57354，Fig. 3。
+
+© 2025 Yadong Sun, Xiaofeng Cao, Ivor Tsang, Heng Tao Shen
+
+[论文](https://proceedings.mlr.press/v267/sun25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#temporal-geometry) · [本地图条目](index.html#temporal-geometry) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复上方解码器、损失与任务。竖排标签改为横排，双曲网格、历史快照和时间分布用简化的可编辑示意重绘，保留原页两处相同的 new,t 下标。补充出处与许可。
+
