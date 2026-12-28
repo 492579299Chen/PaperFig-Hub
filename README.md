@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->142 张机制图 · 110 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->147 张机制图 · 115 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **110 篇论文中的 142 张机制图**。点击图注标题可核对论文原图。
+已收录 **115 篇论文中的 147 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -253,6 +253,11 @@
 | [Network architecture for BVQA.](figures/bvqa-streams/reference.png) | 模型结构图，盲视频质量评估以两条支路处理视频。空间编码器逐帧提取特征，时间编码器处理片段，再经帧间和帧内注意力。两路分别取平均后拼接、融合。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/lee26bd.html) | [PPTX](figures/bvqa-streams/bvqa-streams.pptx) · [draw.io](figures/bvqa-streams/bvqa-streams.drawio) |
 | [Schematic of the EAT sampling process.](figures/eat-sampling/reference.png) | 技术路线图，将指数分布抽出的等待时间逐项累加。只统计单位时间内到达的事件，前三次到达在虚线左边，第四次越界，因此泊松样本为 3。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/ibrahim26a.html) | [PPTX](figures/eat-sampling/eat-sampling.pptx) · [draw.io](figures/eat-sampling/eat-sampling.drawio) |
 | [Overview of the proposed architectures.](figures/coupled-schedules/reference.png) | 模块交互图，对比信号和分类输出的三种耦合扩散方式。并行时逐步交换预测，交替时轮流运行整条轨迹，嵌套时外层 y 的每一步都会调用完整的 x 扩散过程。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/nurko26a.html) | [PPTX](figures/coupled-schedules/coupled-schedules.pptx) · [draw.io](figures/coupled-schedules/coupled-schedules.drawio) |
+| [KGN-based encoder-decoder architecture.](figures/kgn-block/reference.png) | 模型结构图，通道投影先调整输入，再由 KGN 模块生成潜在表示，解码器将其映射到输出。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/yang26ag.html) | [PPTX](figures/kgn-block/kgn-block.pptx) · [draw.io](figures/kgn-block/kgn-block.drawio) |
+| [Overview of the PuzzleMoE decode-GEMM kernel.](figures/puzzlemoe/reference.png) | 模块交互图，原方案分别访问两个专家。PuzzleMoE 一次访问合并后的专家，计算出两组输出。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/zhao26ay.html) | [PPTX](figures/puzzlemoe/puzzlemoe.pptx) · [draw.io](figures/puzzlemoe/puzzlemoe.drawio) |
+| [Conceptual Architecture of the Modular Gated Solution.](figures/modular-gate/reference.png) | 模型结构图，自适应门根据输入给出专家权重。预训练专家保持冻结，各自的输出按门控权重相加，得到混合模型的输出。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/cortes26c.html) | [PPTX](figures/modular-gate/modular-gate.pptx) · [draw.io](figures/modular-gate/modular-gate.drawio) |
+| [IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.](figures/ibma/reference.png) | 模型结构图，图像和文本各自编码。跨模态注意力融合两路表示，模型同时优化融合表示的信息瓶颈损失和两路表示之间的对齐。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/wang26at.html) | [PPTX](figures/ibma/ibma.pptx) · [draw.io](figures/ibma/ibma.drawio) |
+| [Illustration of our pseudo-labeling data synthesis pipeline.](figures/sam-audio/reference.png) | 技术路线图，PLM-Audio 根据混合音频生成文本提示。SAM Audio 按提示分离目标和剩余音频，筛选器再挑选可用于训练的伪标签。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/shi26u.html) | [PPTX](figures/sam-audio/sam-audio.pptx) · [draw.io](figures/sam-audio/sam-audio.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -17369,5 +17369,622 @@
     "caption_title": "Overview of the proposed architectures.",
     "page_link": "index.html#coupled-schedules",
     "copyright": "© 2026 Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shoko Araki, Joseph Keshet"
+  },
+  {
+    "id": "kgn-block",
+    "name": "KGN-based encoder-decoder architecture.",
+    "title": "Kronecker Generative Networks: A General Neural Architecture for Parameter-Efficient Learning Across Classification Tasks",
+    "year": 2026,
+    "authors": "Yang Yang, Zhengmin Kong, Yuan Liu, Tao Huang, Wei Xiang",
+    "edition": "ICML 2026 · PMLR 306, pp. 145052–145075",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/yang26ag.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26ag/yang26ag.pdf",
+    "page": 5,
+    "section": "§4.2 · KGN-Based Encoder-Decoder, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "横向看四段蓝色箭头。进入 KGN 模块后，内部从上方向左右两支分开，再汇合至下方节点。",
+    "function": "通道投影先调整输入，再由 KGN 模块生成潜在表示，解码器将其映射到输出。",
+    "transfer": "沿主干移动五个组件，组内可单改立体块的正面、顶面和侧面。Latent 标签与解码器同组。",
+    "keywords": [
+      "KGN",
+      "Kronecker",
+      "通道投影",
+      "编码器",
+      "解码器",
+      "潜在表示"
+    ],
+    "changes": "依原页移除残缺页眉和顶线。重建四个立体块及内部四节点，保留主干箭头和块体间的间隙。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 33,
+      "texts": 8,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/kgn-block/thumb.png",
+      "reference": "figures/kgn-block/reference.png",
+      "ppt": "figures/kgn-block/ppt.png",
+      "drawing": "figures/kgn-block/drawio.png",
+      "pptx": "figures/kgn-block/kgn-block.pptx",
+      "drawio": "figures/kgn-block/kgn-block.drawio"
+    },
+    "palette": {
+      "name": "蓝色箭头与灰白立体块",
+      "roles": [
+        {
+          "hex": "#156082",
+          "role": "主干与模块内的箭头"
+        },
+        {
+          "hex": "#CDCDCD",
+          "role": "立体块侧面"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "正面与节点底色"
+        },
+        {
+          "hex": "#000000",
+          "role": "模块名称与轮廓"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.152
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.663
+        },
+        {
+          "hex": "#CDCDCD",
+          "pct": 2.209
+        },
+        {
+          "hex": "#156082",
+          "pct": 0.387
+        },
+        {
+          "hex": "#656565",
+          "pct": 0.073
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.046
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.045
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.04
+        },
+        {
+          "hex": "#B1CAD5",
+          "pct": 0.039
+        },
+        {
+          "hex": "#437F9A",
+          "pct": 0.039
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "KGN-based encoder-decoder architecture.",
+    "page_link": "index.html#kgn-block",
+    "copyright": "© 2026 Yang Yang, Zhengmin Kong, Yuan Liu, Tao Huang, Wei Xiang"
+  },
+  {
+    "id": "puzzlemoe",
+    "name": "Overview of the PuzzleMoE decode-GEMM kernel.",
+    "title": "PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Fine-Grained Expert Merging and Bit-packed Inference",
+    "year": 2026,
+    "authors": "Yushu Zhao, Zheng Wang, Minjia Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 162293–162315",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/zhao26ay.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ay/zhao26ay.pdf",
+    "page": 6,
+    "section": "§3 · PuzzleMoE decode-GEMM, Fig. 5",
+    "figure": "5",
+    "type": "模块交互图",
+    "layout": "左栏分开展示 i、j 两组矩阵乘法，右栏将灰色输入和蓝色输出各自堆叠，均为 j 在上、i 在下。",
+    "function": "原方案分别访问两个专家。PuzzleMoE 一次访问合并后的专家，计算出两组输出。",
+    "transfer": "可分组移动两次独立计算和合并计算。分栏虚线与合并计算同组，左栏标题可单独移动。",
+    "keywords": [
+      "PuzzleMoE",
+      "decode-GEMM",
+      "专家合并",
+      "矩阵乘法",
+      "混合专家",
+      "推理"
+    ],
+    "changes": "恢复两栏对照、专家底色和索引。保留输入与输出的宽度差，按原图堆叠两行矩阵块。仅保留分栏虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 44,
+      "texts": 31,
+      "drawio_edges": 1,
+      "ppt_attached": 1,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/puzzlemoe/thumb.png",
+      "reference": "figures/puzzlemoe/reference.png",
+      "ppt": "figures/puzzlemoe/ppt.png",
+      "drawing": "figures/puzzlemoe/drawio.png",
+      "pptx": "figures/puzzlemoe/puzzlemoe.pptx",
+      "drawio": "figures/puzzlemoe/puzzlemoe.drawio"
+    },
+    "palette": {
+      "name": "灰色输入、浅蓝输出与淡绿专家",
+      "roles": [
+        {
+          "hex": "#D5E7D4",
+          "role": "专家权重"
+        },
+        {
+          "hex": "#81B366",
+          "role": "专家边框"
+        },
+        {
+          "hex": "#F5F5F5",
+          "role": "输入块"
+        },
+        {
+          "hex": "#666666",
+          "role": "输入边框"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "输出块"
+        },
+        {
+          "hex": "#6B8EBE",
+          "role": "输出边框"
+        },
+        {
+          "hex": "#CC0000",
+          "role": "合并计算与专家名"
+        },
+        {
+          "hex": "#000000",
+          "role": "分栏和下标"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 62.097
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 15.192
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 7.014
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 6.029
+        },
+        {
+          "hex": "#81B366",
+          "pct": 1.193
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.177
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.959
+        },
+        {
+          "hex": "#6B8EBE",
+          "pct": 0.87
+        },
+        {
+          "hex": "#CC0000",
+          "pct": 0.476
+        },
+        {
+          "hex": "#89B870",
+          "pct": 0.251
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the PuzzleMoE decode-GEMM kernel.",
+    "page_link": "index.html#puzzlemoe",
+    "copyright": "© 2026 Yushu Zhao, Zheng Wang, Minjia Zhang"
+  },
+  {
+    "id": "modular-gate",
+    "name": "Conceptual Architecture of the Modular Gated Solution.",
+    "title": "A Theoretical Framework for Modular Learning of Robust Generative Models",
+    "year": 2026,
+    "authors": "Corinna Cortes, Mehryar Mohri, Yutao Zhong",
+    "edition": "ICML 2026 · PMLR 306, pp. 21493–21538",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/cortes26c.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cortes26c/cortes26c.pdf",
+    "page": 2,
+    "section": "§2 · Setup and Problem Formulation, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从输入 x 追踪到上方门控和虚框内的专家。门控权重从上方进入求和节点，专家输出从左侧汇入。",
+    "function": "自适应门根据输入给出专家权重。预训练专家保持冻结，各自的输出按门控权重相加，得到混合模型的输出。",
+    "transfer": "六组可分别移动。帽号是与 π 同组的可编辑形状，下标为独立文字。调整专家间距后要复核虚框和省略号。",
+    "keywords": [
+      "模块化学习",
+      "门控",
+      "混合专家",
+      "鲁棒生成模型",
+      "冻结专家",
+      "加权求和"
+    ],
+    "changes": "依原页去掉顶线及右栏正文。恢复门控折线和冻结范围，分开绘制专家符号、帽号与下标，调整输出公式和箭头间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 31,
+      "texts": 19,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/modular-gate/thumb.png",
+      "reference": "figures/modular-gate/reference.png",
+      "ppt": "figures/modular-gate/ppt.png",
+      "drawing": "figures/modular-gate/drawio.png",
+      "pptx": "figures/modular-gate/modular-gate.pptx",
+      "drawio": "figures/modular-gate/modular-gate.drawio"
+    },
+    "palette": {
+      "name": "淡紫门控与淡绿冻结专家",
+      "roles": [
+        {
+          "hex": "#E5E5FF",
+          "role": "自适应门"
+        },
+        {
+          "hex": "#E5FFE5",
+          "role": "冻结的专家"
+        },
+        {
+          "hex": "#CCCCFF",
+          "role": "加权求和"
+        },
+        {
+          "hex": "#919191",
+          "role": "冻结范围与说明"
+        },
+        {
+          "hex": "#000000",
+          "role": "标签与数据流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 86.933
+        },
+        {
+          "hex": "#E5FFE5",
+          "pct": 6.025
+        },
+        {
+          "hex": "#E5E5FF",
+          "pct": 3.443
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.438
+        },
+        {
+          "hex": "#CCCCFF",
+          "pct": 0.539
+        },
+        {
+          "hex": "#919191",
+          "pct": 0.265
+        },
+        {
+          "hex": "#BBBBBB",
+          "pct": 0.045
+        },
+        {
+          "hex": "#B7CCB7",
+          "pct": 0.035
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.03
+        },
+        {
+          "hex": "#0E0E0E",
+          "pct": 0.02
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Conceptual Architecture of the Modular Gated Solution.",
+    "page_link": "index.html#modular-gate",
+    "copyright": "© 2026 Corinna Cortes, Mehryar Mohri, Yutao Zhong"
+  },
+  {
+    "id": "ibma",
+    "name": "IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.",
+    "title": "IBMA: Information Bottleneck-Based Multimodal Alignment",
+    "year": 2026,
+    "authors": "Yancheng Wang, Zeyu Dong, Dongfang Sun, Alvin C Silva, Teresa Wu, Yingzhen Yang",
+    "edition": "ICML 2026 · PMLR 306, pp. 125946–125972",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/wang26at.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26at/wang26at.pdf",
+    "page": 5,
+    "section": "§3.1 · IBMA, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "沿上下两路从输入读到表示。两路各自分叉，一支进入红框对齐目标，另一支进入注意力和融合表示。底部列出两类目标的公式。",
+    "function": "图像和文本各自编码。跨模态注意力融合两路表示，模型同时优化融合表示的信息瓶颈损失和两路表示之间的对齐。",
+    "transfer": "两个编码分支可分别移动。公式按符号拆成可编辑文字，上标与正文同组。更换模态编号时同步修改下方公式。",
+    "keywords": [
+      "信息瓶颈",
+      "IBMA",
+      "跨模态对齐",
+      "多模态融合",
+      "跨模态注意力",
+      "模态编码器"
+    ],
+    "changes": "恢复输入、表示和底部四行公式。分开上标与正文，恢复各路连线的端点。按原页补全图注，保留采集文本。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 123,
+      "texts": 102,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/ibma/thumb.png",
+      "reference": "figures/ibma/reference.png",
+      "ppt": "figures/ibma/ppt.png",
+      "drawing": "figures/ibma/drawio.png",
+      "pptx": "figures/ibma/ibma.pptx",
+      "drawio": "figures/ibma/ibma.drawio"
+    },
+    "palette": {
+      "name": "淡黄编码器与红色对齐目标",
+      "roles": [
+        {
+          "hex": "#F8F8D7",
+          "role": "模态专属编码器与跨模态注意力"
+        },
+        {
+          "hex": "#ED1C24",
+          "role": "两种表示之间的对齐目标"
+        },
+        {
+          "hex": "#221F1F",
+          "role": "表示、损失与信息流"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "输入和表示底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.841
+        },
+        {
+          "hex": "#F8F8D7",
+          "pct": 7.51
+        },
+        {
+          "hex": "#221F1F",
+          "pct": 2.209
+        },
+        {
+          "hex": "#ED1C24",
+          "pct": 0.448
+        },
+        {
+          "hex": "#888787",
+          "pct": 0.31
+        },
+        {
+          "hex": "#7A7878",
+          "pct": 0.186
+        },
+        {
+          "hex": "#6B6969",
+          "pct": 0.176
+        },
+        {
+          "hex": "#3F3C3C",
+          "pct": 0.161
+        },
+        {
+          "hex": "#221916",
+          "pct": 0.145
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.131
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.",
+    "page_link": "index.html#ibma",
+    "copyright": "© 2026 Yancheng Wang, Zeyu Dong, Dongfang Sun, Alvin C Silva, Teresa Wu, Yingzhen Yang"
+  },
+  {
+    "id": "sam-audio",
+    "name": "Illustration of our pseudo-labeling data synthesis pipeline.",
+    "title": "SAM Audio: Segment Anything in Audio",
+    "year": 2026,
+    "authors": "Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Julius Richter, Matthew Le, Apoorv Vyas, Sanyuan Chen, Christoph Feichtenhofer, Piotr Dollár, Wei-Ning Hsu, Ann Lee",
+    "edition": "ICML 2026 · PMLR 306, pp. 112167–112194",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/shi26u.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shi26u/shi26u.pdf",
+    "page": 14,
+    "section": "Appendix A.1 · Pseudo-labeling Data Engine, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "从左到右看三行示例。下方连线把混合音频送入 SAM Audio，上方连线把文本提示送至筛选器。右端勾叉表示筛选结果。",
+    "function": "PLM-Audio 根据混合音频生成文本提示。SAM Audio 按提示分离目标和剩余音频，筛选器再挑选可用于训练的伪标签。",
+    "transfer": "按七组移动各处理阶段，波形短条、分隔线和勾叉可独立修改。增加提示时同步增加一行音频对和对应的筛选连接。",
+    "keywords": [
+      "SAM Audio",
+      "PLM-Audio",
+      "文本提示",
+      "伪标签",
+      "音频分离",
+      "筛选器"
+    ],
+    "changes": "用矢量形状重建勾叉和音频示意波形。上下绕线改为直角连接，剩余音频细条统一为从原图取样的 #AFC85C，筛选标记的渐变改为纯色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 138,
+      "texts": 27,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sam-audio/thumb.png",
+      "reference": "figures/sam-audio/reference.png",
+      "ppt": "figures/sam-audio/ppt.png",
+      "drawing": "figures/sam-audio/drawio.png",
+      "pptx": "figures/sam-audio/sam-audio.pptx",
+      "drawio": "figures/sam-audio/sam-audio.drawio"
+    },
+    "palette": {
+      "name": "蓝色分离模块、粉色提示与浅绿色音频对",
+      "roles": [
+        {
+          "hex": "#F9EBF7",
+          "role": "文本提示"
+        },
+        {
+          "hex": "#0064E0",
+          "role": "PLM-Audio 与筛选器"
+        },
+        {
+          "hex": "#B1D7FF",
+          "role": "SAM Audio"
+        },
+        {
+          "hex": "#EBF8E7",
+          "role": "音频对底色"
+        },
+        {
+          "hex": "#4B5A67",
+          "role": "输入与输出连线"
+        },
+        {
+          "hex": "#0B1E31",
+          "role": "筛选组轮廓"
+        },
+        {
+          "hex": "#FAFAFA",
+          "role": "筛选组背景"
+        },
+        {
+          "hex": "#000000",
+          "role": "混合音频"
+        },
+        {
+          "hex": "#FFC000",
+          "role": "目标音频"
+        },
+        {
+          "hex": "#AFC85C",
+          "role": "剩余音频细条的取样色"
+        },
+        {
+          "hex": "#E50000",
+          "role": "未通过"
+        },
+        {
+          "hex": "#00B400",
+          "role": "通过"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 65.683
+        },
+        {
+          "hex": "#EBF8E7",
+          "pct": 8.273
+        },
+        {
+          "hex": "#0064E0",
+          "pct": 4.718
+        },
+        {
+          "hex": "#F9EBF7",
+          "pct": 4.413
+        },
+        {
+          "hex": "#B1D7FF",
+          "pct": 4.286
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 4.216
+        },
+        {
+          "hex": "#4B5A67",
+          "pct": 0.803
+        },
+        {
+          "hex": "#0B1E31",
+          "pct": 0.337
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.232
+        },
+        {
+          "hex": "#B7BDC2",
+          "pct": 0.144
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of our pseudo-labeling data synthesis pipeline.",
+    "page_link": "index.html#sam-audio",
+    "copyright": "© 2026 Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Julius Richter, Matthew Le, Apoorv Vyas, Sanyuan Chen, Christoph Feichtenhofer, Piotr Dollár, Wei-Ning Hsu, Ann Lee"
   }
 ]

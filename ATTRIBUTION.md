@@ -1446,3 +1446,53 @@ Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shok
 
 **重绘改动**　按论文原页分离上方算法，去掉误加的灰框，重建三种调度的上下标和方向。对齐箭头与模块边界，调整虚线节距。补充出处与许可。
 
+## KGN-based encoder-decoder architecture.
+
+Yang Yang, Zhengmin Kong, Yuan Liu, Tao Huang, Wei Xiang，《Kronecker Generative Networks: A General Neural Architecture for Parameter-Efficient Learning Across Classification Tasks》。ICML 2026 · PMLR 306, pp. 145052–145075，Fig. 2。
+
+© 2026 Yang Yang, Zhengmin Kong, Yuan Liu, Tao Huang, Wei Xiang
+
+[论文](https://proceedings.mlr.press/v306/yang26ag.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#kgn-block) · [本地图条目](index.html#kgn-block) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依原页移除残缺页眉和顶线。重建四个立体块及内部四节点，保留主干箭头和块体间的间隙。补充出处与许可。
+
+## Overview of the PuzzleMoE decode-GEMM kernel.
+
+Yushu Zhao, Zheng Wang, Minjia Zhang，《PuzzleMoE: Efficient Compression of Large Mixture-of-Experts Models via Fine-Grained Expert Merging and Bit-packed Inference》。ICML 2026 · PMLR 306, pp. 162293–162315，Fig. 5。
+
+© 2026 Yushu Zhao, Zheng Wang, Minjia Zhang
+
+[论文](https://proceedings.mlr.press/v306/zhao26ay.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#puzzlemoe) · [本地图条目](index.html#puzzlemoe) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两栏对照、专家底色和索引。保留输入与输出的宽度差，按原图堆叠两行矩阵块。仅保留分栏虚线。补充出处与许可。
+
+## Conceptual Architecture of the Modular Gated Solution.
+
+Corinna Cortes, Mehryar Mohri, Yutao Zhong，《A Theoretical Framework for Modular Learning of Robust Generative Models》。ICML 2026 · PMLR 306, pp. 21493–21538，Fig. 1。
+
+© 2026 Corinna Cortes, Mehryar Mohri, Yutao Zhong
+
+[论文](https://proceedings.mlr.press/v306/cortes26c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#modular-gate) · [本地图条目](index.html#modular-gate) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　依原页去掉顶线及右栏正文。恢复门控折线和冻结范围，分开绘制专家符号、帽号与下标，调整输出公式和箭头间距。补充出处与许可。
+
+## IBMA employs modality-specific encoders to learn representations from each input modality, such as image and text.
+
+Yancheng Wang, Zeyu Dong, Dongfang Sun, Alvin C Silva, Teresa Wu, Yingzhen Yang，《IBMA: Information Bottleneck-Based Multimodal Alignment》。ICML 2026 · PMLR 306, pp. 125946–125972，Fig. 2。
+
+© 2026 Yancheng Wang, Zeyu Dong, Dongfang Sun, Alvin C Silva, Teresa Wu, Yingzhen Yang
+
+[论文](https://proceedings.mlr.press/v306/wang26at.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ibma) · [本地图条目](index.html#ibma) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复输入、表示和底部四行公式。分开上标与正文，恢复各路连线的端点。按原页补全图注，保留采集文本。补充出处与许可。
+
+## Illustration of our pseudo-labeling data synthesis pipeline.
+
+Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Julius Richter, Matthew Le, Apoorv Vyas, Sanyuan Chen, Christoph Feichtenhofer, Piotr Dollár, Wei-Ning Hsu, Ann Lee，《SAM Audio: Segment Anything in Audio》。ICML 2026 · PMLR 306, pp. 112167–112194，Fig. 2。
+
+© 2026 Bowen Shi, Andros Tjandra, John Hoffman, Helin Wang, Yi-Chiao Wu, Luya Gao, Julius Richter, Matthew Le, Apoorv Vyas, Sanyuan Chen, Christoph Feichtenhofer, Piotr Dollár, Wei-Ning Hsu, Ann Lee
+
+[论文](https://proceedings.mlr.press/v306/shi26u.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sam-audio) · [本地图条目](index.html#sam-audio) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用矢量形状重建勾叉和音频示意波形。上下绕线改为直角连接，剩余音频细条统一为从原图取样的 #AFC85C，筛选标记的渐变改为纯色。补充出处与许可。
+
