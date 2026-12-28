@@ -1416,3 +1416,33 @@ Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo，《MFH-N
 
 **重绘改动**　分离上方搜索流程与图注，仅保留图 3。重建门控开关、上下标和 15 条候选路径，统一箭头、分割线与间距。补充出处与许可。
 
+## Network architecture for BVQA.
+
+Chaewon Lee, Beomjun Shim, Kwang Pyo Choi, Chang-Su Kim，《Contrastive Order Learning: A General Framework for Ordinal Regression》。ICML 2026 · PMLR 306, pp. 65001–65031，Fig. 7。
+
+© 2026 Chaewon Lee, Beomjun Shim, Kwang Pyo Choi, Chang-Su Kim
+
+[论文](https://proceedings.mlr.press/v306/lee26bd.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bvqa-streams) · [本地图条目](index.html#bvqa-streams) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两只梯形编码器和三组特征序列，修正输入维度、上下标和波浪号。保留原图相邻注意力模块的留白，调整梯形斜度和文字间距。补充出处与许可。
+
+## Schematic of the EAT sampling process.
+
+Michael Ibrahim, Hanqi Zhao, Eli Zachary Sennesh, Zhi Li, Anqi Wu, Jacob L. Yates, Chengrui Li, Hadi Vafaii，《A hitchhiker’s guide to Poisson gradient estimation》。ICML 2026 · PMLR 306, pp. 49387–49427，Fig. 6。
+
+© 2026 Michael Ibrahim, Hanqi Zhao, Eli Zachary Sennesh, Zhi Li, Anqi Wu, Jacob L. Yates, Chengrui Li, Hadi Vafaii
+
+[论文](https://proceedings.mlr.press/v306/ibrahim26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#eat-sampling) · [本地图条目](index.html#eat-sampling) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复四段原色和累计关系，略调长度与间隔，为末行等式留出右边距。调深彩色公式，重绘勾叉、时间轴及阈值。补充出处与许可。
+
+## Overview of the proposed architectures.
+
+Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shoko Araki, Joseph Keshet，《Joint Enhancement and Classification using Coupled Diffusion Models of Signals and Logits》。ICML 2026 · PMLR 306, pp. 94103–94125，Fig. 2。
+
+© 2026 Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shoko Araki, Joseph Keshet
+
+[论文](https://proceedings.mlr.press/v306/nurko26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#coupled-schedules) · [本地图条目](index.html#coupled-schedules) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按论文原页分离上方算法，去掉误加的灰框，重建三种调度的上下标和方向。对齐箭头与模块边界，调整虚线节距。补充出处与许可。
+

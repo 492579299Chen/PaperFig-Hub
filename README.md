@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->139 张机制图 · 107 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->142 张机制图 · 110 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **107 篇论文中的 139 张机制图**。点击图注标题可核对论文原图。
+已收录 **110 篇论文中的 142 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -250,6 +250,9 @@
 | [The neural network architecture for learning Markov blanket Section 6.1 during inference time.](figures/zero-flow/reference.png) | 模型结构图，对比马尔可夫毯学习时速度场模型在训练和推理中接收的输入。训练用 Y′ 的编码，推理时编码器直接处理 Y。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/wang26ie.html) | [PPTX](figures/zero-flow/zero-flow.pptx) · [draw.io](figures/zero-flow/zero-flow.drawio) |
 | [Three fusion architectures.](figures/mfh-fusion/reference.png) | 模型结构图，对比可见光和红外特征的三种融合架构。(a) 各阶段都融合，(b) 在中间阶段融合，(c) 两路使用不同深度的特征。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-fusion/mfh-fusion.pptx) · [draw.io](figures/mfh-fusion/mfh-fusion.drawio) |
 | [Architecture of the Gated Fusion Strategy (GFS) module.](figures/mfh-gate/reference.png) | 模块交互图，门控融合策略用 β 控制当前阶段是否参与融合，再用 α 为候选操作分配权重，将两路特征组合为融合特征。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-gate/mfh-gate.pptx) · [draw.io](figures/mfh-gate/mfh-gate.drawio) |
+| [Network architecture for BVQA.](figures/bvqa-streams/reference.png) | 模型结构图，盲视频质量评估以两条支路处理视频。空间编码器逐帧提取特征，时间编码器处理片段，再经帧间和帧内注意力。两路分别取平均后拼接、融合。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/lee26bd.html) | [PPTX](figures/bvqa-streams/bvqa-streams.pptx) · [draw.io](figures/bvqa-streams/bvqa-streams.drawio) |
+| [Schematic of the EAT sampling process.](figures/eat-sampling/reference.png) | 技术路线图，将指数分布抽出的等待时间逐项累加。只统计单位时间内到达的事件，前三次到达在虚线左边，第四次越界，因此泊松样本为 3。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/ibrahim26a.html) | [PPTX](figures/eat-sampling/eat-sampling.pptx) · [draw.io](figures/eat-sampling/eat-sampling.drawio) |
+| [Overview of the proposed architectures.](figures/coupled-schedules/reference.png) | 模块交互图，对比信号和分类输出的三种耦合扩散方式。并行时逐步交换预测，交替时轮流运行整条轨迹，嵌套时外层 y 的每一步都会调用完整的 x 扩散过程。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/nurko26a.html) | [PPTX](figures/coupled-schedules/coupled-schedules.pptx) · [draw.io](figures/coupled-schedules/coupled-schedules.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

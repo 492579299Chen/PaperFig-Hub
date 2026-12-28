@@ -17013,5 +17013,361 @@
     "caption_title": "Architecture of the Gated Fusion Strategy (GFS) module.",
     "page_link": "index.html#mfh-gate",
     "copyright": "© 2026 Quanwei Gao, Shuqi Zhao, Ruyu Wang, Shuyin Zhang, Cong Liu, Zirui Luo"
+  },
+  {
+    "id": "bvqa-streams",
+    "name": "Network architecture for BVQA.",
+    "title": "Contrastive Order Learning: A General Framework for Ordinal Regression",
+    "year": 2026,
+    "authors": "Chaewon Lee, Beomjun Shim, Kwang Pyo Choi, Chang-Su Kim",
+    "edition": "ICML 2026 · PMLR 306, pp. 65001–65031",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/lee26bd.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26bd/lee26bd.pdf",
+    "page": 17,
+    "section": "Appendix B.3 · BVQA, Fig. 7",
+    "figure": "7",
+    "type": "模型结构图",
+    "layout": "上路输入 N 帧，下路输入 M 个长度为 L 的片段。沿箭头读到 Average，再在圆形 C 处汇合，输出融合特征。",
+    "function": "盲视频质量评估以两条支路处理视频。空间编码器逐帧提取特征，时间编码器处理片段，再经帧间和帧内注意力。两路分别取平均后拼接、融合。",
+    "transfer": "各组可移动，组内变量与上下标能单改。两路汇合前的末段重合，移动 C 后要复核折线。",
+    "keywords": [
+      "ConOrd",
+      "BVQA",
+      "视频质量评估",
+      "双路编码",
+      "帧间注意力",
+      "帧内注意力"
+    ],
+    "changes": "重建两只梯形编码器和三组特征序列，修正输入维度、上下标和波浪号。保留原图相邻注意力模块的留白，调整梯形斜度和文字间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 109,
+      "texts": 79,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bvqa-streams/thumb.png",
+      "reference": "figures/bvqa-streams/reference.png",
+      "ppt": "figures/bvqa-streams/ppt.png",
+      "drawing": "figures/bvqa-streams/drawio.png",
+      "pptx": "figures/bvqa-streams/bvqa-streams.pptx",
+      "drawio": "figures/bvqa-streams/bvqa-streams.drawio"
+    },
+    "palette": {
+      "name": "灰色编码器与灰蓝注意力模块",
+      "roles": [
+        {
+          "hex": "#ECECEC",
+          "role": "图像与视频编码器"
+        },
+        {
+          "hex": "#ACB8C9",
+          "role": "两种注意力"
+        },
+        {
+          "hex": "#A4A4A4",
+          "role": "沿序列平均"
+        },
+        {
+          "hex": "#DAE2F3",
+          "role": "特征融合"
+        },
+        {
+          "hex": "#000000",
+          "role": "变量与连线"
+        },
+        {
+          "hex": "#7B7B7B",
+          "role": "输入维度"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 79.417
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 8.604
+        },
+        {
+          "hex": "#ACB8C9",
+          "pct": 6.27
+        },
+        {
+          "hex": "#A4A4A4",
+          "pct": 1.535
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.924
+        },
+        {
+          "hex": "#DAE2F3",
+          "pct": 0.612
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.096
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.093
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.079
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.076
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Network architecture for BVQA.",
+    "page_link": "index.html#bvqa-streams",
+    "copyright": "© 2026 Chaewon Lee, Beomjun Shim, Kwang Pyo Choi, Chang-Su Kim"
+  },
+  {
+    "id": "eat-sampling",
+    "name": "Schematic of the EAT sampling process.",
+    "title": "A hitchhiker’s guide to Poisson gradient estimation",
+    "year": 2026,
+    "authors": "Michael Ibrahim, Hanqi Zhao, Eli Zachary Sennesh, Zhi Li, Anqi Wu, Jacob L. Yates, Chengrui Li, Hadi Vafaii",
+    "edition": "ICML 2026 · PMLR 306, pp. 49387–49427",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/ibrahim26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ibrahim26a/ibrahim26a.pdf",
+    "page": 16,
+    "section": "Algorithm 1 · EAT sampling, Fig. 6",
+    "figure": "6",
+    "type": "技术路线图",
+    "layout": "左侧单段表示本次等待时间，右侧依次拼接前几段。勾叉显示是否计数，最右列列出每行的求和式。",
+    "function": "将指数分布抽出的等待时间逐项累加。只统计单位时间内到达的事件，前三次到达在虚线左边，第四次越界，因此泊松样本为 3。",
+    "transfer": "按行移动各次到达，展开组可改单个时间段和下标。调整时限要一起核对勾叉。灰色累加箭头与文字独立可改。",
+    "keywords": [
+      "EAT",
+      "泊松采样",
+      "等待时间",
+      "累积和",
+      "到达时间",
+      "时间阈值"
+    ],
+    "changes": "恢复四段原色和累计关系，略调长度与间隔，为末行等式留出右边距。调深彩色公式，重绘勾叉、时间轴及阈值。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 109,
+      "texts": 39,
+      "drawio_edges": 11,
+      "ppt_attached": 11,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/eat-sampling/thumb.png",
+      "reference": "figures/eat-sampling/reference.png",
+      "ppt": "figures/eat-sampling/ppt.png",
+      "drawing": "figures/eat-sampling/drawio.png",
+      "pptx": "figures/eat-sampling/eat-sampling.pptx",
+      "drawio": "figures/eat-sampling/eat-sampling.drawio"
+    },
+    "palette": {
+      "name": "红青绿紫四段等待时间",
+      "roles": [
+        {
+          "hex": "#FE4C4C",
+          "role": "第一次等待"
+        },
+        {
+          "hex": "#4CFEFE",
+          "role": "第二次等待"
+        },
+        {
+          "hex": "#4CFE4C",
+          "role": "第三次等待"
+        },
+        {
+          "hex": "#FE4CFE",
+          "role": "第四次等待"
+        },
+        {
+          "hex": "#DCDCDC",
+          "role": "累加操作"
+        },
+        {
+          "hex": "#5E5E5E",
+          "role": "时间轴与图框"
+        },
+        {
+          "hex": "#000000",
+          "role": "计数判断"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FEFFFF",
+          "pct": 89.735
+        },
+        {
+          "hex": "#4CFEFE",
+          "pct": 1.651
+        },
+        {
+          "hex": "#DCDCDC",
+          "pct": 1.355
+        },
+        {
+          "hex": "#FE4C4C",
+          "pct": 1.232
+        },
+        {
+          "hex": "#5E5E5E",
+          "pct": 0.725
+        },
+        {
+          "hex": "#4CFE4C",
+          "pct": 0.441
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.394
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 0.374
+        },
+        {
+          "hex": "#FE4CFE",
+          "pct": 0.344
+        },
+        {
+          "hex": "#4D4D4D",
+          "pct": 0.234
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Schematic of the EAT sampling process.",
+    "page_link": "index.html#eat-sampling",
+    "copyright": "© 2026 Michael Ibrahim, Hanqi Zhao, Eli Zachary Sennesh, Zhi Li, Anqi Wu, Jacob L. Yates, Chengrui Li, Hadi Vafaii"
+  },
+  {
+    "id": "coupled-schedules",
+    "name": "Overview of the proposed architectures.",
+    "title": "Joint Enhancement and Classification using Coupled Diffusion Models of Signals and Logits",
+    "year": 2026,
+    "authors": "Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shoko Araki, Joseph Keshet",
+    "edition": "ICML 2026 · PMLR 306, pp. 94103–94125",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/nurko26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/nurko26a/nurko26a.pdf",
+    "page": 4,
+    "section": "§3 · Coupled diffusion, Fig. 2",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "从左到右比较单步、整轮迭代和内外循环。虚框内看 X 与 Y 的条件传递，框外看各步输入输出。",
+    "function": "对比信号和分类输出的三种耦合扩散方式。并行时逐步交换预测，交替时轮流运行整条轨迹，嵌套时外层 y 的每一步都会调用完整的 x 扩散过程。",
+    "transfer": "每栏分为 X 和 Y 两组。组内可分别编辑变量、上下标及标题，调整模块位置后复核虚框和条件标记。",
+    "keywords": [
+      "耦合扩散",
+      "信号增强",
+      "分类",
+      "并行",
+      "交替",
+      "嵌套",
+      "条件传递"
+    ],
+    "changes": "按论文原页分离上方算法，去掉误加的灰框，重建三种调度的上下标和方向。对齐箭头与模块边界，调整虚线节距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 112,
+      "texts": 88,
+      "drawio_edges": 19,
+      "ppt_attached": 19,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/coupled-schedules/thumb.png",
+      "reference": "figures/coupled-schedules/reference.png",
+      "ppt": "figures/coupled-schedules/ppt.png",
+      "drawing": "figures/coupled-schedules/drawio.png",
+      "pptx": "figures/coupled-schedules/coupled-schedules.pptx",
+      "drawio": "figures/coupled-schedules/coupled-schedules.drawio"
+    },
+    "palette": {
+      "name": "深海军蓝轮廓与黑色条件箭头",
+      "roles": [
+        {
+          "hex": "#042333",
+          "role": "扩散模块和调度范围"
+        },
+        {
+          "hex": "#000000",
+          "role": "变量、条件与有向连线"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模块内部"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.943
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.263
+        },
+        {
+          "hex": "#042333",
+          "pct": 1.568
+        },
+        {
+          "hex": "#9AA7AD",
+          "pct": 0.054
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.05
+        },
+        {
+          "hex": "#B5BEC3",
+          "pct": 0.045
+        },
+        {
+          "hex": "#465D69",
+          "pct": 0.036
+        },
+        {
+          "hex": "#C4CBCF",
+          "pct": 0.036
+        },
+        {
+          "hex": "#798A92",
+          "pct": 0.035
+        },
+        {
+          "hex": "#364E5B",
+          "pct": 0.034
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed architectures.",
+    "page_link": "index.html#coupled-schedules",
+    "copyright": "© 2026 Gilad Nurko, Roi Benita, Yehoshua Dissen, Tomohiro Nakatani, Marc Delcroix, Shoko Araki, Joseph Keshet"
   }
 ]

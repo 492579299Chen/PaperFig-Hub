@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->139 diagrams · 107 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->142 diagrams · 110 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**139 diagrams from 107 papers.** Select a caption to view the original figure.
+**142 diagrams from 110 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -249,6 +249,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The neural network architecture for learning Markov blanket Section 6.1 during inference time.](figures/zero-flow/reference.png) | Model architecture | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/wang26ie.html) | [PPTX](figures/zero-flow/zero-flow.pptx) · [draw.io](figures/zero-flow/zero-flow.drawio) |
 | [Three fusion architectures.](figures/mfh-fusion/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-fusion/mfh-fusion.pptx) · [draw.io](figures/mfh-fusion/mfh-fusion.drawio) |
 | [Architecture of the Gated Fusion Strategy (GFS) module.](figures/mfh-gate/reference.png) | Module interaction | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/gao26an.html) | [PPTX](figures/mfh-gate/mfh-gate.pptx) · [draw.io](figures/mfh-gate/mfh-gate.drawio) |
+| [Network architecture for BVQA.](figures/bvqa-streams/reference.png) | Model architecture | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/lee26bd.html) | [PPTX](figures/bvqa-streams/bvqa-streams.pptx) · [draw.io](figures/bvqa-streams/bvqa-streams.drawio) |
+| [Schematic of the EAT sampling process.](figures/eat-sampling/reference.png) | Technical workflow | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/ibrahim26a.html) | [PPTX](figures/eat-sampling/eat-sampling.pptx) · [draw.io](figures/eat-sampling/eat-sampling.drawio) |
+| [Overview of the proposed architectures.](figures/coupled-schedules/reference.png) | Module interaction | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/nurko26a.html) | [PPTX](figures/coupled-schedules/coupled-schedules.pptx) · [draw.io](figures/coupled-schedules/coupled-schedules.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
