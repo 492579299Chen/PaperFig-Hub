@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->166 diagrams · 133 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->171 diagrams · 137 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**166 diagrams from 133 papers.** Select a caption to view the original figure.
+**171 diagrams from 137 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -276,6 +276,11 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Converting MoE to ConceptMoE.](figures/concept-conversion/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/huang26cl.html) | [PPTX](figures/concept-conversion/concept-conversion.pptx) · [draw.io](figures/concept-conversion/concept-conversion.drawio) |
 | [VRWKV placement strategies at deep stages.](figures/vrwkv-placements/reference.png) | Model architecture | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/luo26l.html) | [PPTX](figures/vrwkv-placements/vrwkv-placements.pptx) · [draw.io](figures/vrwkv-placements/vrwkv-placements.drawio) |
 | [Illustration of the frequency-aware gating module.](figures/faps-gating/reference.png) | Module interaction | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/wang26bq.html) | [PPTX](figures/faps-gating/faps-gating.pptx) · [draw.io](figures/faps-gating/faps-gating.drawio) |
+| [The structure of AIE, which uses confidence for adaptive search and a module for temporal regularization.](figures/aie-tracking/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/yu26bk.html) | [PPTX](figures/aie-tracking/aie-tracking.pptx) · [draw.io](figures/aie-tracking/aie-tracking.drawio) |
+| [Two-layer auto-regressive model architecture](figures/latent-states/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/sattar26a.html) | [PPTX](figures/latent-states/latent-states.pptx) · [draw.io](figures/latent-states/latent-states.drawio) |
+| [WarmServe system architecture.](figures/warmserve/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lou26f.html) | [PPTX](figures/warmserve/warmserve.pptx) · [draw.io](figures/warmserve/warmserve.drawio) |
+| [A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.](figures/rowwise-ffn/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/rowwise-ffn/rowwise-ffn.pptx) · [draw.io](figures/rowwise-ffn/rowwise-ffn.drawio) |
+| [Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.](figures/regression-plates/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/regression-plates/regression-plates.pptx) · [draw.io](figures/regression-plates/regression-plates.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

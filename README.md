@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->166 张机制图 · 133 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->171 张机制图 · 137 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **133 篇论文中的 166 张机制图**。点击图注标题可核对论文原图。
+已收录 **137 篇论文中的 171 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -277,6 +277,11 @@
 | [Converting MoE to ConceptMoE.](figures/concept-conversion/reference.png) | 模型结构图，说明如何把已有的 MoE 改造为 ConceptMoE。相邻词元先合并为概念，经过中间层计算再恢复到词元级，与前端特征相加。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/huang26cl.html) | [PPTX](figures/concept-conversion/concept-conversion.pptx) · [draw.io](figures/concept-conversion/concept-conversion.drawio) |
 | [VRWKV placement strategies at deep stages.](figures/vrwkv-placements/reference.png) | 模型结构图，对比降水临近预报模型在编码器末端、瓶颈和解码器首层的三种布置。图中分别展示未引入 VRWKV、逐级串接和两支并行汇合。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/luo26l.html) | [PPTX](figures/vrwkv-placements/vrwkv-placements.pptx) · [draw.io](figures/vrwkv-placements/vrwkv-placements.drawio) |
 | [Illustration of the frequency-aware gating module.](figures/faps-gating/reference.png) | 模块交互图，FaPS 结合图像块的频率表示、位置与扩散时间步，计算图像块的选择概率。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/wang26bq.html) | [PPTX](figures/faps-gating/faps-gating.pptx) · [draw.io](figures/faps-gating/faps-gating.drawio) |
+| [The structure of AIE, which uses confidence for adaptive search and a module for temporal regularization.](figures/aie-tracking/reference.png) | 技术路线图，场景文字跟踪根据响应图置信度决定是否重新搜索，再结合预测状态与视觉中心平滑轨迹。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/yu26bk.html) | [PPTX](figures/aie-tracking/aie-tracking.pptx) · [draw.io](figures/aie-tracking/aie-tracking.drawio) |
+| [Two-layer auto-regressive model architecture](figures/latent-states/reference.png) | 模型结构图，两层线性自回归模型将过去 L 步观测及控制量映射到隐层，预测未来 H 步的输出。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/sattar26a.html) | [PPTX](figures/latent-states/latent-states.pptx) · [draw.io](figures/latent-states/latent-states.drawio) |
+| [WarmServe system architecture.](figures/warmserve/reference.png) | 模型结构图，WarmServe 利用调用历史预测负载，为多个语言模型预热显存并在不同工作节点之间切换。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lou26f.html) | [PPTX](figures/warmserve/warmserve.pptx) · [draw.io](figures/warmserve/warmserve.drawio) |
+| [A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.](figures/rowwise-ffn/reference.png) | 模型结构图，一个变换器块先通过单头线性注意力处理序列，再对每一行应用同一个单层前馈网络。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/rowwise-ffn/rowwise-ffn.pptx) · [draw.io](figures/rowwise-ffn/rowwise-ffn.drawio) |
+| [Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.](figures/regression-plates/reference.png) | 模型结构图，嵌套板图展示上下文非参数回归的数据生成过程。每个预训练序列抽取一个回归函数，逐样本生成协变量、误差和响应。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ching26a.html) | [PPTX](figures/regression-plates/regression-plates.pptx) · [draw.io](figures/regression-plates/regression-plates.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

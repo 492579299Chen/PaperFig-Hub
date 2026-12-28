@@ -20316,5 +20316,572 @@ window.FIGURES = [
     "caption_title": "Illustration of the frequency-aware gating module.",
     "page_link": "index.html#faps-gating",
     "copyright": "© 2026 Xianglu Wang, Bangxian Han, Hu Ding"
+  },
+  {
+    "id": "aie-tracking",
+    "name": "The structure of AIE, which uses confidence for adaptive search and a module for temporal regularization.",
+    "title": "Beyond Detection: A Structure-Aware Framework for Scene Text Tracking",
+    "year": 2026,
+    "authors": "Chenmin Yu, Liu Yu, Daiqing Wu, Gengluo Li, Zeyu Chen, Yu Zhou",
+    "edition": "ICML 2026 · PMLR 306, pp. 151519–151538",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/yu26bk.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bk/yu26bk.pdf",
+    "page": 5,
+    "section": "3.3. Adaptive Inference Engine, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "判定为 True 时沿下支路进行多尺度重跟踪，False 时沿右支路保留原始视觉框。两路在最佳视觉框汇合，下方将校正后的状态送回预测模块。",
+    "function": "场景文字跟踪根据响应图置信度决定是否重新搜索，再结合预测状态与视觉中心平滑轨迹。",
+    "transfer": "替换阈值时一并检查不等号和分支标签。保留最佳视觉框的三个底部接点，避免误将提取中心的出口接成输入。",
+    "keywords": [
+      "文字跟踪",
+      "AIE",
+      "置信度",
+      "时序一致性",
+      "多尺度搜索",
+      "反馈回路"
+    ],
+    "changes": "剔除页眉线，恢复判定菱形、视觉框、置信度公式、独立上下标与时序反馈。微调箭头大小和虚线间隔。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 60,
+      "texts": 47,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/aie-tracking/thumb.png",
+      "reference": "figures/aie-tracking/reference.png",
+      "ppt": "figures/aie-tracking/ppt.png",
+      "drawing": "figures/aie-tracking/drawio.png",
+      "pptx": "figures/aie-tracking/aie-tracking.pptx",
+      "drawio": "figures/aie-tracking/aie-tracking.drawio"
+    },
+    "palette": {
+      "name": "浅蓝与浅绿区分原始预测和时序校正，浅黄表示判断，青蓝和绿色分别表示视觉框和最终输出",
+      "roles": [
+        {
+          "hex": "#E1EFD9",
+          "role": "时序一致性"
+        },
+        {
+          "hex": "#DEEBF7",
+          "role": "原始预测"
+        },
+        {
+          "hex": "#FFF6A4",
+          "role": "置信度判断"
+        },
+        {
+          "hex": "#00AFEF",
+          "role": "视觉框"
+        },
+        {
+          "hex": "#00AF50",
+          "role": "最终输出"
+        },
+        {
+          "hex": "#162C51",
+          "role": "判断轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "状态与连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 51.691
+        },
+        {
+          "hex": "#E1EFD9",
+          "pct": 19.071
+        },
+        {
+          "hex": "#DEEBF7",
+          "pct": 11.066
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.938
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 2.896
+        },
+        {
+          "hex": "#FFF6A4",
+          "pct": 2.67
+        },
+        {
+          "hex": "#A6A6A6",
+          "pct": 0.641
+        },
+        {
+          "hex": "#00AFEF",
+          "pct": 0.601
+        },
+        {
+          "hex": "#162C51",
+          "pct": 0.405
+        },
+        {
+          "hex": "#00AF50",
+          "pct": 0.267
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The structure of AIE, which uses confidence for adaptive search and a module for temporal regularization.",
+    "page_link": "index.html#aie-tracking",
+    "copyright": "© 2026 Chenmin Yu, Liu Yu, Daiqing Wu, Gengluo Li, Zeyu Chen, Yu Zhou"
+  },
+  {
+    "id": "latent-states",
+    "name": "Two-layer auto-regressive model architecture",
+    "title": "Two-Layer Linear Auto-Regressive Models Estimate Latent States",
+    "year": 2026,
+    "authors": "Yahya Sattar, Sunmook Choi, Leo Maynard-Zhang, Yassir Jedra, Maryam Fazel, Sarah Dean",
+    "edition": "ICML 2026 · PMLR 306, pp. 107863–107888",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/sattar26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sattar26a/sattar26a.pdf",
+    "page": 3,
+    "section": "3.2. Auto-regressive Model, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "左括号内先列历史观测再列控制量。G₁ 和 G₂ 在宽度为 h 的隐层相接，右括号内为从 t 到 t+H−1 的预测。图下方分列输入和输出维度。",
+    "function": "两层线性自回归模型将过去 L 步观测及控制量映射到隐层，预测未来 H 步的输出。",
+    "transfer": "修改观察窗 L 或预测跨度 H 时同步修改下方维度。可按组移动历史、预测和映射层。两个梯形的内边须保持等高并对齐。",
+    "keywords": [
+      "线性系统",
+      "自回归",
+      "隐状态",
+      "历史窗口",
+      "多步预测",
+      "矩阵"
+    ],
+    "changes": "去掉残缺页眉，按公式 3.3 和 3.4 核对输入顺序、上下标、预测帽标、上划线和隐层。恢复两个梯形和两对方括号，字距略有调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 45,
+      "texts": 24,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/latent-states/thumb.png",
+      "reference": "figures/latent-states/reference.png",
+      "ppt": "figures/latent-states/ppt.png",
+      "drawing": "figures/latent-states/drawio.png",
+      "pptx": "figures/latent-states/latent-states.pptx",
+      "drawio": "figures/latent-states/latent-states.drawio"
+    },
+    "palette": {
+      "name": "浅灰表示两层线性映射，黑色标记向量、矩阵括号和尺寸，白底留出公式空间",
+      "roles": [
+        {
+          "hex": "#EAEAEA",
+          "role": "两层线性映射"
+        },
+        {
+          "hex": "#000000",
+          "role": "输入输出向量、维度和矩阵括号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 64.758
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 31.91
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.737
+        },
+        {
+          "hex": "#292929",
+          "pct": 0.102
+        },
+        {
+          "hex": "#777777",
+          "pct": 0.1
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.097
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 0.092
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 0.087
+        },
+        {
+          "hex": "#262626",
+          "pct": 0.076
+        },
+        {
+          "hex": "#B3B3B3",
+          "pct": 0.074
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Two-layer auto-regressive model architecture",
+    "page_link": "index.html#latent-states",
+    "copyright": "© 2026 Yahya Sattar, Sunmook Choi, Leo Maynard-Zhang, Yassir Jedra, Maryam Fazel, Sarah Dean"
+  },
+  {
+    "id": "warmserve",
+    "name": "WarmServe system architecture.",
+    "title": "WarmServe: Enabling One-for-Many GPU Prewarming for Multi-LLM Serving",
+    "year": 2026,
+    "authors": "Chiheng Lou, Sheng Qi, Rui Kang, Yong Zhang, Chen Sun, Pengcheng Wang, Xuanzhe Liu, Xin Jin",
+    "edition": "ICML 2026 · PMLR 306, pp. 80688–80704",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/lou26f.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lou26f/lou26f.pdf",
+    "page": 4,
+    "section": "3. Method, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "上方管理器根据历史调用量预测负载并决定模型部署。下方按空闲、通用和专用工作节点分列。专用节点预热 D 后释放至通用节点，再预热 E。",
+    "function": "WarmServe 利用调用历史预测负载，为多个语言模型预热显存并在不同工作节点之间切换。",
+    "transfer": "可按行替换模型名。保留专用区的缓存和预热槽位，检查释放箭头向左、再次预热箭头向上。橙色底栏表示共用的显存切换机制。",
+    "keywords": [
+      "系统架构",
+      "大语言模型",
+      "GPU",
+      "预热",
+      "显存管理",
+      "KV 缓存"
+    ],
+    "changes": "重绘调用历史、部署模块、三类节点和显存槽，修正标题边框和 KV Cache 换行，恢复 7 条带方向的连接。虚线间隔与箭头样式略有调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 73,
+      "texts": 34,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/warmserve/thumb.png",
+      "reference": "figures/warmserve/reference.png",
+      "ppt": "figures/warmserve/ppt.png",
+      "drawing": "figures/warmserve/drawio.png",
+      "pptx": "figures/warmserve/warmserve.pptx",
+      "drawio": "figures/warmserve/warmserve.drawio"
+    },
+    "palette": {
+      "name": "浅蓝为管理模块，蓝色为预热权重，灰色为缓存和历史记录，橙色区分专用模型与显存切换",
+      "roles": [
+        {
+          "hex": "#BDD7ED",
+          "role": "管理与部署"
+        },
+        {
+          "hex": "#AFABAB",
+          "role": "历史调用"
+        },
+        {
+          "hex": "#8EAADC",
+          "role": "预热权重"
+        },
+        {
+          "hex": "#F3B183",
+          "role": "专用模型"
+        },
+        {
+          "hex": "#BFBFBF",
+          "role": "键值缓存"
+        },
+        {
+          "hex": "#ED7D31",
+          "role": "显存切换"
+        },
+        {
+          "hex": "#172B51",
+          "role": "工作节点外框"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和调度箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 61.814
+        },
+        {
+          "hex": "#ED7D31",
+          "pct": 7.894
+        },
+        {
+          "hex": "#BDD7ED",
+          "pct": 7.035
+        },
+        {
+          "hex": "#000000",
+          "pct": 5.516
+        },
+        {
+          "hex": "#8EAADC",
+          "pct": 2.873
+        },
+        {
+          "hex": "#172B51",
+          "pct": 2.147
+        },
+        {
+          "hex": "#BFBFBF",
+          "pct": 1.791
+        },
+        {
+          "hex": "#AFABAB",
+          "pct": 1.563
+        },
+        {
+          "hex": "#F3B183",
+          "pct": 0.655
+        },
+        {
+          "hex": "#D0D4DC",
+          "pct": 0.214
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "WarmServe system architecture.",
+    "page_link": "index.html#warmserve",
+    "copyright": "© 2026 Chiheng Lou, Sheng Qi, Rui Kang, Yong Zhang, Chen Sun, Pengcheng Wang, Xuanzhe Liu, Xin Jin"
+  },
+  {
+    "id": "rowwise-ffn",
+    "name": "A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.",
+    "title": "Efficient and Minimax Optimal In-context Nonparametric Regression with Transformers",
+    "year": 2026,
+    "authors": "Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth",
+    "edition": "ICML 2026 · PMLR 306, pp. 19581–19610",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/ching26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ching26a/ching26a.pdf",
+    "page": 4,
+    "section": "2.3. Transformer Class, Fig. 4",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "外框圈出一个块。注意力输出沿左侧竖线分发，右侧竖线汇合。三个 FFN 框与中间的省略号表示逐行复用。",
+    "function": "一个变换器块先通过单头线性注意力处理序列，再对每一行应用同一个单层前馈网络。",
+    "transfer": "替换 FFN 名称时同步改三个框。若扩展行数，将两侧的分支和汇合线同时延长，保持左右落点与各行中心对齐。",
+    "keywords": [
+      "线性注意力",
+      "前馈网络",
+      "Transformer",
+      "逐行处理",
+      "上下文学习"
+    ],
+    "changes": "剔除上段正文，重绘单头注意力、并行前馈网络和省略行。用可移动的附着线代替原图圆弧分叉，保留两侧间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 28,
+      "texts": 8,
+      "drawio_edges": 17,
+      "ppt_attached": 17,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/rowwise-ffn/thumb.png",
+      "reference": "figures/rowwise-ffn/reference.png",
+      "ppt": "figures/rowwise-ffn/ppt.png",
+      "drawing": "figures/rowwise-ffn/drawio.png",
+      "pptx": "figures/rowwise-ffn/rowwise-ffn.pptx",
+      "drawio": "figures/rowwise-ffn/rowwise-ffn.drawio"
+    },
+    "palette": {
+      "name": "黑色框线区分层与分支，白底突出行间间距",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "注意力、逐行前馈层、边框和数据流"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模块内部和图面留白"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.592
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.255
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.092
+        },
+        {
+          "hex": "#656565",
+          "pct": 0.078
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.069
+        },
+        {
+          "hex": "#2C2C2C",
+          "pct": 0.052
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 0.05
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 0.04
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.035
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.035
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.",
+    "page_link": "index.html#rowwise-ffn",
+    "copyright": "© 2026 Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth"
+  },
+  {
+    "id": "regression-plates",
+    "name": "Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.",
+    "title": "Efficient and Minimax Optimal In-context Nonparametric Regression with Transformers",
+    "year": 2026,
+    "authors": "Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth",
+    "edition": "ICML 2026 · PMLR 306, pp. 19581–19610",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/ching26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ching26a/ching26a.pdf",
+    "page": 3,
+    "section": "2.1. Data Generating Mechanism, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "外层 γ 对应不同预训练序列，内层 i 对应每个序列的 n + 1 个样本。样本的协变量、误差与序列共享的回归函数共同决定响应。",
+    "function": "嵌套板图展示上下文非参数回归的数据生成过程。每个预训练序列抽取一个回归函数，逐样本生成协变量、误差和响应。",
+    "transfer": "两个分布放在重复区域之外。改成其他分层模型时，先确定共享变量所在的层级，再修改变量与相应索引。",
+    "keywords": [
+      "非参数回归",
+      "数据生成",
+      "概率图模型",
+      "板表示法",
+      "上下文学习"
+    ],
+    "changes": "恢复花体分布下标、希腊字母、任务上标与样本下标，补全原图注并重绘两级边框和六条依赖线。字体和箭头略有调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 40,
+      "texts": 20,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/regression-plates/thumb.png",
+      "reference": "figures/regression-plates/reference.png",
+      "ppt": "figures/regression-plates/ppt.png",
+      "drawing": "figures/regression-plates/drawio.png",
+      "pptx": "figures/regression-plates/regression-plates.pptx",
+      "drawio": "figures/regression-plates/regression-plates.drawio"
+    },
+    "palette": {
+      "name": "黑色标记变量、索引域及依赖，白底区分重复区域内的节点",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "分布、随机变量、嵌套边框和依赖箭头"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "变量内部与背景"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.172
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.127
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.203
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.186
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.186
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.172
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.17
+        },
+        {
+          "hex": "#777777",
+          "pct": 0.145
+        },
+        {
+          "hex": "#0E0E0E",
+          "pct": 0.133
+        },
+        {
+          "hex": "#C3C3C3",
+          "pct": 0.133
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.",
+    "page_link": "index.html#regression-plates",
+    "copyright": "© 2026 Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth"
   }
 ];

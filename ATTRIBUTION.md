@@ -1686,3 +1686,53 @@ Xianglu Wang, Bangxian Han, Hu Ding，《FaPS: A General and Fast Training Metho
 
 **重绘改动**　将渐变 DFT 箭头改为金色实线连接，保留竖排可编辑标签、三组向内括号和独立下标，略微加宽公式及加号。补充出处与许可。
 
+## The structure of AIE, which uses confidence for adaptive search and a module for temporal regularization.
+
+Chenmin Yu, Liu Yu, Daiqing Wu, Gengluo Li, Zeyu Chen, Yu Zhou，《Beyond Detection: A Structure-Aware Framework for Scene Text Tracking》。ICML 2026 · PMLR 306, pp. 151519–151538，Fig. 3。
+
+© 2026 Chenmin Yu, Liu Yu, Daiqing Wu, Gengluo Li, Zeyu Chen, Yu Zhou
+
+[论文](https://proceedings.mlr.press/v306/yu26bk.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#aie-tracking) · [本地图条目](index.html#aie-tracking) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　剔除页眉线，恢复判定菱形、视觉框、置信度公式、独立上下标与时序反馈。微调箭头大小和虚线间隔。补充出处与许可。
+
+## Two-layer auto-regressive model architecture
+
+Yahya Sattar, Sunmook Choi, Leo Maynard-Zhang, Yassir Jedra, Maryam Fazel, Sarah Dean，《Two-Layer Linear Auto-Regressive Models Estimate Latent States》。ICML 2026 · PMLR 306, pp. 107863–107888，Fig. 1。
+
+© 2026 Yahya Sattar, Sunmook Choi, Leo Maynard-Zhang, Yassir Jedra, Maryam Fazel, Sarah Dean
+
+[论文](https://proceedings.mlr.press/v306/sattar26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#latent-states) · [本地图条目](index.html#latent-states) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉残缺页眉，按公式 3.3 和 3.4 核对输入顺序、上下标、预测帽标、上划线和隐层。恢复两个梯形和两对方括号，字距略有调整。补充出处与许可。
+
+## WarmServe system architecture.
+
+Chiheng Lou, Sheng Qi, Rui Kang, Yong Zhang, Chen Sun, Pengcheng Wang, Xuanzhe Liu, Xin Jin，《WarmServe: Enabling One-for-Many GPU Prewarming for Multi-LLM Serving》。ICML 2026 · PMLR 306, pp. 80688–80704，Fig. 3。
+
+© 2026 Chiheng Lou, Sheng Qi, Rui Kang, Yong Zhang, Chen Sun, Pengcheng Wang, Xuanzhe Liu, Xin Jin
+
+[论文](https://proceedings.mlr.press/v306/lou26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#warmserve) · [本地图条目](index.html#warmserve) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘调用历史、部署模块、三类节点和显存槽，修正标题边框和 KV Cache 换行，恢复 7 条带方向的连接。虚线间隔与箭头样式略有调整。补充出处与许可。
+
+## A single block in the transformer architecture, consisting of a single head of linear attention followed by a one-layer feed-forward neural network applied identically to every row.
+
+Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth，《Efficient and Minimax Optimal In-context Nonparametric Regression with Transformers》。ICML 2026 · PMLR 306, pp. 19581–19610，Fig. 4。
+
+© 2026 Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth
+
+[论文](https://proceedings.mlr.press/v306/ching26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rowwise-ffn) · [本地图条目](index.html#rowwise-ffn) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　剔除上段正文，重绘单头注意力、并行前馈网络和省略行。用可移动的附着线代替原图圆弧分叉，保留两侧间距。补充出处与许可。
+
+## Plate diagram showing the data generating mechanism of our in-context nonparametric regression problem.
+
+Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth，《Efficient and Minimax Optimal In-context Nonparametric Regression with Transformers》。ICML 2026 · PMLR 306, pp. 19581–19610，Fig. 3。
+
+© 2026 Michelle Ching, Ioana Popescu, Nico Smith, Tianyi Ma, William G. Underwood, Richard J. Samworth
+
+[论文](https://proceedings.mlr.press/v306/ching26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#regression-plates) · [本地图条目](index.html#regression-plates) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复花体分布下标、希腊字母、任务上标与样本下标，补全原图注并重绘两级边框和六条依赖线。字体和箭头略有调整。补充出处与许可。
+
