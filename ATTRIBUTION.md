@@ -1646,3 +1646,43 @@ Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang
 
 **重绘改动**　保留三行的输入条件及原始配色，收窄两侧空白。将圆角分支线改为可跟随节点的直角连接，调整示例行距和首行上支路的出口。补充出处与许可。
 
+## Numeric Substitutions Flow Chart.
+
+Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan，《Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models》。ICML 2026 · PMLR 306, pp. 120838–120872，Fig. 8。
+
+© 2026 Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan
+
+[论文](https://proceedings.mlr.press/v306/tian26d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#numeric-substitution) · [本地图条目](index.html#numeric-substitution) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复公式库的弧形轮廓、三条反馈回路及正确和错误分支。调整文字间距，将重试标记作为独立可编辑组，保持原始配色。补充出处与许可。
+
+## Converting MoE to ConceptMoE.
+
+Zihao Huang, Jundong Zhou, Xingwei Qu, Qiyang Min, Ge Zhang，《ConceptMoE: Adaptive Token-to-Concept Compression for Implicit Compute Allocation》。ICML 2026 · PMLR 306, pp. 48542–48560，Fig. 3。
+
+© 2026 Zihao Huang, Jundong Zhou, Xingwei Qu, Qiyang Min, Ge Zhang
+
+[论文](https://proceedings.mlr.press/v306/huang26cl.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#concept-conversion) · [本地图条目](index.html#concept-conversion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留主干、省略点、分块与解块颜色，去掉装饰阴影，调宽层号框，将四条上行分支和顶部跳接绑定到可编辑节点。补充出处与许可。
+
+## VRWKV placement strategies at deep stages.
+
+Wenjie Luo, Chaorong Li, Chuanhu Deng, Zhuo Wang，《Physically-Guided Data-Space Rectified Flow for Precipitation Nowcasting》。ICML 2026 · PMLR 306, pp. 82459–82490，Fig. 10。
+
+© 2026 Wenjie Luo, Chaorong Li, Chuanhu Deng, Zhuo Wang
+
+[论文](https://proceedings.mlr.press/v306/luo26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#vrwkv-placements) · [本地图条目](index.html#vrwkv-placements) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留图中 Kan 拼写，恢复六处重复次数、层位斜体和三组并行汇合，调宽个别标签。补充出处与许可。
+
+## Illustration of the frequency-aware gating module.
+
+Xianglu Wang, Bangxian Han, Hu Ding，《FaPS: A General and Fast Training Method for Diffusion Models》。ICML 2026 · PMLR 306, pp. 126534–126557，Fig. 3。
+
+© 2026 Xianglu Wang, Bangxian Han, Hu Ding
+
+[论文](https://proceedings.mlr.press/v306/wang26bq.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#faps-gating) · [本地图条目](index.html#faps-gating) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将渐变 DFT 箭头改为金色实线连接，保留竖排可编辑标签、三组向内括号和独立下标，略微加宽公式及加号。补充出处与许可。
+

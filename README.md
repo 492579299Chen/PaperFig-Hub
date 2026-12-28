@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->162 张机制图 · 130 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->166 张机制图 · 133 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **130 篇论文中的 162 张机制图**。点击图注标题可核对论文原图。
+已收录 **133 篇论文中的 166 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -273,6 +273,10 @@
 | [The architecture decoupling generation and retrieval.](figures/prefetch/reference.png) | 技术路线图，预测器根据生成信号决定是否触发检索。上下文就绪时发出查询，生成端可直接读取异步缓存。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhang26eu.html) | [PPTX](figures/prefetch/prefetch.pptx) · [draw.io](figures/prefetch/prefetch.drawio) |
 | [Multi-island evolutionary architecture.](figures/multi-island/reference.png) | 算法机制图，三组规则集并行演化，每隔五轮迁移优胜者。图中以两代为例，右侧虚线表示迭代至 30 轮并选出 C*。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/kumar26f.html) | [PPTX](figures/multi-island/multi-island.pptx) · [draw.io](figures/multi-island/multi-island.drawio) |
 | [Distractor Insertion Flow Chart.](figures/distractor-insertion/reference.png) | 技术路线图，语言模型根据给定问题与示例，分别插入与上下文无关、解释性或误导性的信息，用于检验评测结果是否受到冗余信息的影响。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/distractor-insertion/distractor-insertion.pptx) · [draw.io](figures/distractor-insertion/distractor-insertion.drawio) |
+| [Numeric Substitutions Flow Chart.](figures/numeric-substitution/reference.png) | 技术路线图，在保留题目解法的前提下替换数值。先提取公式和变量，用生成的代码核对原解，再采样新数值、生成新答案并校验改写后的题目。 | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/numeric-substitution/numeric-substitution.pptx) · [draw.io](figures/numeric-substitution/numeric-substitution.drawio) |
+| [Converting MoE to ConceptMoE.](figures/concept-conversion/reference.png) | 模型结构图，说明如何把已有的 MoE 改造为 ConceptMoE。相邻词元先合并为概念，经过中间层计算再恢复到词元级，与前端特征相加。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/huang26cl.html) | [PPTX](figures/concept-conversion/concept-conversion.pptx) · [draw.io](figures/concept-conversion/concept-conversion.drawio) |
+| [VRWKV placement strategies at deep stages.](figures/vrwkv-placements/reference.png) | 模型结构图，对比降水临近预报模型在编码器末端、瓶颈和解码器首层的三种布置。图中分别展示未引入 VRWKV、逐级串接和两支并行汇合。 | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/luo26l.html) | [PPTX](figures/vrwkv-placements/vrwkv-placements.pptx) · [draw.io](figures/vrwkv-placements/vrwkv-placements.drawio) |
+| [Illustration of the frequency-aware gating module.](figures/faps-gating/reference.png) | 模块交互图，FaPS 结合图像块的频率表示、位置与扩散时间步，计算图像块的选择概率。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/wang26bq.html) | [PPTX](figures/faps-gating/faps-gating.pptx) · [draw.io](figures/faps-gating/faps-gating.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

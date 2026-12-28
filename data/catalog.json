@@ -19840,5 +19840,481 @@
     "caption_title": "Distractor Insertion Flow Chart.",
     "page_link": "index.html#distractor-insertion",
     "copyright": "© 2026 Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan"
+  },
+  {
+    "id": "numeric-substitution",
+    "name": "Numeric Substitutions Flow Chart.",
+    "title": "Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models",
+    "year": 2026,
+    "authors": "Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan",
+    "edition": "ICML 2026 · PMLR 306, pp. 120838–120872",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/tian26d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/tian26d/tian26d.pdf",
+    "page": 24,
+    "section": "Analogical: Numeric Substitutions, Fig. 8",
+    "figure": "8",
+    "type": "技术路线图",
+    "layout": "公式库与知识点共同确定公式，和数值变量一起进入代码设计。硬编码检查不通过时退回设计，答案错误时修订代码并重试。",
+    "function": "在保留题目解法的前提下替换数值。先提取公式和变量，用生成的代码核对原解，再采样新数值、生成新答案并校验改写后的题目。",
+    "transfer": "可分别编辑公式库、变量、检查与执行框。移动修订框后检查上方两条 Retry(5x) 分别回到设计和执行，正确分支通向变量范围分析。",
+    "keywords": [
+      "大语言模型",
+      "评测",
+      "数值替换",
+      "公式库",
+      "采样",
+      "代码验证"
+    ],
+    "changes": "恢复公式库的弧形轮廓、三条反馈回路及正确和错误分支。调整文字间距，将重试标记作为独立可编辑组，保持原始配色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 54,
+      "texts": 33,
+      "drawio_edges": 25,
+      "ppt_attached": 25,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/numeric-substitution/thumb.png",
+      "reference": "figures/numeric-substitution/reference.png",
+      "ppt": "figures/numeric-substitution/ppt.png",
+      "drawing": "figures/numeric-substitution/drawio.png",
+      "pptx": "figures/numeric-substitution/numeric-substitution.pptx",
+      "drawio": "figures/numeric-substitution/numeric-substitution.drawio"
+    },
+    "palette": {
+      "name": "黄色标出问题及变量，紫色表示模型操作，蓝色表示执行和采样，橙色标识公式库，浅绿标出输入输出",
+      "roles": [
+        {
+          "hex": "#D5E8D4",
+          "role": "入口与出口"
+        },
+        {
+          "hex": "#FFD966",
+          "role": "问题、公式和变量"
+        },
+        {
+          "hex": "#E6D0DE",
+          "role": "语言模型操作"
+        },
+        {
+          "hex": "#A9C4EB",
+          "role": "执行、采样和答案生成"
+        },
+        {
+          "hex": "#FFCE9F",
+          "role": "公式库"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 66.409
+        },
+        {
+          "hex": "#E6D0DE",
+          "pct": 9.559
+        },
+        {
+          "hex": "#FFD966",
+          "pct": 5.016
+        },
+        {
+          "hex": "#A9C4EB",
+          "pct": 3.861
+        },
+        {
+          "hex": "#FFCE9F",
+          "pct": 1.021
+        },
+        {
+          "hex": "#D5E8D4",
+          "pct": 0.837
+        },
+        {
+          "hex": "#3A3A3A",
+          "pct": 0.294
+        },
+        {
+          "hex": "#DCDCDC",
+          "pct": 0.206
+        },
+        {
+          "hex": "#5C5C5C",
+          "pct": 0.203
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 0.195
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Numeric Substitutions Flow Chart.",
+    "page_link": "index.html#numeric-substitution",
+    "copyright": "© 2026 Zhengshuyuan Tian, Wanling Gao, Chuanxin Lan, Chenxi Wang, Lei Wang, Guoxin Kang, Zhengxin Yang, Yunyou Huang, Xuehai Hong, Jianfeng Zhan"
+  },
+  {
+    "id": "concept-conversion",
+    "name": "Converting MoE to ConceptMoE.",
+    "title": "ConceptMoE: Adaptive Token-to-Concept Compression for Implicit Compute Allocation",
+    "year": 2026,
+    "authors": "Zihao Huang, Jundong Zhou, Xingwei Qu, Qiyang Min, Ge Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 48542–48560",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/huang26cl.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26cl/huang26cl.pdf",
+    "page": 7,
+    "section": "4.3. Train from CT, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "蓝色块是已有网络层。第 4 层后经上方跳接到加号，解块后另向最后四层送入用于联合解码的 QKV 投影。",
+    "function": "说明如何把已有的 MoE 改造为 ConceptMoE。相邻词元先合并为概念，经过中间层计算再恢复到词元级，与前端特征相加。",
+    "transfer": "修改层数时同步更新 L-4 到 L 的编号。移动解块模块后核对加法入口，保留前四层至加法节点的旁路及下方四个投影入口。",
+    "keywords": [
+      "混合专家",
+      "模型转换",
+      "分块",
+      "解块",
+      "跳接",
+      "联合解码"
+    ],
+    "changes": "保留主干、省略点、分块与解块颜色，去掉装饰阴影，调宽层号框，将四条上行分支和顶部跳接绑定到可编辑节点。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 39,
+      "texts": 16,
+      "drawio_edges": 21,
+      "ppt_attached": 21,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/concept-conversion/thumb.png",
+      "reference": "figures/concept-conversion/reference.png",
+      "ppt": "figures/concept-conversion/ppt.png",
+      "drawing": "figures/concept-conversion/drawio.png",
+      "pptx": "figures/concept-conversion/concept-conversion.pptx",
+      "drawio": "figures/concept-conversion/concept-conversion.drawio"
+    },
+    "palette": {
+      "name": "浅蓝网络层、浅黄分块、浅绿解块、藏蓝边框、黑色连线",
+      "roles": [
+        {
+          "hex": "#DAE3F3",
+          "role": "原有 MoE 层"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "分块模块"
+        },
+        {
+          "hex": "#E2F0D9",
+          "role": "解块模块"
+        },
+        {
+          "hex": "#172B51",
+          "role": "模块轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与信息流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 61.811
+        },
+        {
+          "hex": "#DAE3F3",
+          "pct": 16.785
+        },
+        {
+          "hex": "#E2F0D9",
+          "pct": 3.8
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 3.564
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.059
+        },
+        {
+          "hex": "#172B51",
+          "pct": 0.858
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.593
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.355
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 0.345
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 0.319
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Converting MoE to ConceptMoE.",
+    "page_link": "index.html#concept-conversion",
+    "copyright": "© 2026 Zihao Huang, Jundong Zhou, Xingwei Qu, Qiyang Min, Ge Zhang"
+  },
+  {
+    "id": "vrwkv-placements",
+    "name": "VRWKV placement strategies at deep stages.",
+    "title": "Physically-Guided Data-Space Rectified Flow for Precipitation Nowcasting",
+    "year": 2026,
+    "authors": "Wenjie Luo, Chaorong Li, Chuanhu Deng, Zhuo Wang",
+    "edition": "ICML 2026 · PMLR 306, pp. 82459–82490",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/luo26l.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/luo26l/luo26l.pdf",
+    "page": 17,
+    "section": "VRWKV placement strategies at deep stages, Fig. 10",
+    "figure": "10",
+    "type": "模型结构图",
+    "layout": "上排左侧是基线，右侧是串接。下排各级由 Kan 与 VRWKV 两路汇合到 Add&Norm，最后一级自下而上汇合。",
+    "function": "对比降水临近预报模型在编码器末端、瓶颈和解码器首层的三种布置。图中分别展示未引入 VRWKV、逐级串接和两支并行汇合。",
+    "transfer": "串接模块按层成组。替换并行分支时保留两条指向 Add&Norm 的箭头，修改重复次数时检查六处 × N。",
+    "keywords": [
+      "降水临近预报",
+      "VRWKV",
+      "Kan",
+      "串联",
+      "并联",
+      "残差混合"
+    ],
+    "changes": "保留图中 Kan 拼写，恢复六处重复次数、层位斜体和三组并行汇合，调宽个别标签。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 123,
+      "texts": 34,
+      "drawio_edges": 22,
+      "ppt_attached": 22,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/vrwkv-placements/thumb.png",
+      "reference": "figures/vrwkv-placements/reference.png",
+      "ppt": "figures/vrwkv-placements/ppt.png",
+      "drawing": "figures/vrwkv-placements/drawio.png",
+      "pptx": "figures/vrwkv-placements/vrwkv-placements.pptx",
+      "drawio": "figures/vrwkv-placements/vrwkv-placements.drawio"
+    },
+    "palette": {
+      "name": "浅蓝标识 Kan，浅橙标识 VRWKV，灰色标识相加与归一化，深灰表示连接",
+      "roles": [
+        {
+          "hex": "#DBE9F6",
+          "role": "Kan"
+        },
+        {
+          "hex": "#FFE5D1",
+          "role": "VRWKV"
+        },
+        {
+          "hex": "#F2F2F2",
+          "role": "Add&Norm"
+        },
+        {
+          "hex": "#444444",
+          "role": "流程与分隔"
+        },
+        {
+          "hex": "#222222",
+          "role": "标签"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.239
+        },
+        {
+          "hex": "#DBE9F6",
+          "pct": 4.413
+        },
+        {
+          "hex": "#FFE5D1",
+          "pct": 2.692
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 1.584
+        },
+        {
+          "hex": "#444444",
+          "pct": 0.244
+        },
+        {
+          "hex": "#222222",
+          "pct": 0.177
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.123
+        },
+        {
+          "hex": "#2C5AA0",
+          "pct": 0.084
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.075
+        },
+        {
+          "hex": "#828282",
+          "pct": 0.071
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "VRWKV placement strategies at deep stages.",
+    "page_link": "index.html#vrwkv-placements",
+    "copyright": "© 2026 Wenjie Luo, Chaorong Li, Chuanhu Deng, Zhuo Wang"
+  },
+  {
+    "id": "faps-gating",
+    "name": "Illustration of the frequency-aware gating module.",
+    "title": "FaPS: A General and Fast Training Method for Diffusion Models",
+    "year": 2026,
+    "authors": "Xianglu Wang, Bangxian Han, Hu Ding",
+    "edition": "ICML 2026 · PMLR 306, pp. 126534–126557",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/wang26bq.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26bq/wang26bq.pdf",
+    "page": 5,
+    "section": "3.1. Frequency-aware Gating, Fig. 3",
+    "figure": "3",
+    "type": "模块交互图",
+    "layout": "从左到右是图像块、离散傅里叶变换和频域表示。图中加号概括了条件融合，正文式 (9) 将时间嵌入与频率表示拼接，再加位置嵌入。Transformer 与线性层给出评分。",
+    "function": "FaPS 结合图像块的频率表示、位置与扩散时间步，计算图像块的选择概率。",
+    "transfer": "可以替换上下条件框。改图像块下标时同步修改输入、频域表示和输出三处 k，保留频域表示到位置嵌入的分支。",
+    "keywords": [
+      "扩散模型",
+      "图像块",
+      "DFT",
+      "频率门控",
+      "时间嵌入",
+      "采样"
+    ],
+    "changes": "将渐变 DFT 箭头改为金色实线连接，保留竖排可编辑标签、三组向内括号和独立下标，略微加宽公式及加号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 61,
+      "texts": 19,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/faps-gating/thumb.png",
+      "reference": "figures/faps-gating/reference.png",
+      "ppt": "figures/faps-gating/ppt.png",
+      "drawing": "figures/faps-gating/drawio.png",
+      "pptx": "figures/faps-gating/faps-gating.pptx",
+      "drawio": "figures/faps-gating/faps-gating.drawio"
+    },
+    "palette": {
+      "name": "浅粉色标识门控范围，绿色标识嵌入与网络层，浅黄标识时间步，黑色标识公式",
+      "roles": [
+        {
+          "hex": "#FADBDF",
+          "role": "门控范围"
+        },
+        {
+          "hex": "#C8E5B3",
+          "role": "嵌入与网络层"
+        },
+        {
+          "hex": "#FFF2CA",
+          "role": "时间步"
+        },
+        {
+          "hex": "#588E32",
+          "role": "模块边框"
+        },
+        {
+          "hex": "#B68C02",
+          "role": "时间步轮廓"
+        },
+        {
+          "hex": "#000000",
+          "role": "标签与连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 52.083
+        },
+        {
+          "hex": "#FADBDF",
+          "pct": 25.709
+        },
+        {
+          "hex": "#C8E5B3",
+          "pct": 7.928
+        },
+        {
+          "hex": "#FFF2CA",
+          "pct": 2.826
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.047
+        },
+        {
+          "hex": "#B68C02",
+          "pct": 0.216
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.161
+        },
+        {
+          "hex": "#588E32",
+          "pct": 0.154
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.15
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.126
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the frequency-aware gating module.",
+    "page_link": "index.html#faps-gating",
+    "copyright": "© 2026 Xianglu Wang, Bangxian Han, Hu Ding"
   }
 ]

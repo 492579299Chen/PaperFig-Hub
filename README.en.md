@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->162 diagrams · 130 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->166 diagrams · 133 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**162 diagrams from 130 papers.** Select a caption to view the original figure.
+**166 diagrams from 133 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -272,6 +272,10 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The architecture decoupling generation and retrieval.](figures/prefetch/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhang26eu.html) | [PPTX](figures/prefetch/prefetch.pptx) · [draw.io](figures/prefetch/prefetch.drawio) |
 | [Multi-island evolutionary architecture.](figures/multi-island/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/kumar26f.html) | [PPTX](figures/multi-island/multi-island.pptx) · [draw.io](figures/multi-island/multi-island.drawio) |
 | [Distractor Insertion Flow Chart.](figures/distractor-insertion/reference.png) | Technical workflow | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/distractor-insertion/distractor-insertion.pptx) · [draw.io](figures/distractor-insertion/distractor-insertion.drawio) |
+| [Numeric Substitutions Flow Chart.](figures/numeric-substitution/reference.png) | Technical workflow | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/tian26d.html) | [PPTX](figures/numeric-substitution/numeric-substitution.pptx) · [draw.io](figures/numeric-substitution/numeric-substitution.drawio) |
+| [Converting MoE to ConceptMoE.](figures/concept-conversion/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/huang26cl.html) | [PPTX](figures/concept-conversion/concept-conversion.pptx) · [draw.io](figures/concept-conversion/concept-conversion.drawio) |
+| [VRWKV placement strategies at deep stages.](figures/vrwkv-placements/reference.png) | Model architecture | [ICML 2026 · Fig. 10](https://proceedings.mlr.press/v306/luo26l.html) | [PPTX](figures/vrwkv-placements/vrwkv-placements.pptx) · [draw.io](figures/vrwkv-placements/vrwkv-placements.drawio) |
+| [Illustration of the frequency-aware gating module.](figures/faps-gating/reference.png) | Module interaction | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/wang26bq.html) | [PPTX](figures/faps-gating/faps-gating.pptx) · [draw.io](figures/faps-gating/faps-gating.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
