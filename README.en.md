@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->150 diagrams · 118 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->152 diagrams · 120 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**150 diagrams from 118 papers.** Select a caption to view the original figure.
+**152 diagrams from 120 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -260,6 +260,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustration of the causal disentanglement mechanism versus the entangled data generation process.](figures/cdal/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26eq.html) | [PPTX](figures/cdal/cdal.pptx) · [draw.io](figures/cdal/cdal.drawio) |
 | [Overview of the proposed framework.](figures/dual-pass/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/behmanesh26a.html) | [PPTX](figures/dual-pass/dual-pass.pptx) · [draw.io](figures/dual-pass/dual-pass.drawio) |
 | [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | Algorithm mechanism | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
+| [Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.](figures/dag-moe/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/feng26v.html) | [PPTX](figures/dag-moe/dag-moe.pptx) · [draw.io](figures/dag-moe/dag-moe.drawio) |
+| [Overall Architecture.](figures/sketch-ais/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gan26b.html) | [PPTX](figures/sketch-ais/sketch-ais.pptx) · [draw.io](figures/sketch-ais/sketch-ais.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

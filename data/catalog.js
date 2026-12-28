@@ -18369,5 +18369,263 @@ window.FIGURES = [
     "caption_title": "Sampling strategies for fitting the scaling law.",
     "page_link": "index.html#sampling-plans",
     "copyright": "© 2026 Jingwei Li, Xinran Gu, Jingzhao Zhang"
+  },
+  {
+    "id": "dag-moe",
+    "name": "Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.",
+    "title": "DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts",
+    "year": 2026,
+    "authors": "Jiarui Feng, Hanqing Zeng, Karish Grover, Ruizhong Qiu, Yinglong Xia, Qiang Zhang, Qifan Wang, Ren Chen, Dongqi Fu, Jiayi Liu, Zhuokai Zhao, Xiangjun Fan, Benyu Zhang, Yixin Chen",
+    "edition": "ICML 2026 · PMLR 306, pp. 30510–30530",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/feng26v.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/feng26v/feng26v.pdf",
+    "page": 5,
+    "section": "§3.4 · DAG-MoE: learning optimal DAG between experts, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "右图自下而上读，从输入沿四条曲线进入专家。左图放大结构学习模块，四路表示依次经过归一化、下投影、结构学习、聚合和上投影。两侧虚线绕行表示残差连接。",
+    "function": "路由器选择专家后，DAG 学习模块估计专家之间的有向关系，聚合各路信息，再将专家表示求和得到输出。",
+    "transfer": "可分别移动路由、专家组、结构学习和投影等模块。调整专家数时同步调整圆形节点、激活符号、四路并行端口和求和入口。",
+    "keywords": [
+      "DAG-MoE",
+      "混合专家",
+      "有向无环图",
+      "专家路由",
+      "结构聚合",
+      "残差连接"
+    ],
+    "changes": "重建四条路由曲线和两侧残差路径，横向对齐各层端口。激活框略加大，连接透明度换算为白底灰度，残差点线改为短虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 74,
+      "texts": 28,
+      "drawio_edges": 59,
+      "ppt_attached": 59,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dag-moe/thumb.png",
+      "reference": "figures/dag-moe/reference.png",
+      "ppt": "figures/dag-moe/ppt.png",
+      "drawing": "figures/dag-moe/drawio.png",
+      "pptx": "figures/dag-moe/dag-moe.pptx",
+      "drawio": "figures/dag-moe/dag-moe.drawio"
+    },
+    "palette": {
+      "name": "薄荷绿运算层、浅蓝专家与灰色表示",
+      "roles": [
+        {
+          "hex": "#B0D4C4",
+          "role": "投影、聚合、路由与求和"
+        },
+        {
+          "hex": "#042433",
+          "role": "模块边框"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "专家表示分组"
+        },
+        {
+          "hex": "#C6C6C6",
+          "role": "专家表示"
+        },
+        {
+          "hex": "#D2D2D2",
+          "role": "输入和输出标记"
+        },
+        {
+          "hex": "#E0E7EF",
+          "role": "四个专家"
+        },
+        {
+          "hex": "#E0E9EF",
+          "role": "结构学习节点"
+        },
+        {
+          "hex": "#F0F9EC",
+          "role": "激活函数"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与主路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 68.642
+        },
+        {
+          "hex": "#B0D4C4",
+          "pct": 11.039
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 8.329
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.45
+        },
+        {
+          "hex": "#042433",
+          "pct": 1.818
+        },
+        {
+          "hex": "#C6C6C6",
+          "pct": 1.2
+        },
+        {
+          "hex": "#E0E7EF",
+          "pct": 0.815
+        },
+        {
+          "hex": "#E0E9EF",
+          "pct": 0.632
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.247
+        },
+        {
+          "hex": "#F0F9EC",
+          "pct": 0.159
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.",
+    "page_link": "index.html#dag-moe",
+    "copyright": "© 2026 Jiarui Feng, Hanqing Zeng, Karish Grover, Ruizhong Qiu, Yinglong Xia, Qiang Zhang, Qifan Wang, Ren Chen, Dongqi Fu, Jiayi Liu, Zhuokai Zhao, Xiangjun Fan, Benyu Zhang, Yixin Chen"
+  },
+  {
+    "id": "sketch-ais",
+    "name": "Overall Architecture.",
+    "title": "SKETCH: Semantic Key-Point Conditioning for Long-Horizon Vessel Trajectory Prediction",
+    "year": 2026,
+    "authors": "Linyong Gan, Zimo Li, Wenxin Xu, Xingjian Li, Jianhua Z. Huang, Enmei Tu, Shuhang Chen",
+    "edition": "ICML 2026 · PMLR 306, pp. 32860–32875",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/gan26b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gan26b/gan26b.pdf",
+    "page": 3,
+    "section": "§3.1 Overview and §3.3 Multi-stage Learning for NKP-Trajectory Modeling, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上支路的隐状态一方面直接进入 dense 层，另一方面经 MLP 预测下一关键点经纬度。第二个编码器将坐标转为隐状态，与上支路在两个端口汇合。右侧第二个 MiniMind 模型和解码器产生预测。",
+    "function": "SKETCH 根据历史船舶自动识别系统（AIS）数据估计下一关键点位置，再结合历史状态和关键点编码预测对地航速与对地航向。",
+    "transfer": "分别移动两个编码器和解码器，可保留收窄与展开的方向。修改下一关键点的输出字段时，同步检查下面的输入和两条汇合边。",
+    "keywords": [
+      "SKETCH",
+      "船舶轨迹预测",
+      "关键点",
+      "AIS",
+      "MiniMind",
+      "条件预测"
+    ],
+    "changes": "按原图恢复绿、蓝分区与反向梯形，分开两条汇合箭头。保留采集记录，按同版论文原页扩边后的参考图核对画面。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 41,
+      "texts": 24,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sketch-ais/thumb.png",
+      "reference": "figures/sketch-ais/reference.png",
+      "ppt": "figures/sketch-ais/ppt.png",
+      "drawing": "figures/sketch-ais/drawio.png",
+      "pptx": "figures/sketch-ais/sketch-ais.pptx",
+      "drawio": "figures/sketch-ais/sketch-ais.drawio"
+    },
+    "palette": {
+      "name": "浅绿关键点预测与浅蓝轨迹预测",
+      "roles": [
+        {
+          "hex": "#E7F0E7",
+          "role": "历史数据与关键点坐标"
+        },
+        {
+          "hex": "#F0F8F3",
+          "role": "关键点预测与坐标回送"
+        },
+        {
+          "hex": "#ECF5FC",
+          "role": "轨迹条件预测"
+        },
+        {
+          "hex": "#F6F3F7",
+          "role": "编码、融合与解码"
+        },
+        {
+          "hex": "#FAEEEE",
+          "role": "多层感知机底色"
+        },
+        {
+          "hex": "#974D4D",
+          "role": "多层感知机轮廓与文字"
+        },
+        {
+          "hex": "#000000",
+          "role": "信息流和标签"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#ECF5FC",
+          "pct": 53.441
+        },
+        {
+          "hex": "#E7F0E7",
+          "pct": 14.149
+        },
+        {
+          "hex": "#F6F3F7",
+          "pct": 8.743
+        },
+        {
+          "hex": "#F0F8F3",
+          "pct": 8.363
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 7.959
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.672
+        },
+        {
+          "hex": "#FAEEEE",
+          "pct": 1.181
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.177
+        },
+        {
+          "hex": "#974D4D",
+          "pct": 0.166
+        },
+        {
+          "hex": "#E8F0E8",
+          "pct": 0.08
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall Architecture.",
+    "page_link": "index.html#sketch-ais",
+    "copyright": "© 2026 Linyong Gan, Zimo Li, Wenxin Xu, Xingjian Li, Jianhua Z. Huang, Enmei Tu, Shuhang Chen"
   }
 ];

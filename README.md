@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
 
-<!-- paperfig:stats -->150 张机制图 · 118 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->152 张机制图 · 120 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **118 篇论文中的 150 张机制图**。点击图注标题可核对论文原图。
+已收录 **120 篇论文中的 152 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -261,6 +261,8 @@
 | [Illustration of the causal disentanglement mechanism versus the entangled data generation process.](figures/cdal/reference.png) | 算法机制图，左图展示语义和敏感因素如何共同生成观测数据。右图中 CDAL 以 HSIC 约束抑制敏感因素对语义表示的影响，再用正交约束分开两种表示。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/liu26eq.html) | [PPTX](figures/cdal/cdal.pptx) · [draw.io](figures/cdal/cdal.drawio) |
 | [Overview of the proposed framework.](figures/dual-pass/reference.png) | 模型结构图，源图和目标图共享双通道谱编码器。函数映射使两组节点表示在潜空间中对齐，解码器重建输入图，最后根据余弦相似度进行贪心匹配。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/behmanesh26a.html) | [PPTX](figures/dual-pass/dual-pass.pptx) · [draw.io](figures/dual-pass/dual-pass.drawio) |
 | [Sampling strategies for fitting the scaling law.](figures/sampling-plans/reference.png) | 算法机制图，比较拟合缩放律时如何在不同规模的模型上分配训练配置。每个圆代表一个采样点，面积与模型规模成正比。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/li26av.html) | [PPTX](figures/sampling-plans/sampling-plans.pptx) · [draw.io](figures/sampling-plans/sampling-plans.drawio) |
+| [Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.](figures/dag-moe/reference.png) | 模型结构图，路由器选择专家后，DAG 学习模块估计专家之间的有向关系，聚合各路信息，再将专家表示求和得到输出。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/feng26v.html) | [PPTX](figures/dag-moe/dag-moe.pptx) · [draw.io](figures/dag-moe/dag-moe.drawio) |
+| [Overall Architecture.](figures/sketch-ais/reference.png) | 模型结构图，SKETCH 根据历史船舶自动识别系统（AIS）数据估计下一关键点位置，再结合历史状态和关键点编码预测对地航速与对地航向。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/gan26b.html) | [PPTX](figures/sketch-ais/sketch-ais.pptx) · [draw.io](figures/sketch-ais/sketch-ais.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

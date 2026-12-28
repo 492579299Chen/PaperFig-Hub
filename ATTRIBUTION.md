@@ -1526,3 +1526,23 @@ Jingwei Li, Xinran Gu, Jingzhao Zhang，《Capacity-Aware Mixture Law Enables Ef
 
 **重绘改动**　按出版页去除页眉线。保留五组采样点的相对位置和四档原色，分别重建五个方向箭头，增加箭头与说明文字的间距。补充出处与许可。
 
+## Left: the DAG learning module automatically learns an optimal DAG structure over the selected experts and executes the DAG-style computation.
+
+Jiarui Feng, Hanqing Zeng, Karish Grover, Ruizhong Qiu, Yinglong Xia, Qiang Zhang, Qifan Wang, Ren Chen, Dongqi Fu, Jiayi Liu, Zhuokai Zhao, Xiangjun Fan, Benyu Zhang, Yixin Chen，《DAG-MoE: From Simple Mixture to Structural Aggregation in Mixture-of-Experts》。ICML 2026 · PMLR 306, pp. 30510–30530，Fig. 2。
+
+© 2026 Jiarui Feng, Hanqing Zeng, Karish Grover, Ruizhong Qiu, Yinglong Xia, Qiang Zhang, Qifan Wang, Ren Chen, Dongqi Fu, Jiayi Liu, Zhuokai Zhao, Xiangjun Fan, Benyu Zhang, Yixin Chen
+
+[论文](https://proceedings.mlr.press/v306/feng26v.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dag-moe) · [本地图条目](index.html#dag-moe) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建四条路由曲线和两侧残差路径，横向对齐各层端口。激活框略加大，连接透明度换算为白底灰度，残差点线改为短虚线。补充出处与许可。
+
+## Overall Architecture.
+
+Linyong Gan, Zimo Li, Wenxin Xu, Xingjian Li, Jianhua Z. Huang, Enmei Tu, Shuhang Chen，《SKETCH: Semantic Key-Point Conditioning for Long-Horizon Vessel Trajectory Prediction》。ICML 2026 · PMLR 306, pp. 32860–32875，Fig. 1。
+
+© 2026 Linyong Gan, Zimo Li, Wenxin Xu, Xingjian Li, Jianhua Z. Huang, Enmei Tu, Shuhang Chen
+
+[论文](https://proceedings.mlr.press/v306/gan26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sketch-ais) · [本地图条目](index.html#sketch-ais) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图恢复绿、蓝分区与反向梯形，分开两条汇合箭头。保留采集记录，按同版论文原页扩边后的参考图核对画面。补充出处与许可。
+
