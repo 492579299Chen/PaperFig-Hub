@@ -2396,3 +2396,13 @@ Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho，《SPD:
 
 **重绘改动**　重裁缺失的列名与第一层，去掉相邻算法正文。浅紫框内文字改用深色，右侧替换说明改为横排。补充出处与许可。
 
+## Liger Hybrid Architecture.
+
+Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng，《Liger: Linearizing Large Language Models to Gated Recurrent Structures》。ICML 2025 · PMLR 267, pp. 32452–32466，Fig. 3。
+
+© 2025 Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng
+
+[论文](https://proceedings.mlr.press/v267/lan25b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#liger-hybrid) · [本地图条目](index.html#liger-hybrid) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按印刷页恢复两侧灰色底板，补回两类注意力、四处残差加法及输入输出下标。补充出处与许可。
+

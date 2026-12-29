@@ -28531,5 +28531,115 @@ window.FIGURES = [
     "caption_title": "Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).",
     "page_link": "index.html#spd-sync",
     "copyright": "© 2025 Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho"
+  },
+  {
+    "id": "liger-hybrid",
+    "name": "Liger Hybrid Architecture.",
+    "title": "Liger: Linearizing Large Language Models to Gated Recurrent Structures",
+    "year": 2025,
+    "authors": "Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng",
+    "edition": "ICML 2025 · PMLR 267, pp. 32452–32466",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/lan25b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lan25b/lan25b.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "中间显示从输入嵌入到输出头的层次，左侧展开标准注意力，右侧展开 Liger 注意力。",
+    "function": "说明混合结构如何将标准注意力层间隔插入 Liger 层之间。",
+    "transfer": "调整层数时保留两条虚线的展开方向，核对每侧两条残差路径。",
+    "keywords": [
+      "Liger",
+      "混合注意力",
+      "残差连接"
+    ],
+    "changes": "按印刷页恢复两侧灰色底板，补回两类注意力、四处残差加法及输入输出下标。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 110,
+      "texts": 30,
+      "drawio_edges": 26,
+      "ppt_attached": 26,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/liger-hybrid/thumb.png",
+      "reference": "figures/liger-hybrid/reference.png",
+      "ppt": "figures/liger-hybrid/ppt.png",
+      "drawing": "figures/liger-hybrid/drawio.png",
+      "pptx": "figures/liger-hybrid/liger-hybrid.pptx",
+      "drawio": "figures/liger-hybrid/liger-hybrid.drawio"
+    },
+    "palette": {
+      "name": "橙色为标准注意力，黄色为 Liger 注意力，灰色为通用层",
+      "roles": [
+        {
+          "hex": "#F4F4F4",
+          "role": "三块结构底色"
+        },
+        {
+          "hex": "#CACACA",
+          "role": "归一化与前馈模块"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "标准注意力"
+        },
+        {
+          "hex": "#FFD966",
+          "role": "Liger 注意力"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 46.0
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 29.899
+        },
+        {
+          "hex": "#CACACA",
+          "pct": 9.64
+        },
+        {
+          "hex": "#FFD966",
+          "pct": 2.765
+        },
+        {
+          "hex": "#F4B083",
+          "pct": 2.704
+        },
+        {
+          "hex": "#FED967",
+          "pct": 1.509
+        },
+        {
+          "hex": "#F4B084",
+          "pct": 1.468
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.988
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.494
+        },
+        {
+          "hex": "#F7F7F7",
+          "pct": 0.215
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Liger Hybrid Architecture.",
+    "page_link": "index.html#liger-hybrid",
+    "copyright": "© 2025 Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng"
   }
 ];
