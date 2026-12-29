@@ -2386,3 +2386,13 @@ Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zh
 
 **重绘改动**　补齐判别记忆之后的图注和公式下标。值分支绕至顶部，避免与共享键和背景抑制连线交叉。区分矩阵乘法和逐元素加法。补充出处与许可。
 
+## Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).
+
+Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho，《SPD: Sync-Point Drop for Efficient Tensor Parallelism of Large Language Models》。ICML 2025 · PMLR 267, pp. 30086–30098，Fig. 4。
+
+© 2025 Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho
+
+[论文](https://proceedings.mlr.press/v267/kim25g.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spd-sync) · [本地图条目](index.html#spd-sync) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重裁缺失的列名与第一层，去掉相邻算法正文。浅紫框内文字改用深色，右侧替换说明改为横排。补充出处与许可。
+

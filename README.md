@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->236 张机制图 · 200 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->237 张机制图 · 201 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **200 篇论文中的 236 张机制图**。点击图注标题可核对论文原图。
+已收录 **201 篇论文中的 237 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -347,6 +347,7 @@
 | [The ICL inference process.](figures/owls-icl/reference.png) | 推理流程图，说明 OWLS 如何利用语音和文本示例识别目标音频。 | [ICML 2025 · Fig. 12](https://proceedings.mlr.press/v267/chen25bj.html) | [PPTX](figures/owls-icl/owls-icl.pptx) · [draw.io](figures/owls-icl/owls-icl.drawio) |
 | [Recursive sampling and training procedure.](figures/recursive-training/reference.png) | 训练流程图，展示上一轮策略探索环境并形成新训练上下文的递归过程。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25ao.html) | [PPTX](figures/recursive-training/recursive-training.pptx) · [draw.io](figures/recursive-training/recursive-training.drawio) |
 | [Illustrations of Support-Calibrated Memory Attention (SCMA).](figures/scma/reference.png) | 模块交互图，说明 SCMA 如何利用支持集记忆抑制查询记忆中的背景响应。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25an.html) | [PPTX](figures/scma/scma.pptx) · [draw.io](figures/scma/scma.drawio) |
+| [Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).](figures/spd-sync/reference.png) | 算法机制图，说明如何逐层替换同步点并对照解码层的敏感性。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/kim25g.html) | [PPTX](figures/spd-sync/spd-sync.pptx) · [draw.io](figures/spd-sync/spd-sync.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

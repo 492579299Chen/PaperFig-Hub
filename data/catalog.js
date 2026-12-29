@@ -28417,5 +28417,119 @@ window.FIGURES = [
     "caption_title": "Illustrations of Support-Calibrated Memory Attention (SCMA).",
     "page_link": "index.html#scma",
     "copyright": "© 2025 Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zhao"
+  },
+  {
+    "id": "spd-sync",
+    "name": "Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).",
+    "title": "SPD: Sync-Point Drop for Efficient Tensor Parallelism of Large Language Models",
+    "year": 2025,
+    "authors": "Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho",
+    "edition": "ICML 2025 · PMLR 267, pp. 30086–30098",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/kim25g.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25g/kim25g.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 4",
+    "figure": "4",
+    "type": "算法机制图",
+    "layout": "左侧标出待测解码层，右侧两列在对应位置分别使用 TP 与 SPD 模块。下方对照两个困惑度输出。",
+    "function": "说明如何逐层替换同步点并对照解码层的敏感性。",
+    "transfer": "替换待测层时保持左右层号对应，核对两列中发生变化的模块及向上替换的方向。",
+    "keywords": [
+      "SPD",
+      "同步点",
+      "张量并行"
+    ],
+    "changes": "重裁缺失的列名与第一层，去掉相邻算法正文。浅紫框内文字改用深色，右侧替换说明改为横排。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 236,
+      "texts": 39,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/spd-sync/thumb.png",
+      "reference": "figures/spd-sync/reference.png",
+      "ppt": "figures/spd-sync/ppt.png",
+      "drawing": "figures/spd-sync/drawio.png",
+      "pptx": "figures/spd-sync/spd-sync.pptx",
+      "drawio": "figures/spd-sync/spd-sync.drawio"
+    },
+    "palette": {
+      "name": "淡紫为解码层，紫色为待测层，蓝色为 TP，橙红为 SPD，灰色为替换方向",
+      "roles": [
+        {
+          "hex": "#DADCFE",
+          "role": "解码层"
+        },
+        {
+          "hex": "#8567F7",
+          "role": "对照层"
+        },
+        {
+          "hex": "#678EF9",
+          "role": "TP 层"
+        },
+        {
+          "hex": "#E86A53",
+          "role": "SPD 层"
+        },
+        {
+          "hex": "#929292",
+          "role": "替换方向"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 68.646
+        },
+        {
+          "hex": "#678EF9",
+          "pct": 10.404
+        },
+        {
+          "hex": "#DADCFE",
+          "pct": 5.507
+        },
+        {
+          "hex": "#E86A53",
+          "pct": 4.314
+        },
+        {
+          "hex": "#8567F7",
+          "pct": 1.342
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.905
+        },
+        {
+          "hex": "#929292",
+          "pct": 0.228
+        },
+        {
+          "hex": "#FEFEFF",
+          "pct": 0.164
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.158
+        },
+        {
+          "hex": "#DBDDFE",
+          "pct": 0.138
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).",
+    "page_link": "index.html#spd-sync",
+    "copyright": "© 2025 Han-Byul Kim, Duc N.M Hoang, Arnav Kundu, Mohammad Samragh, Minsik Cho"
   }
 ];
