@@ -28641,5 +28641,108 @@
     "caption_title": "Liger Hybrid Architecture.",
     "page_link": "index.html#liger-hybrid",
     "copyright": "© 2025 Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng"
+  },
+  {
+    "id": "bias-graph",
+    "name": "The framework of our proposed method.",
+    "title": "Rethinking the Bias of Foundation Model under Long-tailed Distribution",
+    "year": 2025,
+    "authors": "Jiahao Chen, Bin Qin, Jiangmeng Li, Hao Chen, Bing Su",
+    "edition": "ICML 2025 · PMLR 267, pp. 8910–8930",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/chen25bb.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25bb/chen25bb.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 5",
+    "figure": "5",
+    "type": "算法机制图",
+    "layout": "左右两幅保持六个变量的位置一致。左图中 C 同时影响 X 和 Y，右图切断指向 X 的两条入边。",
+    "function": "对比干预前后的因果图，解释长尾分布下混杂因素如何影响因果效应的估计。",
+    "transfer": "保留右侧的孤立节点 U，以及两侧从 X 经 B 指向 Y 的路径。",
+    "keywords": [
+      "长尾分布",
+      "混杂偏差",
+      "因果干预",
+      "后门路径"
+    ],
+    "changes": "从出版页分离下方因果图。重建十二个可编辑节点，错开 X 的两处入箭头，逐条恢复干预前后的有向边。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 47,
+      "texts": 15,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bias-graph/thumb.png",
+      "reference": "figures/bias-graph/reference.png",
+      "ppt": "figures/bias-graph/ppt.png",
+      "drawing": "figures/bias-graph/drawio.png",
+      "pptx": "figures/bias-graph/bias-graph.pptx",
+      "drawio": "figures/bias-graph/bias-graph.drawio"
+    },
+    "palette": {
+      "name": "白色节点，黑色描边、变量和有向边",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "变量、边框和因果方向"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "节点与背景"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 93.923
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.68
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.088
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.063
+        },
+        {
+          "hex": "#777777",
+          "pct": 0.063
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 0.053
+        },
+        {
+          "hex": "#212121",
+          "pct": 0.05
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.048
+        },
+        {
+          "hex": "#3B3B3B",
+          "pct": 0.041
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.04
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The framework of our proposed method.",
+    "page_link": "index.html#bias-graph",
+    "copyright": "© 2025 Jiahao Chen, Bin Qin, Jiangmeng Li, Hao Chen, Bing Su"
   }
 ]

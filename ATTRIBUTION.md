@@ -2406,3 +2406,13 @@ Disen Lan, Weigao Sun, Jiaxi Hu, Jusen Du, Yu Cheng，《Liger: Linearizing Larg
 
 **重绘改动**　按印刷页恢复两侧灰色底板，补回两类注意力、四处残差加法及输入输出下标。补充出处与许可。
 
+## The framework of our proposed method.
+
+Jiahao Chen, Bin Qin, Jiangmeng Li, Hao Chen, Bing Su，《Rethinking the Bias of Foundation Model under Long-tailed Distribution》。ICML 2025 · PMLR 267, pp. 8910–8930，Fig. 5。
+
+© 2025 Jiahao Chen, Bin Qin, Jiangmeng Li, Hao Chen, Bing Su
+
+[论文](https://proceedings.mlr.press/v267/chen25bb.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bias-graph) · [本地图条目](index.html#bias-graph) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从出版页分离下方因果图。重建十二个可编辑节点，错开 X 的两处入箭头，逐条恢复干预前后的有向边。补充出处与许可。
+

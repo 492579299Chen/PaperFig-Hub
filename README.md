@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->238 张机制图 · 202 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->239 张机制图 · 203 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **202 篇论文中的 238 张机制图**。点击图注标题可核对论文原图。
+已收录 **203 篇论文中的 239 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -349,6 +349,7 @@
 | [Illustrations of Support-Calibrated Memory Attention (SCMA).](figures/scma/reference.png) | 模块交互图，说明 SCMA 如何利用支持集记忆抑制查询记忆中的背景响应。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25an.html) | [PPTX](figures/scma/scma.pptx) · [draw.io](figures/scma/scma.drawio) |
 | [Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).](figures/spd-sync/reference.png) | 算法机制图，说明如何逐层替换同步点并对照解码层的敏感性。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/kim25g.html) | [PPTX](figures/spd-sync/spd-sync.pptx) · [draw.io](figures/spd-sync/spd-sync.drawio) |
 | [Liger Hybrid Architecture.](figures/liger-hybrid/reference.png) | 模型结构图，说明混合结构如何将标准注意力层间隔插入 Liger 层之间。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/lan25b.html) | [PPTX](figures/liger-hybrid/liger-hybrid.pptx) · [draw.io](figures/liger-hybrid/liger-hybrid.drawio) |
+| [The framework of our proposed method.](figures/bias-graph/reference.png) | 算法机制图，对比干预前后的因果图，解释长尾分布下混杂因素如何影响因果效应的估计。 | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/chen25bb.html) | [PPTX](figures/bias-graph/bias-graph.pptx) · [draw.io](figures/bias-graph/bias-graph.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

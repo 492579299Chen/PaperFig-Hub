@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->238 diagrams · 202 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->239 diagrams · 203 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**238 diagrams from 202 papers.** Select a caption to view the original figure.
+**239 diagrams from 203 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -348,6 +348,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustrations of Support-Calibrated Memory Attention (SCMA).](figures/scma/reference.png) | Module interaction | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25an.html) | [PPTX](figures/scma/scma.pptx) · [draw.io](figures/scma/scma.drawio) |
 | [Sync sensitivity identification of a decoder block (measuring the sensitivity of i-th block).](figures/spd-sync/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/kim25g.html) | [PPTX](figures/spd-sync/spd-sync.pptx) · [draw.io](figures/spd-sync/spd-sync.drawio) |
 | [Liger Hybrid Architecture.](figures/liger-hybrid/reference.png) | Model architecture | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/lan25b.html) | [PPTX](figures/liger-hybrid/liger-hybrid.pptx) · [draw.io](figures/liger-hybrid/liger-hybrid.drawio) |
+| [The framework of our proposed method.](figures/bias-graph/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/chen25bb.html) | [PPTX](figures/bias-graph/bias-graph.pptx) · [draw.io](figures/bias-graph/bias-graph.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
