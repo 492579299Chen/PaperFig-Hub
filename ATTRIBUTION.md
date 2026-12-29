@@ -2316,3 +2316,73 @@ Soumyabrata Kundu, Risi Kondor，《Steerable Transformers for Volumetric Data�
 
 **重绘改动**　裁除页眉，恢复加号和归一化文字，将多层感知机的侧边标签改为横排。保留原图注所列文献参照。补充出处与许可。
 
+## Overview of the AEQA training framework.
+
+Xiangyu Qu, Guojing Liu, Liang Li，《AEQA-NAT : Adaptive End-to-end Quantization Alignment Training Framework for Non-autoregressive Machine Translation》。ICML 2025 · PMLR 267, pp. 50848–50864，Fig. 2。
+
+© 2025 Xiangyu Qu, Guojing Liu, Liang Li
+
+[论文](https://proceedings.mlr.press/v267/qu25e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#aeqa) · [本地图条目](index.html#aeqa) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按两阶段重绘量化空间，拆分隐藏变量和损失下标，恢复蓝橙编码、双向虚线及解码旁路。补充出处与许可。
+
+## The neural network architecture BundleNet.
+
+Yang Li, Yuchao Ma, Qi Qi，《Optimal Auction Design in the Joint Advertising》。ICML 2025 · PMLR 267, pp. 35603–35619，Fig. 2。
+
+© 2025 Yang Li, Yuchao Ma, Qi Qi
+
+[论文](https://proceedings.mlr.press/v267/li25bq.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bundlenet) · [本地图条目](index.html#bundlenet) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三个浅色区域、六条二部图关系及矩阵维度。重建行列标记和可编辑花括号，调整分支避开文字。补充出处与许可。
+
+## Architecture of DINO-WM.
+
+Gaoyue Zhou, Hengkai Pan, Yann Lecun, Lerrel Pinto，《DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning》。ICML 2025 · PMLR 267, pp. 79115–79135，Fig. 2。
+
+© 2025 Gaoyue Zhou, Hengkai Pan, Yann Lecun, Lerrel Pinto
+
+[论文](https://proceedings.mlr.press/v267/zhou25t.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dino-wm) · [本地图条目](index.html#dino-wm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按同版页面补回完整上沿，将两个 PushT 场景简化为可编辑图形。还原三条曲线、规划区与预测下标，动力学符号改为横排。补充出处与许可。
+
+## Encoder-decoder network and imposed loss functions, where using the KL divergence loss 𝒟_{KL} for enforcing the posterior distribution q_{ϕ}(·|c^{𝒯}) to 𝒩(0, I), the reward reconstruction loss ℒ_{r} for recovering the true reward r_{𝒯} by r_{θ_r}(·, z_r^{𝒯}), the policy loss ℒ_{π} for recovering optimal policies by π_{θ_π}(·, z_π^{𝒯}), and the preference loss ℒ_{pre} for enforcing z^{𝒯} to satisfy Property 1.
+
+Siyuan Xu, Minghui Zhu，《Meta-Reinforcement Learning with Adaptation from Human Feedback via Preference-Order-Preserving Task Embedding》。ICML 2025 · PMLR 267, pp. 69967–69991，Fig. 3。
+
+© 2025 Siyuan Xu, Minghui Zhu
+
+[论文](https://proceedings.mlr.press/v267/xu25ao.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#latent-reward) · [本地图条目](index.html#latent-reward) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　还原两路潜变量的任务上标、解码器参数和四项损失。用十个色带近似后验渐变，分布形状为示意。补充出处与许可。
+
+## The ICL inference process.
+
+William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, Shinji Watanabe，《OWLS: Scaling Laws for Multilingual Speech Recognition and Translation Models》。ICML 2025 · PMLR 267, pp. 9121–9145，Fig. 12。
+
+© 2025 William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, Shinji Watanabe
+
+[论文](https://proceedings.mlr.press/v267/chen25bj.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#owls-icl) · [本地图条目](index.html#owls-icl) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复波形轮廓、两段提示文本的分色及完整预测句。波形采用可编辑示意，无法从中恢复音频。补充出处与许可。
+
+## Recursive sampling and training procedure.
+
+Siyuan Xu, Minghui Zhu，《Meta-Reinforcement Learning with Adaptation from Human Feedback via Preference-Order-Preserving Task Embedding》。ICML 2025 · PMLR 267, pp. 69967–69991，Fig. 4。
+
+© 2025 Siyuan Xu, Minghui Zhu
+
+[论文](https://proceedings.mlr.press/v267/xu25ao.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#recursive-training) · [本地图条目](index.html#recursive-training) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复标题间距、两轮策略索引和采样序列，加深上一轮分支。用可编辑透视网格及简化的运动体表示环境。补充出处与许可。
+
+## Illustrations of Support-Calibrated Memory Attention (SCMA).
+
+Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zhao，《Unlocking the Power of SAM 2 for Few-Shot Segmentation》。ICML 2025 · PMLR 267, pp. 69950–69966，Fig. 4。
+
+© 2025 Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zhao
+
+[论文](https://proceedings.mlr.press/v267/xu25an.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#scma) · [本地图条目](index.html#scma) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补齐判别记忆之后的图注和公式下标。值分支绕至顶部，避免与共享键和背景抑制连线交叉。区分矩阵乘法和逐元素加法。补充出处与许可。
+

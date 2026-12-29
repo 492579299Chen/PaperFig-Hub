@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->229 张机制图 · 194 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->236 张机制图 · 200 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **194 篇论文中的 229 张机制图**。点击图注标题可核对论文原图。
+已收录 **200 篇论文中的 236 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -340,6 +340,13 @@
 | [A standard residual connection.](figures/standard-residual/reference.png) | 模型结构图，说明标准残差块如何将旁路输入和非线性输出相加。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/menghani25a.html) | [PPTX](figures/standard-residual/standard-residual.pptx) · [draw.io](figures/standard-residual/standard-residual.drawio) |
 | [ECON Framework: The inference procedure (left) shows how the Coordinator LLM processes and manages Execution LLMs’ responses.](figures/econ-belief/reference.png) | 推理流程图，说明 ECON 的协同推理和信念网络优化过程。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/yi25c.html) | [PPTX](figures/econ-belief/econ-belief.pptx) · [draw.io](figures/econ-belief/econ-belief.drawio) |
 | [The schematic illustrates the steerable self-attention mechanism for a single head (h = 1) and one query dimension (dK = 1) (left) and a steerable transformer encoder layer (right); c.f. Figure 1 by Dosovitskiy et al. (2021).](figures/steerable-transformer/reference.png) | 模块交互图，展示可控自注意力和视觉 Transformer 编码层的对应关系。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/kundu25a.html) | [PPTX](figures/steerable-transformer/steerable-transformer.pptx) · [draw.io](figures/steerable-transformer/steerable-transformer.drawio) |
+| [Overview of the AEQA training framework.](figures/aeqa/reference.png) | 训练流程图，说明 AEQA 的预对齐、语义量化和非自回归翻译训练。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/qu25e.html) | [PPTX](figures/aeqa/aeqa.pptx) · [draw.io](figures/aeqa/aeqa.drawio) |
+| [The neural network architecture BundleNet.](figures/bundlenet/reference.png) | 模型结构图，说明 BundleNet 如何由零售商和供应商的投标计算组合分配和两类支付。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/li25bq.html) | [PPTX](figures/bundlenet/bundlenet.pptx) · [draw.io](figures/bundlenet/bundlenet.drawio) |
+| [Architecture of DINO-WM.](figures/dino-wm/reference.png) | 模型结构图，展示 DINO-WM 在潜空间中预测动作序列的结果并与目标比较。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/zhou25t.html) | [PPTX](figures/dino-wm/dino-wm.pptx) · [draw.io](figures/dino-wm/dino-wm.drawio) |
+| [Encoder-decoder network and imposed loss functions, where using the KL divergence loss 𝒟_{KL} for enforcing the posterior distribution q_{ϕ}(·\|c^{𝒯}) to 𝒩(0, I), the reward reconstruction loss ℒ_{r} for recovering the true reward r_{𝒯} by r_{θ_r}(·, z_r^{𝒯}), the policy loss ℒ_{π} for recovering optimal policies by π_{θ_π}(·, z_π^{𝒯}), and the preference loss ℒ_{pre} for enforcing z^{𝒯} to satisfy Property 1.](figures/latent-reward/reference.png) | 模型结构图，展示从上下文后验提取奖励和策略表示的方法及四项损失。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/xu25ao.html) | [PPTX](figures/latent-reward/latent-reward.pptx) · [draw.io](figures/latent-reward/latent-reward.drawio) |
+| [The ICL inference process.](figures/owls-icl/reference.png) | 推理流程图，说明 OWLS 如何利用语音和文本示例识别目标音频。 | [ICML 2025 · Fig. 12](https://proceedings.mlr.press/v267/chen25bj.html) | [PPTX](figures/owls-icl/owls-icl.pptx) · [draw.io](figures/owls-icl/owls-icl.drawio) |
+| [Recursive sampling and training procedure.](figures/recursive-training/reference.png) | 训练流程图，展示上一轮策略探索环境并形成新训练上下文的递归过程。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25ao.html) | [PPTX](figures/recursive-training/recursive-training.pptx) · [draw.io](figures/recursive-training/recursive-training.drawio) |
+| [Illustrations of Support-Calibrated Memory Attention (SCMA).](figures/scma/reference.png) | 模块交互图，说明 SCMA 如何利用支持集记忆抑制查询记忆中的背景响应。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25an.html) | [PPTX](figures/scma/scma.pptx) · [draw.io](figures/scma/scma.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -27599,5 +27599,823 @@ window.FIGURES = [
     "caption_title": "The schematic illustrates the steerable self-attention mechanism for a single head (h = 1) and one query dimension (dK = 1) (left) and a steerable transformer encoder layer (right); c.f. Figure 1 by Dosovitskiy et al. (2021).",
     "page_link": "index.html#steerable-transformer",
     "copyright": "© 2025 Soumyabrata Kundu, Risi Kondor"
+  },
+  {
+    "id": "aeqa",
+    "name": "Overview of the AEQA training framework.",
+    "title": "AEQA-NAT : Adaptive End-to-end Quantization Alignment Training Framework for Non-autoregressive Machine Translation",
+    "year": 2025,
+    "authors": "Xiangyu Qu, Guojing Liu, Liang Li",
+    "edition": "ICML 2025 · PMLR 267, pp. 50848–50864",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/qu25e.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/qu25e/qu25e.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "训练流程图",
+    "layout": "左栏为 mBART 预对齐，右栏为编码、复制、语义量化、对齐重排与解码。",
+    "function": "说明 AEQA 的预对齐、语义量化和非自回归翻译训练。",
+    "transfer": "替换语言对时同步更新两端的表示、量化结果及其损失。",
+    "keywords": [
+      "AEQA",
+      "非自回归翻译",
+      "语义量化"
+    ],
+    "changes": "按两阶段重绘量化空间，拆分隐藏变量和损失下标，恢复蓝橙编码、双向虚线及解码旁路。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 188,
+      "texts": 72,
+      "drawio_edges": 26,
+      "ppt_attached": 26,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/aeqa/thumb.png",
+      "reference": "figures/aeqa/reference.png",
+      "ppt": "figures/aeqa/ppt.png",
+      "drawing": "figures/aeqa/drawio.png",
+      "pptx": "figures/aeqa/aeqa.pptx",
+      "drawio": "figures/aeqa/aeqa.drawio"
+    },
+    "palette": {
+      "name": "黄绿红蓝为量化空间，浅黄为对齐重排",
+      "roles": [
+        {
+          "hex": "#FFF2CD",
+          "role": "对齐重排"
+        },
+        {
+          "hex": "#FED966",
+          "role": "语义量化编码"
+        },
+        {
+          "hex": "#F48478",
+          "role": "语义量化编码"
+        },
+        {
+          "hex": "#BDD7EE",
+          "role": "语义量化编码"
+        },
+        {
+          "hex": "#92D14F",
+          "role": "语义量化编码"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 66.66
+        },
+        {
+          "hex": "#E7E5E6",
+          "pct": 7.466
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 3.479
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 1.855
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.853
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.406
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.387
+        },
+        {
+          "hex": "#FFF2CD",
+          "pct": 0.365
+        },
+        {
+          "hex": "#020202",
+          "pct": 0.355
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 0.335
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the AEQA training framework.",
+    "page_link": "index.html#aeqa",
+    "copyright": "© 2025 Xiangyu Qu, Guojing Liu, Liang Li"
+  },
+  {
+    "id": "bundlenet",
+    "name": "The neural network architecture BundleNet.",
+    "title": "Optimal Auction Design in the Joint Advertising",
+    "year": 2025,
+    "authors": "Yang Li, Yuchao Ma, Qi Qi",
+    "edition": "ICML 2025 · PMLR 267, pp. 35603–35619",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/li25bq.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25bq/li25bq.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧二部图产生分拆投标。右上分配网络使用按行、按列的归一化，分配结果再进入右下支付网络。",
+    "function": "说明 BundleNet 如何由零售商和供应商的投标计算组合分配和两类支付。",
+    "transfer": "更改组合或广告位数量时核对分拆、堆叠、归一化与支付结果的矩阵维度。",
+    "keywords": [
+      "BundleNet",
+      "广告拍卖",
+      "二部图"
+    ],
+    "changes": "恢复三个浅色区域、六条二部图关系及矩阵维度。重建行列标记和可编辑花括号，调整分支避开文字。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 387,
+      "texts": 47,
+      "drawio_edges": 21,
+      "ppt_attached": 21,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bundlenet/thumb.png",
+      "reference": "figures/bundlenet/reference.png",
+      "ppt": "figures/bundlenet/ppt.png",
+      "drawing": "figures/bundlenet/drawio.png",
+      "pptx": "figures/bundlenet/bundlenet.pptx",
+      "drawio": "figures/bundlenet/bundlenet.drawio"
+    },
+    "palette": {
+      "name": "淡紫为特征融合，淡蓝为分配，淡绿为支付，粉红标记行或列",
+      "roles": [
+        {
+          "hex": "#F7F8FC",
+          "role": "二部图特征融合区"
+        },
+        {
+          "hex": "#F7FBFE",
+          "role": "分配网络"
+        },
+        {
+          "hex": "#F1F8F6",
+          "role": "支付网络"
+        },
+        {
+          "hex": "#E8F3FC",
+          "role": "零售商投标"
+        },
+        {
+          "hex": "#FBEEEC",
+          "role": "供应商投标"
+        },
+        {
+          "hex": "#D2CBE4",
+          "role": "分配结果"
+        },
+        {
+          "hex": "#DBAED0",
+          "role": "行归一化首行"
+        },
+        {
+          "hex": "#EAABA2",
+          "role": "列归一化首列"
+        },
+        {
+          "hex": "#122A88",
+          "role": "数据流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F7F8FC",
+          "pct": 26.749
+        },
+        {
+          "hex": "#F1F8F6",
+          "pct": 21.371
+        },
+        {
+          "hex": "#F7FBFE",
+          "pct": 21.258
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 8.14
+        },
+        {
+          "hex": "#E8F3FC",
+          "pct": 2.299
+        },
+        {
+          "hex": "#FBEEEC",
+          "pct": 2.019
+        },
+        {
+          "hex": "#FEF8FB",
+          "pct": 1.069
+        },
+        {
+          "hex": "#F6E8F1",
+          "pct": 0.945
+        },
+        {
+          "hex": "#F9E3E0",
+          "pct": 0.861
+        },
+        {
+          "hex": "#D2CBE4",
+          "pct": 0.728
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The neural network architecture BundleNet.",
+    "page_link": "index.html#bundlenet",
+    "copyright": "© 2025 Yang Li, Yuchao Ma, Qi Qi"
+  },
+  {
+    "id": "dino-wm",
+    "name": "Architecture of DINO-WM.",
+    "title": "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning",
+    "year": 2025,
+    "authors": "Gaoyue Zhou, Hengkai Pan, Yann Lecun, Lerrel Pinto",
+    "edition": "ICML 2025 · PMLR 267, pp. 79115–79135",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhou25t.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhou25t/zhou25t.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧为历史观察，右侧为目标，上方动作分别进入三个动力学模型，下方按时间展开预测。",
+    "function": "展示 DINO-WM 在潜空间中预测动作序列的结果并与目标比较。",
+    "transfer": "增加预测步时同步修改动作及预测下标，保留终点与目标的比较。",
+    "keywords": [
+      "DINO-WM",
+      "世界模型",
+      "动作规划"
+    ],
+    "changes": "按同版页面补回完整上沿，将两个 PushT 场景简化为可编辑图形。还原三条曲线、规划区与预测下标，动力学符号改为横排。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 173,
+      "texts": 40,
+      "drawio_edges": 17,
+      "ppt_attached": 17,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dino-wm/thumb.png",
+      "reference": "figures/dino-wm/reference.png",
+      "ppt": "figures/dino-wm/ppt.png",
+      "drawing": "figures/dino-wm/drawio.png",
+      "pptx": "figures/dino-wm/dino-wm.pptx",
+      "drawio": "figures/dino-wm/dino-wm.drawio"
+    },
+    "palette": {
+      "name": "淡蓝为规划区，蓝绿为动力学模型，橙色为优化标记",
+      "roles": [
+        {
+          "hex": "#DFF3FF",
+          "role": "规划区"
+        },
+        {
+          "hex": "#9DC1C9",
+          "role": "预测器"
+        },
+        {
+          "hex": "#FF9300",
+          "role": "动作优化与规划损失"
+        },
+        {
+          "hex": "#8FED8E",
+          "role": "目标形状"
+        },
+        {
+          "hex": "#8FA2B7",
+          "role": "物体"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FEFFFF",
+          "pct": 45.128
+        },
+        {
+          "hex": "#DFF3FF",
+          "pct": 36.212
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 11.02
+        },
+        {
+          "hex": "#9DC1C9",
+          "pct": 1.171
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.939
+        },
+        {
+          "hex": "#FF9300",
+          "pct": 0.563
+        },
+        {
+          "hex": "#919191",
+          "pct": 0.26
+        },
+        {
+          "hex": "#FD930C",
+          "pct": 0.181
+        },
+        {
+          "hex": "#F2FAFF",
+          "pct": 0.176
+        },
+        {
+          "hex": "#EDF8FF",
+          "pct": 0.175
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of DINO-WM.",
+    "page_link": "index.html#dino-wm",
+    "copyright": "© 2025 Gaoyue Zhou, Hengkai Pan, Yann Lecun, Lerrel Pinto"
+  },
+  {
+    "id": "latent-reward",
+    "name": "Encoder-decoder network and imposed loss functions, where using the KL divergence loss 𝒟_{KL} for enforcing the posterior distribution q_{ϕ}(·|c^{𝒯}) to 𝒩(0, I), the reward reconstruction loss ℒ_{r} for recovering the true reward r_{𝒯} by r_{θ_r}(·, z_r^{𝒯}), the policy loss ℒ_{π} for recovering optimal policies by π_{θ_π}(·, z_π^{𝒯}), and the preference loss ℒ_{pre} for enforcing z^{𝒯} to satisfy Property 1.",
+    "title": "Meta-Reinforcement Learning with Adaptation from Human Feedback via Preference-Order-Preserving Task Embedding",
+    "year": 2025,
+    "authors": "Siyuan Xu, Minghui Zhu",
+    "edition": "ICML 2025 · PMLR 267, pp. 69967–69991",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/xu25ao.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/xu25ao/xu25ao.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "后验分布位于左侧，中间分成奖励与策略两路，偏好损失共同约束两路表示。",
+    "function": "展示从上下文后验提取奖励和策略表示的方法及四项损失。",
+    "transfer": "替换任务符号时核对两个分支和后验的任务上标。",
+    "keywords": [
+      "元强化学习",
+      "奖励重建",
+      "策略学习"
+    ],
+    "changes": "还原两路潜变量的任务上标、解码器参数和四项损失。用十个色带近似后验渐变，分布形状为示意。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 127,
+      "texts": 64,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/latent-reward/thumb.png",
+      "reference": "figures/latent-reward/reference.png",
+      "ppt": "figures/latent-reward/ppt.png",
+      "drawing": "figures/latent-reward/drawio.png",
+      "pptx": "figures/latent-reward/latent-reward.pptx",
+      "drawio": "figures/latent-reward/latent-reward.drawio"
+    },
+    "palette": {
+      "name": "黄为编码，绿为奖励，橙为策略，蓝为潜变量",
+      "roles": [
+        {
+          "hex": "#E7AD8A",
+          "role": "策略解码"
+        },
+        {
+          "hex": "#9FD77F",
+          "role": "奖励解码"
+        },
+        {
+          "hex": "#F5C242",
+          "role": "后验编码"
+        },
+        {
+          "hex": "#CBF0CB",
+          "role": "奖励映射"
+        },
+        {
+          "hex": "#EEC8B0",
+          "role": "策略映射"
+        },
+        {
+          "hex": "#34749C",
+          "role": "潜变量"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 79.769
+        },
+        {
+          "hex": "#E7AD8A",
+          "pct": 2.772
+        },
+        {
+          "hex": "#9FD77F",
+          "pct": 1.968
+        },
+        {
+          "hex": "#F5C242",
+          "pct": 1.4
+        },
+        {
+          "hex": "#0D2332",
+          "pct": 1.322
+        },
+        {
+          "hex": "#CBF0CB",
+          "pct": 0.786
+        },
+        {
+          "hex": "#EEC8B0",
+          "pct": 0.606
+        },
+        {
+          "hex": "#34749C",
+          "pct": 0.364
+        },
+        {
+          "hex": "#15273F",
+          "pct": 0.263
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.23
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Encoder-decoder network and imposed loss functions, where using the KL divergence loss 𝒟_{KL} for enforcing the posterior distribution q_{ϕ}(·|c^{𝒯}) to 𝒩(0, I), the reward reconstruction loss ℒ_{r} for recovering the true reward r_{𝒯} by r_{θ_r}(·, z_r^{𝒯}), the policy loss ℒ_{π} for recovering optimal policies by π_{θ_π}(·, z_π^{𝒯}), and the preference loss ℒ_{pre} for enforcing z^{𝒯} to satisfy Property 1.",
+    "page_link": "index.html#latent-reward",
+    "copyright": "© 2025 Siyuan Xu, Minghui Zhu"
+  },
+  {
+    "id": "owls-icl",
+    "name": "The ICL inference process.",
+    "title": "OWLS: Scaling Laws for Multilingual Speech Recognition and Translation Models",
+    "year": 2025,
+    "authors": "William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, Shinji Watanabe",
+    "edition": "ICML 2025 · PMLR 267, pp. 9121–9145",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/chen25bj.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25bj/chen25bj.pdf",
+    "page": 9,
+    "section": "PDF p. 9, Fig. 12",
+    "figure": "12",
+    "type": "推理流程图",
+    "layout": "拼接两段示例语音与目标音频，编码后送入解码器。示例文本从下方输入，预测文本从上方输出。",
+    "function": "说明 OWLS 如何利用语音和文本示例识别目标音频。",
+    "transfer": "替换语音示例时同步更新相应文本及颜色。",
+    "keywords": [
+      "OWLS",
+      "语音识别",
+      "上下文学习"
+    ],
+    "changes": "恢复波形轮廓、两段提示文本的分色及完整预测句。波形采用可编辑示意，无法从中恢复音频。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 44,
+      "texts": 11,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/owls-icl/thumb.png",
+      "reference": "figures/owls-icl/reference.png",
+      "ppt": "figures/owls-icl/ppt.png",
+      "drawing": "figures/owls-icl/drawio.png",
+      "pptx": "figures/owls-icl/owls-icl.pptx",
+      "drawio": "figures/owls-icl/owls-icl.drawio"
+    },
+    "palette": {
+      "name": "浅蓝和淡紫区分编码与解码，深蓝、橙色及紫色区分语音",
+      "roles": [
+        {
+          "hex": "#C8E4F3",
+          "role": "语音编码器"
+        },
+        {
+          "hex": "#ECD0EC",
+          "role": "文本解码器"
+        },
+        {
+          "hex": "#316281",
+          "role": "语音及编码路径"
+        },
+        {
+          "hex": "#DD8655",
+          "role": "第二组示例"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.916
+        },
+        {
+          "hex": "#C8E4F3",
+          "pct": 5.127
+        },
+        {
+          "hex": "#ECD0EC",
+          "pct": 5.117
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.218
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.2
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.087
+        },
+        {
+          "hex": "#D4EAF6",
+          "pct": 0.068
+        },
+        {
+          "hex": "#FBF6FB",
+          "pct": 0.068
+        },
+        {
+          "hex": "#F0DAF0",
+          "pct": 0.068
+        },
+        {
+          "hex": "#0D2332",
+          "pct": 0.065
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The ICL inference process.",
+    "page_link": "index.html#owls-icl",
+    "copyright": "© 2025 William Chen, Jinchuan Tian, Yifan Peng, Brian Yan, Chao-Han Huck Yang, Shinji Watanabe"
+  },
+  {
+    "id": "recursive-training",
+    "name": "Recursive sampling and training procedure.",
+    "title": "Meta-Reinforcement Learning with Adaptation from Human Feedback via Preference-Order-Preserving Task Embedding",
+    "year": 2025,
+    "authors": "Siyuan Xu, Minghui Zhu",
+    "edition": "ICML 2025 · PMLR 267, pp. 69967–69991",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/xu25ao.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/xu25ao/xu25ao.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 4",
+    "figure": "4",
+    "type": "训练流程图",
+    "layout": "上半部优化当前策略，下半部经上一轮策略、环境与采样序列返回上下文。",
+    "function": "展示上一轮策略探索环境并形成新训练上下文的递归过程。",
+    "transfer": "调整训练轮次时分别更新当前轮、上一轮和时间步。",
+    "keywords": [
+      "元强化学习",
+      "递归采样",
+      "策略优化"
+    ],
+    "changes": "恢复标题间距、两轮策略索引和采样序列，加深上一轮分支。用可编辑透视网格及简化的运动体表示环境。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 160,
+      "texts": 54,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/recursive-training/thumb.png",
+      "reference": "figures/recursive-training/reference.png",
+      "ppt": "figures/recursive-training/ppt.png",
+      "drawing": "figures/recursive-training/drawio.png",
+      "pptx": "figures/recursive-training/recursive-training.pptx",
+      "drawio": "figures/recursive-training/recursive-training.drawio"
+    },
+    "palette": {
+      "name": "黄色为编码，蓝色为表示，灰色为上一轮路径",
+      "roles": [
+        {
+          "hex": "#E0C450",
+          "role": "编码器"
+        },
+        {
+          "hex": "#0E2331",
+          "role": "训练区域边框"
+        },
+        {
+          "hex": "#D7F2E5",
+          "role": "环境浅格"
+        },
+        {
+          "hex": "#4385AB",
+          "role": "潜变量外格"
+        },
+        {
+          "hex": "#A1D7F2",
+          "role": "潜变量内格"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#E8F5FB",
+          "pct": 73.547
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 11.507
+        },
+        {
+          "hex": "#E0C450",
+          "pct": 1.334
+        },
+        {
+          "hex": "#0E2331",
+          "pct": 0.947
+        },
+        {
+          "hex": "#1D282F",
+          "pct": 0.62
+        },
+        {
+          "hex": "#D7F2E5",
+          "pct": 0.441
+        },
+        {
+          "hex": "#1E2830",
+          "pct": 0.424
+        },
+        {
+          "hex": "#4385AB",
+          "pct": 0.279
+        },
+        {
+          "hex": "#A8B4BA",
+          "pct": 0.256
+        },
+        {
+          "hex": "#E7F4FA",
+          "pct": 0.25
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Recursive sampling and training procedure.",
+    "page_link": "index.html#recursive-training",
+    "copyright": "© 2025 Siyuan Xu, Minghui Zhu"
+  },
+  {
+    "id": "scma",
+    "name": "Illustrations of Support-Calibrated Memory Attention (SCMA).",
+    "title": "Unlocking the Power of SAM 2 for Few-Shot Segmentation",
+    "year": 2025,
+    "authors": "Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zhao",
+    "edition": "ICML 2025 · PMLR 267, pp. 69950–69966",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/xu25an.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/xu25an/xu25an.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 4",
+    "figure": "4",
+    "type": "模块交互图",
+    "layout": "上方计算支持原型的相似度，下方计算查询注意力，中间抑制背景后与值矩阵相乘，最终与查询特征逐元素相加。",
+    "function": "说明 SCMA 如何利用支持集记忆抑制查询记忆中的背景响应。",
+    "transfer": "替换记忆模块时区分支持集与查询的索引，保持值支路与残差支路的输入位置。",
+    "keywords": [
+      "SCMA",
+      "小样本分割",
+      "背景抑制"
+    ],
+    "changes": "补齐判别记忆之后的图注和公式下标。值分支绕至顶部，避免与共享键和背景抑制连线交叉。区分矩阵乘法和逐元素加法。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 117,
+      "texts": 48,
+      "drawio_edges": 19,
+      "ppt_attached": 19,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/scma/thumb.png",
+      "reference": "figures/scma/reference.png",
+      "ppt": "figures/scma/ppt.png",
+      "drawing": "figures/scma/drawio.png",
+      "pptx": "figures/scma/scma.pptx",
+      "drawio": "figures/scma/scma.drawio"
+    },
+    "palette": {
+      "name": "绿色为支持集记忆，橙色为判别记忆及输出，浅橙为查询特征",
+      "roles": [
+        {
+          "hex": "#6FAC46",
+          "role": "支持集记忆"
+        },
+        {
+          "hex": "#8BBC6B",
+          "role": "支持集顶面"
+        },
+        {
+          "hex": "#5A8A39",
+          "role": "支持集侧面"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "查询记忆及输出"
+        },
+        {
+          "hex": "#FAE4D5",
+          "role": "查询特征"
+        },
+        {
+          "hex": "#C48E69",
+          "role": "查询记忆侧面"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 84.655
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.109
+        },
+        {
+          "hex": "#F4B083",
+          "pct": 1.611
+        },
+        {
+          "hex": "#6FAC46",
+          "pct": 0.838
+        },
+        {
+          "hex": "#FAE4D5",
+          "pct": 0.813
+        },
+        {
+          "hex": "#C48E69",
+          "pct": 0.44
+        },
+        {
+          "hex": "#F6C09B",
+          "pct": 0.436
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.318
+        },
+        {
+          "hex": "#8BBC6B",
+          "pct": 0.292
+        },
+        {
+          "hex": "#5A8A39",
+          "pct": 0.288
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustrations of Support-Calibrated Memory Attention (SCMA).",
+    "page_link": "index.html#scma",
+    "copyright": "© 2025 Qianxiong Xu, Lanyun Zhu, Xuanyi Liu, Guosheng Lin, Cheng Long, Ziyue Li, Rui Zhao"
   }
 ];

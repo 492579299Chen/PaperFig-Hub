@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->229 diagrams · 194 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->236 diagrams · 200 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**229 diagrams from 194 papers.** Select a caption to view the original figure.
+**236 diagrams from 200 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -339,6 +339,13 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [A standard residual connection.](figures/standard-residual/reference.png) | Model architecture | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/menghani25a.html) | [PPTX](figures/standard-residual/standard-residual.pptx) · [draw.io](figures/standard-residual/standard-residual.drawio) |
 | [ECON Framework: The inference procedure (left) shows how the Coordinator LLM processes and manages Execution LLMs’ responses.](figures/econ-belief/reference.png) | Inference workflow | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/yi25c.html) | [PPTX](figures/econ-belief/econ-belief.pptx) · [draw.io](figures/econ-belief/econ-belief.drawio) |
 | [The schematic illustrates the steerable self-attention mechanism for a single head (h = 1) and one query dimension (dK = 1) (left) and a steerable transformer encoder layer (right); c.f. Figure 1 by Dosovitskiy et al. (2021).](figures/steerable-transformer/reference.png) | Module interaction | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/kundu25a.html) | [PPTX](figures/steerable-transformer/steerable-transformer.pptx) · [draw.io](figures/steerable-transformer/steerable-transformer.drawio) |
+| [Overview of the AEQA training framework.](figures/aeqa/reference.png) | Training workflow | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/qu25e.html) | [PPTX](figures/aeqa/aeqa.pptx) · [draw.io](figures/aeqa/aeqa.drawio) |
+| [The neural network architecture BundleNet.](figures/bundlenet/reference.png) | Model architecture | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/li25bq.html) | [PPTX](figures/bundlenet/bundlenet.pptx) · [draw.io](figures/bundlenet/bundlenet.drawio) |
+| [Architecture of DINO-WM.](figures/dino-wm/reference.png) | Model architecture | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/zhou25t.html) | [PPTX](figures/dino-wm/dino-wm.pptx) · [draw.io](figures/dino-wm/dino-wm.drawio) |
+| [Encoder-decoder network and imposed loss functions, where using the KL divergence loss 𝒟_{KL} for enforcing the posterior distribution q_{ϕ}(·\|c^{𝒯}) to 𝒩(0, I), the reward reconstruction loss ℒ_{r} for recovering the true reward r_{𝒯} by r_{θ_r}(·, z_r^{𝒯}), the policy loss ℒ_{π} for recovering optimal policies by π_{θ_π}(·, z_π^{𝒯}), and the preference loss ℒ_{pre} for enforcing z^{𝒯} to satisfy Property 1.](figures/latent-reward/reference.png) | Model architecture | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/xu25ao.html) | [PPTX](figures/latent-reward/latent-reward.pptx) · [draw.io](figures/latent-reward/latent-reward.drawio) |
+| [The ICL inference process.](figures/owls-icl/reference.png) | Inference workflow | [ICML 2025 · Fig. 12](https://proceedings.mlr.press/v267/chen25bj.html) | [PPTX](figures/owls-icl/owls-icl.pptx) · [draw.io](figures/owls-icl/owls-icl.drawio) |
+| [Recursive sampling and training procedure.](figures/recursive-training/reference.png) | Training workflow | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25ao.html) | [PPTX](figures/recursive-training/recursive-training.pptx) · [draw.io](figures/recursive-training/recursive-training.drawio) |
+| [Illustrations of Support-Calibrated Memory Attention (SCMA).](figures/scma/reference.png) | Module interaction | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/xu25an.html) | [PPTX](figures/scma/scma.pptx) · [draw.io](figures/scma/scma.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
