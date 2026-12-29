@@ -1,0 +1,43 @@
+#video {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #acbbb1;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--forest);
+  scroll-margin-top: 14vh;
+}
+.film-screen { aspect-ratio: 16/9; background: #000; }
+#watch-film, #watch-film img, #video video { display: block; width: 100%; height: 100%; }
+#watch-film { position: relative; background: white; }
+#watch-film:focus-visible { outline-offset: -4px; }
+.film-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: clamp(46px, 5vw, 64px);
+  aspect-ratio: 1;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: var(--lime);
+  background: var(--forest);
+  box-shadow: 0 3px 16px #142e2940;
+}
+#watch-film:is(:hover, :focus-visible) .film-play { color: white; background: #23534a; }
+#video figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding-inline: 15px;
+  min-height: 42px;
+  border-top: 1px solid var(--line);
+  background: #f4f7ef;
+}
+#video figcaption a { display: flex; align-items: center; min-height: 42px; color: var(--muted); }
+@media (max-width: 760px) {
+  #video figcaption { padding-inline: 10px; font-size: 13px; }
+}

@@ -15,7 +15,7 @@
 <a href="#editable-downloads"><img src="assets/badge-formats.png" height="20" alt="Editable PowerPoint and draw.io"></a>
 <a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="Machine-readable JSON catalog"></a>
 
-<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
 <!-- paperfig:stats -->229 diagrams · 194 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 

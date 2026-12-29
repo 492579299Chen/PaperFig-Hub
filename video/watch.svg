@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="54" viewBox="0 0 282 54" role="img" aria-labelledby="title">
+  <title id="title">Watch the project film · 1:16</title>
+  <rect width="282" height="54" rx="10" fill="#D8EBAA"/>
+  <circle cx="29" cy="27" r="13" fill="#142E29"/>
+  <path d="M26 20.5v13l10-6.5z" fill="#D8EBAA"/>
+  <text x="54" y="34" fill="#142E29" font-size="20" font-weight="bold" font-family="Palatino Linotype, Palatino, Georgia, serif">Watch the film</text>
+  <path d="M211 17v20" stroke="#75935D"/>
+  <text x="245" y="34" text-anchor="middle" fill="#142E29" font-size="19" font-family="Palatino Linotype, Palatino, Georgia, serif">1:16</text>
+</svg>

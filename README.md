@@ -13,7 +13,7 @@
 <a href="#图型与双格式下载"><img src="assets/badge-formats.png" height="20" alt="可编辑 PowerPoint 与 draw.io"></a>
 <a href="data/catalog.json"><img src="assets/badge-index.png" height="20" alt="图库 JSON 索引"></a>
 
-<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a>
+<a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
 <!-- paperfig:stats -->229 张机制图 · 194 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
