@@ -43848,5 +43848,408 @@ window.FIGURES = [
     "caption_title": "The SLIM weight compression pipeline consists of three main steps: (1) Quantizing weights using the symmetric SLIM-Quant algorithm, producing quantized weights 𝒲^𝒬 and quantization error E_Q; (2) Sparsifying quantized weights 𝒲^𝒬 through a pruning method, resulting in compressed weights 𝒲^𝒞 and sparsity error E_S; (3) Mitigating compression errors through SLIM saliency-based low-rank approximation, generating left and right low-rank adapters L and R.",
     "page_link": "index.html#slim-weight",
     "copyright": "© 2025 Mohammad Mozaffari, Amir Yazdanbakhsh, Maryam Mehri Dehnavi"
+  },
+  {
+    "id": "pass-twice",
+    "name": "Architecture of the proposed model.",
+    "title": "Just Pass Twice: Efficient Token Classification with LLMs for Zero-Shot NER",
+    "year": 2026,
+    "authors": "Ahmed Ewais, Ahmed Hashish, Amr Ali",
+    "edition": "ACL 2026 · Long Papers, pp. 11480–11497",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.526/",
+    "pdf": "https://aclanthology.org/2026.acl-long.526.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "上路依次编码类型定义、投影和输出实体向量。下路把同一句话用分隔符连接两遍，只有后半段的三个隐藏状态进入词元投影层。两条路径在双线性分类器汇合。",
+    "function": "展示零样本命名实体识别如何将类型定义和第二次输入的词元投影到同一空间，再逐词分类。",
+    "transfer": "对照灰底和白底状态可区分上下文与目标词元，雪花和火焰分别表示冻结与可训练部分。三行输出依次对应 Paris、called 和 yesterday。",
+    "keywords": [
+      "命名实体识别",
+      "零样本",
+      "NER",
+      "LoRA",
+      "双线性分类器",
+      "词元投影"
+    ],
+    "changes": "按原图重建双路投影、两段输入、三行预测和可编辑的状态图例。将左侧竖排标签转为横排，拆分公式下标，调整间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 197,
+      "texts": 92,
+      "drawio_edges": 19,
+      "ppt_attached": 19,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/pass-twice/thumb.png",
+      "reference": "figures/pass-twice/reference.png",
+      "ppt": "figures/pass-twice/ppt.png",
+      "drawing": "figures/pass-twice/drawio.png",
+      "pptx": "figures/pass-twice/pass-twice.pptx",
+      "drawio": "figures/pass-twice/pass-twice.drawio"
+    },
+    "palette": {
+      "name": "蓝色表示冻结模型，绿色表示实体类型和预测，紫色标出分隔符，橙色标出适配器，灰白区分两次输入",
+      "roles": [
+        {
+          "hex": "#9CBAEA",
+          "role": "冻结的编码器"
+        },
+        {
+          "hex": "#AAD9B4",
+          "role": "实体嵌入及预测"
+        },
+        {
+          "hex": "#C5E1C5",
+          "role": "类型说明"
+        },
+        {
+          "hex": "#DA8E2E",
+          "role": "低秩适配器"
+        },
+        {
+          "hex": "#BB80C8",
+          "role": "输入分隔符"
+        },
+        {
+          "hex": "#EAEAE9",
+          "role": "词元、分类及投影模块"
+        },
+        {
+          "hex": "#928F8A",
+          "role": "首次编码及分隔符状态"
+        },
+        {
+          "hex": "#3D8DF3",
+          "role": "冻结标记"
+        },
+        {
+          "hex": "#0A5F25",
+          "role": "实体预测"
+        },
+        {
+          "hex": "#000000",
+          "role": "标签和连接线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 59.303
+        },
+        {
+          "hex": "#EAEAE9",
+          "pct": 14.998
+        },
+        {
+          "hex": "#9CBAEA",
+          "pct": 6.649
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.688
+        },
+        {
+          "hex": "#AAD9B4",
+          "pct": 3.231
+        },
+        {
+          "hex": "#C5E1C5",
+          "pct": 1.835
+        },
+        {
+          "hex": "#928F8A",
+          "pct": 1.699
+        },
+        {
+          "hex": "#DA8E2E",
+          "pct": 0.755
+        },
+        {
+          "hex": "#ADDCB7",
+          "pct": 0.411
+        },
+        {
+          "hex": "#BB80C8",
+          "pct": 0.395
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of the proposed model.",
+    "page_link": "index.html#pass-twice",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dialogue-alignment",
+    "name": "Architecture of the joint context-backchannel model.",
+    "title": "Aligning Backchannel and Dialogue Context Representations via Contrastive LLM Fine-Tuning",
+    "year": 2026,
+    "authors": "Livia Qian, Gabriel Skantze",
+    "edition": "ACL 2026 · Long Papers, pp. 13817–13833",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.629/",
+    "pdf": "https://aclanthology.org/2026.acl-long.629.pdf",
+    "page": 1,
+    "section": "PDF p. 1, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "左侧分别编码转写文本和一秒的上下文音频，拼接后投影。右侧用 WavLM 编码听者反馈，独立投影。两侧嵌入通过虚线指向同一损失函数。",
+    "function": "把对话上下文和听者的简短反馈映射到同一个表示空间，用对称对比损失学习两者的对应关系。",
+    "transfer": "圈加号沿用原图，图注明确两种特征在此拼接。火焰和雪花区分微调与冻结的模块。方法第 4 节说明先微调语言模型，再训练投影层。",
+    "keywords": [
+      "听者反馈",
+      "对话上下文",
+      "语音编码",
+      "WavLM",
+      "InfoNCE",
+      "对比学习"
+    ],
+    "changes": "按原图恢复两组各 28 根波形条、三枚火焰和两枚雪花，用原生形状替代特殊字形。重建上下文拼接、分支投影、对齐虚线和两组嵌入公式，保留输入时长及括号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 136,
+      "texts": 31,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dialogue-alignment/thumb.png",
+      "reference": "figures/dialogue-alignment/reference.png",
+      "ppt": "figures/dialogue-alignment/ppt.png",
+      "drawing": "figures/dialogue-alignment/drawio.png",
+      "pptx": "figures/dialogue-alignment/dialogue-alignment.pptx",
+      "drawio": "figures/dialogue-alignment/dialogue-alignment.drawio"
+    },
+    "palette": {
+      "name": "浅蓝和浅橙区分上下文与反馈，蓝色和金色箭头标明各自路径，浅红色表示共享损失",
+      "roles": [
+        {
+          "hex": "#E0EDF6",
+          "role": "对话上下文"
+        },
+        {
+          "hex": "#FCE5CD",
+          "role": "听者反馈"
+        },
+        {
+          "hex": "#F4CCCC",
+          "role": "对比损失"
+        },
+        {
+          "hex": "#CFE2F3",
+          "role": "上下文特征拼接"
+        },
+        {
+          "hex": "#3D85C6",
+          "role": "上下文输入与对齐方向"
+        },
+        {
+          "hex": "#BF9000",
+          "role": "反馈输入与对齐方向"
+        },
+        {
+          "hex": "#494949",
+          "role": "音频波形"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和轮廓"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 32.673
+        },
+        {
+          "hex": "#FCE5CD",
+          "pct": 28.878
+        },
+        {
+          "hex": "#E0EDF6",
+          "pct": 27.759
+        },
+        {
+          "hex": "#F4CCCC",
+          "pct": 2.798
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.768
+        },
+        {
+          "hex": "#3D85C6",
+          "pct": 0.178
+        },
+        {
+          "hex": "#1D1F20",
+          "pct": 0.106
+        },
+        {
+          "hex": "#777E83",
+          "pct": 0.106
+        },
+        {
+          "hex": "#A4AEB4",
+          "pct": 0.104
+        },
+        {
+          "hex": "#BF9000",
+          "pct": 0.089
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of the joint context-backchannel model.",
+    "page_link": "index.html#dialogue-alignment",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sigmoid-head",
+    "name": "Extended language model (LM) architecture with our proposed Sigmoid Head.",
+    "title": "Sigmoid Head for Quality Estimation under Language Ambiguity",
+    "year": 2026,
+    "authors": "Tu Anh Dinh, Jan Niehues",
+    "edition": "ACL 2026 · Long Papers, pp. 16365–16379",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.744/",
+    "pdf": "https://aclanthology.org/2026.acl-long.744.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上路通过原反嵌入层与 softmax 得到分布。下路从同一隐藏状态分出，经新反嵌入层后按元素计算 sigmoid。右侧两列分别给出两个独热目标示例。",
+    "function": "展示同一末层状态如何同时送入冻结的原输出头与新增的 Sigmoid Head，后者为词表中每个词元独立估分。",
+    "transfer": "用同一行对齐词元索引。预测列同时标出第 4 和第 7 个位置，目标列分别只标出其中一处。两个雪花标识参数冻结，原输出层为新输出层提供初始化。",
+    "keywords": [
+      "语言模型",
+      "质量估计",
+      "Sigmoid Head",
+      "softmax",
+      "多义性",
+      "独热编码"
+    ],
+    "changes": "按图 1 重建两条共享输入的输出路径，拆开参数和 logits 的上下标。将原图悬空短箭头延长至各行边界，保持第 4、第 7 行高亮位置与两列独热示例，恢复两枚冻结标记。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 128,
+      "texts": 37,
+      "drawio_edges": 18,
+      "ppt_attached": 18,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sigmoid-head/thumb.png",
+      "reference": "figures/sigmoid-head/reference.png",
+      "ppt": "figures/sigmoid-head/ppt.png",
+      "drawing": "figures/sigmoid-head/drawio.png",
+      "pptx": "figures/sigmoid-head/sigmoid-head.pptx",
+      "drawio": "figures/sigmoid-head/sigmoid-head.drawio"
+    },
+    "palette": {
+      "name": "浅黄表示模型和输出权重，浅蓝表示隐藏状态和 logits。浅红浅绿表示原分布，红绿表示独立概率和目标",
+      "roles": [
+        {
+          "hex": "#FFF1CC",
+          "role": "Transformer 与两组输出权重"
+        },
+        {
+          "hex": "#D5B556",
+          "role": "权重矩阵行界"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "隐藏状态与 logits"
+        },
+        {
+          "hex": "#6B8EBE",
+          "role": "隐藏状态与 logits 轮廓"
+        },
+        {
+          "hex": "#F0A29D",
+          "role": "原始分布底色"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "原始分布中突出的位置"
+        },
+        {
+          "hex": "#FF3333",
+          "role": "逐项预测与目标向量底色"
+        },
+        {
+          "hex": "#00FF00",
+          "role": "逐项预测与目标中的高亮项"
+        },
+        {
+          "hex": "#77B6F1",
+          "role": "冻结标志"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字、乘法符号和箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 84.907
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 6.34
+        },
+        {
+          "hex": "#FF3333",
+          "pct": 1.685
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 0.974
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.831
+        },
+        {
+          "hex": "#D5B556",
+          "pct": 0.467
+        },
+        {
+          "hex": "#F0A29D",
+          "pct": 0.313
+        },
+        {
+          "hex": "#B8534F",
+          "pct": 0.26
+        },
+        {
+          "hex": "#00FF00",
+          "pct": 0.169
+        },
+        {
+          "hex": "#6B8EBE",
+          "pct": 0.145
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Extended language model (LM) architecture with our proposed Sigmoid Head.",
+    "page_link": "index.html#sigmoid-head",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ];

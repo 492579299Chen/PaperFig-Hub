@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->363 张机制图 · 318 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->366 张机制图 · 321 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **318 篇论文中的 363 张机制图**。点击图注标题可核对论文原图。
+已收录 **321 篇论文中的 366 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -474,6 +474,9 @@
 | [Illustration of the ETEM module: (a) the track handling module manages object entries and exits while processing query features, query positions, and splatted features to produce updated track embeddings qₜᵣⁱ⁺¹.](figures/etem/reference.png) | 模块交互图，展示目标进出与轨迹嵌入更新。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/galoaa25a.html) | [PPTX](figures/etem/etem.pptx) · [draw.io](figures/etem/etem.drawio) |
 | [The adversarial server exploits self-attention mechanism to conduct inference attack of victim’s protected local training data D′ in FL:](figures/privacy-contrast/reference.png) | 算法机制图，展示论文用于讨论联邦学习中隐私风险的两路注意力对照。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/nguyen25j.html) | [PPTX](figures/privacy-contrast/privacy-contrast.pptx) · [draw.io](figures/privacy-contrast/privacy-contrast.drawio) |
 | [The SLIM weight compression pipeline consists of three main steps: (1) Quantizing weights using the symmetric SLIM-Quant algorithm, producing quantized weights 𝒲^𝒬 and quantization error E_Q; (2) Sparsifying quantized weights 𝒲^𝒬 through a pruning method, resulting in compressed weights 𝒲^𝒞 and sparsity error E_S; (3) Mitigating compression errors through SLIM saliency-based low-rank approximation, generating left and right low-rank adapters L and R.](figures/slim-weight/reference.png) | 算法机制图，说明 SLiM 如何先量化再剪枝，并用低秩适配器同时补偿量化误差和稀疏误差。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/mozaffari25a.html) | [PPTX](figures/slim-weight/slim-weight.pptx) · [draw.io](figures/slim-weight/slim-weight.drawio) |
+| [Architecture of the proposed model.](figures/pass-twice/reference.png) | 模型结构图，展示零样本命名实体识别如何将类型定义和第二次输入的词元投影到同一空间，再逐词分类。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.526/) | [PPTX](figures/pass-twice/pass-twice.pptx) · [draw.io](figures/pass-twice/pass-twice.drawio) |
+| [Architecture of the joint context-backchannel model.](figures/dialogue-alignment/reference.png) | 模型结构图，把对话上下文和听者的简短反馈映射到同一个表示空间，用对称对比损失学习两者的对应关系。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.629/) | [PPTX](figures/dialogue-alignment/dialogue-alignment.pptx) · [draw.io](figures/dialogue-alignment/dialogue-alignment.drawio) |
+| [Extended language model (LM) architecture with our proposed Sigmoid Head.](figures/sigmoid-head/reference.png) | 模型结构图，展示同一末层状态如何同时送入冻结的原输出头与新增的 Sigmoid Head，后者为词表中每个词元独立估分。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.744/) | [PPTX](figures/sigmoid-head/sigmoid-head.pptx) · [draw.io](figures/sigmoid-head/sigmoid-head.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

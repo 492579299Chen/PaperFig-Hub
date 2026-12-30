@@ -3656,3 +3656,33 @@ Mohammad Mozaffari, Amir Yazdanbakhsh, Maryam Mehri Dehnavi，《SLiM: One-shot 
 
 **重绘改动**　去除论文页眉，逐格重建矩阵与剪枝线，单独排版分数、方括号和上下标。补齐原页三段图注并保留采集版。补充出处与许可。
 
+## Architecture of the proposed model.
+
+Ahmed Ewais, Ahmed Hashish, Amr Ali，《Just Pass Twice: Efficient Token Classification with LLMs for Zero-Shot NER》。ACL 2026 · Long Papers, pp. 11480–11497，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.526/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#pass-twice) · [本地图条目](index.html#pass-twice) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图重建双路投影、两段输入、三行预测和可编辑的状态图例。将左侧竖排标签转为横排，拆分公式下标，调整间距。补充出处与许可。
+
+## Architecture of the joint context-backchannel model.
+
+Livia Qian, Gabriel Skantze，《Aligning Backchannel and Dialogue Context Representations via Contrastive LLM Fine-Tuning》。ACL 2026 · Long Papers, pp. 13817–13833，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.629/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dialogue-alignment) · [本地图条目](index.html#dialogue-alignment) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图恢复两组各 28 根波形条、三枚火焰和两枚雪花，用原生形状替代特殊字形。重建上下文拼接、分支投影、对齐虚线和两组嵌入公式，保留输入时长及括号。补充出处与许可。
+
+## Extended language model (LM) architecture with our proposed Sigmoid Head.
+
+Tu Anh Dinh, Jan Niehues，《Sigmoid Head for Quality Estimation under Language Ambiguity》。ACL 2026 · Long Papers, pp. 16365–16379，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.744/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sigmoid-head) · [本地图条目](index.html#sigmoid-head) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 1 重建两条共享输入的输出路径，拆开参数和 logits 的上下标。将原图悬空短箭头延长至各行边界，保持第 4、第 7 行高亮位置与两列独热示例，恢复两枚冻结标记。补充出处与许可。
+

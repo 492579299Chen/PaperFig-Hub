@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->363 diagrams · 318 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->366 diagrams · 321 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**363 diagrams from 318 papers.** Select a caption to view the original figure.
+**366 diagrams from 321 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -473,6 +473,9 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustration of the ETEM module: (a) the track handling module manages object entries and exits while processing query features, query positions, and splatted features to produce updated track embeddings qₜᵣⁱ⁺¹.](figures/etem/reference.png) | Module interaction | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/galoaa25a.html) | [PPTX](figures/etem/etem.pptx) · [draw.io](figures/etem/etem.drawio) |
 | [The adversarial server exploits self-attention mechanism to conduct inference attack of victim’s protected local training data D′ in FL:](figures/privacy-contrast/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/nguyen25j.html) | [PPTX](figures/privacy-contrast/privacy-contrast.pptx) · [draw.io](figures/privacy-contrast/privacy-contrast.drawio) |
 | [The SLIM weight compression pipeline consists of three main steps: (1) Quantizing weights using the symmetric SLIM-Quant algorithm, producing quantized weights 𝒲^𝒬 and quantization error E_Q; (2) Sparsifying quantized weights 𝒲^𝒬 through a pruning method, resulting in compressed weights 𝒲^𝒞 and sparsity error E_S; (3) Mitigating compression errors through SLIM saliency-based low-rank approximation, generating left and right low-rank adapters L and R.](figures/slim-weight/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/mozaffari25a.html) | [PPTX](figures/slim-weight/slim-weight.pptx) · [draw.io](figures/slim-weight/slim-weight.drawio) |
+| [Architecture of the proposed model.](figures/pass-twice/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.526/) | [PPTX](figures/pass-twice/pass-twice.pptx) · [draw.io](figures/pass-twice/pass-twice.drawio) |
+| [Architecture of the joint context-backchannel model.](figures/dialogue-alignment/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.629/) | [PPTX](figures/dialogue-alignment/dialogue-alignment.pptx) · [draw.io](figures/dialogue-alignment/dialogue-alignment.drawio) |
+| [Extended language model (LM) architecture with our proposed Sigmoid Head.](figures/sigmoid-head/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.744/) | [PPTX](figures/sigmoid-head/sigmoid-head.pptx) · [draw.io](figures/sigmoid-head/sigmoid-head.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

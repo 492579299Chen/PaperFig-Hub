@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 363,
+  "total": 366,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -147,6 +147,17 @@
         "slim-weight"
       ],
       "total": 363
+    },
+    {
+      "file": "updates/0003.zip",
+      "bytes": 5557051,
+      "sha256": "a7cf4b353b2e31edbb51643a01bd6636b673aa95086fb3f0d50a20c8f5db79c1",
+      "ids": [
+        "pass-twice",
+        "dialogue-alignment",
+        "sigmoid-head"
+      ],
+      "total": 366
     }
   ]
 }
