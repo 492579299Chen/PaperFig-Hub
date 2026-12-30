@@ -44380,5 +44380,137 @@
     "caption_title": "Mechanism of Spectral Orthogonal Exploration (SOE).",
     "page_link": "index.html#soe-probe",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "trajectory-signatures",
+    "name": "Trajectory analysis pipeline for deception detection",
+    "title": "Trajectory Signatures of Deception in Large Language Models",
+    "year": 2026,
+    "authors": "Viraaji Mothukuri, Reza M. Parizi",
+    "edition": "ACL 2026 · Long Papers, pp. 34264–34276",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1582/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1582.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "五个模块从左到右排列。实线连接相邻阶段，顶端虚线从模型经隐藏状态序列指向几何特征模块。每个模块下方单列说明。",
+    "function": "展示如何从配对样本取得模型的隐状态轨迹，提取路径长度、曲率和直线度等特征，用于识别回答是否具有欺骗性。",
+    "transfer": "沿用五阶段主轴，替换各阶段与下方斜体说明。在主轴上方用独立的变量序列标注中间表示。",
+    "keywords": [
+      "大语言模型",
+      "欺骗检测",
+      "隐状态",
+      "轨迹分析",
+      "几何特征"
+    ],
+    "changes": "重绘五段流程，重排九行斜体说明，将三个下标独立成可编辑文字。四条实线和两条弧形虚线均连接到所属分组，箭头沿用两端的原生样式。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 38,
+      "texts": 29,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/trajectory-signatures/thumb.png",
+      "reference": "figures/trajectory-signatures/reference.png",
+      "ppt": "figures/trajectory-signatures/ppt.png",
+      "drawing": "figures/trajectory-signatures/drawio.png",
+      "pptx": "figures/trajectory-signatures/trajectory-signatures.pptx",
+      "drawio": "figures/trajectory-signatures/trajectory-signatures.drawio"
+    },
+    "palette": {
+      "name": "深浅灰交替，绿、蓝、橙、紫描边区分阶段",
+      "roles": [
+        {
+          "hex": "#D5D5D5",
+          "role": "配对样本、轨迹采集和分类底色"
+        },
+        {
+          "hex": "#EBEBEB",
+          "role": "模型和特征底色"
+        },
+        {
+          "hex": "#81C783",
+          "role": "样本轮廓"
+        },
+        {
+          "hex": "#64B4F5",
+          "role": "模型轮廓"
+        },
+        {
+          "hex": "#FFB64D",
+          "role": "轨迹与几何特征轮廓"
+        },
+        {
+          "hex": "#B967C7",
+          "role": "分类轮廓"
+        },
+        {
+          "hex": "#666666",
+          "role": "阶段说明"
+        },
+        {
+          "hex": "#9D9D9D",
+          "role": "主路径与隐藏状态路径"
+        },
+        {
+          "hex": "#000000",
+          "role": "模块标签及状态序列"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 64.846
+        },
+        {
+          "hex": "#D5D5D5",
+          "pct": 15.808
+        },
+        {
+          "hex": "#EBEBEB",
+          "pct": 10.525
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.616
+        },
+        {
+          "hex": "#FFB64D",
+          "pct": 0.521
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.514
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.498
+        },
+        {
+          "hex": "#B967C7",
+          "pct": 0.254
+        },
+        {
+          "hex": "#81C783",
+          "pct": 0.252
+        },
+        {
+          "hex": "#64B4F5",
+          "pct": 0.25
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Trajectory analysis pipeline for deception detection",
+    "page_link": "index.html#trajectory-signatures",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ]

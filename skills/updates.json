@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 367,
+  "total": 368,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -167,6 +167,15 @@
         "soe-probe"
       ],
       "total": 367
+    },
+    {
+      "file": "updates/0005.zip",
+      "bytes": 3578451,
+      "sha256": "504d5db6ccd37b4a1a8bc2effb97756a5fe7320a97df204768b8e05bc8b9f739",
+      "ids": [
+        "trajectory-signatures"
+      ],
+      "total": 368
     }
   ]
 }

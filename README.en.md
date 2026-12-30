@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->367 diagrams · 322 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->368 diagrams · 323 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**367 diagrams from 322 papers.** Select a caption to view the original figure.
+**368 diagrams from 323 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -477,6 +477,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Architecture of the joint context-backchannel model.](figures/dialogue-alignment/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.629/) | [PPTX](figures/dialogue-alignment/dialogue-alignment.pptx) · [draw.io](figures/dialogue-alignment/dialogue-alignment.drawio) |
 | [Extended language model (LM) architecture with our proposed Sigmoid Head.](figures/sigmoid-head/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.744/) | [PPTX](figures/sigmoid-head/sigmoid-head.pptx) · [draw.io](figures/sigmoid-head/sigmoid-head.drawio) |
 | [Mechanism of Spectral Orthogonal Exploration (SOE).](figures/soe-probe/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.761/) | [PPTX](figures/soe-probe/soe-probe.pptx) · [draw.io](figures/soe-probe/soe-probe.drawio) |
+| [Trajectory analysis pipeline for deception detection](figures/trajectory-signatures/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1582/) | [PPTX](figures/trajectory-signatures/trajectory-signatures.pptx) · [draw.io](figures/trajectory-signatures/trajectory-signatures.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

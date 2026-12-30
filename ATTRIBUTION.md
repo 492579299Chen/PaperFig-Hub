@@ -3696,3 +3696,13 @@ Dayu Wang, Jiaye Yang, Weikang Li, Jiahui Liang, Yang Li, Deguo Xia, Jizhou Huan
 
 **重绘改动**　重建两排透镜、收缩锥、探针和展开扇形。增加文字与虚线的间距，将四条重新分化的路径改为直虚线，保留箭头方向与顺序。补充出处与许可。
 
+## Trajectory analysis pipeline for deception detection
+
+Viraaji Mothukuri, Reza M. Parizi，《Trajectory Signatures of Deception in Large Language Models》。ACL 2026 · Long Papers, pp. 34264–34276，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1582/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#trajectory-signatures) · [本地图条目](index.html#trajectory-signatures) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘五段流程，重排九行斜体说明，将三个下标独立成可编辑文字。四条实线和两条弧形虚线均连接到所属分组，箭头沿用两端的原生样式。补充出处与许可。
+
