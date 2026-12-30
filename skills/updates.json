@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 369,
+  "total": 380,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -185,6 +185,25 @@
         "leaf-retrieval"
       ],
       "total": 369
+    },
+    {
+      "file": "updates/0007.zip",
+      "bytes": 31316109,
+      "sha256": "e1c93278c53adcc86a8cf5dcff6e5a176537f3d4f03ad05d6dbdfeccf4a079a5",
+      "ids": [
+        "deeplayout-pretrain",
+        "deterministic-grid",
+        "indexmem-modules",
+        "lyapunov-generation",
+        "pde-aligner",
+        "phy-ssm",
+        "protein-views",
+        "san-lora",
+        "serl-lapse",
+        "tinymig",
+        "wyformer-generation"
+      ],
+      "total": 380
     }
   ]
 }

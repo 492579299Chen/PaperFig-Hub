@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->369 张机制图 · 323 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->380 张机制图 · 332 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **323 篇论文中的 369 张机制图**。点击图注标题可核对论文原图。
+已收录 **332 篇论文中的 380 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -480,6 +480,17 @@
 | [Mechanism of Spectral Orthogonal Exploration (SOE).](figures/soe-probe/reference.png) | 算法机制图，对照普通推理与 SOE 干预，展示学生模型作为正交探针如何使教师模型从收窄的推理空间中重新探索不同方向。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.761/) | [PPTX](figures/soe-probe/soe-probe.pptx) · [draw.io](figures/soe-probe/soe-probe.drawio) |
 | [Trajectory analysis pipeline for deception detection](figures/trajectory-signatures/reference.png) | 技术路线图，展示如何从配对样本取得模型的隐状态轨迹，提取路径长度、曲率和直线度等特征，用于识别回答是否具有欺骗性。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1582/) | [PPTX](figures/trajectory-signatures/trajectory-signatures.pptx) · [draw.io](figures/trajectory-signatures/trajectory-signatures.drawio) |
 | [LEAF-enabled asymmetric architecture.](figures/leaf-retrieval/reference.png) | 模型结构图，比较两种向量检索架构。标准方案让文档和查询共用 335M 编码器，非对称方案保留文档侧编码器并将查询交给 23M 的 leaf 模型。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2008/) | [PPTX](figures/leaf-retrieval/leaf-retrieval.pptx) · [draw.io](figures/leaf-retrieval/leaf-retrieval.drawio) |
+| [Overview of the DeepLayout pre-training pipeline.](figures/deeplayout-pretrain/reference.png) | 技术路线图，说明 DeepLayout 如何在掩码异质图上预训练并学习单元坐标及布线信息。 | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/zhao25d.html) | [PPTX](figures/deeplayout-pretrain/deeplayout-pretrain.pptx) · [draw.io](figures/deeplayout-pretrain/deeplayout-pretrain.drawio) |
+| [Illustration of steps of the deterministic sampling procedure for a 4 × 4 grid.](figures/deterministic-grid/reference.png) | 算法机制图，演示确定性采样如何逐步扩展四阶网格的仿射包。 | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/mahajan25a.html) | [PPTX](figures/deterministic-grid/deterministic-grid.pptx) · [draw.io](figures/deterministic-grid/deterministic-grid.drawio) |
+| [Architectures of the Indexer and the Memory module.](figures/indexmem-modules/reference.png) | 模型结构图，IndexMem 对缓存词元打分，淘汰的词元继续更新定长记忆中的快权重。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/yang26p.html) | [PPTX](figures/indexmem-modules/indexmem-modules.pptx) · [draw.io](figures/indexmem-modules/indexmem-modules.drawio) |
+| [Framework overview: The transformer takes embeddings of the dynamical system model as input and generates candidate Lyapunov functions in an autoregressive manner.](figures/lyapunov-generation/reference.png) | 技术路线图，说明模型如何生成候选 Lyapunov 函数并用验证结果更新生成策略。 | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/zou25a.html) | [PPTX](figures/lyapunov-generation/lyapunov-generation.pptx) · [draw.io](figures/lyapunov-generation/lyapunov-generation.drawio) |
+| [(Left) PDE-Aligner architecture with Fourier Encoders for initial/current state, and PDE Caps Encoder enforcing consistency via PDE constraints.](figures/pde-aligner/reference.png) | 训练流程图，展示如何用傅里叶特征和方程表示训练 PDE-Aligner，再将冻结的对齐器用于 OmniArch 微调。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/chen25cp.html) | [PPTX](figures/pde-aligner/pde-aligner.pptx) · [draw.io](figures/pde-aligner/pde-aligner.drawio) |
+| [(a) The overall architecture of Phy-SSM, consisting of three components: a sequential encoder, Phy-SSM Unit, and a decoder.](figures/phy-ssm/reference.png) | 模型结构图，展示 Phy-SSM 怎样从观测序列提取隐状态，结合控制输入与已知的物理信息预测下一时刻的状态。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/wang25ex.html) | [PPTX](figures/phy-ssm/phy-ssm.pptx) · [draw.io](figures/phy-ssm/phy-ssm.drawio) |
+| [The architecture begins with three views of input graphs: the original view and two augmented views (FCI and 3-PSI).](figures/protein-views/reference.png) | 模型结构图，展示三种图视图如何共用编码器，以及原始视图如何单独接入分类分支。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/wang25cv.html) | [PPTX](figures/protein-views/protein-views.pptx) · [draw.io](figures/protein-views/protein-views.drawio) |
+| [Plug-and-Play SAN pipeline.](figures/san-lora/reference.png) | 技术路线图，对比 LoRA 和 SAN，展示如何分解前层调整向量并将缩放分量传给后续层。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/dai25e.html) | [PPTX](figures/san-lora/san-lora.pptx) · [draw.io](figures/san-lora/san-lora.drawio) |
+| [The overall framework of SERL and Lapse](figures/serl-lapse/reference.png) | 技术路线图，说明 SERL 在传感器维护和新增时怎样通过 Lapse 复用策略与行为知识。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25ck.html) | [PPTX](figures/serl-lapse/serl-lapse.pptx) · [draw.io](figures/serl-lapse/serl-lapse.drawio) |
+| [(a) The proposed Universal Feature Distribution Modulation (UFDM) module, by extracting feature distributions 𝒳ᵢᴿ and 𝒳ᵢˢ from the foundation model and specialized model, UFDM generates the redistributed samples.](figures/tinymig/reference.png) | 模块交互图，展示 TinyMIG 如何调制特征分布并增强频域中的判别信息。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/liu25cf.html) | [PPTX](figures/tinymig/tinymig.pptx) · [draw.io](figures/tinymig/tinymig.drawio) |
+| [High-level flowchart of structure generation with WyFormer.](figures/wyformer-generation/reference.png) | 技术路线图，展示 WyFormer 如何从空间群生成晶体结构。 | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/kazeev25a.html) | [PPTX](figures/wyformer-generation/wyformer-generation.pptx) · [draw.io](figures/wyformer-generation/wyformer-generation.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

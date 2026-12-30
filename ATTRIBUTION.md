@@ -3716,3 +3716,113 @@ Robin Vujanic, Thomas Rückstieß，《LEAF: Knowledge Distillation of Text Embe
 
 **重绘改动**　重绘上下两套检索架构，恢复竖排名称和四个下标。十条数据箭头与一条分隔虚线均为原生连接，箭头样式依编辑器呈现。补充出处与许可。
 
+## Overview of the DeepLayout pre-training pipeline.
+
+Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin，《DeepLayout: Learning Neural Representations of Circuit Placement Layout》。ICML 2025 · PMLR 267, pp. 77342–77352，Fig. 5。
+
+© 2025 Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin
+
+[论文](https://proceedings.mlr.press/v267/zhao25d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#deeplayout-pretrain) · [本地图条目](index.html#deeplayout-pretrain) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回图注的两项损失。保留原文 Heterogenous 拼写，侧边文字改横排。芯片布局和两块布线纹理保留为独立图片，小网格与片段为可编辑示意。补充出处与许可。
+
+## Illustration of steps of the deterministic sampling procedure for a 4 × 4 grid.
+
+Divyat Mahajan, Mohammad Pezeshki, Charles Arnal, Ioannis Mitliagkas, Kartik Ahuja, Pascal Vincent，《Compositional Risk Minimization》。ICML 2025 · PMLR 267, pp. 42503–42553，Fig. 4。
+
+© 2025 Divyat Mahajan, Mohammad Pezeshki, Charles Arnal, Ioannis Mitliagkas, Kartik Ahuja, Pascal Vincent
+
+[论文](https://proceedings.mlr.press/v267/mahajan25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#deterministic-grid) · [本地图条目](index.html#deterministic-grid) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除混入的页眉线，恢复三组各 16 个矩形、边线和步骤名。补充出处与许可。
+
+## Architectures of the Indexer and the Memory module.
+
+Xintong Yang, Hao Gu, Binxing Xu, Lujun Li, Bei Liu, Jiacheng Liu, Qiyuan Zhu, Yike Guo, Sirui Han，《IndexMem: Learned KV-Cache Eviction with Latent Memory for Long-Context LLM Inference》。ICML 2026 · PMLR 306, pp. 144587–144604，Fig. 2。
+
+© 2026 Xintong Yang, Hao Gu, Binxing Xu, Lujun Li, Bei Liu, Jiacheng Liu, Qiyuan Zhu, Yike Guo, Sirui Han
+
+[论文](https://proceedings.mlr.press/v306/yang26p.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#indexmem-modules) · [本地图条目](index.html#indexmem-modules) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复 U 的 q 与 k 下标、两处线性层参数 θ、两次乘法、权重色标和箭头。交叉乘法用圆内可编辑乘号表示，略调图例行距。补充出处与许可。
+
+## Framework overview: The transformer takes embeddings of the dynamical system model as input and generates candidate Lyapunov functions in an autoregressive manner.
+
+Haohan Zou, Jie Feng, Hao Zhao, Yuanyuan Shi，《Analytical Lyapunov Function Discovery: An RL-based Generative Approach》。ICML 2025 · PMLR 267, pp. 80776–80804，Fig. 2。
+
+© 2025 Haohan Zou, Jie Feng, Hao Zhao, Yuanyuan Shi
+
+[论文](https://proceedings.mlr.press/v267/zou25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lyapunov-generation) · [本地图条目](index.html#lyapunov-generation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重新对齐父节点和兄弟节点，恢复三个生成步骤、表达式树和验证反馈。反馈弧线改为可连接路径。补充出处与许可。
+
+## (Left) PDE-Aligner architecture with Fourier Encoders for initial/current state, and PDE Caps Encoder enforcing consistency via PDE constraints.
+
+Tianyu Chen, Haoyi Zhou, Ying Li, Hao Wang, Chonghan Gao, Rongye Shi, Shanghang Zhang, Jianxin Li，《OmniArch: Building Foundation Model for Scientific Computing》。ICML 2025 · PMLR 267, pp. 9860–9887，Fig. 3。
+
+© 2025 Tianyu Chen, Haoyi Zhou, Ying Li, Hao Wang, Chonghan Gao, Rongye Shi, Shanghang Zhang, Jianxin Li
+
+[论文](https://proceedings.mlr.press/v267/chen25cp.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#pde-aligner) · [本地图条目](index.html#pde-aligner) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留 5 处独立状态图。展开倾斜卡片，横排标题与前景方程，按原论文的曲线路径重建 4 条波形。重画相似度标记、分式、矢量箭头和冻结标志。回路改用折线，简化阴影、渐变及后排卡片被遮挡的部分，补入来源。补充出处与许可。
+
+## (a) The overall architecture of Phy-SSM, consisting of three components: a sequential encoder, Phy-SSM Unit, and a decoder.
+
+Yuchen Wang, Hongjue Zhao, Haohong Lin, Enze Xu, Lifang He, Huajie Shao，《A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments》。ICML 2025 · PMLR 267, pp. 65708–65737，Fig. 1。
+
+© 2025 Yuchen Wang, Hongjue Zhao, Haohong Lin, Enze Xu, Lifang He, Huajie Shao
+
+[论文](https://proceedings.mlr.press/v267/wang25ex.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#phy-ssm) · [本地图条目](index.html#phy-ssm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两分图、算子、时间下标、上划线和四段状态轨迹。调整标签间距，错开虚线与末端时间标签，将六帧图像分别保留为可替换对象，补入来源。补充出处与许可。
+
+## The architecture begins with three views of input graphs: the original view and two augmented views (FCI and 3-PSI).
+
+Yusong Wang, Shiyin Tan, Jialun Shen, Yicheng Xu, Haobo Song, Qi Xu, Prayag Tiwari, Mingkun Xu，《Enhancing Graph Contrastive Learning for Protein Graphs from Perspective of Invariance》。ICML 2025 · PMLR 267, pp. 64463–64490，Fig. 3。
+
+© 2025 Yusong Wang, Shiyin Tan, Jialun Shen, Yicheng Xu, Haobo Song, Qi Xu, Prayag Tiwari, Mingkun Xu
+
+[论文](https://proceedings.mlr.press/v267/wang25cv.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#protein-views) · [本地图条目](index.html#protein-views) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　提取原论文中的完整独立嵌图，保留透明边缘。将狭窄的竖排文字改为横排，增大池化和分类标签，重建三路箭头、重复框、两处损失下标和中路绕线，补入来源。补充出处与许可。
+
+## Plug-and-Play SAN pipeline.
+
+Gaole Dai, Chun-Kai Fan, Yiming Tang, Zhi Zhang, Yuan Zhang, Yulu Gan, Qizhe Zhang, Cheng-Ching Tseng, Shanghang Zhang, Tiejun Huang，《SAN: Hypothesizing Long-Term Synaptic Development and Neural Engram Mechanism in Scalable Model’s Parameter-Efficient Fine-Tuning》。ICML 2025 · PMLR 267, pp. 12022–12046，Fig. 1。
+
+© 2025 Gaole Dai, Chun-Kai Fan, Yiming Tang, Zhi Zhang, Yuan Zhang, Yulu Gan, Qizhe Zhang, Cheng-Ching Tseng, Shanghang Zhang, Tiejun Huang
+
+[论文](https://proceedings.mlr.press/v267/dai25e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#san-lora) · [本地图条目](index.html#san-lora) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除误入的论文题名和作者。按原页拆出三块权重曲面，保留内部坐标轴。训练和冻结图标由可编辑轮廓构成，跨层箭头用虚线表示，保留原图的 Froze 拼写。补充出处与许可。
+
+## The overall framework of SERL and Lapse
+
+Ziqian Zhang, Bohan Yang, Lihe Li, Yuqi Bian, Ruiqi Xue, Feng Chen, Yi-Chen Li, Lei Yuan, Yang Yu，《Learning to Reuse Policies in State Evolvable Environments》。ICML 2025 · PMLR 267, pp. 76451–76476，Fig. 1。
+
+© 2025 Ziqian Zhang, Bohan Yang, Lihe Li, Yuqi Bian, Ruiqi Xue, Feng Chen, Yi-Chen Li, Lei Yuan, Yang Yu
+
+[论文](https://proceedings.mlr.press/v267/zhang25ck.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#serl-lapse) · [本地图条目](index.html#serl-lapse) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留两个独立状态截图。重建策略、损失、箭头和天平，传感器、机器人和地球采用简化矢量符号。补充出处与许可。
+
+## (a) The proposed Universal Feature Distribution Modulation (UFDM) module, by extracting feature distributions 𝒳ᵢᴿ and 𝒳ᵢˢ from the foundation model and specialized model, UFDM generates the redistributed samples.
+
+Chuang Liu, Hongyan Xu, Yichao Cao, Xiu Su, Zhe Qu, Tianfa Li, Shan An, Haogang Zhu，《TinyMIG: Transferring Generalization from Vision Foundation Models to Single-Domain Medical Imaging》。ICML 2025 · PMLR 267, pp. 39898–39914，Fig. 3。
+
+© 2025 Chuang Liu, Hongyan Xu, Yichao Cao, Xiu Su, Zhe Qu, Tianfa Li, Shan An, Haogang Zhu
+
+[论文](https://proceedings.mlr.press/v267/liu25cf.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tinymig) · [本地图条目](index.html#tinymig) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按印刷图注补齐两部分。重绘统计式、立方体、变换、滤波器和路径，保留两种原始频谱小图的八个独立实例。补充出处与许可。
+
+## High-level flowchart of structure generation with WyFormer.
+
+Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya Yamazaki, Kedar Hippalgaonkar，《Wyckoff Transformer: Generation of Symmetric Crystals》。ICML 2025 · PMLR 267, pp. 29495–29526，Fig. 7。
+
+© 2025 Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya Yamazaki, Kedar Hippalgaonkar
+
+[论文](https://proceedings.mlr.press/v267/kazeev25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#wyformer-generation) · [本地图条目](index.html#wyformer-generation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从原页补回四个步骤编号，重绘序列框和实心箭头。保留晶体原图及透明边界。补充出处与许可。
+

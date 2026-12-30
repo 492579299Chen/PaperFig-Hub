@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->369 diagrams · 323 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->380 diagrams · 332 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**369 diagrams from 323 papers.** Select a caption to view the original figure.
+**380 diagrams from 332 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -479,6 +479,17 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Mechanism of Spectral Orthogonal Exploration (SOE).](figures/soe-probe/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.761/) | [PPTX](figures/soe-probe/soe-probe.pptx) · [draw.io](figures/soe-probe/soe-probe.drawio) |
 | [Trajectory analysis pipeline for deception detection](figures/trajectory-signatures/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1582/) | [PPTX](figures/trajectory-signatures/trajectory-signatures.pptx) · [draw.io](figures/trajectory-signatures/trajectory-signatures.drawio) |
 | [LEAF-enabled asymmetric architecture.](figures/leaf-retrieval/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2008/) | [PPTX](figures/leaf-retrieval/leaf-retrieval.pptx) · [draw.io](figures/leaf-retrieval/leaf-retrieval.drawio) |
+| [Overview of the DeepLayout pre-training pipeline.](figures/deeplayout-pretrain/reference.png) | Technical workflow | [ICML 2025 · Fig. 5](https://proceedings.mlr.press/v267/zhao25d.html) | [PPTX](figures/deeplayout-pretrain/deeplayout-pretrain.pptx) · [draw.io](figures/deeplayout-pretrain/deeplayout-pretrain.drawio) |
+| [Illustration of steps of the deterministic sampling procedure for a 4 × 4 grid.](figures/deterministic-grid/reference.png) | Algorithm mechanism | [ICML 2025 · Fig. 4](https://proceedings.mlr.press/v267/mahajan25a.html) | [PPTX](figures/deterministic-grid/deterministic-grid.pptx) · [draw.io](figures/deterministic-grid/deterministic-grid.drawio) |
+| [Architectures of the Indexer and the Memory module.](figures/indexmem-modules/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/yang26p.html) | [PPTX](figures/indexmem-modules/indexmem-modules.pptx) · [draw.io](figures/indexmem-modules/indexmem-modules.drawio) |
+| [Framework overview: The transformer takes embeddings of the dynamical system model as input and generates candidate Lyapunov functions in an autoregressive manner.](figures/lyapunov-generation/reference.png) | Technical workflow | [ICML 2025 · Fig. 2](https://proceedings.mlr.press/v267/zou25a.html) | [PPTX](figures/lyapunov-generation/lyapunov-generation.pptx) · [draw.io](figures/lyapunov-generation/lyapunov-generation.drawio) |
+| [(Left) PDE-Aligner architecture with Fourier Encoders for initial/current state, and PDE Caps Encoder enforcing consistency via PDE constraints.](figures/pde-aligner/reference.png) | Training workflow | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/chen25cp.html) | [PPTX](figures/pde-aligner/pde-aligner.pptx) · [draw.io](figures/pde-aligner/pde-aligner.drawio) |
+| [(a) The overall architecture of Phy-SSM, consisting of three components: a sequential encoder, Phy-SSM Unit, and a decoder.](figures/phy-ssm/reference.png) | Model architecture | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/wang25ex.html) | [PPTX](figures/phy-ssm/phy-ssm.pptx) · [draw.io](figures/phy-ssm/phy-ssm.drawio) |
+| [The architecture begins with three views of input graphs: the original view and two augmented views (FCI and 3-PSI).](figures/protein-views/reference.png) | Model architecture | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/wang25cv.html) | [PPTX](figures/protein-views/protein-views.pptx) · [draw.io](figures/protein-views/protein-views.drawio) |
+| [Plug-and-Play SAN pipeline.](figures/san-lora/reference.png) | Technical workflow | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/dai25e.html) | [PPTX](figures/san-lora/san-lora.pptx) · [draw.io](figures/san-lora/san-lora.drawio) |
+| [The overall framework of SERL and Lapse](figures/serl-lapse/reference.png) | Technical workflow | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25ck.html) | [PPTX](figures/serl-lapse/serl-lapse.pptx) · [draw.io](figures/serl-lapse/serl-lapse.drawio) |
+| [(a) The proposed Universal Feature Distribution Modulation (UFDM) module, by extracting feature distributions 𝒳ᵢᴿ and 𝒳ᵢˢ from the foundation model and specialized model, UFDM generates the redistributed samples.](figures/tinymig/reference.png) | Module interaction | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/liu25cf.html) | [PPTX](figures/tinymig/tinymig.pptx) · [draw.io](figures/tinymig/tinymig.drawio) |
+| [High-level flowchart of structure generation with WyFormer.](figures/wyformer-generation/reference.png) | Technical workflow | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/kazeev25a.html) | [PPTX](figures/wyformer-generation/wyformer-generation.pptx) · [draw.io](figures/wyformer-generation/wyformer-generation.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
