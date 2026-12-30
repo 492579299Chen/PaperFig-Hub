@@ -28744,5 +28744,5992 @@
     "caption_title": "The framework of our proposed method.",
     "page_link": "index.html#bias-graph",
     "copyright": "© 2025 Jiahao Chen, Bin Qin, Jiangmeng Li, Hao Chen, Bing Su"
+  },
+  {
+    "id": "apec",
+    "name": "Overview of APEC.",
+    "title": "Improving Reward Model Generalization from Adversarial Process Enhanced Preferences",
+    "year": 2025,
+    "authors": "Zhilong Zhang, Tian Xu, Xinghao Du, Xingchen Cao, Yihao Sun, Yang Yu",
+    "edition": "ICML 2025 · PMLR 267, pp. 76414–76435",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhang25ci.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ci/zhang25ci.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "起点是训练过程中的四个采样位置，中段用两个策略生成轨迹偏好，右段以奖励模型指导强化学习。",
+    "function": "展示 APEC 如何从模仿学习过程采集策略，按迭代次序生成偏好，并训练奖励模型。",
+    "transfer": "保留 i 小于 j 时策略 i 排在策略 j 之前的偏好关系。两端的曲线示意采样与学习过程，不应读成实测结果。",
+    "keywords": [
+      "APEC",
+      "偏好学习",
+      "奖励模型",
+      "模仿学习"
+    ],
+    "changes": "按出版页恢复三个阶段、轨迹虚线、偏好缓冲区和上下标。采样曲线改为可编辑的示意路径，重排阶段标题以留出刻度空间。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 162,
+      "texts": 54,
+      "drawio_edges": 28,
+      "ppt_attached": 28,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/apec/thumb.png",
+      "reference": "figures/apec/reference.png",
+      "ppt": "figures/apec/ppt.png",
+      "drawing": "figures/apec/drawio.png",
+      "pptx": "figures/apec/apec.pptx",
+      "drawio": "figures/apec/apec.drawio"
+    },
+    "palette": {
+      "name": "浅灰底分阶段，以蓝色深浅区分采样点，橙色为终点，淡黄为缓冲区，红线示意强化学习",
+      "roles": [
+        {
+          "hex": "#F5F5F5",
+          "role": "阶段底色"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "偏好缓冲区"
+        },
+        {
+          "hex": "#003366",
+          "role": "高奖励示例策略"
+        },
+        {
+          "hex": "#99CCFF",
+          "role": "选中策略"
+        },
+        {
+          "hex": "#66B1FF",
+          "role": "第二个采样位置"
+        },
+        {
+          "hex": "#CCE4FF",
+          "role": "第一个采样位置"
+        },
+        {
+          "hex": "#007EFF",
+          "role": "第三个采样位置"
+        },
+        {
+          "hex": "#FF8000",
+          "role": "轨迹终点"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "强化学习曲线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F5F5F5",
+          "pct": 59.54
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.287
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.403
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 0.938
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 0.363
+        },
+        {
+          "hex": "#003366",
+          "pct": 0.223
+        },
+        {
+          "hex": "#99CCFF",
+          "pct": 0.188
+        },
+        {
+          "hex": "#2B2B2B",
+          "pct": 0.17
+        },
+        {
+          "hex": "#66B1FF",
+          "pct": 0.153
+        },
+        {
+          "hex": "#CCE4FF",
+          "pct": 0.148
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of APEC.",
+    "page_link": "index.html#apec",
+    "copyright": "© 2025 Zhilong Zhang, Tian Xu, Xinghao Du, Xingchen Cao, Yihao Sun, Yang Yu"
+  },
+  {
+    "id": "archon",
+    "name": "Example ARCHON Architecture: This architecture starts with ten generator models (each sampled once), followed by a critic model, a ranker model, one layer of six fuser models, a verifier model, and finishes with a fuser model.",
+    "title": "An Architecture Search Framework for Inference-Time Techniques",
+    "year": 2025,
+    "authors": "Jon Saad-Falcon, Adrian Gamarra Lafuente, Shlok Natarajan, Nahum Maru, Hristo Todorov, Etash Kumar Guha, E. Kelly Buchanan, Mayee F Chen, Neel Guha, Christopher Re, Azalia Mirhoseini",
+    "edition": "ICML 2025 · PMLR 267, pp. 52475–52507",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/saad-falcon25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/saad-falcon25a/saad-falcon25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "从上到下读六层模型。图上用首两项、省略号和最后一项表示十个生成器和六个融合器。",
+    "function": "说明 ARCHON 如何从并行生成的回答中选取、融合和验证最终输出。",
+    "transfer": "两组末项的编号分别为 10 和 6。中间层沿用原图的无向实线，提示与输出使用原生箭头。",
+    "keywords": [
+      "ARCHON",
+      "推理时计算",
+      "模型融合",
+      "排序"
+    ],
+    "changes": "逐个恢复绿色模型名，分开下方序号与采样次数，补齐两排省略号。为编辑留出较宽卡片，首尾使用实心箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 70,
+      "texts": 34,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/archon/thumb.png",
+      "reference": "figures/archon/reference.png",
+      "ppt": "figures/archon/ppt.png",
+      "drawing": "figures/archon/drawio.png",
+      "pptx": "figures/archon/archon.pptx",
+      "drawio": "figures/archon/archon.drawio"
+    },
+    "palette": {
+      "name": "绿色标明角色和模型，黑色表示编号与模型之间的连接",
+      "roles": [
+        {
+          "hex": "#5B8E5D",
+          "role": "角色和模型名称"
+        },
+        {
+          "hex": "#000000",
+          "role": "流程及编号"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "模型底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 91.903
+        },
+        {
+          "hex": "#5B8E5D",
+          "pct": 1.681
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.488
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.288
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.196
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.145
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.135
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.113
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.113
+        },
+        {
+          "hex": "#4A4A4A",
+          "pct": 0.083
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Example ARCHON Architecture: This architecture starts with ten generator models (each sampled once), followed by a critic model, a ranker model, one layer of six fuser models, a verifier model, and finishes with a fuser model.",
+    "page_link": "index.html#archon",
+    "copyright": "© 2025 Jon Saad-Falcon, Adrian Gamarra Lafuente, Shlok Natarajan, Nahum Maru, Hristo Todorov, Etash Kumar Guha, E. Kelly Buchanan, Mayee F Chen, Neel Guha, Christopher Re, Azalia Mirhoseini"
+  },
+  {
+    "id": "asi-rank",
+    "name": "Trajectory of activation maps during a single training step of a deep learning model using ASI.",
+    "title": "Beyond Low-rank Decomposition: A Shortcut Approach for Efficient On-Device Learning",
+    "year": 2025,
+    "authors": "Le-Trung Nguyen, Aël Quélennec, Van-Tam Nguyen, Enzo Tartaglione",
+    "edition": "ICML 2025 · PMLR 267, pp. 46196–46210",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/nguyen25i.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nguyen25i/nguyen25i.pdf",
+    "page": 1,
+    "section": "PDF p. 1, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上方按预算选秩，中间展示层间的前向和反向路径，底部说明颜色和齿轮含义。",
+    "function": "展示 ASI 在一次训练中如何保存并取回激活图的低秩分量。",
+    "transfer": "修改层号时同时核对激活量、梯度下标和选秩向量的维数。",
+    "keywords": [
+      "ASI",
+      "低秩分量",
+      "激活图",
+      "端侧学习"
+    ],
+    "changes": "恢复训练前分区、秩标记、存储器渐变和计算符号。选秩框改用浅黄底，送往存储器的弯曲支线改为直角。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 136,
+      "texts": 35,
+      "drawio_edges": 23,
+      "ppt_attached": 23,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/asi-rank/thumb.png",
+      "reference": "figures/asi-rank/reference.png",
+      "ppt": "figures/asi-rank/ppt.png",
+      "drawing": "figures/asi-rank/drawio.png",
+      "pptx": "figures/asi-rank/asi-rank.pptx",
+      "drawio": "figures/asi-rank/asi-rank.drawio"
+    },
+    "palette": {
+      "name": "金色表示选秩，绿色和红色分别表示前向与反向，橙色表示低秩分量",
+      "roles": [
+        {
+          "hex": "#D5B556",
+          "role": "秩选择与训练前阶段"
+        },
+        {
+          "hex": "#81B366",
+          "role": "前向传递"
+        },
+        {
+          "hex": "#B8534F",
+          "role": "反向传播"
+        },
+        {
+          "hex": "#FF8000",
+          "role": "低秩分量"
+        },
+        {
+          "hex": "#6B8EBE",
+          "role": "内存模块边框"
+        },
+        {
+          "hex": "#666666",
+          "role": "网络层描边"
+        },
+        {
+          "hex": "#F5F5F5",
+          "role": "网络层底色"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "低秩计算齿轮"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 70.718
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 19.836
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.561
+        },
+        {
+          "hex": "#D5B556",
+          "pct": 1.073
+        },
+        {
+          "hex": "#666666",
+          "pct": 1.04
+        },
+        {
+          "hex": "#B8534F",
+          "pct": 0.563
+        },
+        {
+          "hex": "#81B366",
+          "pct": 0.486
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 0.113
+        },
+        {
+          "hex": "#6B8EBE",
+          "pct": 0.113
+        },
+        {
+          "hex": "#FF8000",
+          "pct": 0.067
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Trajectory of activation maps during a single training step of a deep learning model using ASI.",
+    "page_link": "index.html#asi-rank",
+    "copyright": "© 2025 Le-Trung Nguyen, Aël Quélennec, Van-Tam Nguyen, Enzo Tartaglione"
+  },
+  {
+    "id": "atomic-forces",
+    "name": "A schematic representation of the interactions in a (ML) interatomic potential.",
+    "title": "The dark side of the forces: assessing non-conservative force models for atomistic machine learning",
+    "year": 2025,
+    "authors": "Filippo Bigi, Marcel F. Langer, Michele Ceriotti",
+    "edition": "ICML 2025 · PMLR 267, pp. 4384–4414",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/bigi25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/bigi25a/bigi25a.pdf",
+    "page": 15,
+    "section": "PDF p. 15, Fig. 5",
+    "figure": "5",
+    "type": "算法机制图",
+    "layout": "左图以 i 为中心，右图展示以 j 为中心的能量预测如何通过反向传播影响 i 上的力。",
+    "function": "解释两种原子间相互作用如何对指定原子的力产生贡献。",
+    "transfer": "移动示例时注意两幅图的力都作用在 i 上，右图需保留两个相交的截断范围。",
+    "keywords": [
+      "原子间势",
+      "力预测",
+      "反向传播",
+      "截断半径"
+    ],
+    "changes": "用原生圆、连线和矢量星号重建原子，调整截断下标及受力箭头。半透明区域改用浅色示意。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 91,
+      "texts": 17,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/atomic-forces/thumb.png",
+      "reference": "figures/atomic-forces/reference.png",
+      "ppt": "figures/atomic-forces/ppt.png",
+      "drawing": "figures/atomic-forces/drawio.png",
+      "pptx": "figures/atomic-forces/atomic-forces.pptx",
+      "drawio": "figures/atomic-forces/atomic-forces.drawio"
+    },
+    "palette": {
+      "name": "深红和浅红区分相关与淡化的原子，深蓝为力的方向",
+      "roles": [
+        {
+          "hex": "#D40000",
+          "role": "相关原子"
+        },
+        {
+          "hex": "#EA8181",
+          "role": "淡色原子"
+        },
+        {
+          "hex": "#000080",
+          "role": "受力方向"
+        },
+        {
+          "hex": "#000000",
+          "role": "截断半径及标注"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 47.617
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 24.274
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 8.759
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 7.061
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.261
+        },
+        {
+          "hex": "#D40000",
+          "pct": 0.716
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.596
+        },
+        {
+          "hex": "#800000",
+          "pct": 0.595
+        },
+        {
+          "hex": "#7E7E7E",
+          "pct": 0.534
+        },
+        {
+          "hex": "#818181",
+          "pct": 0.492
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A schematic representation of the interactions in a (ML) interatomic potential.",
+    "page_link": "index.html#atomic-forces",
+    "copyright": "© 2025 Filippo Bigi, Marcel F. Langer, Michele Ceriotti"
+  },
+  {
+    "id": "auto-interp",
+    "name": "Auto-interpretability pipeline.",
+    "title": "Automatically Interpreting Millions of Features in Large Language Models",
+    "year": 2025,
+    "authors": "Gonçalo Santos Paulo, Alex Troy Mallen, Caden Juang, Nora Belrose",
+    "edition": "ICML 2025 · PMLR 267, pp. 48393–48421",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/paulo25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/paulo25a/paulo25a.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "左栏列出九条示例，中栏选用其中五条生成解释，右栏将同一解释用于五个新样本。底部给出示例判定。",
+    "function": "展示如何从稀疏自编码器的激活语境生成自然语言解释，再用另一组语境检验解释能否识别激活样本。",
+    "transfer": "在相邻两栏重复出现的解释采用相同颜色，激活词单独着色。下方简图标出稀疏自编码器在层间的位置。",
+    "keywords": [
+      "自动解释",
+      "稀疏自编码器",
+      "SAE",
+      "特征激活",
+      "解释评分"
+    ],
+    "changes": "将 13 处高亮词与两侧文字分开排版，保留标点、样本顺序和评分。说明文字统一为无衬线字体，用附着箭头表示生成与评分。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 98,
+      "texts": 73,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/auto-interp/thumb.png",
+      "reference": "figures/auto-interp/reference.png",
+      "ppt": "figures/auto-interp/ppt.png",
+      "drawing": "figures/auto-interp/drawio.png",
+      "pptx": "figures/auto-interp/auto-interp.pptx",
+      "drawio": "figures/auto-interp/auto-interp.drawio"
+    },
+    "palette": {
+      "name": "绿色标出激活语境，紫色表示生成，橙色表示评分，粉色保留模型给出的解释",
+      "roles": [
+        {
+          "hex": "#4EA72D",
+          "role": "激活语境和词语"
+        },
+        {
+          "hex": "#9F2B92",
+          "role": "生成解释"
+        },
+        {
+          "hex": "#E97031",
+          "role": "解释评分"
+        },
+        {
+          "hex": "#E293DC",
+          "role": "生成的解释"
+        },
+        {
+          "hex": "#00AF50",
+          "role": "判为激活的词语"
+        },
+        {
+          "hex": "#042333",
+          "role": "被解释模型的边框"
+        },
+        {
+          "hex": "#155F82",
+          "role": "层间传递"
+        },
+        {
+          "hex": "#000000",
+          "role": "上下文和提示"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 83.686
+        },
+        {
+          "hex": "#4EA72D",
+          "pct": 2.229
+        },
+        {
+          "hex": "#9F2B92",
+          "pct": 2.129
+        },
+        {
+          "hex": "#E97031",
+          "pct": 2.087
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.712
+        },
+        {
+          "hex": "#E293DC",
+          "pct": 0.678
+        },
+        {
+          "hex": "#042333",
+          "pct": 0.405
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.08
+        },
+        {
+          "hex": "#131313",
+          "pct": 0.079
+        },
+        {
+          "hex": "#155F82",
+          "pct": 0.078
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Auto-interpretability pipeline.",
+    "page_link": "index.html#auto-interp",
+    "copyright": "© 2025 Gonçalo Santos Paulo, Alex Troy Mallen, Caden Juang, Nora Belrose"
+  },
+  {
+    "id": "av-router",
+    "name": "The architecture of our model.",
+    "title": "Test-Time Selective Adaptation for Uni-Modal Distribution Shift in Multi-Modal Data",
+    "year": 2025,
+    "authors": "Mingcai Chen, Baoming Zhang, Zongbo Han, Wenyu Jiang, Yanmeng Wang, Shuai Feng, Yuntao Du., Bingkun Bao",
+    "edition": "ICML 2025 · PMLR 267, pp. 9711–9727",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/chen25ch.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ch/chen25ch.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "未偏移的音频走直通分支，偏移的视频走适配器。两路特征经过跨模态融合并用于分类。",
+    "function": "说明音视频模型遇到单模态分布偏移时，如何选择直通或适配路径。",
+    "transfer": "保留未激活分支的浅色和冻结标志。当前示例中，视频侧适配器处于激活状态。",
+    "keywords": [
+      "选择性适配",
+      "多模态",
+      "分布偏移",
+      "音视频"
+    ],
+    "changes": "补回音频编码器标签，按原图色值恢复两组输入与输出色块。用可编辑轮廓重画音频、视频、雪花和火焰图标。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 93,
+      "texts": 12,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/av-router/thumb.png",
+      "reference": "figures/av-router/reference.png",
+      "ppt": "figures/av-router/ppt.png",
+      "drawing": "figures/av-router/drawio.png",
+      "pptx": "figures/av-router/av-router.pptx",
+      "drawio": "figures/av-router/av-router.drawio"
+    },
+    "palette": {
+      "name": "蓝色表示冻结模块与信息流，红色表示路由器和所选适配器，浅色表示未选支路",
+      "roles": [
+        {
+          "hex": "#4471C4",
+          "role": "冻结路径与激活连线"
+        },
+        {
+          "hex": "#B8C9E8",
+          "role": "冻结模块"
+        },
+        {
+          "hex": "#FF9E9E",
+          "role": "路由器与激活的适配器"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "可训练模块标记"
+        },
+        {
+          "hex": "#D3DEF1",
+          "role": "未选中的直通分支"
+        },
+        {
+          "hex": "#FFC4C4",
+          "role": "未选中的适配器"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 52.837
+        },
+        {
+          "hex": "#B8C9E8",
+          "pct": 24.228
+        },
+        {
+          "hex": "#4471C4",
+          "pct": 3.527
+        },
+        {
+          "hex": "#FF9E9E",
+          "pct": 3.21
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.394
+        },
+        {
+          "hex": "#D3DEF1",
+          "pct": 1.469
+        },
+        {
+          "hex": "#FFC4C4",
+          "pct": 1.403
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.565
+        },
+        {
+          "hex": "#FF1818",
+          "pct": 0.321
+        },
+        {
+          "hex": "#B1C2E2",
+          "pct": 0.278
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of our model.",
+    "page_link": "index.html#av-router",
+    "copyright": "© 2025 Mingcai Chen, Baoming Zhang, Zongbo Han, Wenyu Jiang, Yanmeng Wang, Shuai Feng, Yuntao Du., Bingkun Bao"
+  },
+  {
+    "id": "bacdl",
+    "name": "Pipeline of proposed BACDL.",
+    "title": "Bifurcate then Alienate: Incomplete Multi-view Clustering via Coupled Distribution Learning with Linear Overhead",
+    "year": 2025,
+    "authors": "Shengju Yu, Yiu-Ming Cheung, Siwei Wang, Xinwang Liu, En Zhu",
+    "edition": "ICML 2025 · PMLR 267, pp. 72853–72894",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/yu25b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/yu25b/yu25b.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从左向右读三个示例视图。输入中的虚线列对应各自样本矩阵的空行。中间的 D 表示特征簇和样本簇的关联，后续三个空间经加权汇入公共矩阵 CSC。右侧小方块展示聚类输出的构成。",
+    "function": "说明 BACDL 如何从不完整的多视图数据提取共享和视图特有的特征簇，再通过关联、子空间重排和自适应加权获得公共样本簇与嵌入。",
+    "transfer": "在各阶段沿用同一视图的颜色。保留缺失位置和对应的空行，用单独的矩阵及色块说明中间表示如何形成。",
+    "keywords": [
+      "BACDL",
+      "不完整多视图聚类",
+      "特征簇",
+      "样本簇",
+      "自适应加权"
+    ],
+    "changes": "去掉页眉横线，按原图重建每个网格与上下标。加深灰色说明字，统一同一视图的近似粉色，保留三路路径的交叉顺序。旋转箭头改用可编辑轮廓，省略嵌入平面下的阴影。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 322,
+      "texts": 40,
+      "drawio_edges": 43,
+      "ppt_attached": 43,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bacdl/thumb.png",
+      "reference": "figures/bacdl/reference.png",
+      "ppt": "figures/bacdl/ppt.png",
+      "drawing": "figures/bacdl/drawio.png",
+      "pptx": "figures/bacdl/bacdl.pptx",
+      "drawio": "figures/bacdl/bacdl.drawio"
+    },
+    "palette": {
+      "name": "绿色、粉色、紫色依次代表三个视图，蓝灰区标记共享变量及加权模块，浅蓝色为嵌入平面",
+      "roles": [
+        {
+          "hex": "#B8DBB3",
+          "role": "第一视图"
+        },
+        {
+          "hex": "#F9CCCD",
+          "role": "中间视图"
+        },
+        {
+          "hex": "#B380B3",
+          "role": "末视图"
+        },
+        {
+          "hex": "#D5DCE4",
+          "role": "共享变量与关联模块"
+        },
+        {
+          "hex": "#ACB8C9",
+          "role": "关联与自适应加权"
+        },
+        {
+          "hex": "#FCE5E6",
+          "role": "中间视图的特征簇"
+        },
+        {
+          "hex": "#D9BFD9",
+          "role": "末视图的特征簇"
+        },
+        {
+          "hex": "#E7F1FF",
+          "role": "嵌入平面"
+        },
+        {
+          "hex": "#F4F4F4",
+          "role": "公共样本簇"
+        },
+        {
+          "hex": "#172C51",
+          "role": "子空间与结果边框"
+        },
+        {
+          "hex": "#000000",
+          "role": "矩阵边线和坐标轴"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 78.763
+        },
+        {
+          "hex": "#B380B3",
+          "pct": 2.259
+        },
+        {
+          "hex": "#B8DBB3",
+          "pct": 2.193
+        },
+        {
+          "hex": "#D5DCE4",
+          "pct": 2.049
+        },
+        {
+          "hex": "#F9CCCD",
+          "pct": 2.005
+        },
+        {
+          "hex": "#ACB8C9",
+          "pct": 1.229
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.198
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.788
+        },
+        {
+          "hex": "#919191",
+          "pct": 0.653
+        },
+        {
+          "hex": "#E7F1FF",
+          "pct": 0.451
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Pipeline of proposed BACDL.",
+    "page_link": "index.html#bacdl",
+    "copyright": "© 2025 Shengju Yu, Yiu-Ming Cheung, Siwei Wang, Xinwang Liu, En Zhu"
+  },
+  {
+    "id": "block-decoding",
+    "name": "Illustration of the multi-block decoding strategy in d3LLM, where we decode multiple blocks in parallel based on token entropy, and we introduce a KV-cache together with a KV-refresh mechanism to mitigate quality degradation.",
+    "title": "d3LLM: Ultra-Fast Diffusion LLM using Pseudo-Trajectory Distillation",
+    "year": 2026,
+    "authors": "Yu-Yang Qian, Junda Su, Lanxiang Hu, Peiyuan Zhang, Zhijie Deng, Peng Zhao, Hao Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 100946–100966",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/qian26g.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/qian26g/qian26g.pdf",
+    "page": 4,
+    "section": "3.2. Multi-Block Decoding Strategy, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "先对照四块中的词元和掩码，再读上方模型指向后续块的六条分支。绿色折线提示刷新此前的 KV 缓存。",
+    "function": "d3LLM 根据词元熵并行处理多个块。两个已完成块中，仍在稳定的块暂不写入缓存。",
+    "transfer": "改变每块的词元数时同步修改外框、下方状态与缓存说明。",
+    "keywords": [
+      "d3LLM",
+      "多块解码",
+      "KV缓存",
+      "词元熵"
+    ],
+    "changes": "恢复十二个词元、六条分支与缓存回线。弧线改为直线，状态图标用可编辑符号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 71,
+      "texts": 31,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/block-decoding/thumb.png",
+      "reference": "figures/block-decoding/reference.png",
+      "ppt": "figures/block-decoding/ppt.png",
+      "drawing": "figures/block-decoding/drawio.png",
+      "pptx": "figures/block-decoding/block-decoding.pptx",
+      "drawio": "figures/block-decoding/block-decoding.drawio"
+    },
+    "palette": {
+      "name": "绿色表示完成，蓝色表示稳定中，浅红为主动解码，灰色为掩码",
+      "roles": [
+        {
+          "hex": "#548234",
+          "role": "完成及缓存刷新"
+        },
+        {
+          "hex": "#E3E3E3",
+          "role": "待解码词元"
+        },
+        {
+          "hex": "#FFF7F7",
+          "role": "主动解码区"
+        },
+        {
+          "hex": "#4471C4",
+          "role": "仍在稳定"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 76.888
+        },
+        {
+          "hex": "#FBFDFA",
+          "pct": 7.127
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 1.677
+        },
+        {
+          "hex": "#FFF7F7",
+          "pct": 1.598
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.363
+        },
+        {
+          "hex": "#E3E3E3",
+          "pct": 1.286
+        },
+        {
+          "hex": "#E4E1E1",
+          "pct": 1.279
+        },
+        {
+          "hex": "#EEF6E8",
+          "pct": 1.048
+        },
+        {
+          "hex": "#548234",
+          "pct": 0.478
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.152
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the multi-block decoding strategy in d3LLM, where we decode multiple blocks in parallel based on token entropy, and we introduce a KV-cache together with a KV-refresh mechanism to mitigate quality degradation.",
+    "page_link": "index.html#block-decoding",
+    "copyright": "© 2026 Yu-Yang Qian, Junda Su, Lanxiang Hu, Peiyuan Zhang, Zhijie Deng, Peng Zhao, Hao Zhang"
+  },
+  {
+    "id": "cada",
+    "name": "The pipeline of the proposed CaDA for VRPs.",
+    "title": "CaDA: Cross-Problem Routing Solver with Constraint-Aware Dual-Attention",
+    "year": 2025,
+    "authors": "Han Li, Fei Liu, Zhi Zheng, Yu Zhang, Zhenkun Wang",
+    "edition": "ICML 2025 · PMLR 267, pp. 35438–35456",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/li25bi.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25bi/li25bi.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "编码端将约束标签映射为提示。稀疏和全局分支交换表征，右侧解码器根据当前节点逐步选取动作。",
+    "function": "展示 CaDA 如何用约束提示和双分支注意力求解车辆路径问题。",
+    "transfer": "保留五个约束标志的先后顺序，区分稀疏分支的 Top-k 筛选与全局注意力，并跟踪解码后的访问顺序。",
+    "keywords": [
+      "CaDA",
+      "车辆路径",
+      "约束提示",
+      "稀疏注意力"
+    ],
+    "changes": "重建提示矩阵、交叉箭头、稀疏注意力展开图和解码轨迹。用独立几何图形表示运算图标，将文字和上下标分层编辑。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 328,
+      "texts": 93,
+      "drawio_edges": 65,
+      "ppt_attached": 65,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cada/thumb.png",
+      "reference": "figures/cada/reference.png",
+      "ppt": "figures/cada/ppt.png",
+      "drawing": "figures/cada/drawio.png",
+      "pptx": "figures/cada/cada.pptx",
+      "drawio": "figures/cada/cada.drawio"
+    },
+    "palette": {
+      "name": "浅蓝为编码器，浅橙为解码器，蓝色为稀疏分支，青绿色为全局分支",
+      "roles": [
+        {
+          "hex": "#EDF4F8",
+          "role": "编码器"
+        },
+        {
+          "hex": "#FEF3E3",
+          "role": "解码器"
+        },
+        {
+          "hex": "#DCE2EC",
+          "role": "注意力展开区"
+        },
+        {
+          "hex": "#C9E4E7",
+          "role": "约束提示"
+        },
+        {
+          "hex": "#47B1AE",
+          "role": "全局注意力"
+        },
+        {
+          "hex": "#6699FF",
+          "role": "稀疏注意力"
+        },
+        {
+          "hex": "#C2DEB4",
+          "role": "SwiGLU 层"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 26.635
+        },
+        {
+          "hex": "#EDF4F8",
+          "pct": 24.19
+        },
+        {
+          "hex": "#FEF3E3",
+          "pct": 15.273
+        },
+        {
+          "hex": "#DCE2EC",
+          "pct": 5.678
+        },
+        {
+          "hex": "#C9E4E7",
+          "pct": 4.254
+        },
+        {
+          "hex": "#E9E9E9",
+          "pct": 3.781
+        },
+        {
+          "hex": "#E4D7BC",
+          "pct": 2.21
+        },
+        {
+          "hex": "#DAE2F3",
+          "pct": 1.544
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 1.383
+        },
+        {
+          "hex": "#919191",
+          "pct": 1.353
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The pipeline of the proposed CaDA for VRPs.",
+    "page_link": "index.html#cada",
+    "copyright": "© 2025 Han Li, Fei Liu, Zhi Zheng, Yu Zhang, Zhenkun Wang"
+  },
+  {
+    "id": "cake-cache",
+    "name": "Workflow of long-context LLM inference with prefix caching.",
+    "title": "Compute or Load KV Cache? Why Not Both?",
+    "year": 2025,
+    "authors": "Shuowei Jin, Xueshen Liu, Qingzhao Zhang, Zhuoqing Mao",
+    "edition": "ICML 2025 · PMLR 267, pp. 28031–28043",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/jin25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jin25d/jin25d.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从上到下检查显存、主存和磁盘。向右读命中路径，向下读未命中路径。左列给出论文示例服务器的带宽和容量。",
+    "function": "展示长上下文推理如何逐级查找前缀缓存，蓝色区域标出 Cake 参与的加载和重算阶段。",
+    "transfer": "将每一级介质的参数与判断框放在同一行。用一块底色标出算法实际干预的两个出口。",
+    "keywords": [
+      "Cake",
+      "KV 缓存",
+      "前缀缓存",
+      "推理加速",
+      "分层存储"
+    ],
+    "changes": "重建 PROMPT 边框与光标，放宽三处菱形判断框。使用实心连接箭头替代原图的空心箭头，保留所有分支和带宽单位。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 52,
+      "texts": 28,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cake-cache/thumb.png",
+      "reference": "figures/cake-cache/reference.png",
+      "ppt": "figures/cake-cache/ppt.png",
+      "drawing": "figures/cake-cache/drawio.png",
+      "pptx": "figures/cake-cache/cake-cache.pptx",
+      "drawio": "figures/cake-cache/cake-cache.drawio"
+    },
+    "palette": {
+      "name": "紫、橙、绿依次表示显存、主存和磁盘，浅蓝标记 Cake 的工作范围",
+      "roles": [
+        {
+          "hex": "#CED7DD",
+          "role": "提示输入"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "显存"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "主存"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "磁盘"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "Cake 加载阶段"
+        },
+        {
+          "hex": "#000000",
+          "role": "决策与路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 79.264
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 5.673
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.268
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 1.682
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.682
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 1.496
+        },
+        {
+          "hex": "#CED7DD",
+          "pct": 0.74
+        },
+        {
+          "hex": "#262626",
+          "pct": 0.398
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.12
+        },
+        {
+          "hex": "#ABABAB",
+          "pct": 0.094
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of long-context LLM inference with prefix caching.",
+    "page_link": "index.html#cake-cache",
+    "copyright": "© 2025 Shuowei Jin, Xueshen Liu, Qingzhao Zhang, Zhuoqing Mao"
+  },
+  {
+    "id": "cascade-ranking",
+    "name": "A typical cascade ranking architecture, including four stages: Matching, Pre-ranking, Ranking, and Mix-ranking.",
+    "title": "Learning Cascade Ranking as One Network",
+    "year": 2025,
+    "authors": "Yunli Wang, Zhen Zhang, Zhiqiang Wang, Zixuan Yang, Yu Li, Jian Yang, Shiyang Wen, Peng Jiang, Kun Gai",
+    "edition": "ICML 2025 · PMLR 267, pp. 65828–65844",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/wang25fc.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wang25fc/wang25fc.pdf",
+    "page": 1,
+    "section": "PDF p. 1, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "每列的圆点代表候选，虚线框内是进入下一步的选择。最后一列保留两个红点和一个蓝点。",
+    "function": "用逐级缩小的候选集合解释匹配、预排序、排序和混合排序。",
+    "transfer": "红点指示真实目标。示意点数与上方标出的候选规模含义不同。",
+    "keywords": [
+      "级联排序",
+      "候选筛选",
+      "匹配",
+      "混合排序"
+    ],
+    "changes": "从论文页移除混入的作者行，恢复四个选择框、阶段弧线和规模上标。外侧两条边界用直箭头表示。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 208,
+      "texts": 18,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cascade-ranking/thumb.png",
+      "reference": "figures/cascade-ranking/reference.png",
+      "ppt": "figures/cascade-ranking/ppt.png",
+      "drawing": "figures/cascade-ranking/drawio.png",
+      "pptx": "figures/cascade-ranking/cascade-ranking.pptx",
+      "drawio": "figures/cascade-ranking/cascade-ranking.drawio"
+    },
+    "palette": {
+      "name": "灰色表示初始集合，浅紫、绿色与蓝色区分排序阶段，红色标出目标",
+      "roles": [
+        {
+          "hex": "#BFBFBF",
+          "role": "初始候选"
+        },
+        {
+          "hex": "#A3A3CC",
+          "role": "匹配"
+        },
+        {
+          "hex": "#56AC86",
+          "role": "预排序"
+        },
+        {
+          "hex": "#3BA2D1",
+          "role": "排序与混排"
+        },
+        {
+          "hex": "#FF3333",
+          "role": "真实目标"
+        },
+        {
+          "hex": "#FF2500",
+          "role": "红色标记"
+        },
+        {
+          "hex": "#FF4012",
+          "role": "预排序中的红色标记"
+        },
+        {
+          "hex": "#000000",
+          "role": "指示与文字"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.928
+        },
+        {
+          "hex": "#A3A3CC",
+          "pct": 1.869
+        },
+        {
+          "hex": "#BFBFBF",
+          "pct": 1.045
+        },
+        {
+          "hex": "#56AC86",
+          "pct": 0.967
+        },
+        {
+          "hex": "#3BA2D1",
+          "pct": 0.662
+        },
+        {
+          "hex": "#FF3333",
+          "pct": 0.541
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.366
+        },
+        {
+          "hex": "#FF2500",
+          "pct": 0.183
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.114
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.101
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A typical cascade ranking architecture, including four stages: Matching, Pre-ranking, Ranking, and Mix-ranking.",
+    "page_link": "index.html#cascade-ranking",
+    "copyright": "© 2025 Yunli Wang, Zhen Zhang, Zhiqiang Wang, Zixuan Yang, Yu Li, Jian Yang, Shiyang Wen, Peng Jiang, Kun Gai"
+  },
+  {
+    "id": "cca-attention",
+    "name": "Illustration of CCA-Attention, which includes two components: 1) Globality-aware pooling module encapsulates the input tokens X into core tokens C according to the importance (Eqn. (2)).",
+    "title": "Core Context Aware Transformers for Long Context Language Modeling",
+    "year": 2025,
+    "authors": "Yaofo Chen, Zeng You, Shuhai Zhang, Haokun Li, Yirui Li, Yaowei Wang, Mingkui Tan",
+    "edition": "ICML 2025 · PMLR 267, pp. 9691–9710",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/chen25cg.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25cg/chen25cg.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "左侧按分组和滑窗展示两路信息的可微融合。右侧展开全局汇聚与局部窗口中的查询、键和值，四条支路在输出端汇合。",
+    "function": "说明 CCA-Attention 如何同时保留全局代表词元和局部上下文。",
+    "transfer": "修改分组和窗口大小时，逐项核对矩阵维度、掩码位置和融合式中的转置。",
+    "keywords": [
+      "CCA-Attention",
+      "全局汇聚",
+      "滑动窗口"
+    ],
+    "changes": "从印刷页补回输入序列和全局分区，修正标题在公式编号处的截断。重绘矩阵、窗口、括号与融合式，左侧用灰色箭头连接。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 434,
+      "texts": 135,
+      "drawio_edges": 22,
+      "ppt_attached": 22,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cca-attention/thumb.png",
+      "reference": "figures/cca-attention/reference.png",
+      "ppt": "figures/cca-attention/ppt.png",
+      "drawing": "figures/cca-attention/drawio.png",
+      "pptx": "figures/cca-attention/cca-attention.pptx",
+      "drawio": "figures/cca-attention/cca-attention.drawio"
+    },
+    "palette": {
+      "name": "绿色为全局汇聚，浅橙为局部窗口，粉紫为融合结果，蓝色为词元和映射矩阵",
+      "roles": [
+        {
+          "hex": "#EFF9EB",
+          "role": "全局汇聚"
+        },
+        {
+          "hex": "#FDF5EF",
+          "role": "局部窗口"
+        },
+        {
+          "hex": "#FAEEF9",
+          "role": "可微融合"
+        },
+        {
+          "hex": "#5F96D2",
+          "role": "输入序列"
+        },
+        {
+          "hex": "#C1E4F5",
+          "role": "特征矩阵"
+        },
+        {
+          "hex": "#B4E4A1",
+          "role": "全局位置"
+        },
+        {
+          "hex": "#F6C5AC",
+          "role": "局部位置"
+        },
+        {
+          "hex": "#F1CFED",
+          "role": "融合输出"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 31.649
+        },
+        {
+          "hex": "#EFF9EB",
+          "pct": 22.499
+        },
+        {
+          "hex": "#FDF5EF",
+          "pct": 19.747
+        },
+        {
+          "hex": "#FAEEF9",
+          "pct": 8.653
+        },
+        {
+          "hex": "#C1E4F5",
+          "pct": 3.909
+        },
+        {
+          "hex": "#5F96D2",
+          "pct": 1.807
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 1.358
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.328
+        },
+        {
+          "hex": "#C00000",
+          "pct": 0.484
+        },
+        {
+          "hex": "#F6C5AC",
+          "pct": 0.434
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of CCA-Attention, which includes two components: 1) Globality-aware pooling module encapsulates the input tokens X into core tokens C according to the importance (Eqn. (2)).",
+    "page_link": "index.html#cca-attention",
+    "copyright": "© 2025 Yaofo Chen, Zeng You, Shuhai Zhang, Haokun Li, Yirui Li, Yaowei Wang, Mingkui Tan"
+  },
+  {
+    "id": "cfpt",
+    "name": "Overview of the proposed CFPT architecture.",
+    "title": "CFPT: Empowering Time Series Forecasting through Cross-Frequency Interaction and Periodic-Aware Timestamp Modeling",
+    "year": 2025,
+    "authors": "Feifei Kou, Jiahao Wang, Lei Shi, Yuhan Yao, Yawen Li, Suguo Zhu, Zhongbao Zhang, Junping Du",
+    "edition": "ICML 2025 · PMLR 267, pp. 31634–31647",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/kou25b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kou25b/kou25b.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "中部是预测主流程。上部展开高低频交互和实虚部重建，下部展开周期切片、二维重排和卷积。两路结果加权后进入逆归一化。",
+    "function": "展示 CFPT 如何结合历史序列的频率信息与未来时间戳的周期信息。",
+    "transfer": "保留四个系数、周期内和周期间箭头，以及卷积窗口与小时表的相对位置。",
+    "keywords": [
+      "CFPT",
+      "时间序列",
+      "跨频率交互",
+      "周期建模"
+    ],
+    "changes": "重裁恢复上沿，竖排模块改横排，加深时间关系标签。把卷积标签移到覆盖窗口右侧。两端曲线依原图形态重建，仅作示意。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 336,
+      "texts": 98,
+      "drawio_edges": 77,
+      "ppt_attached": 77,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cfpt/thumb.png",
+      "reference": "figures/cfpt/reference.png",
+      "ppt": "figures/cfpt/ppt.png",
+      "drawing": "figures/cfpt/drawio.png",
+      "pptx": "figures/cfpt/cfpt.pptx",
+      "drawio": "figures/cfpt/cfpt.drawio"
+    },
+    "palette": {
+      "name": "浅蓝为频率分支，浅绿为时间分支，淡紫为傅里叶变换，黄、橙、粉区分线性层、层归一化与激活层",
+      "roles": [
+        {
+          "hex": "#DBEDF3",
+          "role": "跨频率交互区"
+        },
+        {
+          "hex": "#EBF0DF",
+          "role": "周期建模区"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "线性层"
+        },
+        {
+          "hex": "#F1DCDA",
+          "role": "激活层"
+        },
+        {
+          "hex": "#F8C499",
+          "role": "层归一化"
+        },
+        {
+          "hex": "#FDE499",
+          "role": "交互系数"
+        },
+        {
+          "hex": "#DDD5E4",
+          "role": "频域变换"
+        },
+        {
+          "hex": "#006FC0",
+          "role": "时间戳与主流程标题"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 28.79
+        },
+        {
+          "hex": "#DBEDF3",
+          "pct": 22.014
+        },
+        {
+          "hex": "#EBF0DF",
+          "pct": 19.208
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 10.065
+        },
+        {
+          "hex": "#000000",
+          "pct": 5.225
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 1.898
+        },
+        {
+          "hex": "#F1DCDA",
+          "pct": 0.926
+        },
+        {
+          "hex": "#F8C499",
+          "pct": 0.851
+        },
+        {
+          "hex": "#DFDFDF",
+          "pct": 0.583
+        },
+        {
+          "hex": "#DDD5E4",
+          "pct": 0.436
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed CFPT architecture.",
+    "page_link": "index.html#cfpt",
+    "copyright": "© 2025 Feifei Kou, Jiahao Wang, Lei Shi, Yuhan Yao, Yawen Li, Suguo Zhu, Zhongbao Zhang, Junping Du"
+  },
+  {
+    "id": "chained-tuning",
+    "name": "Chained Fine-Tuning.",
+    "title": "On-the-Fly Adaptive Distillation of Transformer to Dual-State Linear Attention for Long-Context LLM Serving",
+    "year": 2025,
+    "authors": "Yeonju Ro, Zhenyu Zhang, Souvik Kundu, Zhangyang Wang, Aditya Akella",
+    "edition": "ICML 2025 · PMLR 267, pp. 51770–51786",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/ro25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/ro25a/ro25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "横向读五个阶段，纵向保持原层序。图中四个可见层依次按 2.6、2.8、4.0、6.5 的顺序转换。",
+    "function": "展示如何按敏感度从低到高逐层替换注意力模块。每一步只训练当前层，后续阶段沿用之前的替换结果。",
+    "transfer": "用同一行追踪某一层从冻结、训练到替换完成的变化。省略号保留未展示的层与中间阶段。",
+    "keywords": [
+      "链式微调",
+      "DSLA",
+      "线性注意力",
+      "敏感度",
+      "分层训练"
+    ],
+    "changes": "用可编辑多边形单独绘制火焰和雪花，恢复两个英文短语内的空格。将渐变简化为纯色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 61,
+      "texts": 14,
+      "drawio_edges": 1,
+      "ppt_attached": 1,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/chained-tuning/thumb.png",
+      "reference": "figures/chained-tuning/reference.png",
+      "ppt": "figures/chained-tuning/ppt.png",
+      "drawing": "figures/chained-tuning/drawio.png",
+      "pptx": "figures/chained-tuning/chained-tuning.pptx",
+      "drawio": "figures/chained-tuning/chained-tuning.drawio"
+    },
+    "palette": {
+      "name": "蓝白表示原始层，浅绿表示已替换层，橙色火焰表示当前训练层，青色雪花表示冻结层",
+      "roles": [
+        {
+          "hex": "#DCE9FC",
+          "role": "阶段背景"
+        },
+        {
+          "hex": "#F7FAFE",
+          "role": "待转换层"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "已转换层"
+        },
+        {
+          "hex": "#69E9FF",
+          "role": "冻结标记"
+        },
+        {
+          "hex": "#F6620C",
+          "role": "训练标记"
+        },
+        {
+          "hex": "#FBE100",
+          "role": "火焰中心"
+        },
+        {
+          "hex": "#000000",
+          "role": "灵敏度和方向"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 45.553
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 4.977
+        },
+        {
+          "hex": "#FCFDFE",
+          "pct": 1.665
+        },
+        {
+          "hex": "#DCE9FC",
+          "pct": 1.633
+        },
+        {
+          "hex": "#FDFEFE",
+          "pct": 1.499
+        },
+        {
+          "hex": "#DBE8FC",
+          "pct": 0.944
+        },
+        {
+          "hex": "#DDEAFC",
+          "pct": 0.922
+        },
+        {
+          "hex": "#F7FAFE",
+          "pct": 0.849
+        },
+        {
+          "hex": "#F9FBFE",
+          "pct": 0.839
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.82
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Chained Fine-Tuning.",
+    "page_link": "index.html#chained-tuning",
+    "copyright": "© 2025 Yeonju Ro, Zhenyu Zhang, Souvik Kundu, Zhangyang Wang, Aditya Akella"
+  },
+  {
+    "id": "channel-norm",
+    "name": "Overall framework of CN/ACN/PCN.",
+    "title": "Channel Normalization for Time Series Channel Identification",
+    "year": 2025,
+    "authors": "Seunghan Lee, Taeyoung Park, Kibok Lee",
+    "edition": "ICML 2025 · PMLR 267, pp. 33655–33687",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/lee25ad.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lee25ad/lee25ad.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "左侧按通道缩放和平移。中部显示全局和局部参数、五个原型及两种相似度加权。右表比较通道识别、数据依赖和通道数变化。",
+    "function": "比较通道归一化、按输入调整参数和按原型分配参数三种机制。",
+    "transfer": "改变输入通道时核对三种通道颜色与左侧坐标。三角形表示能识别通道簇。",
+    "keywords": [
+      "CN",
+      "ACN",
+      "PCN",
+      "通道归一化"
+    ],
+    "changes": "重新裁切页眉，恢复归一化公式、张量与原型。用可编辑色面近似深度方向的明暗变化。右表说明机制属性，整表保留。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 622,
+      "texts": 52,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/channel-norm/thumb.png",
+      "reference": "figures/channel-norm/reference.png",
+      "ppt": "figures/channel-norm/ppt.png",
+      "drawing": "figures/channel-norm/drawio.png",
+      "pptx": "figures/channel-norm/channel-norm.pptx",
+      "drawio": "figures/channel-norm/channel-norm.drawio"
+    },
+    "palette": {
+      "name": "灰色为 IN 和 LN，浅黄为 CN，粉色为 ACN，杏色为 PCN，红绿蓝区分通道，棕色标识两种相似度",
+      "roles": [
+        {
+          "hex": "#FEE8E9",
+          "role": "ACN"
+        },
+        {
+          "hex": "#FDEBD9",
+          "role": "PCN"
+        },
+        {
+          "hex": "#EEEEEE",
+          "role": "IN 与 LN"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "CN"
+        },
+        {
+          "hex": "#CC0000",
+          "role": "第一通道与表中肯定标记"
+        },
+        {
+          "hex": "#6AA84F",
+          "role": "第二通道"
+        },
+        {
+          "hex": "#70A7DC",
+          "role": "第三通道"
+        },
+        {
+          "hex": "#B45F06",
+          "role": "相似性标记"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 49.029
+        },
+        {
+          "hex": "#FEE8E9",
+          "pct": 11.527
+        },
+        {
+          "hex": "#FDEBD9",
+          "pct": 9.156
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 4.163
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.852
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 2.71
+        },
+        {
+          "hex": "#CC0000",
+          "pct": 0.935
+        },
+        {
+          "hex": "#70A7DC",
+          "pct": 0.9
+        },
+        {
+          "hex": "#B45F06",
+          "pct": 0.592
+        },
+        {
+          "hex": "#6AA84F",
+          "pct": 0.574
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall framework of CN/ACN/PCN.",
+    "page_link": "index.html#channel-norm",
+    "copyright": "© 2025 Seunghan Lee, Taeyoung Park, Kibok Lee"
+  },
+  {
+    "id": "chunkflow",
+    "name": "Overall Workflow in ChunkFlow",
+    "title": "Efficient Long Context Fine-tuning with Chunk Flow",
+    "year": 2025,
+    "authors": "Xiulong Yuan, Hongtao Xu, Wenting Shen, Ang Wang, Xiafei Qiu, Jie Zhang, Yuqiong Liu, Bowen Yu, Junyang Lin, Mingzhen Li, Weile Jia, Yong Li, Wei Lin",
+    "edition": "ICML 2025 · PMLR 267, pp. 73732–73742",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/yuan25m.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/yuan25m/yuan25m.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "左侧从批次抽样到训练执行后返回迭代，右侧展示分块算法、分块大小与调度顺序。",
+    "function": "展示 ChunkFlow 如何将长短不同的序列分块并安排训练计算。",
+    "transfer": "下方矩形表示前向和反向任务的先后次序，最后一行短块保留实际宽度。",
+    "keywords": [
+      "ChunkFlow",
+      "长上下文",
+      "分块调度",
+      "微调"
+    ],
+    "changes": "重建迭代回路、块宽标尺、逐行分割及底部执行条带。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 125,
+      "texts": 15,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/chunkflow/thumb.png",
+      "reference": "figures/chunkflow/reference.png",
+      "ppt": "figures/chunkflow/ppt.png",
+      "drawing": "figures/chunkflow/drawio.png",
+      "pptx": "figures/chunkflow/chunkflow.pptx",
+      "drawio": "figures/chunkflow/chunkflow.drawio"
+    },
+    "palette": {
+      "name": "灰色为短序列，浅橙为长序列，蓝色为前向，绿色为反向",
+      "roles": [
+        {
+          "hex": "#D0CDCD",
+          "role": "输入序列"
+        },
+        {
+          "hex": "#FBE5D6",
+          "role": "长序列及其分块"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "短序列分块"
+        },
+        {
+          "hex": "#4471C4",
+          "role": "前向计算"
+        },
+        {
+          "hex": "#70AD47",
+          "role": "反向计算"
+        },
+        {
+          "hex": "#000000",
+          "role": "迭代与边框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 87.442
+        },
+        {
+          "hex": "#FBE5D6",
+          "pct": 2.26
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 1.105
+        },
+        {
+          "hex": "#D0CDCD",
+          "pct": 0.973
+        },
+        {
+          "hex": "#4471C4",
+          "pct": 0.784
+        },
+        {
+          "hex": "#70AD47",
+          "pct": 0.638
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.398
+        },
+        {
+          "hex": "#1D1D1D",
+          "pct": 0.116
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.114
+        },
+        {
+          "hex": "#B8A89D",
+          "pct": 0.104
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall Workflow in ChunkFlow",
+    "page_link": "index.html#chunkflow",
+    "copyright": "© 2025 Xiulong Yuan, Hongtao Xu, Wenting Shen, Ang Wang, Xiafei Qiu, Jie Zhang, Yuqiong Liu, Bowen Yu, Junyang Lin, Mingzhen Li, Weile Jia, Yong Li, Wei Lin"
+  },
+  {
+    "id": "classical-rewards",
+    "name": "An abstract model of the classical reward learning pipeline.",
+    "title": "The Perils of Optimizing Learned Reward Functions: Low Training Error Does Not Guarantee Low Regret",
+    "year": 2025,
+    "authors": "Lukas Fluri, Leon Lang, Alessandro Abate, Patrick Forré, David Krueger, Joar Max Viktor Skalse",
+    "edition": "ICML 2025 · PMLR 267, pp. 17306–17377",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/fluri25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/fluri25a/fluri25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "算法机制图",
+    "layout": "左边学习奖励模型，右边利用该模型优化策略。下方用条件 ❶ 能否推出 ❸ 说明数据分布的安全性。",
+    "function": "区分奖励模型的期望误差、策略的最优性条件和低遗憾要求。",
+    "transfer": "期望误差用非严格上界，遗憾用严格上界。调整目标函数时保留策略变量、估计量的帽号和上下标。",
+    "keywords": [
+      "奖励学习",
+      "策略优化",
+      "遗憾",
+      "安全数据分布"
+    ],
+    "changes": "补齐原页图注，重建编号、条件框与箭头。Data Space 分两行横排，齿轮用可编辑轮廓简化。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 79,
+      "texts": 37,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/classical-rewards/thumb.png",
+      "reference": "figures/classical-rewards/reference.png",
+      "ppt": "figures/classical-rewards/ppt.png",
+      "drawing": "figures/classical-rewards/drawio.png",
+      "pptx": "figures/classical-rewards/classical-rewards.pptx",
+      "drawio": "figures/classical-rewards/classical-rewards.drawio"
+    },
+    "palette": {
+      "name": "浅灰表示学习流程，深灰表示两个模块，绿色标出安全分布与蕴含条件",
+      "roles": [
+        {
+          "hex": "#F3F3F3",
+          "role": "学习流程"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "学习与优化模块"
+        },
+        {
+          "hex": "#38761D",
+          "role": "安全数据分布及蕴含关系"
+        },
+        {
+          "hex": "#000000",
+          "role": "条件、公式和连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 77.117
+        },
+        {
+          "hex": "#F3F3F3",
+          "pct": 8.42
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 3.314
+        },
+        {
+          "hex": "#38761D",
+          "pct": 1.306
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.136
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.403
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.277
+        },
+        {
+          "hex": "#B7B7B7",
+          "pct": 0.244
+        },
+        {
+          "hex": "#F2F6F0",
+          "pct": 0.21
+        },
+        {
+          "hex": "#CDCDCD",
+          "pct": 0.186
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "An abstract model of the classical reward learning pipeline.",
+    "page_link": "index.html#classical-rewards",
+    "copyright": "© 2025 Lukas Fluri, Leon Lang, Alessandro Abate, Patrick Forré, David Krueger, Joar Max Viktor Skalse"
+  },
+  {
+    "id": "clip-score",
+    "name": "Score function architecture.",
+    "title": "Preference Adaptive and Sequential Text-to-Image Generation",
+    "year": 2025,
+    "authors": "Ofir Nabati, Guy Tennenholtz, Chihwei Hsu, Moonkyung Ryu, Deepak Ramachandran, Yinlam Chow, Xiang Li, Craig Boutilier",
+    "edition": "ICML 2025 · PMLR 267, pp. 45362–45394",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/nabati25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nabati25a/nabati25a.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "底部为输入，中间为编码器、前馈网络和 K 个嵌入，顶部显示第 k 对嵌入的评分。",
+    "function": "说明两个 CLIP 分支如何对同一用户类型的图像和提示词嵌入求内积。",
+    "transfer": "保留大写 K 与小写 k 的区别，点积两侧的索引指向同一用户类型。",
+    "keywords": [
+      "CLIP",
+      "个性化",
+      "评分函数",
+      "点积"
+    ],
+    "changes": "分开两组向量、索引、花括号和评分公式，调整参数间距。保留原图的三根箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 64,
+      "texts": 42,
+      "drawio_edges": 3,
+      "ppt_attached": 3,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/clip-score/thumb.png",
+      "reference": "figures/clip-score/reference.png",
+      "ppt": "figures/clip-score/ppt.png",
+      "drawing": "figures/clip-score/drawio.png",
+      "pptx": "figures/clip-score/clip-score.pptx",
+      "drawio": "figures/clip-score/clip-score.drawio"
+    },
+    "palette": {
+      "name": "浅蓝和浅绿区分图像与提示词，杏色标记点积",
+      "roles": [
+        {
+          "hex": "#D9E7FB",
+          "role": "图像分支"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "提示词分支"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "点积"
+        },
+        {
+          "hex": "#D69A00",
+          "role": "点积边框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.973
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 10.725
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 10.682
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.284
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 0.998
+        },
+        {
+          "hex": "#D69A00",
+          "pct": 0.115
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.09
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.066
+        },
+        {
+          "hex": "#969696",
+          "pct": 0.058
+        },
+        {
+          "hex": "#1D1D1D",
+          "pct": 0.052
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Score function architecture.",
+    "page_link": "index.html#clip-score",
+    "copyright": "© 2025 Ofir Nabati, Guy Tennenholtz, Chihwei Hsu, Moonkyung Ryu, Deepak Ramachandran, Yinlam Chow, Xiang Li, Craig Boutilier"
+  },
+  {
+    "id": "cluster-loops",
+    "name": "Illustration of the overall algorithm pipeline outlined in Algorithm 1.",
+    "title": "Provably Improving Generalization of Few-shot models with Synthetic Data",
+    "year": 2025,
+    "authors": "Lan-Cuong Nguyen, Quan Nguyen-Tri, Bang Tran Khanh, Dung D. Le, Long Tran-Thanh, Khoat Than",
+    "edition": "ICML 2025 · PMLR 267, pp. 46178–46195",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/nguyen25h.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nguyen25h/nguyen25h.pdf",
+    "page": 7,
+    "section": "PDF p. 7, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "生成器读取由类别构造的提示，真实与合成图像进入聚类。分类器的预测和簇归属一起进入损失。",
+    "function": "说明如何用真实图像的类别生成合成样本，再按聚类结果约束分类预测。",
+    "transfer": "移动聚类图时保留上方直通损失的分支，检查七组距离标记和两类训练状态。",
+    "keywords": [
+      "合成数据",
+      "少样本学习",
+      "聚类",
+      "LoRA"
+    ],
+    "changes": "重建样本、分区虚线、七组向两侧的距离箭头和训练状态图例。火焰与雪花改用原生几何轮廓。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 121,
+      "texts": 22,
+      "drawio_edges": 29,
+      "ppt_attached": 29,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cluster-loops/thumb.png",
+      "reference": "figures/cluster-loops/reference.png",
+      "ppt": "figures/cluster-loops/ppt.png",
+      "drawing": "figures/cluster-loops/drawio.png",
+      "pptx": "figures/cluster-loops/cluster-loops.pptx",
+      "drawio": "figures/cluster-loops/cluster-loops.drawio"
+    },
+    "palette": {
+      "name": "绿色为真实样本，浅黄为合成样本，浅蓝为冻结的生成器与分类器，浅橙为可训练适配器",
+      "roles": [
+        {
+          "hex": "#FFFCF3",
+          "role": "合成图像样本池"
+        },
+        {
+          "hex": "#D5E8D4",
+          "role": "真实样本"
+        },
+        {
+          "hex": "#FFF2CD",
+          "role": "合成样本"
+        },
+        {
+          "hex": "#D9E8FB",
+          "role": "冻结网络"
+        },
+        {
+          "hex": "#FFE6CD",
+          "role": "可学习的 LoRA"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 44.285
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 9.569
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 2.234
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 1.374
+        },
+        {
+          "hex": "#FFFCF3",
+          "pct": 1.368
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.836
+        },
+        {
+          "hex": "#F5FAF6",
+          "pct": 0.616
+        },
+        {
+          "hex": "#FAFAFA",
+          "pct": 0.527
+        },
+        {
+          "hex": "#D9E8FB",
+          "pct": 0.52
+        },
+        {
+          "hex": "#FFFEFF",
+          "pct": 0.355
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the overall algorithm pipeline outlined in Algorithm 1.",
+    "page_link": "index.html#cluster-loops",
+    "copyright": "© 2025 Lan-Cuong Nguyen, Quan Nguyen-Tri, Bang Tran Khanh, Dung D. Le, Long Tran-Thanh, Khoat Than"
+  },
+  {
+    "id": "cognate",
+    "name": "A comparative overview of the enhanced cost model design in COGNATE (b) alongside WACO’s cost model design (a), highlighting key differences.",
+    "title": "COGNATE: Acceleration of Sparse Tensor Programs on Emerging Hardware using Transfer Learning",
+    "year": 2025,
+    "authors": "Chamika Sudusinghe, Gerasimos Gerogiannis, Damitha Lenadora, Charles Block, Josep Torrellas, Charith Mendis",
+    "edition": "ICML 2025 · PMLR 267, pp. 57231–57248",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/sudusinghe25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/sudusinghe25a/sudusinghe25a.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧是原成本模型，右侧分开配置映射、潜在编码、输入特征和预测四部分。",
+    "function": "比较 WACO 与 COGNATE 如何将程序配置和稀疏矩阵转换为预测运行代价的特征。",
+    "transfer": "修改特征字段时保留三格的次序，注意浅色外框彼此重叠，虚线与实线分别保留。",
+    "keywords": [
+      "COGNATE",
+      "WACO",
+      "成本模型",
+      "稀疏矩阵"
+    ],
+    "changes": "去除混入的小节标题，恢复三格文字、四个阶段编号和分区边界。用独立描边重现底色交叠处，保留 Homogenous 和 Heterogenous 的印刷拼写。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 379,
+      "texts": 35,
+      "drawio_edges": 106,
+      "ppt_attached": 106,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cognate/thumb.png",
+      "reference": "figures/cognate/reference.png",
+      "ppt": "figures/cognate/ppt.png",
+      "drawing": "figures/cognate/drawio.png",
+      "pptx": "figures/cognate/cognate.pptx",
+      "drawio": "figures/cognate/cognate.drawio"
+    },
+    "palette": {
+      "name": "橙色表示配置映射，紫色表示编码，绿色表示特征提取，蓝色表示预测",
+      "roles": [
+        {
+          "hex": "#BCF2CF",
+          "role": "配置编码区"
+        },
+        {
+          "hex": "#CC6600",
+          "role": "配置映射器"
+        },
+        {
+          "hex": "#6600CC",
+          "role": "潜在编码器"
+        },
+        {
+          "hex": "#CC99FF",
+          "role": "自编码器"
+        },
+        {
+          "hex": "#B98B00",
+          "role": "程序嵌入器"
+        },
+        {
+          "hex": "#60A4FD",
+          "role": "预测器"
+        },
+        {
+          "hex": "#A7C797",
+          "role": "稀疏卷积区"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 28.909
+        },
+        {
+          "hex": "#BCF2CF",
+          "pct": 8.282
+        },
+        {
+          "hex": "#F5FFF5",
+          "pct": 8.103
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.998
+        },
+        {
+          "hex": "#CC6600",
+          "pct": 4.764
+        },
+        {
+          "hex": "#6600CC",
+          "pct": 4.338
+        },
+        {
+          "hex": "#F9F2E5",
+          "pct": 3.66
+        },
+        {
+          "hex": "#CC99FF",
+          "pct": 3.204
+        },
+        {
+          "hex": "#A7C797",
+          "pct": 3.042
+        },
+        {
+          "hex": "#F5FFFF",
+          "pct": 2.866
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A comparative overview of the enhanced cost model design in COGNATE (b) alongside WACO’s cost model design (a), highlighting key differences.",
+    "page_link": "index.html#cognate",
+    "copyright": "© 2025 Chamika Sudusinghe, Gerasimos Gerogiannis, Damitha Lenadora, Charles Block, Josep Torrellas, Charith Mendis"
+  },
+  {
+    "id": "concept-erasure",
+    "name": "Comparing concept erasure with per-step losses, our minimalist approach guides the model using only the final generation output.",
+    "title": "Minimalist Concept Erasure in Generative Models",
+    "year": 2025,
+    "authors": "Yang Zhang, Er Jin, Yanfei Dong, Yixuan Wu, Philip Torr, Ashkan Khakzar, Johannes Stegmaier, Kenji Kawaguchi",
+    "edition": "ICML 2025 · PMLR 267, pp. 75192–75215",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhang25ai.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ai/zhang25ai.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 2",
+    "figure": "2",
+    "type": "算法机制图",
+    "layout": "上图有四个示例监督点，下图只从最终生成结果回传。每一行采样轨迹都区分训练前后。",
+    "function": "比较逐步监督与只在生成末端施加监督的概念擦除方法。",
+    "transfer": "保留监督目标的波浪号和新采样状态的帽号，勿把采样虚线当成梯度回传。",
+    "keywords": [
+      "概念擦除",
+      "生成模型",
+      "梯度回传",
+      "监督信号"
+    ],
+    "changes": "恢复四个局部和一个全程反传箭头，重建生成器、目标节点与图例，行标签改为横排。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 220,
+      "texts": 64,
+      "drawio_edges": 43,
+      "ppt_attached": 43,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/concept-erasure/thumb.png",
+      "reference": "figures/concept-erasure/reference.png",
+      "ppt": "figures/concept-erasure/ppt.png",
+      "drawing": "figures/concept-erasure/drawio.png",
+      "pptx": "figures/concept-erasure/concept-erasure.pptx",
+      "drawio": "figures/concept-erasure/concept-erasure.drawio"
+    },
+    "palette": {
+      "name": "绿色为生成器，红线为梯度，黄色为监督信号，蓝色为训练后采样",
+      "roles": [
+        {
+          "hex": "#D5E7D4",
+          "role": "生成模块"
+        },
+        {
+          "hex": "#666666",
+          "role": "训练轨迹与采样参照"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "训练后采样"
+        },
+        {
+          "hex": "#CC0000",
+          "role": "梯度回传"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "监督信号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 86.699
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 3.025
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.277
+        },
+        {
+          "hex": "#666666",
+          "pct": 1.003
+        },
+        {
+          "hex": "#81B366",
+          "pct": 0.793
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 0.305
+        },
+        {
+          "hex": "#CC0000",
+          "pct": 0.237
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.219
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 0.203
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.144
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Comparing concept erasure with per-step losses, our minimalist approach guides the model using only the final generation output.",
+    "page_link": "index.html#concept-erasure",
+    "copyright": "© 2025 Yang Zhang, Er Jin, Yanfei Dong, Yixuan Wu, Philip Torr, Ashkan Khakzar, Johannes Stegmaier, Kenji Kawaguchi"
+  },
+  {
+    "id": "cot-synthesis",
+    "name": "A diagram of the synthetic data generation pipeline.",
+    "title": "VersaPRM: Multi-Domain Process Reward Model via Synthetic Reasoning Data",
+    "year": 2025,
+    "authors": "Thomas Zeng, Shuibai Zhang, Shutong Wu, Christian Classen, Daewon Chae, Ethan Ewer, Minjae Lee, Heeju Kim, Wonjun Kang, Jackson Kunde, Ying Fan, Jungtaek Kim, Hyung Il Koo, Kannan Ramchandran, Dimitris Papailiopoulos, Kangwook Lee",
+    "edition": "ICML 2025 · PMLR 267, pp. 74197–74239",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zeng25h.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zeng25h/zeng25h.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "数据处理流程图",
+    "layout": "生成模型读取问题与指令，另一模型按步骤判断。正确分支保留答案，错误分支在第一个错误处截断。",
+    "function": "说明 VersaPRM 如何生成推理链并自动标注首个错误步骤。",
+    "transfer": "示例中故意保留错误陈述。更换例题时可分别修改步骤标签、正文、正误图标和模型名称。",
+    "keywords": [
+      "VersaPRM",
+      "自动标注",
+      "推理链",
+      "过程奖励模型"
+    ],
+    "changes": "重建两台模型、分区线和两组示例，对齐齿轮与折线，恢复下方分支截断位置。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 104,
+      "texts": 48,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cot-synthesis/thumb.png",
+      "reference": "figures/cot-synthesis/reference.png",
+      "ppt": "figures/cot-synthesis/ppt.png",
+      "drawing": "figures/cot-synthesis/drawio.png",
+      "pptx": "figures/cot-synthesis/cot-synthesis.pptx",
+      "drawio": "figures/cot-synthesis/cot-synthesis.drawio"
+    },
+    "palette": {
+      "name": "洋红表示指令，黄色表示问题，蓝色表示推理示例，灰色表示模型，绿勾和红叉表示正误",
+      "roles": [
+        {
+          "hex": "#D9D9D9",
+          "role": "语言模型"
+        },
+        {
+          "hex": "#009ADE",
+          "role": "推理步骤"
+        },
+        {
+          "hex": "#FF1F5B",
+          "role": "指令与错误类型"
+        },
+        {
+          "hex": "#FFC61E",
+          "role": "问题"
+        },
+        {
+          "hex": "#00FF00",
+          "role": "正确步骤"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "错误步骤"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字及连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 86.177
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 4.052
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.515
+        },
+        {
+          "hex": "#009ADE",
+          "pct": 1.199
+        },
+        {
+          "hex": "#FF1F5B",
+          "pct": 0.425
+        },
+        {
+          "hex": "#FFC61E",
+          "pct": 0.224
+        },
+        {
+          "hex": "#00FF00",
+          "pct": 0.129
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 0.082
+        },
+        {
+          "hex": "#F8F8F8",
+          "pct": 0.081
+        },
+        {
+          "hex": "#32AEE4",
+          "pct": 0.062
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A diagram of the synthetic data generation pipeline.",
+    "page_link": "index.html#cot-synthesis",
+    "copyright": "© 2025 Thomas Zeng, Shuibai Zhang, Shutong Wu, Christian Classen, Daewon Chae, Ethan Ewer, Minjae Lee, Heeju Kim, Wonjun Kang, Jackson Kunde, Ying Fan, Jungtaek Kim, Hyung Il Koo, Kannan Ramchandran, Dimitris Papailiopoulos, Kangwook Lee"
+  },
+  {
+    "id": "counterfactual-augmentation",
+    "name": "Diagram of the counterfactual augmentation pipeline",
+    "title": "VersaPRM: Multi-Domain Process Reward Model via Synthetic Reasoning Data",
+    "year": 2025,
+    "authors": "Thomas Zeng, Shuibai Zhang, Shutong Wu, Christian Classen, Daewon Chae, Ethan Ewer, Minjae Lee, Heeju Kim, Wonjun Kang, Jackson Kunde, Ying Fan, Jungtaek Kim, Hyung Il Koo, Kannan Ramchandran, Dimitris Papailiopoulos, Kangwook Lee",
+    "edition": "ICML 2025 · PMLR 267, pp. 74197–74239",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zeng25h.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zeng25h/zeng25h.pdf",
+    "page": 15,
+    "section": "PDF p. 15, Fig. 11",
+    "figure": "11",
+    "type": "数据处理流程图",
+    "layout": "两类错误先汇入指令。模型读取问题与原有推理步骤后给出错误步骤，用它替换第二步。",
+    "function": "说明如何在正确推理链中插入指定类型的错误，得到反事实样本。",
+    "transfer": "保留故意写错的算式 2+1=4 和对应红叉。正确示例中的第二步仍为 2+1=3。",
+    "keywords": [
+      "VersaPRM",
+      "反事实增强",
+      "过程奖励模型",
+      "推理步骤"
+    ],
+    "changes": "按原页重建左右两组汇合线和输出箭头。分开绘制齿轮、算式和对错标记。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 60,
+      "texts": 32,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/counterfactual-augmentation/thumb.png",
+      "reference": "figures/counterfactual-augmentation/reference.png",
+      "ppt": "figures/counterfactual-augmentation/ppt.png",
+      "drawing": "figures/counterfactual-augmentation/drawio.png",
+      "pptx": "figures/counterfactual-augmentation/counterfactual-augmentation.pptx",
+      "drawio": "figures/counterfactual-augmentation/counterfactual-augmentation.drawio"
+    },
+    "palette": {
+      "name": "洋红表示指令和错误类型，黄色表示问题，蓝色表示步骤，灰色表示模型，绿勾和红叉表示正误",
+      "roles": [
+        {
+          "hex": "#D9D9D9",
+          "role": "语言模型"
+        },
+        {
+          "hex": "#009ADE",
+          "role": "推理步骤"
+        },
+        {
+          "hex": "#FF1F5B",
+          "role": "指令与错误类型"
+        },
+        {
+          "hex": "#FFC61E",
+          "role": "问题"
+        },
+        {
+          "hex": "#00FF00",
+          "role": "正确步骤"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "错误步骤"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字及连线"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.36
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 4.219
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.616
+        },
+        {
+          "hex": "#009ADE",
+          "pct": 1.374
+        },
+        {
+          "hex": "#FF1F5B",
+          "pct": 1.241
+        },
+        {
+          "hex": "#FFC61E",
+          "pct": 0.461
+        },
+        {
+          "hex": "#00FF00",
+          "pct": 0.215
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.081
+        },
+        {
+          "hex": "#FF4B7B",
+          "pct": 0.053
+        },
+        {
+          "hex": "#FFB4C8",
+          "pct": 0.052
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Diagram of the counterfactual augmentation pipeline",
+    "page_link": "index.html#counterfactual-augmentation",
+    "copyright": "© 2025 Thomas Zeng, Shuibai Zhang, Shutong Wu, Christian Classen, Daewon Chae, Ethan Ewer, Minjae Lee, Heeju Kim, Wonjun Kang, Jackson Kunde, Ying Fan, Jungtaek Kim, Hyung Il Koo, Kannan Ramchandran, Dimitris Papailiopoulos, Kangwook Lee"
+  },
+  {
+    "id": "cursorcore",
+    "name": "Data processing pipeline.",
+    "title": "CursorCore: Assist Programming through Aligning Anything",
+    "year": 2025,
+    "authors": "Hao Jiang, Qi Liu, Rui Li, Shengyu Ye, Shijin Wang",
+    "edition": "ICML 2025 · PMLR 267, pp. 27586–27623",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/jiang25f.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jiang25f/jiang25f.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 4",
+    "figure": "4",
+    "type": "数据处理流程图",
+    "layout": "左边从第三个时间点拆分历史、当前代码和修改记录，中央分为判断与创建两条路径，右边展示输入和目标。",
+    "function": "展示 CursorCore 如何从编辑历史构造编程辅助样本，比较两组上下文下的判断和创建过程。",
+    "transfer": "区分代码中的异或和幂运算。保留增删符号、缩进以及实线和虚线圆框的差异。",
+    "keywords": [
+      "CursorCore",
+      "代码编辑",
+      "数据构造",
+      "编程辅助"
+    ],
+    "changes": "逐行恢复代码与编辑标记。统一函数签名和运算表达式内部颜色以便整段编辑，保留关键词、注释和增删标记的颜色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 199,
+      "texts": 110,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cursorcore/thumb.png",
+      "reference": "figures/cursorcore/reference.png",
+      "ppt": "figures/cursorcore/ppt.png",
+      "drawing": "figures/cursorcore/drawio.png",
+      "pptx": "figures/cursorcore/cursorcore.pptx",
+      "drawio": "figures/cursorcore/cursorcore.drawio"
+    },
+    "palette": {
+      "name": "灰色表示历史，蓝色表示输入及当前代码，浅绿为修改记录，黄底为答案，橙绿箭头区分判断和创建",
+      "roles": [
+        {
+          "hex": "#ECECEC",
+          "role": "编辑历史"
+        },
+        {
+          "hex": "#EBF5FF",
+          "role": "早期编辑"
+        },
+        {
+          "hex": "#99CCFF",
+          "role": "当前代码"
+        },
+        {
+          "hex": "#E1EFD9",
+          "role": "修改记录"
+        },
+        {
+          "hex": "#FFFF99",
+          "role": "输出答案"
+        },
+        {
+          "hex": "#5B9BD4",
+          "role": "处理方向"
+        },
+        {
+          "hex": "#FF9933",
+          "role": "判断路径"
+        },
+        {
+          "hex": "#92D050",
+          "role": "创建路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 67.265
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 8.632
+        },
+        {
+          "hex": "#E1EFD9",
+          "pct": 2.678
+        },
+        {
+          "hex": "#99CCFF",
+          "pct": 2.671
+        },
+        {
+          "hex": "#EBF5FF",
+          "pct": 2.657
+        },
+        {
+          "hex": "#FFFF99",
+          "pct": 2.113
+        },
+        {
+          "hex": "#DAE2F3",
+          "pct": 1.809
+        },
+        {
+          "hex": "#C5E1FF",
+          "pct": 1.278
+        },
+        {
+          "hex": "#6F2F9F",
+          "pct": 0.375
+        },
+        {
+          "hex": "#5B9BD4",
+          "pct": 0.363
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Data processing pipeline.",
+    "page_link": "index.html#cursorcore",
+    "copyright": "© 2025 Hao Jiang, Qi Liu, Rui Li, Shengyu Ye, Shijin Wang"
+  },
+  {
+    "id": "dama",
+    "name": "Overview of our model-aware preference optimization.",
+    "title": "DAMA: Data- and Model-aware Alignment of Multi-modal LLMs",
+    "year": 2025,
+    "authors": "Jinda Lu, Junkang Wu, Jinghan Li, Xiaojun Jia, Shuo Wang, Yifan Zhang, Junfeng Fang, Xiang Wang, Xiangnan He",
+    "edition": "ICML 2025 · PMLR 267, pp. 40726–40740",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/lu25m.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lu25m/lu25m.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "从左上角的回答对出发，沿顺时针箭头经过奖励建模、异常样本过滤和参数调整。图内蓝色区域保留中间六个样例，两侧虚线柱表示被过滤的样例。",
+    "function": "说明 DAMA 如何用偏好样本的奖励间距估计模型响应度，并调整偏好优化中的 β。",
+    "transfer": "把筛选规则放在模型更新之前，用颜色和箭头将筛除的样本和用于估计的样本分开。保留原图的 K 和 N-K 标记。",
+    "keywords": [
+      "DAMA",
+      "偏好优化",
+      "DPO",
+      "奖励建模",
+      "异常样本过滤"
+    ],
+    "changes": "重建三层卡片和可编辑的上下标。保留八根示意柱及中间的等高关系。曲线改为折线，重画状态与手势图标，正文改用无衬线体。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 100,
+      "texts": 36,
+      "drawio_edges": 9,
+      "ppt_attached": 9,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dama/thumb.png",
+      "reference": "figures/dama/reference.png",
+      "ppt": "figures/dama/ppt.png",
+      "drawing": "figures/dama/drawio.png",
+      "pptx": "figures/dama/dama.pptx",
+      "drawio": "figures/dama/dama.drawio"
+    },
+    "palette": {
+      "name": "浅橙表示训练策略，浅蓝表示固定参考策略，绿色表示奖励间距，蓝色和红色区分入选与筛除",
+      "roles": [
+        {
+          "hex": "#DAE2F3",
+          "role": "入选范围与响应度"
+        },
+        {
+          "hex": "#FAE4D5",
+          "role": "训练策略"
+        },
+        {
+          "hex": "#E1EFD9",
+          "role": "奖励间距"
+        },
+        {
+          "hex": "#333303",
+          "role": "阶段传递"
+        },
+        {
+          "hex": "#5EB9E2",
+          "role": "选中回答"
+        },
+        {
+          "hex": "#DD6C58",
+          "role": "拒绝回答"
+        },
+        {
+          "hex": "#EC7C30",
+          "role": "优化边框"
+        },
+        {
+          "hex": "#DEEBF7",
+          "role": "参考策略"
+        },
+        {
+          "hex": "#4471C4",
+          "role": "选中标记"
+        },
+        {
+          "hex": "#6FAC46",
+          "role": "间距轮廓"
+        },
+        {
+          "hex": "#C00000",
+          "role": "过滤标记"
+        },
+        {
+          "hex": "#000000",
+          "role": "正文与坐标轴"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FDFDFD",
+          "pct": 45.317
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 12.081
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 7.463
+        },
+        {
+          "hex": "#EFF6F2",
+          "pct": 5.765
+        },
+        {
+          "hex": "#FAE4D5",
+          "pct": 5.172
+        },
+        {
+          "hex": "#DAE2F3",
+          "pct": 4.955
+        },
+        {
+          "hex": "#E1EFD9",
+          "pct": 2.622
+        },
+        {
+          "hex": "#F1F6F3",
+          "pct": 2.1
+        },
+        {
+          "hex": "#DEEBF7",
+          "pct": 1.384
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.167
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of our model-aware preference optimization.",
+    "page_link": "index.html#dama",
+    "copyright": "© 2025 Jinda Lu, Junkang Wu, Jinghan Li, Xiaojun Jia, Shuo Wang, Yifan Zhang, Junfeng Fang, Xiang Wang, Xiangnan He"
+  },
+  {
+    "id": "decision-mixer",
+    "name": "The architecture of Decision Mixer.",
+    "title": "Decision Mixer: Integrating Long-term and Local Dependencies via Dynamic Token Selection for Decision-Making",
+    "year": 2025,
+    "authors": "Hongling Zheng, Li Shen, Yong Luo, Deheng Ye, Bo Du, Jialie Shen, Dacheng Tao",
+    "edition": "ICML 2025 · PMLR 267, pp. 78297–78314",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zheng25m.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zheng25m/zheng25m.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧展开堆叠层次。右侧训练分支使用路由器和超网络，采样分支使用辅助预测器。两条分支在选择处汇合。",
+    "function": "解释 Decision Mixer 在训练和采样阶段如何选择输入序列中的词元。",
+    "transfer": "编辑选择模块时检查两个开关、保留与丢弃标记以及输入输出层号。",
+    "keywords": [
+      "Decision Mixer",
+      "动态选择",
+      "超网络",
+      "路由器"
+    ],
+    "changes": "按出版页重裁并补全图注，拆开所有层号和序列下标。路由器的操作员用原生色块简绘。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 216,
+      "texts": 67,
+      "drawio_edges": 35,
+      "ppt_attached": 35,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/decision-mixer/thumb.png",
+      "reference": "figures/decision-mixer/reference.png",
+      "ppt": "figures/decision-mixer/ppt.png",
+      "drawing": "figures/decision-mixer/drawio.png",
+      "pptx": "figures/decision-mixer/decision-mixer.pptx",
+      "drawio": "figures/decision-mixer/decision-mixer.drawio"
+    },
+    "palette": {
+      "name": "蓝色为变换与混合模块，紫色为预测层，绿色为路由器，青色为超网络，杏黄为辅助预测器",
+      "roles": [
+        {
+          "hex": "#FFF8E4",
+          "role": "混合层放大区"
+        },
+        {
+          "hex": "#F6EFF9",
+          "role": "整体结构"
+        },
+        {
+          "hex": "#4471C4",
+          "role": "变换和混合模块"
+        },
+        {
+          "hex": "#A085B4",
+          "role": "线性预测器"
+        },
+        {
+          "hex": "#FFD966",
+          "role": "输入嵌入"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "输入输出序列"
+        },
+        {
+          "hex": "#77B8BA",
+          "role": "超网络"
+        },
+        {
+          "hex": "#F9D67D",
+          "role": "辅助预测器"
+        },
+        {
+          "hex": "#BDE294",
+          "role": "路由器"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.593
+        },
+        {
+          "hex": "#FFF8E4",
+          "pct": 29.503
+        },
+        {
+          "hex": "#F6EFF9",
+          "pct": 17.01
+        },
+        {
+          "hex": "#4471C4",
+          "pct": 9.114
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.806
+        },
+        {
+          "hex": "#A085B4",
+          "pct": 1.754
+        },
+        {
+          "hex": "#FFD966",
+          "pct": 1.734
+        },
+        {
+          "hex": "#F4B083",
+          "pct": 1.26
+        },
+        {
+          "hex": "#77B8BA",
+          "pct": 0.875
+        },
+        {
+          "hex": "#F9D67D",
+          "pct": 0.843
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of Decision Mixer.",
+    "page_link": "index.html#decision-mixer",
+    "copyright": "© 2025 Hongling Zheng, Li Shen, Yong Luo, Deheng Ye, Bo Du, Jialie Shen, Dacheng Tao"
+  },
+  {
+    "id": "deeplayout-encoder",
+    "name": "Encoder’s geometric and topological module: (a) Multi-scale Geometric Attention (MSGA), (b) Heterogeneous GNN (HGNN).",
+    "title": "DeepLayout: Learning Neural Representations of Circuit Placement Layout",
+    "year": 2025,
+    "authors": "Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin",
+    "edition": "ICML 2025 · PMLR 267, pp. 77342–77352",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhao25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25d/zhao25d.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 6",
+    "figure": "6",
+    "type": "模型结构图",
+    "layout": "左侧展示代理向量、两次注意力运算和空间张量映射，右侧区分单元间消息与单元到网络节点的消息。",
+    "function": "展示 DeepLayout 编码器中的多尺度几何注意力和异质图网络。",
+    "transfer": "核对代理向量维度、隐藏状态的上下标与四条旁路。输入和输出文字采用横排。",
+    "keywords": [
+      "DeepLayout",
+      "几何注意力",
+      "异质图网络",
+      "芯片布局"
+    ],
+    "changes": "以独立矢量面重画六块立体张量，恢复两张注意力矩阵、维度、波浪号和右图两种消息。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 184,
+      "texts": 98,
+      "drawio_edges": 21,
+      "ppt_attached": 21,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/deeplayout-encoder/thumb.png",
+      "reference": "figures/deeplayout-encoder/reference.png",
+      "ppt": "figures/deeplayout-encoder/ppt.png",
+      "drawing": "figures/deeplayout-encoder/drawio.png",
+      "pptx": "figures/deeplayout-encoder/deeplayout-encoder.pptx",
+      "drawio": "figures/deeplayout-encoder/deeplayout-encoder.drawio"
+    },
+    "palette": {
+      "name": "绿色为隐层列，蓝色为空间张量，浅蓝灰为注意力矩阵选区",
+      "roles": [
+        {
+          "hex": "#9EB492",
+          "role": "隐层侧面"
+        },
+        {
+          "hex": "#C5DFB5",
+          "role": "隐层正面"
+        },
+        {
+          "hex": "#172C51",
+          "role": "矩阵与张量边界"
+        },
+        {
+          "hex": "#C5D0E2",
+          "role": "注意力矩阵"
+        },
+        {
+          "hex": "#9DC3E6",
+          "role": "空间张量"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 83.391
+        },
+        {
+          "hex": "#9EB492",
+          "pct": 2.175
+        },
+        {
+          "hex": "#C5DFB5",
+          "pct": 2.092
+        },
+        {
+          "hex": "#172C51",
+          "pct": 1.527
+        },
+        {
+          "hex": "#C5D0E2",
+          "pct": 1.042
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.936
+        },
+        {
+          "hex": "#AFCFEB",
+          "pct": 0.738
+        },
+        {
+          "hex": "#9DC3E6",
+          "pct": 0.669
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.47
+        },
+        {
+          "hex": "#D0E6C4",
+          "pct": 0.467
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Encoder’s geometric and topological module: (a) Multi-scale Geometric Attention (MSGA), (b) Heterogeneous GNN (HGNN).",
+    "page_link": "index.html#deeplayout-encoder",
+    "copyright": "© 2025 Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin"
+  },
+  {
+    "id": "deeplayout-mask",
+    "name": "The pipeline of layout-oriented masking strategy.",
+    "title": "DeepLayout: Learning Neural Representations of Circuit Placement Layout",
+    "year": 2025,
+    "authors": "Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin",
+    "edition": "ICML 2025 · PMLR 267, pp. 77342–77352",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhao25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25d/zhao25d.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 4",
+    "figure": "4",
+    "type": "技术路线图",
+    "layout": "输入异质图经过布局划分、区域选择和拓扑引导恢复，得到带掩码的图。",
+    "function": "展示 DeepLayout 如何按布局选择掩码单元，并根据拓扑关系恢复掩码后的图。",
+    "transfer": "三处掩码与恢复图中的浅蓝区域位置相同。原文省略了部分单元与网络节点的关系。",
+    "keywords": [
+      "DeepLayout",
+      "掩码策略",
+      "拓扑",
+      "芯片布局"
+    ],
+    "changes": "恢复 4 列 3 行布局、原有矩形单元、端点、斜纹节点、尺寸标注和四项图例，保留原图英文拼写。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 350,
+      "texts": 22,
+      "drawio_edges": 61,
+      "ppt_attached": 61,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/deeplayout-mask/thumb.png",
+      "reference": "figures/deeplayout-mask/reference.png",
+      "ppt": "figures/deeplayout-mask/ppt.png",
+      "drawing": "figures/deeplayout-mask/drawio.png",
+      "pptx": "figures/deeplayout-mask/deeplayout-mask.pptx",
+      "drawio": "figures/deeplayout-mask/deeplayout-mask.drawio"
+    },
+    "palette": {
+      "name": "灰色为原单元，浅蓝为掩码区域，青色和深蓝区分两类关系",
+      "roles": [
+        {
+          "hex": "#F9F9F9",
+          "role": "布局背景"
+        },
+        {
+          "hex": "#C0C0C0",
+          "role": "单元"
+        },
+        {
+          "hex": "#DCEAF7",
+          "role": "掩码格"
+        },
+        {
+          "hex": "#A1E3D0",
+          "role": "单元节点"
+        },
+        {
+          "hex": "#3C84A8",
+          "role": "网络节点"
+        },
+        {
+          "hex": "#44D0CF",
+          "role": "单元间连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.61
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 10.385
+        },
+        {
+          "hex": "#C0C0C0",
+          "pct": 2.054
+        },
+        {
+          "hex": "#4A4A4A",
+          "pct": 1.748
+        },
+        {
+          "hex": "#DCEAF7",
+          "pct": 0.925
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.912
+        },
+        {
+          "hex": "#A1E3D0",
+          "pct": 0.459
+        },
+        {
+          "hex": "#3C84A8",
+          "pct": 0.321
+        },
+        {
+          "hex": "#343434",
+          "pct": 0.227
+        },
+        {
+          "hex": "#042333",
+          "pct": 0.138
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The pipeline of layout-oriented masking strategy.",
+    "page_link": "index.html#deeplayout-mask",
+    "copyright": "© 2025 Yuxiang Zhao, Zhuomin Chai, Xun Jiang, Qiang Xu, Runsheng Wang, Yibo Lin"
+  },
+  {
+    "id": "diffmove-ced",
+    "name": "The Architecture for Conditional Embedding Denoiser",
+    "title": "Generative Human Trajectory Recovery via Embedding-Space Conditional Diffusion",
+    "year": 2025,
+    "authors": "Kaijun Liu, Sijie Ruan, Liang Zhang, Cheng Long, Shuliang Wang, Liang Yu",
+    "edition": "ICML 2025 · PMLR 267, pp. 39366–39380",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/liu25bg.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/liu25bg/liu25bg.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "A 区给出去噪网络、时间变换器、门控激活和跳连。B 区用当前图与历史图构造空间条件。C 区合并目标掩码和时长嵌入。",
+    "function": "解释条件嵌入去噪器 CED 如何结合时间、空间和目标条件恢复轨迹。",
+    "transfer": "移动分区时检查历史图向目标分支的连接、虚线时间输入和两次拼接。",
+    "keywords": [
+      "CED",
+      "轨迹恢复",
+      "条件扩散",
+      "门控激活"
+    ],
+    "changes": "按原页重裁并重建三个分区，拆开上下标、上划线和卷积符号，保留两个聚合量上标的大小写差异。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 280,
+      "texts": 105,
+      "drawio_edges": 53,
+      "ppt_attached": 53,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/diffmove-ced/thumb.png",
+      "reference": "figures/diffmove-ced/reference.png",
+      "ppt": "figures/diffmove-ced/ppt.png",
+      "drawing": "figures/diffmove-ced/drawio.png",
+      "pptx": "figures/diffmove-ced/diffmove-ced.pptx",
+      "drawio": "figures/diffmove-ced/diffmove-ced.drawio"
+    },
+    "palette": {
+      "name": "绿色为空间模块，蓝色为去噪网络，浅橙为目标模块，浅黄为时间变换器，青色为门控激活",
+      "roles": [
+        {
+          "hex": "#C5DDAA",
+          "role": "空间条件分支"
+        },
+        {
+          "hex": "#B4C7E7",
+          "role": "去噪块"
+        },
+        {
+          "hex": "#EDD1BE",
+          "role": "目标条件分支"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "时间变换器"
+        },
+        {
+          "hex": "#F8CBAD",
+          "role": "图构造与图网络"
+        },
+        {
+          "hex": "#D4D39D",
+          "role": "时间与步长嵌入"
+        },
+        {
+          "hex": "#93CDDD",
+          "role": "门控激活单元"
+        },
+        {
+          "hex": "#CCC1DA",
+          "role": "全连接层"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#D9D9D9",
+          "pct": 29.132
+        },
+        {
+          "hex": "#E7E6E6",
+          "pct": 14.253
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 12.91
+        },
+        {
+          "hex": "#B4C7E7",
+          "pct": 10.267
+        },
+        {
+          "hex": "#C5DDAA",
+          "pct": 5.858
+        },
+        {
+          "hex": "#BCD5A2",
+          "pct": 4.12
+        },
+        {
+          "hex": "#EDD1BE",
+          "pct": 4.07
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.321
+        },
+        {
+          "hex": "#E4C9B6",
+          "pct": 2.111
+        },
+        {
+          "hex": "#F8CBAD",
+          "pct": 1.627
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The Architecture for Conditional Embedding Denoiser",
+    "page_link": "index.html#diffmove-ced",
+    "copyright": "© 2025 Kaijun Liu, Sijie Ruan, Liang Zhang, Cheng Long, Shuliang Wang, Liang Yu"
+  },
+  {
+    "id": "dsvc",
+    "name": "The framework of the proposed DSVC.",
+    "title": "Deep Streaming View Clustering",
+    "year": 2025,
+    "authors": "Honglin Yuan, Xingfeng Li, Jian Dai, Xiaojian You, Yuan Sun, Zhenwen Ren",
+    "edition": "ICML 2025 · PMLR 267, pp. 73526–73540",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/yuan25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/yuan25d/yuan25d.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "左侧处理首个视图，中间标明视图顺序，右侧展示当前视图、历史知识库和下方的三种学习过程。",
+    "function": "说明 DSVC 怎样从逐个到来的视图中学习原型，利用历史知识指导下一视图聚类。",
+    "transfer": "图中的散点用来示意聚类机制。Push 的箭头向外，Pull 的两枚箭头相向。",
+    "keywords": [
+      "DSVC",
+      "流式视图聚类",
+      "知识聚合",
+      "分布一致性"
+    ],
+    "changes": "按论文矢量对象重建样本和网络节点，补回阶段底色、传递箭头与推拉图例。三个局部说明改为横排，简化云团与簇边界。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 687,
+      "texts": 57,
+      "drawio_edges": 69,
+      "ppt_attached": 69,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dsvc/thumb.png",
+      "reference": "figures/dsvc/reference.png",
+      "ppt": "figures/dsvc/ppt.png",
+      "drawing": "figures/dsvc/drawio.png",
+      "pptx": "figures/dsvc/dsvc.pptx",
+      "drawio": "figures/dsvc/dsvc.drawio"
+    },
+    "palette": {
+      "name": "浅蓝表示知识聚合，薄荷绿表示知识库，黄绿表示分布一致性，粉色表示引导，蓝绿黄表示不同类簇",
+      "roles": [
+        {
+          "hex": "#B6E6FF",
+          "role": "知识聚合"
+        },
+        {
+          "hex": "#B3E6CF",
+          "role": "知识库与更新"
+        },
+        {
+          "hex": "#F9C8BF",
+          "role": "知识引导"
+        },
+        {
+          "hex": "#D1EFAF",
+          "role": "分布一致性"
+        },
+        {
+          "hex": "#9FC0EF",
+          "role": "视图中的蓝色样本"
+        },
+        {
+          "hex": "#B1D387",
+          "role": "绿色类簇"
+        },
+        {
+          "hex": "#9BD2EE",
+          "role": "蓝色类簇"
+        },
+        {
+          "hex": "#F5D471",
+          "role": "黄色类簇"
+        },
+        {
+          "hex": "#919191",
+          "role": "分区外框"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字及样本轮廓"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 65.033
+        },
+        {
+          "hex": "#B6E6FF",
+          "pct": 1.127
+        },
+        {
+          "hex": "#B1D387",
+          "pct": 1.12
+        },
+        {
+          "hex": "#9BD2EE",
+          "pct": 0.952
+        },
+        {
+          "hex": "#BBE1F5",
+          "pct": 0.883
+        },
+        {
+          "hex": "#F5D471",
+          "pct": 0.858
+        },
+        {
+          "hex": "#919191",
+          "pct": 0.765
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.664
+        },
+        {
+          "hex": "#F9C8BF",
+          "pct": 0.578
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.488
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The framework of the proposed DSVC.",
+    "page_link": "index.html#dsvc",
+    "copyright": "© 2025 Honglin Yuan, Xingfeng Li, Jian Dai, Xiaojian You, Yuan Sun, Zhenwen Ren"
+  },
+  {
+    "id": "earl-bo",
+    "name": "An overview of the EARL-BO architecture.",
+    "title": "EARL-BO: Reinforcement Learning for Multi-Step Lookahead, High-Dimensional Bayesian Optimization",
+    "year": 2025,
+    "authors": "Mujin Cheon, Jay H Lee, Dong-Yeun Koh, Calvin Tsay",
+    "edition": "ICML 2025 · PMLR 267, pp. 10182–10198",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/cheon25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/cheon25a/cheon25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "环境数据经过注意力与 DeepSets 编码，行动者和评价者提供动作与状态价值。虚拟环境奖励参与回放和参数更新。",
+    "function": "解释 EARL-BO 如何结合强化学习与高斯过程进行多步前瞻的贝叶斯优化。",
+    "transfer": "区分下一查询点的返回方向和更新网络的两路反向传播。折线分段共享转折点。",
+    "keywords": [
+      "EARL-BO",
+      "贝叶斯优化",
+      "行动者",
+      "评价者"
+    ],
+    "changes": "拆开重叠路径，重建虚拟环境、记忆缓冲和损失计算，给左侧查询点留出空间。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 93,
+      "texts": 33,
+      "drawio_edges": 24,
+      "ppt_attached": 24,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/earl-bo/thumb.png",
+      "reference": "figures/earl-bo/reference.png",
+      "ppt": "figures/earl-bo/ppt.png",
+      "drawing": "figures/earl-bo/drawio.png",
+      "pptx": "figures/earl-bo/earl-bo.pptx",
+      "drawio": "figures/earl-bo/earl-bo.drawio"
+    },
+    "palette": {
+      "name": "浅黄为编码器，绿色为行动者与评价者及记忆缓冲，蓝色为环境与参数更新",
+      "roles": [
+        {
+          "hex": "#CCD2DF",
+          "role": "方法范围"
+        },
+        {
+          "hex": "#CCE2F2",
+          "role": "环境"
+        },
+        {
+          "hex": "#F2E1AA",
+          "role": "编码器"
+        },
+        {
+          "hex": "#C6DBBE",
+          "role": "行动者与评价者及经验回放"
+        },
+        {
+          "hex": "#C0D5E9",
+          "role": "虚拟环境与参数更新"
+        },
+        {
+          "hex": "#000000",
+          "role": "路径及文字"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 31.586
+        },
+        {
+          "hex": "#CCD2DF",
+          "pct": 28.921
+        },
+        {
+          "hex": "#C6DBBE",
+          "pct": 14.797
+        },
+        {
+          "hex": "#F2E1AA",
+          "pct": 7.398
+        },
+        {
+          "hex": "#C0D5E9",
+          "pct": 4.763
+        },
+        {
+          "hex": "#CCE2F2",
+          "pct": 2.513
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.621
+        },
+        {
+          "hex": "#5E6167",
+          "pct": 0.306
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.279
+        },
+        {
+          "hex": "#D0D5E1",
+          "pct": 0.178
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "An overview of the EARL-BO architecture.",
+    "page_link": "index.html#earl-bo",
+    "copyright": "© 2025 Mujin Cheon, Jay H Lee, Dong-Yeun Koh, Calvin Tsay"
+  },
+  {
+    "id": "egplace",
+    "name": "EGPlace Framework.",
+    "title": "EGPlace: An Efficient Macro Placement Method via Evolutionary Search with Greedy Repositioning Guided Mutation",
+    "year": 2025,
+    "authors": "Ji Deng, Zhao Li, Ji Zhang, Jun Gao",
+    "edition": "ICML 2025 · PMLR 267, pp. 13237–13255",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/deng25g.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/deng25g/deng25g.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "左侧为布局种群的初始化、选择与更新。右侧展开变异过程，上方显示评分和移除顺序，下方展示单个模块的位置选择。",
+    "function": "说明 EGPlace 在进化搜索中如何按模块评分移除部分模块，再结合三种掩码贪心重定位。",
+    "transfer": "保留评分、候选模块、重定位顺序和三张掩码的行列次序。图内 Maintanance 沿用原图拼写。",
+    "keywords": [
+      "EGPlace",
+      "进化搜索",
+      "模块布局",
+      "贪心重定位"
+    ],
+    "changes": "重新绘制输入网表、芯片和布局种群，用附着箭头连接各步骤。将三张掩码表的底色与一百四十七个数值拆分为可编辑对象。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 506,
+      "texts": 183,
+      "drawio_edges": 21,
+      "ppt_attached": 21,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/egplace/thumb.png",
+      "reference": "figures/egplace/reference.png",
+      "ppt": "figures/egplace/ppt.png",
+      "drawing": "figures/egplace/drawio.png",
+      "pptx": "figures/egplace/egplace.pptx",
+      "drawio": "figures/egplace/egplace.drawio"
+    },
+    "palette": {
+      "name": "浅蓝标识操作和已放置模块，浅黄为输入输出与候选模块，粉色区展示单次重定位，深紫标出掩码高值",
+      "roles": [
+        {
+          "hex": "#CEEBFF",
+          "role": "算法步骤及已放置模块"
+        },
+        {
+          "hex": "#FAFADE",
+          "role": "搜索输入输出及种群"
+        },
+        {
+          "hex": "#FFF7FF",
+          "role": "单模块重定位区域"
+        },
+        {
+          "hex": "#0063A1",
+          "role": "状态转移和分区轮廓"
+        },
+        {
+          "hex": "#4D004B",
+          "role": "掩码高值"
+        },
+        {
+          "hex": "#FCFCD4",
+          "role": "待重定位模块"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 44.206
+        },
+        {
+          "hex": "#CEEBFF",
+          "pct": 10.573
+        },
+        {
+          "hex": "#FFF7FF",
+          "pct": 9.698
+        },
+        {
+          "hex": "#FAFADE",
+          "pct": 9.544
+        },
+        {
+          "hex": "#BCE6FC",
+          "pct": 2.628
+        },
+        {
+          "hex": "#CEECFF",
+          "pct": 1.997
+        },
+        {
+          "hex": "#F7FCFD",
+          "pct": 0.973
+        },
+        {
+          "hex": "#0063A1",
+          "pct": 0.913
+        },
+        {
+          "hex": "#FCFCD4",
+          "pct": 0.819
+        },
+        {
+          "hex": "#FBFBD3",
+          "pct": 0.619
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "EGPlace Framework.",
+    "page_link": "index.html#egplace",
+    "copyright": "© 2025 Ji Deng, Zhao Li, Ji Zhang, Jun Gao"
+  },
+  {
+    "id": "egplace-mask",
+    "name": "Demonstration of Mask Calculation in Module Placement.",
+    "title": "EGPlace: An Efficient Macro Placement Method via Evolutionary Search with Greedy Repositioning Guided Mutation",
+    "year": 2025,
+    "authors": "Ji Deng, Zhao Li, Ji Zhang, Jun Gao",
+    "edition": "ICML 2025 · PMLR 267, pp. 13237–13255",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/deng25g.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/deng25g/deng25g.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "算法机制图",
+    "layout": "网格展示三个候选位置。中间两列数据表示两个方向上的重叠长度，右侧用外积得到每个位置的重叠面积。",
+    "function": "说明 EGPlace 用边界、布线和重叠三种掩码为模块选择位置的过程。",
+    "transfer": "保留行列方向及三个候选位置的下标。结合图例核对网络包围框与引脚。",
+    "keywords": [
+      "EGPlace",
+      "模块布局",
+      "掩码计算",
+      "外积"
+    ],
+    "changes": "裁去页眉，按格点坐标重建模块、引脚和包围框。长度箭头使用双向连接，外积运算箭头使用可编辑几何图形，纵向标签改为横排。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 259,
+      "texts": 145,
+      "drawio_edges": 2,
+      "ppt_attached": 2,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/egplace-mask/thumb.png",
+      "reference": "figures/egplace-mask/reference.png",
+      "ppt": "figures/egplace-mask/ppt.png",
+      "drawing": "figures/egplace-mask/drawio.png",
+      "pptx": "figures/egplace-mask/egplace-mask.pptx",
+      "drawio": "figures/egplace-mask/egplace-mask.drawio"
+    },
+    "palette": {
+      "name": "浅蓝为已有模块，淡黄为待放置模块，红色为网络包围框，面积越大蓝色越深",
+      "roles": [
+        {
+          "hex": "#CEEBFF",
+          "role": "已放置模块"
+        },
+        {
+          "hex": "#FBFBD3",
+          "role": "待放置模块"
+        },
+        {
+          "hex": "#F7FBFF",
+          "role": "重叠量零"
+        },
+        {
+          "hex": "#C6DBEF",
+          "role": "重叠面积一"
+        },
+        {
+          "hex": "#6AAED6",
+          "role": "重叠面积二"
+        },
+        {
+          "hex": "#08306B",
+          "role": "重叠面积四"
+        },
+        {
+          "hex": "#DAA03A",
+          "role": "备选位置轮廓"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "网络包围框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 64.45
+        },
+        {
+          "hex": "#F7FBFF",
+          "pct": 11.881
+        },
+        {
+          "hex": "#CEEBFF",
+          "pct": 3.814
+        },
+        {
+          "hex": "#6AAED6",
+          "pct": 2.896
+        },
+        {
+          "hex": "#08306B",
+          "pct": 2.254
+        },
+        {
+          "hex": "#FBFBD3",
+          "pct": 1.059
+        },
+        {
+          "hex": "#FCFCE2",
+          "pct": 0.933
+        },
+        {
+          "hex": "#FBFBE1",
+          "pct": 0.527
+        },
+        {
+          "hex": "#C6DBEF",
+          "pct": 0.509
+        },
+        {
+          "hex": "#D0CECE",
+          "pct": 0.445
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Demonstration of Mask Calculation in Module Placement.",
+    "page_link": "index.html#egplace-mask",
+    "copyright": "© 2025 Ji Deng, Zhao Li, Ji Zhang, Jun Gao"
+  },
+  {
+    "id": "ekan",
+    "name": "(Left) The space structures of EKAN and their relationships.",
+    "title": "Incorporating Arbitrary Matrix Group Equivariance into KANs",
+    "year": 2025,
+    "authors": "Lexiang Hu, Yisen Wang, Zhouchen Lin",
+    "edition": "ICML 2025 · PMLR 267, pp. 24744–24760",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/hu25w.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hu25w/hu25w.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧区分由数据集或用户确定的空间，右侧显示节点连接、阶数和丢弃门控分量的位置。",
+    "function": "说明 EKAN 如何从原始特征经提升层、堆叠层和输出处理产生标签。",
+    "transfer": "左侧潜空间重复 N−1 次，右侧 EKAN 层重复 N 次。两处标记应分别保留。",
+    "keywords": [
+      "EKAN",
+      "等变网络",
+      "提升层",
+      "门控"
+    ],
+    "changes": "分离空间名称与下标，重建提升层十二条连接、门控支路与三处虚线分组。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 144,
+      "texts": 47,
+      "drawio_edges": 36,
+      "ppt_attached": 36,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/ekan/thumb.png",
+      "reference": "figures/ekan/reference.png",
+      "ppt": "figures/ekan/ppt.png",
+      "drawing": "figures/ekan/drawio.png",
+      "pptx": "figures/ekan/ekan.pptx",
+      "drawio": "figures/ekan/ekan.drawio"
+    },
+    "palette": {
+      "name": "白色为空间和层，黑色实线为数据流，虚线为控制流或分组",
+      "roles": [
+        {
+          "hex": "#FFFFFF",
+          "role": "空间和层边界内底色"
+        },
+        {
+          "hex": "#000000",
+          "role": "标注、控制流与数据流"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 92.631
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.682
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.191
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.189
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.127
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 0.12
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.093
+        },
+        {
+          "hex": "#AAAAAA",
+          "pct": 0.09
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.083
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.081
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "(Left) The space structures of EKAN and their relationships.",
+    "page_link": "index.html#ekan",
+    "copyright": "© 2025 Lexiang Hu, Yisen Wang, Zhouchen Lin"
+  },
+  {
+    "id": "ekan-layer",
+    "name": "(Left) The space structures of the EKAN layer and their relationships.",
+    "title": "Incorporating Arbitrary Matrix Group Equivariance into KANs",
+    "year": 2025,
+    "authors": "Lexiang Hu, Yisen Wang, Zhouchen Lin",
+    "edition": "ICML 2025 · PMLR 267, pp. 24744–24760",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/hu25w.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hu25w/hu25w.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧分列输入、激活后和输出空间。右侧三组乘法节点经线性权重汇聚到输出与门控节点。",
+    "function": "说明单个 EKAN 层如何组合门控基函数和等变线性权重。",
+    "transfer": "右图基函数与权重颜色分别对应不同运算，编辑时注意两组基函数共享的路径。",
+    "keywords": [
+      "EKAN",
+      "等变线性层",
+      "基函数",
+      "门控"
+    ],
+    "changes": "拆出九个乘法节点、六个基函数框和 45 条线性权重连接，分开交叉处的绿色和紫色笔画。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 314,
+      "texts": 43,
+      "drawio_edges": 114,
+      "ppt_attached": 114,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/ekan-layer/thumb.png",
+      "reference": "figures/ekan-layer/reference.png",
+      "ppt": "figures/ekan-layer/ppt.png",
+      "drawing": "figures/ekan-layer/drawio.png",
+      "pptx": "figures/ekan-layer/ekan-layer.pptx",
+      "drawio": "figures/ekan-layer/ekan-layer.drawio"
+    },
+    "palette": {
+      "name": "粉色为等变线性权重，紫色为基函数，绿色为门控支路，黑色为数据与控制流",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "数据流和控制流"
+        },
+        {
+          "hex": "#FFB5C1",
+          "role": "等变线性权重"
+        },
+        {
+          "hex": "#CC99FF",
+          "role": "基函数路径"
+        },
+        {
+          "hex": "#00FF00",
+          "role": "门控支路"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 90.657
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.686
+        },
+        {
+          "hex": "#FFB5C1",
+          "pct": 0.756
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.202
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.195
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.195
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.19
+        },
+        {
+          "hex": "#CC99FF",
+          "pct": 0.156
+        },
+        {
+          "hex": "#00FF00",
+          "pct": 0.155
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.099
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "(Left) The space structures of the EKAN layer and their relationships.",
+    "page_link": "index.html#ekan-layer",
+    "copyright": "© 2025 Lexiang Hu, Yisen Wang, Zhouchen Lin"
+  },
+  {
+    "id": "entanglement-setup",
+    "name": "Visual illustration of our toy experiments described in Section 2.",
+    "title": "When Bad Data Leads to Good Models",
+    "year": 2025,
+    "authors": "Kenneth Li, Yida Chen, Fernanda Viégas, Martin Wattenberg",
+    "edition": "ICML 2025 · PMLR 267, pp. 34105–34118",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/li25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25d/li25d.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 1",
+    "figure": "1",
+    "type": "训练流程图",
+    "layout": "左侧给出状态空间和转移矩阵，中间是采样频率和训练层，右侧通过分离平面的法向量解释特征之间的度量。",
+    "function": "展示如何用循环马尔可夫链采样、训练 Transformer 并度量特征纠缠。",
+    "transfer": "柱形区表示训练输入的样本构成。后排表格只复现可见字母和底行数值，其余部分沿用遮盖关系。",
+    "keywords": [
+      "循环马尔可夫链",
+      "特征纠缠",
+      "Transformer",
+      "训练数据构成"
+    ],
+    "changes": "补回矩阵边框、采样序列、四个训练层与右侧公式。为便于编辑，把样本数轴标题移到柱形区上方。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 304,
+      "texts": 142,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/entanglement-setup/thumb.png",
+      "reference": "figures/entanglement-setup/reference.png",
+      "ppt": "figures/entanglement-setup/ppt.png",
+      "drawing": "figures/entanglement-setup/drawio.png",
+      "pptx": "figures/entanglement-setup/entanglement-setup.pptx",
+      "drawio": "figures/entanglement-setup/entanglement-setup.drawio"
+    },
+    "palette": {
+      "name": "粉红、浅绿和蓝灰区分序列。红、绿、灰、蓝区分训练混合比例，紫色箭头引出特征方向",
+      "roles": [
+        {
+          "hex": "#F4CCCC",
+          "role": "转移矩阵与序列一"
+        },
+        {
+          "hex": "#D9EAD3",
+          "role": "序列二与特征点"
+        },
+        {
+          "hex": "#D0E0E3",
+          "role": "序列与层输入"
+        },
+        {
+          "hex": "#E99998",
+          "role": "第一组样本"
+        },
+        {
+          "hex": "#92C47D",
+          "role": "第二组样本"
+        },
+        {
+          "hex": "#6D9EEB",
+          "role": "第四组样本"
+        },
+        {
+          "hex": "#EEEEEE",
+          "role": "训练层"
+        },
+        {
+          "hex": "#000000",
+          "role": "标题和公式"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.01
+        },
+        {
+          "hex": "#F4CCCC",
+          "pct": 5.366
+        },
+        {
+          "hex": "#D0E0E3",
+          "pct": 2.377
+        },
+        {
+          "hex": "#D9EAD3",
+          "pct": 1.949
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.644
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 1.531
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 1.199
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.95
+        },
+        {
+          "hex": "#D2D2D2",
+          "pct": 0.832
+        },
+        {
+          "hex": "#E99998",
+          "pct": 0.74
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Visual illustration of our toy experiments described in Section 2.",
+    "page_link": "index.html#entanglement-setup",
+    "copyright": "© 2025 Kenneth Li, Yida Chen, Fernanda Viégas, Martin Wattenberg"
+  },
+  {
+    "id": "expert-hit",
+    "name": "Inference process for each layer of the consolidated model: In the case of an expert hit, the inference is performed using the already loaded expert, which may not necessarily belong to the requested model.",
+    "title": "QoS-Efficient Serving of Multiple Mixture-of-Expert LLMs Using Partial Runtime Reconfiguration",
+    "year": 2025,
+    "authors": "Hamidreza Imani, Jiaxin Peng, Peiman Mohseni, Abdolah Amirany, Tarek El-Ghazawi",
+    "edition": "ICML 2025 · PMLR 267, pp. 26433–26445",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/imani25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/imani25a/imani25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模块交互图",
+    "layout": "门控网络给出层和专家编号，驻留表决定是直接使用现有专家还是从主存加载目标专家。",
+    "function": "说明合并模型推理时如何检查专家是否驻留在 GPU 上，并在未命中时加载。",
+    "transfer": "核对 Hit、Miss 的去向。驻留表按行列出专家，按列列出层，与纯结果热图用途不同。",
+    "keywords": [
+      "混合专家",
+      "专家驻留",
+      "Mixtral",
+      "推理"
+    ],
+    "changes": "重建主存、GPU、专家槽位和 8 行 32 列可编辑驻留表，逐格比对原色。横向排列轴标签和层号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 389,
+      "texts": 78,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/expert-hit/thumb.png",
+      "reference": "figures/expert-hit/reference.png",
+      "ppt": "figures/expert-hit/ppt.png",
+      "drawing": "figures/expert-hit/drawio.png",
+      "pptx": "figures/expert-hit/expert-hit.pptx",
+      "drawio": "figures/expert-hit/expert-hit.drawio"
+    },
+    "palette": {
+      "name": "绿色代表基础模型，橙色代表指令模型，白色表示未驻留，浅橙为当前层",
+      "roles": [
+        {
+          "hex": "#FFFAF6",
+          "role": "GPU"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "模型层"
+        },
+        {
+          "hex": "#FDFFF4",
+          "role": "主存"
+        },
+        {
+          "hex": "#228B22",
+          "role": "Mixtral-base"
+        },
+        {
+          "hex": "#FF8C00",
+          "role": "Mixtral-Instruct"
+        },
+        {
+          "hex": "#CCEB8B",
+          "role": "残差归一化"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 37.648
+        },
+        {
+          "hex": "#FFFAF6",
+          "pct": 24.955
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 9.39
+        },
+        {
+          "hex": "#FDFFF4",
+          "pct": 8.665
+        },
+        {
+          "hex": "#FAF1E9",
+          "pct": 4.71
+        },
+        {
+          "hex": "#248B21",
+          "pct": 1.382
+        },
+        {
+          "hex": "#FA8B00",
+          "pct": 1.306
+        },
+        {
+          "hex": "#228B22",
+          "pct": 1.238
+        },
+        {
+          "hex": "#FF8C00",
+          "pct": 1.205
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.191
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Inference process for each layer of the consolidated model: In the case of an expert hit, the inference is performed using the already loaded expert, which may not necessarily belong to the requested model.",
+    "page_link": "index.html#expert-hit",
+    "copyright": "© 2025 Hamidreza Imani, Jiaxin Peng, Peiman Mohseni, Abdolah Amirany, Tarek El-Ghazawi"
+  },
+  {
+    "id": "fccl",
+    "name": "The architecture of the proposed FCCL framework.",
+    "title": "Counterfactual Contrastive Learning with Normalizing Flows for Robust Treatment Effect Estimation",
+    "year": 2025,
+    "authors": "Jiaxuan Zhang, Emadeldeen Eldele, Fuyuan Cao, Yang Wang, Xiaoli Li, Jiye Liang",
+    "edition": "ICML 2025 · PMLR 267, pp. 74819–74839",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhang25r.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25r/zhang25r.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "上方并列两条共享参数的路径和两个处理分支。下方放大反事实生成与样本间距离的调节方式。",
+    "function": "展示 FCCL 如何结合归一化流、反事实对比学习与两个潜在结果预测头来估计处理效应。",
+    "transfer": "核对处理标记与预测头对应关系。绿色相向箭头表示缩小距离，红色双向箭头表示增大距离，保留预测损失加权组合的次序。",
+    "keywords": [
+      "FCCL",
+      "反事实生成",
+      "对比学习",
+      "归一化流"
+    ],
+    "changes": "放大分类边界示意区，将数据流形、样本符号和公式重建为原生对象，微小弧形标注改横排。两种损失、共享层和表示上的波浪号分开保留。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 510,
+      "texts": 95,
+      "drawio_edges": 131,
+      "ppt_attached": 131,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fccl/thumb.png",
+      "reference": "figures/fccl/reference.png",
+      "ppt": "figures/fccl/ppt.png",
+      "drawing": "figures/fccl/drawio.png",
+      "pptx": "figures/fccl/fccl.pptx",
+      "drawio": "figures/fccl/fccl.drawio"
+    },
+    "palette": {
+      "name": "粉色表示编码，浅蓝表示投影，紫色和杏色区分两个预测头，浅绿表示归一化流，蓝黄区分处理区域",
+      "roles": [
+        {
+          "hex": "#F5F5F5",
+          "role": "模型区"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "投影和对比损失"
+        },
+        {
+          "hex": "#2C4AD6",
+          "role": "分类区域一"
+        },
+        {
+          "hex": "#F4E08F",
+          "role": "分类区域零"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "编码器"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "归一化流"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "处理组预测"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "对照组预测"
+        },
+        {
+          "hex": "#006EAF",
+          "role": "事实样本路径"
+        },
+        {
+          "hex": "#6F0000",
+          "role": "反事实路径与处理组反事实样本"
+        },
+        {
+          "hex": "#81B366",
+          "role": "最小化距离"
+        },
+        {
+          "hex": "#B00C0C",
+          "role": "最大化距离"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 44.019
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 29.895
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 2.294
+        },
+        {
+          "hex": "#2C4AD6",
+          "pct": 1.791
+        },
+        {
+          "hex": "#F9F6EC",
+          "pct": 1.645
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.587
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 1.559
+        },
+        {
+          "hex": "#F4E08F",
+          "pct": 1.242
+        },
+        {
+          "hex": "#666666",
+          "pct": 1.193
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.08
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of the proposed FCCL framework.",
+    "page_link": "index.html#fccl",
+    "copyright": "© 2025 Jiaxuan Zhang, Emadeldeen Eldele, Fuyuan Cao, Yang Wang, Xiaoli Li, Jiye Liang"
+  },
+  {
+    "id": "fed-icl",
+    "name": "Workflow of the Fed-ICL framework.",
+    "title": "Federated In-Context Learning: Iterative Refinement for Improved Answer Quality",
+    "year": 2025,
+    "authors": "Ruhan Wang, Zhiyong Wang, Chengkai Huang, Rui Wang, Tong Yu, Lina Yao, John C.S. Lui, Dongruo Zhou",
+    "edition": "ICML 2025 · PMLR 267, pp. 64628–64654",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/wang25db.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wang25db/wang25db.pdf",
+    "page": 1,
+    "section": "PDF p. 1, Fig. 1",
+    "figure": "1",
+    "type": "模块交互图",
+    "layout": "上方列出双方操作，下方三个客户端向服务器提交各自的上下文并接收共享上下文。",
+    "function": "说明 Fed-ICL 的客户端上下文与服务器汇总步骤。",
+    "transfer": "修改客户端数量时同步修改数据标签、上下文上标和服务器汇总式。",
+    "keywords": [
+      "Fed-ICL",
+      "联邦学习",
+      "上下文学习"
+    ],
+    "changes": "重建数据库、芯片和云端轮廓，分开三组往返直线，恢复数据与上下文上标。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 122,
+      "texts": 22,
+      "drawio_edges": 9,
+      "ppt_attached": 9,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fed-icl/thumb.png",
+      "reference": "figures/fed-icl/reference.png",
+      "ppt": "figures/fed-icl/ppt.png",
+      "drawing": "figures/fed-icl/drawio.png",
+      "pptx": "figures/fed-icl/fed-icl.pptx",
+      "drawio": "figures/fed-icl/fed-icl.drawio"
+    },
+    "palette": {
+      "name": "橙色与浅青区分双方，绿黄红对应三个客户端",
+      "roles": [
+        {
+          "hex": "#FEF0E7",
+          "role": "客户端过程"
+        },
+        {
+          "hex": "#E9F8F5",
+          "role": "服务器过程"
+        },
+        {
+          "hex": "#29B463",
+          "role": "客户端一"
+        },
+        {
+          "hex": "#F4D03E",
+          "role": "客户端二"
+        },
+        {
+          "hex": "#E84C3D",
+          "role": "客户端三"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 63.866
+        },
+        {
+          "hex": "#FEF0E7",
+          "pct": 7.627
+        },
+        {
+          "hex": "#E9F8F5",
+          "pct": 4.095
+        },
+        {
+          "hex": "#29B463",
+          "pct": 1.774
+        },
+        {
+          "hex": "#E84C3D",
+          "pct": 1.755
+        },
+        {
+          "hex": "#F4D03E",
+          "pct": 1.753
+        },
+        {
+          "hex": "#868686",
+          "pct": 1.394
+        },
+        {
+          "hex": "#A3A3A3",
+          "pct": 0.509
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.318
+        },
+        {
+          "hex": "#191919",
+          "pct": 0.304
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of the Fed-ICL framework.",
+    "page_link": "index.html#fed-icl",
+    "copyright": "© 2025 Ruhan Wang, Zhiyong Wang, Chengkai Huang, Rui Wang, Tong Yu, Lina Yao, John C.S. Lui, Dongruo Zhou"
+  },
+  {
+    "id": "flair",
+    "name": "The architecture of FLAIR.",
+    "title": "In-Context Adaptation to Concept Drift for Learned Database Operations",
+    "year": 2025,
+    "authors": "Jiaqi Zhu, Shaofeng Cai, Yanyan Shen, Gang Chen, Fang Deng, Beng Chin Ooi",
+    "edition": "ICML 2025 · PMLR 267, pp. 79699–79726",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhu25b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhu25b/zhu25b.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧根据数据和查询生成任务向量，底部先入先出队列提供上下文，右侧冻结的解码模块生成预测并更新记忆。",
+    "function": "说明 FLAIR 怎样让任务向量结合近期输入与输出，应对数据库操作中的概念漂移。",
+    "transfer": "改动历史窗口时保留输入和输出队列的次序，区分读出和写回路径。",
+    "keywords": [
+      "FLAIR",
+      "上下文记忆",
+      "概念漂移",
+      "FIFO"
+    ],
+    "changes": "恢复自注意力和交叉注意力的多头路径、解码层的两条残差路线及预测回写。恢复感知机连接和冻结标志。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 300,
+      "texts": 43,
+      "drawio_edges": 73,
+      "ppt_attached": 73,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/flair/thumb.png",
+      "reference": "figures/flair/reference.png",
+      "ppt": "figures/flair/ppt.png",
+      "drawing": "figures/flair/drawio.png",
+      "pptx": "figures/flair/flair.pptx",
+      "drawio": "figures/flair/flair.drawio"
+    },
+    "palette": {
+      "name": "浅绿表示自注意力，蓝紫色表示交叉注意力，浅黄色标记解码层",
+      "roles": [
+        {
+          "hex": "#F5F5F5",
+          "role": "两侧模块底色"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "冻结的解码层"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "层归一化"
+        },
+        {
+          "hex": "#FEEFC6",
+          "role": "感知机底色"
+        },
+        {
+          "hex": "#B1D4EC",
+          "role": "多头注意力"
+        },
+        {
+          "hex": "#A1CFFF",
+          "role": "前馈层"
+        },
+        {
+          "hex": "#CCE4BE",
+          "role": "自注意力"
+        },
+        {
+          "hex": "#8AA7FF",
+          "role": "交叉注意力"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 42.767
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 25.338
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 5.773
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 3.734
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.054
+        },
+        {
+          "hex": "#FEEFC6",
+          "pct": 1.397
+        },
+        {
+          "hex": "#B1D4EC",
+          "pct": 1.126
+        },
+        {
+          "hex": "#A1CFFF",
+          "pct": 1.089
+        },
+        {
+          "hex": "#A1D0FF",
+          "pct": 1.047
+        },
+        {
+          "hex": "#CCE4BE",
+          "pct": 0.898
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of FLAIR.",
+    "page_link": "index.html#flair",
+    "copyright": "© 2025 Jiaqi Zhu, Shaofeng Cai, Yanyan Shen, Gang Chen, Fang Deng, Beng Chin Ooi"
+  },
+  {
+    "id": "flexible-gcn",
+    "name": "A workflow illustration of a two-layer flexible GCN with a four-node graph G as input.",
+    "title": "Nonparametric Teaching for Graph Property Learners",
+    "year": 2025,
+    "authors": "Chen Zhang, Weixin Bu, Zeyi Ren, Zhengwu Liu, Yik Chung Wu, Ngai Wong",
+    "edition": "ICML 2025 · PMLR 267, pp. 74515–74539",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/zhang25d.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25d/zhang25d.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "第一层组合邻接矩阵的零次、一次和二次幂，第二层组合零次和一次幂，最后池化得到图表示。",
+    "function": "说明四节点输入图在两层灵活图卷积网络中如何聚合特征并完成读出。",
+    "transfer": "虚线为特征聚合，实线为权重。矩阵内仅保留原文示例数字。",
+    "keywords": [
+      "灵活图卷积",
+      "邻接矩阵",
+      "特征聚合",
+      "图读出"
+    ],
+    "changes": "去除页眉线，重建六块矩阵、幂次与分层特征条，把聚合虚线绕到矩阵外。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 333,
+      "texts": 109,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/flexible-gcn/thumb.png",
+      "reference": "figures/flexible-gcn/reference.png",
+      "ppt": "figures/flexible-gcn/ppt.png",
+      "drawing": "figures/flexible-gcn/drawio.png",
+      "pptx": "figures/flexible-gcn/flexible-gcn.pptx",
+      "drawio": "figures/flexible-gcn/flexible-gcn.drawio"
+    },
+    "palette": {
+      "name": "浅四色区分四个节点，深灰为矩阵非零项，蓝色为聚合和权重，黄色为读出",
+      "roles": [
+        {
+          "hex": "#FAE4D5",
+          "role": "节点一"
+        },
+        {
+          "hex": "#E1EFD8",
+          "role": "节点二"
+        },
+        {
+          "hex": "#DDEAF6",
+          "role": "节点三"
+        },
+        {
+          "hex": "#FFF1CB",
+          "role": "节点四"
+        },
+        {
+          "hex": "#7E7E7E",
+          "role": "矩阵非零项"
+        },
+        {
+          "hex": "#4371C3",
+          "role": "特征聚合及权重"
+        },
+        {
+          "hex": "#FFBF00",
+          "role": "读出结果"
+        },
+        {
+          "hex": "#000000",
+          "role": "数字和边框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 58.349
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 19.855
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.871
+        },
+        {
+          "hex": "#7E7E7E",
+          "pct": 2.404
+        },
+        {
+          "hex": "#FAE4D5",
+          "pct": 2.113
+        },
+        {
+          "hex": "#AEAAAA",
+          "pct": 1.988
+        },
+        {
+          "hex": "#E1EFD8",
+          "pct": 1.949
+        },
+        {
+          "hex": "#FFF1CB",
+          "pct": 1.933
+        },
+        {
+          "hex": "#DDEAF6",
+          "pct": 1.502
+        },
+        {
+          "hex": "#CFCDCD",
+          "pct": 1.405
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A workflow illustration of a two-layer flexible GCN with a four-node graph G as input.",
+    "page_link": "index.html#flexible-gcn",
+    "copyright": "© 2025 Chen Zhang, Weixin Bu, Zeyi Ren, Zhengwu Liu, Yik Chung Wu, Ngai Wong"
+  },
+  {
+    "id": "fourtune",
+    "name": "Overview of the FourTune framework.",
+    "title": "FourTune: Towards Fully 4-Bit Efficient Post-Training for Diffusion Models",
+    "year": 2026,
+    "authors": "Bowen Xue, Zihan Min, Xingyang Li, Zhekai Zhang, Haocheng Xi, Lvmin Zhang, Maneesh Agrawala, Jun-Yan Zhu, Song Han, Yujun Lin, Muyang Li",
+    "edition": "ICML 2026 · PMLR 306, pp. 143269–143281",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/xue26i.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xue26i/xue26i.pdf",
+    "page": 4,
+    "section": "FourTune framework, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧是权重分解与量化。右侧三条路径中，实线朝右，反向传播的虚线朝左。灰底和蓝底对应两个融合核。",
+    "function": "FourTune 将低比特计算、固定的高精度稳定器与可训练的低秩分支组合到同一框架。",
+    "transfer": "先确定精度与更新状态，再改写每条分支。前向与反向线分别绑定，避免反向线遮挡数据流。",
+    "keywords": [
+      "FourTune",
+      "低比特量化",
+      "LoRA",
+      "稳定器",
+      "混合精度"
+    ],
+    "changes": "以圆角框替代梯形，train 和 fixed 标明原图火焰与雪花的含义。重排量化模块及正反向箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 98,
+      "texts": 37,
+      "drawio_edges": 23,
+      "ppt_attached": 23,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fourtune/thumb.png",
+      "reference": "figures/fourtune/reference.png",
+      "ppt": "figures/fourtune/ppt.png",
+      "drawing": "figures/fourtune/drawio.png",
+      "pptx": "figures/fourtune/fourtune.pptx",
+      "drawio": "figures/fourtune/fourtune.drawio"
+    },
+    "palette": {
+      "name": "黄色为权重，蓝色为稳定器，红色为低秩分支，绿色为低比特运算",
+      "roles": [
+        {
+          "hex": "#F9C200",
+          "role": "原始权重"
+        },
+        {
+          "hex": "#4D9CD5",
+          "role": "稳定器"
+        },
+        {
+          "hex": "#A21F34",
+          "role": "低秩分支"
+        },
+        {
+          "hex": "#76B800",
+          "role": "量化权重"
+        },
+        {
+          "hex": "#8B8B8B",
+          "role": "量化"
+        },
+        {
+          "hex": "#CDEFF1",
+          "role": "第二个融合核"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 32.7
+        },
+        {
+          "hex": "#CDEFF1",
+          "pct": 22.034
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 20.605
+        },
+        {
+          "hex": "#F9C200",
+          "pct": 5.601
+        },
+        {
+          "hex": "#4D9CD5",
+          "pct": 4.453
+        },
+        {
+          "hex": "#A21F34",
+          "pct": 2.331
+        },
+        {
+          "hex": "#8B8B8B",
+          "pct": 1.987
+        },
+        {
+          "hex": "#76B800",
+          "pct": 1.976
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.544
+        },
+        {
+          "hex": "#7BBB0F",
+          "pct": 1.022
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the FourTune framework.",
+    "page_link": "index.html#fourtune",
+    "copyright": "© 2026 Bowen Xue, Zihan Min, Xingyang Li, Zhekai Zhang, Haocheng Xi, Lvmin Zhang, Maneesh Agrawala, Jun-Yan Zhu, Song Han, Yujun Lin, Muyang Li"
+  },
+  {
+    "id": "geo-block",
+    "name": "Integrate geometry-aware modules into multimodal protein language models (PLMs).",
+    "title": "Elucidating the Design Space of Multimodal Protein Language Models",
+    "year": 2025,
+    "authors": "Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu",
+    "edition": "ICML 2025 · PMLR 267, pp. 24156–24175",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/hsieh25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/hsieh25a/hsieh25a.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "三个输入依次为成对表征、结构表征与序列表征。中间的编码块重复 N 次，右侧给出三种输出。",
+    "function": "展示多模态蛋白质语言模型怎样将结构注意力与 SeqStruct 注意力加入编码器。",
+    "transfer": "核对成对表征的三维形状、结构和序列表征的二维形状，以及两路注意力向 SeqStruct 传递信息的方向。",
+    "keywords": [
+      "蛋白质语言模型",
+      "结构注意力",
+      "SeqStruct",
+      "几何建模"
+    ],
+    "changes": "按出版页还原图注断词。重建输入和输出矩阵的逐格渐变、重复模块和双路连接，保留绿色与粉色在不同表征间的过渡。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 133,
+      "texts": 20,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/geo-block/thumb.png",
+      "reference": "figures/geo-block/reference.png",
+      "ppt": "figures/geo-block/ppt.png",
+      "drawing": "figures/geo-block/drawio.png",
+      "pptx": "figures/geo-block/geo-block.pptx",
+      "drawio": "figures/geo-block/geo-block.drawio"
+    },
+    "palette": {
+      "name": "蓝紫为成对表征，绿色为结构表征，粉色为序列表征，蓝灰为信息流",
+      "roles": [
+        {
+          "hex": "#F2F2F2",
+          "role": "自注意力与两色过渡"
+        },
+        {
+          "hex": "#D9EAD3",
+          "role": "结构注意力"
+        },
+        {
+          "hex": "#7798AB",
+          "role": "表征传递"
+        },
+        {
+          "hex": "#AAE296",
+          "role": "结构表征"
+        },
+        {
+          "hex": "#FBCAC5",
+          "role": "序列表征"
+        },
+        {
+          "hex": "#D0E1F7",
+          "role": "成对表征"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 77.785
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 2.77
+        },
+        {
+          "hex": "#D9EAD3",
+          "pct": 2.493
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.323
+        },
+        {
+          "hex": "#7798AB",
+          "pct": 0.289
+        },
+        {
+          "hex": "#AAE296",
+          "pct": 0.237
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.156
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.155
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.149
+        },
+        {
+          "hex": "#F5F8F9",
+          "pct": 0.132
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Integrate geometry-aware modules into multimodal protein language models (PLMs).",
+    "page_link": "index.html#geo-block",
+    "copyright": "© 2025 Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu"
+  },
+  {
+    "id": "gnn-plus",
+    "name": "The architecture of GNN+.",
+    "title": "Can Classic GNNs Be Strong Baselines for Graph-level Tasks? Simple Architectures Meet Excellence",
+    "year": 2025,
+    "authors": "Yuankai Luo, Lei Shi, Xiao-Ming Wu",
+    "edition": "ICML 2025 · PMLR 267, pp. 41290–41310",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/luo25h.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/luo25h/luo25h.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "节点特征与位置编码相加后进入图层，边特征参与消息传递。右侧展开归一化、激活、两处残差和前馈网络。",
+    "function": "展示 GNN+ 的节点输入、边特征和重复层，并展开一次层内更新。",
+    "transfer": "调整消息模块后检查右侧两条残差的落点，左侧虚线标出展开范围。",
+    "keywords": [
+      "GNN+",
+      "图神经网络",
+      "消息传递",
+      "残差连接"
+    ],
+    "changes": "重建位置编码曲线、层内文字和两条残差旁路，保持左侧的重复次数与右侧的层次关系。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 73,
+      "texts": 18,
+      "drawio_edges": 18,
+      "ppt_attached": 18,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gnn-plus/thumb.png",
+      "reference": "figures/gnn-plus/reference.png",
+      "ppt": "figures/gnn-plus/ppt.png",
+      "drawing": "figures/gnn-plus/drawio.png",
+      "pptx": "figures/gnn-plus/gnn-plus.pptx",
+      "drawio": "figures/gnn-plus/gnn-plus.drawio"
+    },
+    "palette": {
+      "name": "绿色为图层及消息传递，蓝色为前馈网络，粉色和橙色区分节点与边特征",
+      "roles": [
+        {
+          "hex": "#C5E7AB",
+          "role": "GNN 层和消息传递"
+        },
+        {
+          "hex": "#C1E4F7",
+          "role": "前馈网络"
+        },
+        {
+          "hex": "#FCE0DF",
+          "role": "节点特征"
+        },
+        {
+          "hex": "#FED2A3",
+          "role": "边特征"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 51.845
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 9.016
+        },
+        {
+          "hex": "#C5E7AB",
+          "pct": 6.304
+        },
+        {
+          "hex": "#E5E5E5",
+          "pct": 4.588
+        },
+        {
+          "hex": "#C1E4F7",
+          "pct": 3.38
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 1.079
+        },
+        {
+          "hex": "#FCE0DF",
+          "pct": 0.558
+        },
+        {
+          "hex": "#FED2A3",
+          "pct": 0.344
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.313
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.294
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of GNN+.",
+    "page_link": "index.html#gnn-plus",
+    "copyright": "© 2025 Yuankai Luo, Lei Shi, Xiao-Ming Wu"
+  },
+  {
+    "id": "gpen",
+    "name": "Framework of GPEN.",
+    "title": "GPEN: Global Position Encoding Network for Enhanced Subgraph Representation Learning",
+    "year": 2025,
+    "authors": "Nannan Wu, Yuming Huang, Yiming Zhao, Jie Chen, Wenjun Wang",
+    "edition": "ICML 2025 · PMLR 267, pp. 67326–67341",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/wu25l.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wu25l/wu25l.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "从左侧的图 G 和子图 S 开始。树给每个节点补充位置编码。可选的扰动步骤从所选节点中保留树上的最大连通分量 D、E。中间三行分别以 C、D、E 为目标，将目标节点与相邻节点的表示作比较并聚合。右端把节点表示汇总为子图表示，交给 MLP 预测。",
+    "function": "展示 GPEN 如何用树编码节点的全局位置，再结合子图边界处的邻居差分，生成用于预测子图标签的表示。",
+    "transfer": "先看左侧的原始特征和位置特征如何拼接，再按红点查中间三行。每个邻居对应一行差分向量，最后用两个竖排列展示原子图与扰动后子图的表示。",
+    "keywords": [
+      "GPEN",
+      "全局位置编码",
+      "子图表示学习",
+      "边界感知卷积",
+      "图神经网络"
+    ],
+    "changes": "移除采集时混入的页眉，重排断裂的标题和下标，把竖排卷积与分类标签改成横排。用可编辑的多边形重画邻域虚线，重新布置选择箭头并补入来源。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 624,
+      "texts": 153,
+      "drawio_edges": 97,
+      "ppt_attached": 97,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gpen/thumb.png",
+      "reference": "figures/gpen/reference.png",
+      "ppt": "figures/gpen/ppt.png",
+      "drawing": "figures/gpen/drawio.png",
+      "pptx": "figures/gpen/gpen.pptx",
+      "drawio": "figures/gpen/gpen.drawio"
+    },
+    "palette": {
+      "name": "蓝色为子图节点及阶段箭头，绿色标示树的位置编码和选出的连通分量，深红色为当前目标节点，浅蓝和浅橙色分别表示邻居向量和差分向量",
+      "roles": [
+        {
+          "hex": "#ECF3FA",
+          "role": "选中节点的邻域"
+        },
+        {
+          "hex": "#5B9AD4",
+          "role": "子图节点和阶段箭头"
+        },
+        {
+          "hex": "#FBE4D6",
+          "role": "差分向量"
+        },
+        {
+          "hex": "#BCD6ED",
+          "role": "邻居表示"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "目标节点向量与子图轮廓"
+        },
+        {
+          "hex": "#F4B183",
+          "role": "子图表示分量"
+        },
+        {
+          "hex": "#A8D18E",
+          "role": "位置向量"
+        },
+        {
+          "hex": "#FF5656",
+          "role": "聚合后向量分量"
+        },
+        {
+          "hex": "#213F59",
+          "role": "图边和矩阵边框"
+        },
+        {
+          "hex": "#BF0000",
+          "role": "目标节点"
+        },
+        {
+          "hex": "#A5A5A5",
+          "role": "原始特征"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字和符号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 81.049
+        },
+        {
+          "hex": "#ECF3FA",
+          "pct": 1.465
+        },
+        {
+          "hex": "#213F59",
+          "pct": 1.335
+        },
+        {
+          "hex": "#D4D4D4",
+          "pct": 0.954
+        },
+        {
+          "hex": "#5B9AD4",
+          "pct": 0.901
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.797
+        },
+        {
+          "hex": "#FBE4D6",
+          "pct": 0.606
+        },
+        {
+          "hex": "#BCD6ED",
+          "pct": 0.472
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.468
+        },
+        {
+          "hex": "#F3F8FC",
+          "pct": 0.425
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Framework of GPEN.",
+    "page_link": "index.html#gpen",
+    "copyright": "© 2025 Nannan Wu, Yuming Huang, Yiming Zhao, Jie Chen, Wenjun Wang"
+  },
+  {
+    "id": "gptaq",
+    "name": "Calibration pipeline in the symmetric way (GPTQ) and the asymmetric way (GPTAQ).",
+    "title": "GPTAQ: Efficient Finetuning-Free Quantization for Asymmetric Calibration",
+    "year": 2025,
+    "authors": "Yuhang Li, Ruokai Yin, Donghyun Lee, Shiting Xiao, Priyadarshini Panda",
+    "edition": "ICML 2025 · PMLR 267, pp. 36690–36706",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/li25dn.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dn/li25dn.pdf",
+    "page": 1,
+    "section": "PDF p. 1, Fig. 1",
+    "figure": "1",
+    "type": "算法机制图",
+    "layout": "上半图的两项使用相同输入 X。下半图沿斜线把全精度输入接入第二层，目标式右项使用带波浪号的 X。",
+    "function": "对比 GPTQ 的对称校准与 GPTAQ 的非对称校准，说明全精度参考输入如何改变第二层校准目标。",
+    "transfer": "按层对齐两种校准过程，保留一条独立参考支路，并把输入差异写入对应目标式。",
+    "keywords": [
+      "GPTAQ",
+      "GPTQ",
+      "非对称校准",
+      "权重量化",
+      "全精度参考"
+    ],
+    "changes": "将范数竖线、权重帽号和输入波浪号拆成可编辑形状。增加下方公式到边框的间距，并将斜向参考路径接到第二层。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 73,
+      "texts": 32,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gptaq/thumb.png",
+      "reference": "figures/gptaq/reference.png",
+      "ppt": "figures/gptaq/ppt.png",
+      "drawing": "figures/gptaq/drawio.png",
+      "pptx": "figures/gptaq/gptaq.pptx",
+      "drawio": "figures/gptaq/gptaq.drawio"
+    },
+    "palette": {
+      "name": "黄色标记已量化层，绿色标记校准层，浅绿标记未量化层",
+      "roles": [
+        {
+          "hex": "#F8E71E",
+          "role": "已量化层"
+        },
+        {
+          "hex": "#57C294",
+          "role": "校准层"
+        },
+        {
+          "hex": "#CDEDDF",
+          "role": "全精度层"
+        },
+        {
+          "hex": "#000000",
+          "role": "校准目标与输入路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.642
+        },
+        {
+          "hex": "#CDEDDF",
+          "pct": 7.748
+        },
+        {
+          "hex": "#F8E71E",
+          "pct": 3.166
+        },
+        {
+          "hex": "#57C294",
+          "pct": 3.128
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.358
+        },
+        {
+          "hex": "#2B4719",
+          "pct": 0.5
+        },
+        {
+          "hex": "#213E58",
+          "pct": 0.22
+        },
+        {
+          "hex": "#E2E6E0",
+          "pct": 0.11
+        },
+        {
+          "hex": "#385227",
+          "pct": 0.11
+        },
+        {
+          "hex": "#AAB5A3",
+          "pct": 0.11
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Calibration pipeline in the symmetric way (GPTQ) and the asymmetric way (GPTAQ).",
+    "page_link": "index.html#gptaq",
+    "copyright": "© 2025 Yuhang Li, Ruokai Yin, Donghyun Lee, Shiting Xiao, Priyadarshini Panda"
+  },
+  {
+    "id": "graph-world",
+    "name": "Framework of GWM.",
+    "title": "Graph World Model",
+    "year": 2025,
+    "authors": "Tao Feng, Yexin Wu, Guanyu Lin, Jiaxuan You",
+    "edition": "ICML 2025 · PMLR 267, pp. 16931–16955",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/feng25p.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/feng25p/feng25p.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "上排把图像和表格转成文本，聚合目标节点后构成提示。下排先编码各模态，再聚合嵌入并投影。两排都在右侧加入动作，用扩散模型或语言模型预测下一状态。",
+    "function": "对比图世界模型 GWM 中两种多模态状态表示，以及图上的信息怎样与动作一起用于预测下一状态。",
+    "transfer": "将共同的状态图与预测头上下对齐。用圆和矩形区分目标节点与节点嵌入，在两排之间保留相同的颜色含义。",
+    "keywords": [
+      "GWM",
+      "图世界模型",
+      "多模态",
+      "消息传递",
+      "多跳聚合",
+      "状态预测"
+    ],
+    "changes": "去除采集图上方的页眉，重画图像、文本和表格图标，重新排布变量、求和上下限与图例，保留两套聚合公式和路径。原图注中的 GFM 与 GWM 拼写均按原文保留。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 338,
+      "texts": 148,
+      "drawio_edges": 54,
+      "ppt_attached": 54,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/graph-world/thumb.png",
+      "reference": "figures/graph-world/reference.png",
+      "ppt": "figures/graph-world/ppt.png",
+      "drawing": "figures/graph-world/drawio.png",
+      "pptx": "figures/graph-world/graph-world.pptx",
+      "drawio": "figures/graph-world/graph-world.drawio"
+    },
+    "palette": {
+      "name": "浅蓝表示当前状态，浅红表示目标，橙色表示聚合结果，灰色表示动作，浅绿和浅紫分别表示两种预测器及其输出",
+      "roles": [
+        {
+          "hex": "#D9E7FB",
+          "role": "当前状态节点"
+        },
+        {
+          "hex": "#F5F5F5",
+          "role": "动作节点和编码器"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "目标节点及其嵌入"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "聚合节点"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "Stable Diffusion 与下一状态"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "语言模型与下一状态"
+        },
+        {
+          "hex": "#B9C7D3",
+          "role": "图例边框"
+        },
+        {
+          "hex": "#990000",
+          "role": "两种建模方式"
+        },
+        {
+          "hex": "#000000",
+          "role": "图边与消息传递"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.806
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 3.748
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.845
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 1.586
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.407
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 1.234
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 1.186
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 0.976
+        },
+        {
+          "hex": "#B9C7D3",
+          "pct": 0.658
+        },
+        {
+          "hex": "#333333",
+          "pct": 0.341
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Framework of GWM.",
+    "page_link": "index.html#graph-world",
+    "copyright": "© 2025 Tao Feng, Yexin Wu, Guanyu Lin, Jiaxuan You"
+  },
+  {
+    "id": "hi-patch",
+    "name": "The model framework of Hi-Patch.",
+    "title": "Hi-Patch: Hierarchical Patch GNN for Irregular Multivariate Time Series",
+    "year": 2025,
+    "authors": "Yicheng Luo, Bowen Zhang, Zhen Liu, Qianli Ma",
+    "edition": "ICML 2025 · PMLR 267, pp. 41494–41519",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/luo25r.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/luo25r/luo25r.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "三种变量先在四个时间片内更新，再逐层汇聚到每种变量的嵌入，交给任务解码器做预测或分类。",
+    "function": "展示 Hi-Patch 怎样把不规则多变量观测编码为分层时间片图。",
+    "transfer": "时间窗示意为 0 至 40 秒，每片 10 秒。时序点用于解释切片，不能用来恢复数值。",
+    "keywords": [
+      "Hi-Patch",
+      "不规则时序",
+      "图神经网络",
+      "层次聚合"
+    ],
+    "changes": "用可编辑折线示意输入和预测，重建三个尺度的图节点、片间更新及聚合路径。弧线改为直线或折线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 636,
+      "texts": 107,
+      "drawio_edges": 171,
+      "ppt_attached": 171,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/hi-patch/thumb.png",
+      "reference": "figures/hi-patch/reference.png",
+      "ppt": "figures/hi-patch/ppt.png",
+      "drawing": "figures/hi-patch/drawio.png",
+      "pptx": "figures/hi-patch/hi-patch.pptx",
+      "drawio": "figures/hi-patch/hi-patch.drawio"
+    },
+    "palette": {
+      "name": "蓝色为片内图层，粉色为片间图层，黄虚线为更新，紫色为聚合",
+      "roles": [
+        {
+          "hex": "#F1E1E4",
+          "role": "片间图层"
+        },
+        {
+          "hex": "#D9F1FA",
+          "role": "片内图层"
+        },
+        {
+          "hex": "#D9ECCF",
+          "role": "原始时序"
+        },
+        {
+          "hex": "#DADEEF",
+          "role": "任务解码器"
+        },
+        {
+          "hex": "#000000",
+          "role": "层间数据流与文字"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.761
+        },
+        {
+          "hex": "#F1E1E4",
+          "pct": 4.0
+        },
+        {
+          "hex": "#D9F1FA",
+          "pct": 3.103
+        },
+        {
+          "hex": "#D9ECCF",
+          "pct": 1.01
+        },
+        {
+          "hex": "#E8E9F5",
+          "pct": 0.97
+        },
+        {
+          "hex": "#DADEEF",
+          "pct": 0.8
+        },
+        {
+          "hex": "#D9CEE0",
+          "pct": 0.737
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.722
+        },
+        {
+          "hex": "#CDD6EB",
+          "pct": 0.72
+        },
+        {
+          "hex": "#EAE9E0",
+          "pct": 0.609
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The model framework of Hi-Patch.",
+    "page_link": "index.html#hi-patch",
+    "copyright": "© 2025 Yicheng Luo, Bowen Zhang, Zhen Liu, Qianli Ma"
+  },
+  {
+    "id": "hyper-decoder",
+    "name": "Diagram of the Hyper-Transformer Decoder (HD).",
+    "title": "Hyper-Transforming Latent Diffusion Models",
+    "year": 2025,
+    "authors": "Ignacio Peis, Batuhan Koyuncu, Isabel Valera, Jes Frellsen",
+    "edition": "ICML 2025 · PMLR 267, pp. 48714–48733",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v267/peis25a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/peis25a/peis25a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "编码器处理潜变量词元，解码器通过交叉注意力得到分组权重，再结合可学习模板恢复权重矩阵。",
+    "function": "说明 Hyper-Transformer 解码器如何根据潜变量生成权重矩阵。",
+    "transfer": "注意输入分组权重、输出分组权重、模板与全局偏置的区别。",
+    "keywords": [
+      "Hyper-Transformer",
+      "潜扩散",
+      "分组权重",
+      "权重重构"
+    ],
+    "changes": "恢复分词、分组权重及模板公式和图注，重建线框立方体和平行传递路径。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 272,
+      "texts": 54,
+      "drawio_edges": 73,
+      "ppt_attached": 73,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/hyper-decoder/thumb.png",
+      "reference": "figures/hyper-decoder/reference.png",
+      "ppt": "figures/hyper-decoder/ppt.png",
+      "drawing": "figures/hyper-decoder/drawio.png",
+      "pptx": "figures/hyper-decoder/hyper-decoder.pptx",
+      "drawio": "figures/hyper-decoder/hyper-decoder.drawio"
+    },
+    "palette": {
+      "name": "浅蓝为潜变量或权重，浅橙为分词投影，灰色为变换模块",
+      "roles": [
+        {
+          "hex": "#F2F2F2",
+          "role": "编码及重建模块"
+        },
+        {
+          "hex": "#CFE2F2",
+          "role": "权重和潜变量"
+        },
+        {
+          "hex": "#FFE6D4",
+          "role": "分词投影"
+        },
+        {
+          "hex": "#000000",
+          "role": "参数标注及箭头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 68.889
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 23.628
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.171
+        },
+        {
+          "hex": "#CFE2F2",
+          "pct": 0.997
+        },
+        {
+          "hex": "#1A1A1A",
+          "pct": 0.693
+        },
+        {
+          "hex": "#FFE6D4",
+          "pct": 0.679
+        },
+        {
+          "hex": "#7E7E7E",
+          "pct": 0.076
+        },
+        {
+          "hex": "#A6A6A6",
+          "pct": 0.07
+        },
+        {
+          "hex": "#E3E3E3",
+          "pct": 0.067
+        },
+        {
+          "hex": "#F0F0F0",
+          "pct": 0.063
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Diagram of the Hyper-Transformer Decoder (HD).",
+    "page_link": "index.html#hyper-decoder",
+    "copyright": "© 2025 Ignacio Peis, Batuhan Koyuncu, Isabel Valera, Jes Frellsen"
   }
 ]

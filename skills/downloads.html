@@ -55,8 +55,9 @@ li::marker { font-weight: bold; color: #087757; }
 <main>
   <div class="intro">
     <div class="wrap">
-      <div class="heading"><h1>离线下载</h1><p>完整图库共 <strong>239</strong> 张机制图</p></div>
-      <p>首次使用请下载基础包。已有基础包的用户无需重复下载，目前没有增量包。</p>
+      <div class="heading"><h1>离线下载</h1><p>完整图库共 <strong>288</strong> 张机制图</p></div>
+      <p><strong>已有基础包</strong>　只需下载尚未安装的增量包。</p>
+      <p><strong>首次下载</strong>　请下载基础包和全部增量包。</p>
     </div>
   </div>
   <section class="wrap packages" aria-label="下载包">
@@ -72,11 +73,23 @@ li::marker { font-weight: bold; color: #087757; }
       </div>
       <a href="recreate-method-diagram.zip" download>下载基础包</a>
     </article>
+    <article>
+      <div>
+        <h2>增量包 0001</h2>
+        <p>更新 49 张，安装后共 288 张 · <span title="42,686,993 字节">42.69 MB</span></p>
+        <details>
+          <summary>核对 SHA-256</summary>
+          <code>0001.zip</code>
+          <code>a7c1042f60b30714729ca5944bf62738b5dc8cbb247f86438ab0008bda27d290</code>
+        </details>
+      </div>
+      <a href="updates/0001.zip" download>下载增量包 0001</a>
+    </article>
   </section>
   <section class="wrap guide">
     <h2>安装与使用</h2>
     <ol>
-      <li>将基础包解压到选定的父目录，得到 <code>recreate-method-diagram</code> 文件夹。</li>
+      <li>首次安装时先解压基础包。将增量包按编号从小到大解压到与基础包相同的父目录，合并 <code>recreate-method-diagram</code> 文件夹，允许替换索引及其他同名文件。</li>
       <li>使用重绘 Skill 时，将整个 <code>recreate-method-diagram</code> 文件夹放入客户端的技能目录。
         确认 <code>SKILL.md</code> 直接位于该文件夹内，避免嵌套同名文件夹。</li>
       <li>离线浏览图库时，用浏览器打开 <code>recreate-method-diagram/assets/paperfig-hub/index.html</code>。</li>
