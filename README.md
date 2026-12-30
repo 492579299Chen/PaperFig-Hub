@@ -17,7 +17,7 @@
 
 <!-- paperfig:stats -->239 张机制图 · 203 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
-[机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
+[机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
 [使用方法](#重绘与精修技能) · [双格式下载](#图型与双格式下载) · [快速开始](#快速开始) · [版权声明](#版权声明)
 
@@ -91,9 +91,9 @@
 
 ## 重绘与精修技能
 
-[下载重绘 Skill](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip) · [查看 SKILL.md](skills/recreate-method-diagram/SKILL.md) · [查看改编示例](skills/recreate-method-diagram/references/adapt.md)
+[下载重绘 Skill](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html) · [查看 SKILL.md](skills/recreate-method-diagram/SKILL.md) · [查看改编示例](skills/recreate-method-diagram/references/adapt.md)
 
-解压完整 ZIP，在 Codex 中指定解压后的 `recreate-method-diagram` 目录。包内有论文图例、配色、通用模板及可独立取用的素材。查找与生成副本使用 Python 3.10 以上版本的标准库，可离线运行。
+首次使用请下载基础包和全部增量包，按编号顺序解压到同一父目录，合并同名文件夹并更新索引。已安装基础包的用户只需补齐缺少的增量包。在 Codex 中指定合并后的 `recreate-method-diagram` 目录。包内有论文图例、配色、通用模板及可独立取用的素材。查找与生成副本使用 Python 3.10 以上版本的标准库，可离线运行。
 
 > 用 `$recreate-method-diagram` 画一张技术路线图。三个评审模型分别检查事实、逻辑和引用，再把判断汇总到一个节点。请保留三条独立分支，输出可编辑的 PPTX 和 draw.io。
 

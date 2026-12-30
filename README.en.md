@@ -19,7 +19,7 @@
 
 <!-- paperfig:stats -->239 diagrams · 203 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
-[Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
+[Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
 [Using the skill](#redraw-and-refine-skill) · [Editable downloads](#editable-downloads) · [Quick start](#quick-start) · [Copyright](#copyright)
 
@@ -93,9 +93,9 @@ Open a component to preview its SVG. The figure number links to the complete ref
 
 ## Redraw and refine skill
 
-[Open SKILL.md](skills/recreate-method-diagram/SKILL.md) · [Download the skill bundle](https://492579299chen.github.io/PaperFig-Hub/skills/recreate-method-diagram.zip)
+[Open SKILL.md](skills/recreate-method-diagram/SKILL.md) · [Download the skill bundle](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
-Extract the full ZIP and point Codex to the `recreate-method-diagram` folder. It includes paper figures, palettes, templates and components. The search and editing scripts run offline with Python 3.10 or later and its standard library.
+For a new installation, extract the base ZIP and then each update in order into the same parent folder. Merge the folders and replace the indexes. Existing users only need the missing updates. Point Codex to the merged `recreate-method-diagram` folder. It includes paper figures, palettes, templates and components. The search and editing scripts run offline with Python 3.10 or later and its standard library.
 
 > Use `$recreate-method-diagram` to draw three parallel reviewers checking facts, logic and citations. Merge their judgments into one decision. Deliver editable PowerPoint and draw.io files.
 

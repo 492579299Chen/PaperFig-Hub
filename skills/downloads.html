@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>离线下载 · PaperFig Hub</title>
+  <style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: #172f2b; background: #f6f8f7; line-height: 1.65;
+  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia,
+    "FangSong_GB2312", "仿宋_GB2312", FangSong, "仿宋", STFangsong, "华文仿宋", serif;
+}
+.wrap { width: min(900px, 91%); margin-inline: auto; }
+header { background: white; border-bottom: 1px solid #dbe5e1; }
+header .wrap, .heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 20px; }
+header .wrap { justify-content: space-between; padding-block: 12px; }
+.brand { font-size: 25px; letter-spacing: -.035em; }
+em, strong, a, summary { color: #087757; }
+a { text-underline-offset: .24em; }
+:focus-visible { outline: 3px solid #087757; outline-offset: 4px; }
+.intro { background: linear-gradient(113deg, #f1f7ee, #f3faf5 43%, #dceee6); padding-block: 28px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.25; }
+.heading { margin-bottom: 10px; color: #0f4038; }
+.heading strong { font-size: 1.35em; }
+.packages { background: white; border: 1px solid #dbe5e1; border-radius: 14px; margin-block: 24px; }
+article { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 20px; padding: 20px 24px; }
+article + article { border-top: 1px solid #dbe5e1; }
+h2 { font-size: 21px; color: #0f4038; }
+article p { color: #485c53; }
+a[download] { background: #087757; color: white; font-weight: bold; border-radius: 8px; text-align: center; padding: 10px 20px; text-decoration: none; }
+a[download]:hover { background: #0f4038; }
+summary { cursor: pointer; width: fit-content; font-size: 15px; padding-block: 3px; }
+code { font: .88em/1.6 Consolas, monospace; overflow-wrap: anywhere; color: #0f4038; }
+details code { display: block; user-select: all; }
+.guide { margin-bottom: 48px; }
+ol { padding-left: 1.5em; margin-top: 8px; }
+li + li { margin-top: 6px; }
+li::marker { font-weight: bold; color: #087757; }
+@media (max-width: 560px) {
+  article { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .intro { padding-block: 20px; }
+  .brand { font-size: 22px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <b class="brand" lang="en">PaperFig <em>Hub</em></b>
+    <a href="../">← 返回图库</a>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <div class="wrap">
+      <div class="heading"><h1>离线下载</h1><p>完整图库共 <strong>239</strong> 张机制图</p></div>
+      <p>首次使用请下载基础包。已有基础包的用户无需重复下载，目前没有增量包。</p>
+    </div>
+  </div>
+  <section class="wrap packages" aria-label="下载包">
+    <article>
+      <div>
+        <h2>基础包</h2>
+        <p>含 239 张机制图 · <span title="104,842,080 字节">104.84 MB</span></p>
+        <details>
+          <summary>核对 SHA-256</summary>
+          <code>recreate-method-diagram.zip</code>
+          <code>6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928</code>
+        </details>
+      </div>
+      <a href="recreate-method-diagram.zip" download>下载基础包</a>
+    </article>
+  </section>
+  <section class="wrap guide">
+    <h2>安装与使用</h2>
+    <ol>
+      <li>将基础包解压到选定的父目录，得到 <code>recreate-method-diagram</code> 文件夹。</li>
+      <li>使用重绘 Skill 时，将整个 <code>recreate-method-diagram</code> 文件夹放入客户端的技能目录。
+        确认 <code>SKILL.md</code> 直接位于该文件夹内，避免嵌套同名文件夹。</li>
+      <li>离线浏览图库时，用浏览器打开 <code>recreate-method-diagram/assets/paperfig-hub/index.html</code>。</li>
+    </ol>
+  </section>
+</main>
+</body>
+</html>
