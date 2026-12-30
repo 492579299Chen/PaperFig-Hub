@@ -3826,3 +3826,83 @@ Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya
 
 **重绘改动**　从原页补回四个步骤编号，重绘序列框和实心箭头。保留晶体原图及透明边界。补充出处与许可。
 
+## The pipeline of our proposed method for sentence compression and reconstruction.
+
+Yunsheng Zeng, Yongmei Tan，《Frozen LLMs are Native Decoders for High-Norm Semantic Vectors》。ACL 2026 · Long Papers, pp. 37028–37043，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1717/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sentence-reconstruction) · [本地图条目](index.html#sentence-reconstruction) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　拆开两处拼接符，分段重连词元和向量列，恢复隐藏状态及原文与重建句子的语序差异。图中 Recoverd Text 按原图拼写保留。补充出处与许可。
+
+## The framework of Landmark-based Context Compression.
+
+Yunsheng Zeng, Yongmei Tan，《Frozen LLMs are Native Decoders for High-Norm Semantic Vectors》。ACL 2026 · Long Papers, pp. 37028–37043，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1717/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#landmark-compression) · [本地图条目](index.html#landmark-compression) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘两张掩码，补齐投影前后箭头、替换路径、维度公式和冻结标志。保留原图 Casual Attention 拼写。掩码旁的地标标记按上方词元留出间距。渐变箭头和放大区改用相近纯色，雪花及箭头样式随编辑器呈现。补充出处与许可。
+
+## Illustration of the FACTCORRECTOR pipeline for long-form factuality correction of LLMs.
+
+Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly，《FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models》。ACL 2026 · Long Papers, pp. 46278–46307，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2147/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#fact-correction) · [本地图条目](index.html#fact-correction) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建提问、回答、五项判断和纠正回路，补回原子化与修订之间的短线。多色段落按行与颜色拆成可编辑文字，局部字号和色值按两端显示调整。补充出处与许可。
+
+## FACTREASONER pipeline and an example graphical model with 5 atoms and 8 context variables.
+
+Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly，《FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models》。ACL 2026 · Long Papers, pp. 46278–46307，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2147/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#atom-context) · [本地图条目](index.html#atom-context) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘四步流程、变量集合、十三个节点和十九条原生关系线。按论文图 4 保留上下文的非连续排列及 A4 的孤立状态。补充 Marinescu 等人 2025 年的相关论文署名。补充出处与许可。
+
+## FACTREASONER pipeline and an example graphical model with 3 atom and 6 context variables.
+
+Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly，《FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models》。ACL 2026 · Long Papers, pp. 46278–46307，Fig. 5。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2147/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#context-relations) · [本地图条目](index.html#context-relations) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复九个节点、八组概率与关系标记，重建无箭头曲线和直线。调整下排文字间距，曲率由两端原生连接器呈现。补充 Marinescu 等人 2025 年的相关论文署名。补充出处与许可。
+
+## An overview of the pipeline proposed by this article.
+
+Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang，《Would LLMs be Good Historical Linguists and Chinese Dialect Learners?》。ACL 2026 · Long Papers, pp. 18231–18256，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.831/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dialect-pipeline) · [本地图条目](index.html#dialect-pipeline) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复汉字、音标、调值和分词示例。合并重叠的输入箭头，将跨任务的两条线改为直连。保留原图英文拼写，图标以原生形状重建，字号和线宽略有调整。补充出处与许可。
+
+## Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.
+
+Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang，《Would LLMs be Good Historical Linguists and Chinese Dialect Learners?》。ACL 2026 · Long Papers, pp. 18231–18256，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.831/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sound-pairs) · [本地图条目](index.html#sound-pairs) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建音变对、文档、词典及适配器标记，改用端点箭头。底部两条线以小圆圈标明汇合位置。图标、字号和边框有微调。补充出处与许可。
+
+## Workflow of our method using SFT and GRPO.
+
+Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang，《Would LLMs be Good Historical Linguists and Chinese Dialect Learners?》。ACL 2026 · Long Papers, pp. 18231–18256，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.831/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dialect-adapters) · [本地图条目](index.html#dialect-adapters) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三个输入、两层模型、冻结和训练标记及奖励计算器。曲线使用两端原生连接器，箭头移至端点，调整了上侧汇入间距和下方回路曲率。补充出处与许可。
+

@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->380 张机制图 · 332 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->388 张机制图 · 335 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **332 篇论文中的 380 张机制图**。点击图注标题可核对论文原图。
+已收录 **335 篇论文中的 388 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -491,6 +491,14 @@
 | [The overall framework of SERL and Lapse](figures/serl-lapse/reference.png) | 技术路线图，说明 SERL 在传感器维护和新增时怎样通过 Lapse 复用策略与行为知识。 | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25ck.html) | [PPTX](figures/serl-lapse/serl-lapse.pptx) · [draw.io](figures/serl-lapse/serl-lapse.drawio) |
 | [(a) The proposed Universal Feature Distribution Modulation (UFDM) module, by extracting feature distributions 𝒳ᵢᴿ and 𝒳ᵢˢ from the foundation model and specialized model, UFDM generates the redistributed samples.](figures/tinymig/reference.png) | 模块交互图，展示 TinyMIG 如何调制特征分布并增强频域中的判别信息。 | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/liu25cf.html) | [PPTX](figures/tinymig/tinymig.pptx) · [draw.io](figures/tinymig/tinymig.drawio) |
 | [High-level flowchart of structure generation with WyFormer.](figures/wyformer-generation/reference.png) | 技术路线图，展示 WyFormer 如何从空间群生成晶体结构。 | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/kazeev25a.html) | [PPTX](figures/wyformer-generation/wyformer-generation.pptx) · [draw.io](figures/wyformer-generation/wyformer-generation.drawio) |
+| [The pipeline of our proposed method for sentence compression and reconstruction.](figures/sentence-reconstruction/reference.png) | 技术路线图，展示句子压缩和重建。编码器把输入概括为末隐藏状态，投影器将其映射到语言模型的嵌入空间，与重建指令一起送入解码器。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1717/) | [PPTX](figures/sentence-reconstruction/sentence-reconstruction.pptx) · [draw.io](figures/sentence-reconstruction/sentence-reconstruction.drawio) |
+| [The framework of Landmark-based Context Compression.](figures/landmark-compression/reference.png) | 模型结构图，说明长文上下文压缩。编码器读取带地标词元的文档，经投影层变换地标隐藏状态，再以压缩向量替换指令中的占位符，交给冻结的语言模型生成答案。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1717/) | [PPTX](figures/landmark-compression/landmark-compression.pptx) · [draw.io](figures/landmark-compression/landmark-compression.drawio) |
+| [Illustration of the FACTCORRECTOR pipeline for long-form factuality correction of LLMs.](figures/fact-correction/reference.png) | 技术路线图，说明长回答的事实纠正过程。将原回答拆成五条陈述，检索上下文并评价，再把错误和未核实的陈述反馈给纠正模型，重新检查修改后的回答。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/fact-correction/fact-correction.pptx) · [draw.io](figures/fact-correction/fact-correction.drawio) |
+| [FACTREASONER pipeline and an example graphical model with 5 atoms and 8 context variables.](figures/atom-context/reference.png) | 算法机制图，解释 FactReasoner 如何把五个原子陈述与八个上下文组成概率图。红线表示矛盾，绿线表示蕴含。第四个陈述没有关联证据，其支持概率为 0.5。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/atom-context/atom-context.pptx) · [draw.io](figures/atom-context/atom-context.drawio) |
+| [FACTREASONER pipeline and an example graphical model with 3 atom and 6 context variables.](figures/context-relations/reference.png) | 算法机制图，展示三个陈述与六个上下文之间的概率关系。除上下文与陈述的关系外，C3 和 C2 之间还存在矛盾关系。 | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/context-relations/context-relations.pptx) · [draw.io](figures/context-relations/context-relations.drawio) |
+| [An overview of the pipeline proposed by this article.](figures/dialect-pipeline/reference.png) | 技术路线图，展示如何从中古音字典和多音字句库构造音变规则、单字音变对及句子级训练数据。第一阶段联合训练两项任务，第二阶段用 GRPO 优化规则归纳。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-pipeline/dialect-pipeline.pptx) · [draw.io](figures/dialect-pipeline/dialect-pipeline.drawio) |
+| [Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.](figures/sound-pairs/reference.png) | 技术路线图，说明如何从 MCPDict 中提取单音字音变对，并用这些音变对微调模型，反查多音字的中古读音。两类音变对合并后划分训练集和测试集，训练部分用于构造句子级数据。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/sound-pairs/sound-pairs.pptx) · [draw.io](figures/sound-pairs/sound-pairs.drawio) |
+| [Workflow of our method using SFT and GRPO.](figures/dialect-adapters/reference.png) | 模型结构图，展示监督微调和 GRPO 两阶段的参数更新范围。先冻结基础模型并联合训练蓝色 LoRA 适配器，再冻结已有适配器，用规则执行奖励训练绿色适配器。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-adapters/dialect-adapters.pptx) · [draw.io](figures/dialect-adapters/dialect-adapters.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -45998,5 +45998,997 @@ window.FIGURES = [
     "caption_title": "High-level flowchart of structure generation with WyFormer.",
     "page_link": "index.html#wyformer-generation",
     "copyright": "© 2025 Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya Yamazaki, Kedar Hippalgaonkar"
+  },
+  {
+    "id": "sentence-reconstruction",
+    "name": "The pipeline of our proposed method for sentence compression and reconstruction.",
+    "title": "Frozen LLMs are Native Decoders for High-Norm Semantic Vectors",
+    "year": 2026,
+    "authors": "Yunsheng Zeng, Yongmei Tan",
+    "edition": "ACL 2026 · Long Papers, pp. 37028–37043",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1717/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1717.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从下向上阅读。左侧八个词元通过嵌入层，右侧路径提供压缩向量，顶部列出重建后的句子。",
+    "function": "展示句子压缩和重建。编码器把输入概括为末隐藏状态，投影器将其映射到语言模型的嵌入空间，与重建指令一起送入解码器。",
+    "transfer": "替换输入、恢复文本与提示词时，分别调整彩色词元及对应的嵌入列。保留两处拼接符号。",
+    "keywords": [
+      "句子压缩",
+      "文本重建",
+      "语义向量",
+      "冻结解码器",
+      "嵌入层"
+    ],
+    "changes": "拆开两处拼接符，分段重连词元和向量列，恢复隐藏状态及原文与重建句子的语序差异。图中 Recoverd Text 按原图拼写保留。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 127,
+      "texts": 25,
+      "drawio_edges": 23,
+      "ppt_attached": 23,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sentence-reconstruction/thumb.png",
+      "reference": "figures/sentence-reconstruction/reference.png",
+      "ppt": "figures/sentence-reconstruction/ppt.png",
+      "drawing": "figures/sentence-reconstruction/drawio.png",
+      "pptx": "figures/sentence-reconstruction/sentence-reconstruction.pptx",
+      "drawio": "figures/sentence-reconstruction/sentence-reconstruction.drawio"
+    },
+    "palette": {
+      "name": "浅蓝语言模型、橙色投影器和多色嵌入向量",
+      "roles": [
+        {
+          "hex": "#D9E7FB",
+          "role": "两处语言模型和嵌入层"
+        },
+        {
+          "hex": "#E3E9FB",
+          "role": "编码器分区"
+        },
+        {
+          "hex": "#F0A209",
+          "role": "投影器"
+        },
+        {
+          "hex": "#E2E2FE",
+          "role": "两枚 the 词元"
+        },
+        {
+          "hex": "#CCFFFF",
+          "role": "指令嵌入分量"
+        },
+        {
+          "hex": "#FF6666",
+          "role": "末端隐藏状态分量"
+        },
+        {
+          "hex": "#FFD966",
+          "role": "投影向量分量"
+        },
+        {
+          "hex": "#000000",
+          "role": "数据方向与标注"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 53.687
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 18.877
+        },
+        {
+          "hex": "#E3E9FB",
+          "pct": 13.566
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.695
+        },
+        {
+          "hex": "#F0A209",
+          "pct": 1.183
+        },
+        {
+          "hex": "#D4DFD6",
+          "pct": 0.842
+        },
+        {
+          "hex": "#E2E2FE",
+          "pct": 0.788
+        },
+        {
+          "hex": "#6B8EBE",
+          "pct": 0.763
+        },
+        {
+          "hex": "#E4EED4",
+          "pct": 0.593
+        },
+        {
+          "hex": "#ECE6EC",
+          "pct": 0.518
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The pipeline of our proposed method for sentence compression and reconstruction.",
+    "page_link": "index.html#sentence-reconstruction",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "landmark-compression",
+    "name": "The framework of Landmark-based Context Compression.",
+    "title": "Frozen LLMs are Native Decoders for High-Norm Semantic Vectors",
+    "year": 2026,
+    "authors": "Yunsheng Zeng, Yongmei Tan",
+    "edition": "ACL 2026 · Long Papers, pp. 37028–37043",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1717/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1717.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左下并列普通因果掩码与地标掩码。右图第 1、5、9 行可见整段文本。中间四层投影器连接编码器和冻结的解码器。",
+    "function": "说明长文上下文压缩。编码器读取带地标词元的文档，经投影层变换地标隐藏状态，再以压缩向量替换指令中的占位符，交给冻结的语言模型生成答案。",
+    "transfer": "按文档分段更新地标位置和掩码。替换模型名称后，同步修改两端维度下标与参数图例。",
+    "keywords": [
+      "上下文压缩",
+      "地标注意力",
+      "注意力掩码",
+      "投影网络",
+      "冻结解码器"
+    ],
+    "changes": "重绘两张掩码，补齐投影前后箭头、替换路径、维度公式和冻结标志。保留原图 Casual Attention 拼写。掩码旁的地标标记按上方词元留出间距。渐变箭头和放大区改用相近纯色，雪花及箭头样式随编辑器呈现。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 301,
+      "texts": 74,
+      "drawio_edges": 9,
+      "ppt_attached": 9,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/landmark-compression/thumb.png",
+      "reference": "figures/landmark-compression/reference.png",
+      "ppt": "figures/landmark-compression/ppt.png",
+      "drawing": "figures/landmark-compression/drawio.png",
+      "pptx": "figures/landmark-compression/landmark-compression.pptx",
+      "drawio": "figures/landmark-compression/landmark-compression.drawio"
+    },
+    "palette": {
+      "name": "暖橙可训练模块、浅蓝冻结模型与灰橙注意力掩码",
+      "roles": [
+        {
+          "hex": "#FDE6CC",
+          "role": "可训练的因果编码器"
+        },
+        {
+          "hex": "#DDEAF7",
+          "role": "冻结的解码模型"
+        },
+        {
+          "hex": "#FDDDB8",
+          "role": "地标词元与替换位"
+        },
+        {
+          "hex": "#DBE9F3",
+          "role": "文档词元及指令"
+        },
+        {
+          "hex": "#E4E6E4",
+          "role": "可见上下文"
+        },
+        {
+          "hex": "#F8BC8A",
+          "role": "掩码对角线"
+        },
+        {
+          "hex": "#F9D0A6",
+          "role": "线性层"
+        },
+        {
+          "hex": "#FAEFC0",
+          "role": "归一化层"
+        },
+        {
+          "hex": "#D5D5D5",
+          "role": "激活层"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 55.892
+        },
+        {
+          "hex": "#FDE6CC",
+          "pct": 6.66
+        },
+        {
+          "hex": "#DDEAF7",
+          "pct": 4.904
+        },
+        {
+          "hex": "#E4E6E4",
+          "pct": 3.604
+        },
+        {
+          "hex": "#ECEDEC",
+          "pct": 2.522
+        },
+        {
+          "hex": "#FFE3CA",
+          "pct": 2.364
+        },
+        {
+          "hex": "#E3E8EB",
+          "pct": 1.885
+        },
+        {
+          "hex": "#FDDDB8",
+          "pct": 1.88
+        },
+        {
+          "hex": "#FCF3DA",
+          "pct": 1.792
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.674
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The framework of Landmark-based Context Compression.",
+    "page_link": "index.html#landmark-compression",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "fact-correction",
+    "name": "Illustration of the FACTCORRECTOR pipeline for long-form factuality correction of LLMs.",
+    "title": "FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models",
+    "year": 2026,
+    "authors": "Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly",
+    "edition": "ACL 2026 · Long Papers, pp. 46278–46307",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2147/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2147.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从左侧问题和回答读起，经中央的陈述列表到右侧的判断与概率，再沿底部反馈路径回到左下。0.42 和 0.93 为论文示例中的纠正前后精确度。",
+    "function": "说明长回答的事实纠正过程。将原回答拆成五条陈述，检索上下文并评价，再把错误和未核实的陈述反馈给纠正模型，重新检查修改后的回答。",
+    "transfer": "替换示例时，同步更新陈述编号、评价概率、反馈中的关联上下文、回答片段颜色与精确度。",
+    "keywords": [
+      "事实纠正",
+      "检索增强",
+      "原子陈述",
+      "反馈回路",
+      "FactCorrector"
+    ],
+    "changes": "重建提问、回答、五项判断和纠正回路，补回原子化与修订之间的短线。多色段落按行与颜色拆成可编辑文字，局部字号和色值按两端显示调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 139,
+      "texts": 84,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/fact-correction/thumb.png",
+      "reference": "figures/fact-correction/reference.png",
+      "ppt": "figures/fact-correction/ppt.png",
+      "drawing": "figures/fact-correction/drawio.png",
+      "pptx": "figures/fact-correction/fact-correction.pptx",
+      "drawio": "figures/fact-correction/fact-correction.drawio"
+    },
+    "palette": {
+      "name": "浅蓝与黄绿分区，红绿标出精确度变化",
+      "roles": [
+        {
+          "hex": "#EEF6FB",
+          "role": "拆分原子陈述"
+        },
+        {
+          "hex": "#E2EA81",
+          "role": "修订陈述"
+        },
+        {
+          "hex": "#FFCC08",
+          "role": "检索上下文"
+        },
+        {
+          "hex": "#A2FBA9",
+          "role": "评价陈述"
+        },
+        {
+          "hex": "#F3E0E9",
+          "role": "事实纠正"
+        },
+        {
+          "hex": "#595959",
+          "role": "提问背景"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "初始精确度"
+        },
+        {
+          "hex": "#00B050",
+          "role": "纠正后精确度"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.364
+        },
+        {
+          "hex": "#595959",
+          "pct": 1.362
+        },
+        {
+          "hex": "#E2EA81",
+          "pct": 0.787
+        },
+        {
+          "hex": "#F3E0E9",
+          "pct": 0.783
+        },
+        {
+          "hex": "#EEF6FB",
+          "pct": 0.768
+        },
+        {
+          "hex": "#A2FBA9",
+          "pct": 0.761
+        },
+        {
+          "hex": "#FFCC08",
+          "pct": 0.76
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.409
+        },
+        {
+          "hex": "#00B050",
+          "pct": 0.384
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.311
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the FACTCORRECTOR pipeline for long-form factuality correction of LLMs.",
+    "page_link": "index.html#fact-correction",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "atom-context",
+    "name": "FACTREASONER pipeline and an example graphical model with 5 atoms and 8 context variables.",
+    "title": "FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models",
+    "year": 2026,
+    "authors": "Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly",
+    "edition": "ACL 2026 · Long Papers, pp. 46278–46307",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2147/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2147.pdf",
+    "page": 14,
+    "section": "PDF p. 14, Fig. 4",
+    "figure": "4",
+    "type": "算法机制图",
+    "layout": "上方展示四步事实判断流程。下方从上下文节点沿关系线读到陈述，再看对应的后验概率。",
+    "function": "解释 FactReasoner 如何把五个原子陈述与八个上下文组成概率图。红线表示矛盾，绿线表示蕴含。第四个陈述没有关联证据，其支持概率为 0.5。",
+    "transfer": "复制节点后保留编号和颜色的含义。增删关系时核对两端的上下文与陈述，区分无证据和矛盾。",
+    "keywords": [
+      "事实评价",
+      "图模型",
+      "上下文检索",
+      "后验概率",
+      "FactReasoner"
+    ],
+    "changes": "重绘四步流程、变量集合、十三个节点和十九条原生关系线。按论文图 4 保留上下文的非连续排列及 A4 的孤立状态。补充 Marinescu 等人 2025 年的相关论文署名。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 148,
+      "texts": 81,
+      "drawio_edges": 25,
+      "ppt_attached": 25,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/atom-context/thumb.png",
+      "reference": "figures/atom-context/reference.png",
+      "ppt": "figures/atom-context/ppt.png",
+      "drawing": "figures/atom-context/drawio.png",
+      "pptx": "figures/atom-context/atom-context.pptx",
+      "drawio": "figures/atom-context/atom-context.drawio"
+    },
+    "palette": {
+      "name": "黄绿色节点，红绿区分矛盾和蕴含",
+      "roles": [
+        {
+          "hex": "#EEF6FB",
+          "role": "拆分原子陈述"
+        },
+        {
+          "hex": "#E2EA81",
+          "role": "修订陈述"
+        },
+        {
+          "hex": "#FFCC08",
+          "role": "检索上下文"
+        },
+        {
+          "hex": "#A2FBA9",
+          "role": "评价陈述"
+        },
+        {
+          "hex": "#FFE60B",
+          "role": "上下文节点"
+        },
+        {
+          "hex": "#ABF35F",
+          "role": "原子节点"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "矛盾关系"
+        },
+        {
+          "hex": "#00B050",
+          "role": "蕴含关系"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.977
+        },
+        {
+          "hex": "#FFE60B",
+          "pct": 2.567
+        },
+        {
+          "hex": "#E2EA81",
+          "pct": 1.629
+        },
+        {
+          "hex": "#EEF6FB",
+          "pct": 1.599
+        },
+        {
+          "hex": "#FFCC08",
+          "pct": 1.583
+        },
+        {
+          "hex": "#ABF35F",
+          "pct": 1.578
+        },
+        {
+          "hex": "#A2FBA9",
+          "pct": 1.566
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 0.256
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.246
+        },
+        {
+          "hex": "#5F5F5F",
+          "pct": 0.211
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "FACTREASONER pipeline and an example graphical model with 5 atoms and 8 context variables.",
+    "page_link": "index.html#atom-context",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "context-relations",
+    "name": "FACTREASONER pipeline and an example graphical model with 3 atom and 6 context variables.",
+    "title": "FactCorrector: A Graph-Inspired Approach to Long-Form Factuality Correction of Large Language Models",
+    "year": 2026,
+    "authors": "Javier Carnerero-Cano, Massimiliano Pronesti, Radu Marinescu, Tigran T. Tchrakian, James Barry, Jasmina Gajcin, Yufang Hou, Alessandra Pascale, Elizabeth M. Daly",
+    "edition": "ACL 2026 · Long Papers, pp. 46278–46307",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2147/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2147.pdf",
+    "page": 14,
+    "section": "PDF p. 14, Fig. 5",
+    "figure": "5",
+    "type": "算法机制图",
+    "layout": "上方展示拆分、修订、检索与评价。下方的八条无向边逐条给出关系及其概率。C3 到 A2 使用绿色弧线，C3 到 C2 使用红色直线。",
+    "function": "展示三个陈述与六个上下文之间的概率关系。除上下文与陈述的关系外，C3 和 C2 之间还存在矛盾关系。",
+    "transfer": "保留上下文间的关系和弧线。替换节点时检查边两侧的标号，避免把关系概率当作陈述的后验概率。",
+    "keywords": [
+      "事实评价",
+      "图模型",
+      "上下文关系",
+      "概率推理",
+      "FactReasoner"
+    ],
+    "changes": "恢复九个节点、八组概率与关系标记，重建无箭头曲线和直线。调整下排文字间距，曲率由两端原生连接器呈现。补充 Marinescu 等人 2025 年的相关论文署名。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 129,
+      "texts": 88,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/context-relations/thumb.png",
+      "reference": "figures/context-relations/reference.png",
+      "ppt": "figures/context-relations/ppt.png",
+      "drawing": "figures/context-relations/drawio.png",
+      "pptx": "figures/context-relations/context-relations.pptx",
+      "drawio": "figures/context-relations/context-relations.drawio"
+    },
+    "palette": {
+      "name": "琥珀色与浅蓝上下文，浅绿陈述和红绿关系",
+      "roles": [
+        {
+          "hex": "#EEF6FB",
+          "role": "拆分原子陈述"
+        },
+        {
+          "hex": "#E2EA81",
+          "role": "修订陈述"
+        },
+        {
+          "hex": "#FFCC08",
+          "role": "检索上下文"
+        },
+        {
+          "hex": "#A2FBA9",
+          "role": "评价陈述"
+        },
+        {
+          "hex": "#ABF35F",
+          "role": "原子节点"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "矛盾关系"
+        },
+        {
+          "hex": "#00B050",
+          "role": "蕴含关系"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 83.898
+        },
+        {
+          "hex": "#FFCC08",
+          "pct": 2.959
+        },
+        {
+          "hex": "#EEF6FB",
+          "pct": 1.57
+        },
+        {
+          "hex": "#E2EA81",
+          "pct": 1.25
+        },
+        {
+          "hex": "#A2FBA9",
+          "pct": 1.186
+        },
+        {
+          "hex": "#ABF35F",
+          "pct": 1.034
+        },
+        {
+          "hex": "#191919",
+          "pct": 0.203
+        },
+        {
+          "hex": "#DDDDDD",
+          "pct": 0.144
+        },
+        {
+          "hex": "#BFBFBF",
+          "pct": 0.141
+        },
+        {
+          "hex": "#363636",
+          "pct": 0.138
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "FACTREASONER pipeline and an example graphical model with 3 atom and 6 context variables.",
+    "page_link": "index.html#context-relations",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dialect-pipeline",
+    "name": "An overview of the pipeline proposed by this article.",
+    "title": "Would LLMs be Good Historical Linguists and Chinese Dialect Learners?",
+    "year": 2026,
+    "authors": "Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang",
+    "edition": "ACL 2026 · Long Papers, pp. 18231–18256",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.831/",
+    "pdf": "https://aclanthology.org/2026.acl-long.831.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "先看上半部三色数据卡和单字切分示例，再沿折线进入下半部。交叉箭头把第一阶段连到方言读音预测，把第二阶段连到音变规则归纳。",
+    "function": "展示如何从中古音字典和多音字句库构造音变规则、单字音变对及句子级训练数据。第一阶段联合训练两项任务，第二阶段用 GRPO 优化规则归纳。",
+    "transfer": "保留三个数据分支和两个任务的对应关系。替换字例时，同时修改汉字、罗马字、国际音标及上标调值。汉字使用楷体，音标使用 Times New Roman。",
+    "keywords": [
+      "音变规则",
+      "方言读音",
+      "单字切分",
+      "联合微调",
+      "GRPO"
+    ],
+    "changes": "恢复汉字、音标、调值和分词示例。合并重叠的输入箭头，将跨任务的两条线改为直连。保留原图英文拼写，图标以原生形状重建，字号和线宽略有调整。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 202,
+      "texts": 90,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dialect-pipeline/thumb.png",
+      "reference": "figures/dialect-pipeline/reference.png",
+      "ppt": "figures/dialect-pipeline/ppt.png",
+      "drawing": "figures/dialect-pipeline/drawio.png",
+      "pptx": "figures/dialect-pipeline/dialect-pipeline.pptx",
+      "drawio": "figures/dialect-pipeline/dialect-pipeline.drawio"
+    },
+    "palette": {
+      "name": "紫色规则、黄色字对、蓝色句子",
+      "roles": [
+        {
+          "hex": "#E9C8FB",
+          "role": "音变规则示例"
+        },
+        {
+          "hex": "#F0C84B",
+          "role": "单字音变对"
+        },
+        {
+          "hex": "#7BD1FF",
+          "role": "句子级数据"
+        },
+        {
+          "hex": "#1195DB",
+          "role": "词典及第一阶段适配器"
+        },
+        {
+          "hex": "#A5DD9E",
+          "role": "第二阶段适配器"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 73.001
+        },
+        {
+          "hex": "#E9C8FB",
+          "pct": 5.353
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.305
+        },
+        {
+          "hex": "#F0C84B",
+          "pct": 4.061
+        },
+        {
+          "hex": "#7BD1FF",
+          "pct": 3.414
+        },
+        {
+          "hex": "#1195DB",
+          "pct": 0.8
+        },
+        {
+          "hex": "#9A9A9A",
+          "pct": 0.362
+        },
+        {
+          "hex": "#656565",
+          "pct": 0.353
+        },
+        {
+          "hex": "#212121",
+          "pct": 0.326
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.31
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "An overview of the pipeline proposed by this article.",
+    "page_link": "index.html#dialect-pipeline",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sound-pairs",
+    "name": "Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.",
+    "title": "Would LLMs be Good Historical Linguists and Chinese Dialect Learners?",
+    "year": 2026,
+    "authors": "Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang",
+    "edition": "ACL 2026 · Long Papers, pp. 18231–18256",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.831/",
+    "pdf": "https://aclanthology.org/2026.acl-long.831.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "从左上单音字和右上多音字两路向下读。两路汇合后只有训练分支与标准汉语音标句子合并，测试分支在右侧结束。",
+    "function": "说明如何从 MCPDict 中提取单音字音变对，并用这些音变对微调模型，反查多音字的中古读音。两类音变对合并后划分训练集和测试集，训练部分用于构造句子级数据。",
+    "transfer": "更换语料时保留单音字旁路、反查模型与训练测试分叉，避免测试样本进入句子构造。",
+    "keywords": [
+      "MCPDict",
+      "多音字",
+      "读音对齐",
+      "训练集划分",
+      "IPA"
+    ],
+    "changes": "重建音变对、文档、词典及适配器标记，改用端点箭头。底部两条线以小圆圈标明汇合位置。图标、字号和边框有微调。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 171,
+      "texts": 24,
+      "drawio_edges": 26,
+      "ppt_attached": 26,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sound-pairs/thumb.png",
+      "reference": "figures/sound-pairs/reference.png",
+      "ppt": "figures/sound-pairs/ppt.png",
+      "drawing": "figures/sound-pairs/drawio.png",
+      "pptx": "figures/sound-pairs/sound-pairs.pptx",
+      "drawio": "figures/sound-pairs/sound-pairs.drawio"
+    },
+    "palette": {
+      "name": "黄色字符、蓝色句子、灰色读音对",
+      "roles": [
+        {
+          "hex": "#1195DB",
+          "role": "词典、句库和适配器"
+        },
+        {
+          "hex": "#F0C84B",
+          "role": "字符数据"
+        },
+        {
+          "hex": "#7BD1FF",
+          "role": "句子数据"
+        },
+        {
+          "hex": "#D8D8D8",
+          "role": "音变对中的读音"
+        },
+        {
+          "hex": "#EDAF4B",
+          "role": "可训练标记"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 90.212
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.483
+        },
+        {
+          "hex": "#D8D8D8",
+          "pct": 1.122
+        },
+        {
+          "hex": "#1195DB",
+          "pct": 1.122
+        },
+        {
+          "hex": "#F0C84B",
+          "pct": 0.692
+        },
+        {
+          "hex": "#7BD1FF",
+          "pct": 0.441
+        },
+        {
+          "hex": "#EFA121",
+          "pct": 0.315
+        },
+        {
+          "hex": "#28B3FF",
+          "pct": 0.218
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.079
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.077
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.",
+    "page_link": "index.html#sound-pairs",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dialect-adapters",
+    "name": "Workflow of our method using SFT and GRPO.",
+    "title": "Would LLMs be Good Historical Linguists and Chinese Dialect Learners?",
+    "year": 2026,
+    "authors": "Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang",
+    "edition": "ACL 2026 · Long Papers, pp. 18231–18256",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.831/",
+    "pdf": "https://aclanthology.org/2026.acl-long.831.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 4",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "顶部三种数据送入第一阶段。蓝色查询和输出对应任务 2，紫色对应任务 1。下方左弧线送往奖励计算器，右弧线将奖励返回第二阶段。",
+    "function": "展示监督微调和 GRPO 两阶段的参数更新范围。先冻结基础模型并联合训练蓝色 LoRA 适配器，再冻结已有适配器，用规则执行奖励训练绿色适配器。",
+    "transfer": "雪花表示冻结，火焰表示训练。更换模块时同步检查上下两个模型的冻结范围、各自任务编号和奖励方向。",
+    "keywords": [
+      "监督微调",
+      "LoRA",
+      "GRPO",
+      "奖励计算",
+      "方言推断"
+    ],
+    "changes": "重建三个输入、两层模型、冻结和训练标记及奖励计算器。曲线使用两端原生连接器，箭头移至端点，调整了上侧汇入间距和下方回路曲率。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 162,
+      "texts": 26,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dialect-adapters/thumb.png",
+      "reference": "figures/dialect-adapters/reference.png",
+      "ppt": "figures/dialect-adapters/ppt.png",
+      "drawing": "figures/dialect-adapters/drawio.png",
+      "pptx": "figures/dialect-adapters/dialect-adapters.pptx",
+      "drawio": "figures/dialect-adapters/dialect-adapters.drawio"
+    },
+    "palette": {
+      "name": "蓝绿适配器与紫色规则任务",
+      "roles": [
+        {
+          "hex": "#F0C84B",
+          "role": "单字数据"
+        },
+        {
+          "hex": "#7BD1FF",
+          "role": "方言读音任务"
+        },
+        {
+          "hex": "#E9C8FB",
+          "role": "规则归纳任务"
+        },
+        {
+          "hex": "#1195DB",
+          "role": "第一阶段适配器"
+        },
+        {
+          "hex": "#A5DD9E",
+          "role": "第二阶段适配器"
+        },
+        {
+          "hex": "#EBBF12",
+          "role": "奖励计算"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 91.441
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.04
+        },
+        {
+          "hex": "#1195DB",
+          "pct": 0.556
+        },
+        {
+          "hex": "#E9C8FB",
+          "pct": 0.521
+        },
+        {
+          "hex": "#7BD1FF",
+          "pct": 0.519
+        },
+        {
+          "hex": "#BD74E4",
+          "pct": 0.238
+        },
+        {
+          "hex": "#28B3FF",
+          "pct": 0.236
+        },
+        {
+          "hex": "#A5DD9E",
+          "pct": 0.234
+        },
+        {
+          "hex": "#F0C84B",
+          "pct": 0.172
+        },
+        {
+          "hex": "#4A4A4A",
+          "pct": 0.122
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of our method using SFT and GRPO.",
+    "page_link": "index.html#dialect-adapters",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ];

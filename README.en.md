@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->380 diagrams · 332 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->388 diagrams · 335 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**380 diagrams from 332 papers.** Select a caption to view the original figure.
+**388 diagrams from 335 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -490,6 +490,14 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The overall framework of SERL and Lapse](figures/serl-lapse/reference.png) | Technical workflow | [ICML 2025 · Fig. 1](https://proceedings.mlr.press/v267/zhang25ck.html) | [PPTX](figures/serl-lapse/serl-lapse.pptx) · [draw.io](figures/serl-lapse/serl-lapse.drawio) |
 | [(a) The proposed Universal Feature Distribution Modulation (UFDM) module, by extracting feature distributions 𝒳ᵢᴿ and 𝒳ᵢˢ from the foundation model and specialized model, UFDM generates the redistributed samples.](figures/tinymig/reference.png) | Module interaction | [ICML 2025 · Fig. 3](https://proceedings.mlr.press/v267/liu25cf.html) | [PPTX](figures/tinymig/tinymig.pptx) · [draw.io](figures/tinymig/tinymig.drawio) |
 | [High-level flowchart of structure generation with WyFormer.](figures/wyformer-generation/reference.png) | Technical workflow | [ICML 2025 · Fig. 7](https://proceedings.mlr.press/v267/kazeev25a.html) | [PPTX](figures/wyformer-generation/wyformer-generation.pptx) · [draw.io](figures/wyformer-generation/wyformer-generation.drawio) |
+| [The pipeline of our proposed method for sentence compression and reconstruction.](figures/sentence-reconstruction/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1717/) | [PPTX](figures/sentence-reconstruction/sentence-reconstruction.pptx) · [draw.io](figures/sentence-reconstruction/sentence-reconstruction.drawio) |
+| [The framework of Landmark-based Context Compression.](figures/landmark-compression/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1717/) | [PPTX](figures/landmark-compression/landmark-compression.pptx) · [draw.io](figures/landmark-compression/landmark-compression.drawio) |
+| [Illustration of the FACTCORRECTOR pipeline for long-form factuality correction of LLMs.](figures/fact-correction/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/fact-correction/fact-correction.pptx) · [draw.io](figures/fact-correction/fact-correction.drawio) |
+| [FACTREASONER pipeline and an example graphical model with 5 atoms and 8 context variables.](figures/atom-context/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/atom-context/atom-context.pptx) · [draw.io](figures/atom-context/atom-context.drawio) |
+| [FACTREASONER pipeline and an example graphical model with 3 atom and 6 context variables.](figures/context-relations/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.2147/) | [PPTX](figures/context-relations/context-relations.pptx) · [draw.io](figures/context-relations/context-relations.drawio) |
+| [An overview of the pipeline proposed by this article.](figures/dialect-pipeline/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-pipeline/dialect-pipeline.pptx) · [draw.io](figures/dialect-pipeline/dialect-pipeline.drawio) |
+| [Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.](figures/sound-pairs/reference.png) | Technical workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/sound-pairs/sound-pairs.pptx) · [draw.io](figures/sound-pairs/sound-pairs.drawio) |
+| [Workflow of our method using SFT and GRPO.](figures/dialect-adapters/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-adapters/dialect-adapters.pptx) · [draw.io](figures/dialect-adapters/dialect-adapters.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

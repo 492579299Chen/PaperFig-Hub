@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 380,
+  "total": 388,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -204,6 +204,22 @@
         "wyformer-generation"
       ],
       "total": 380
+    },
+    {
+      "file": "updates/0008.zip",
+      "bytes": 14780580,
+      "sha256": "10f691b834498405ff426608238ddc616043edd88d8eea52b37fc21087b38fc1",
+      "ids": [
+        "sentence-reconstruction",
+        "landmark-compression",
+        "fact-correction",
+        "atom-context",
+        "context-relations",
+        "dialect-pipeline",
+        "sound-pairs",
+        "dialect-adapters"
+      ],
+      "total": 388
     }
   ]
 }
