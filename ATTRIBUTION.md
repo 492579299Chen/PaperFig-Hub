@@ -3706,3 +3706,13 @@ Viraaji Mothukuri, Reza M. Parizi，《Trajectory Signatures of Deception in Lar
 
 **重绘改动**　重绘五段流程，重排九行斜体说明，将三个下标独立成可编辑文字。四条实线和两条弧形虚线均连接到所属分组，箭头沿用两端的原生样式。补充出处与许可。
 
+## LEAF-enabled asymmetric architecture.
+
+Robin Vujanic, Thomas Rückstieß，《LEAF: Knowledge Distillation of Text Embedding Models with Teacher-Aligned Representations》。ACL 2026 · Long Papers, pp. 43362–43383，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2008/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#leaf-retrieval) · [本地图条目](index.html#leaf-retrieval) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重绘上下两套检索架构，恢复竖排名称和四个下标。十条数据箭头与一条分隔虚线均为原生连接，箭头样式依编辑器呈现。补充出处与许可。
+

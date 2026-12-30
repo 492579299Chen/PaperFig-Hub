@@ -44512,5 +44512,113 @@
     "caption_title": "Trajectory analysis pipeline for deception detection",
     "page_link": "index.html#trajectory-signatures",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "leaf-retrieval",
+    "name": "LEAF-enabled asymmetric architecture.",
+    "title": "LEAF: Knowledge Distillation of Text Embedding Models with Teacher-Aligned Representations",
+    "year": 2026,
+    "authors": "Robin Vujanic, Thomas Rückstieß",
+    "edition": "ACL 2026 · Long Papers, pp. 43362–43383",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2008/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2008.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "两行分别表示标准检索与非对称检索。文档和查询向量从左向右进入向量库，输出检索分数。蓝框标出替换的查询编码器。",
+    "function": "比较两种向量检索架构。标准方案让文档和查询共用 335M 编码器，非对称方案保留文档侧编码器并将查询交给 23M 的 leaf 模型。",
+    "transfer": "复用上下对照布局，保留文档路径，单独替换查询侧模块、参数量及向量标记。",
+    "keywords": [
+      "向量检索",
+      "文本嵌入",
+      "知识蒸馏",
+      "双编码器",
+      "非对称检索"
+    ],
+    "changes": "重绘上下两套检索架构，恢复竖排名称和四个下标。十条数据箭头与一条分隔虚线均为原生连接，箭头样式依编辑器呈现。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 52,
+      "texts": 25,
+      "drawio_edges": 11,
+      "ppt_attached": 11,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/leaf-retrieval/thumb.png",
+      "reference": "figures/leaf-retrieval/reference.png",
+      "ppt": "figures/leaf-retrieval/ppt.png",
+      "drawing": "figures/leaf-retrieval/drawio.png",
+      "pptx": "figures/leaf-retrieval/leaf-retrieval.pptx",
+      "drawio": "figures/leaf-retrieval/leaf-retrieval.drawio"
+    },
+    "palette": {
+      "name": "黑白对照，蓝色标记轻量查询模型",
+      "roles": [
+        {
+          "hex": "#000000",
+          "role": "共享编码器、文档编码器、向量库和路径"
+        },
+        {
+          "hex": "#0000FF",
+          "role": "小型查询编码器"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "输入背景和模块底色"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 94.18
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.237
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.239
+        },
+        {
+          "hex": "#A6A6A6",
+          "pct": 0.183
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.151
+        },
+        {
+          "hex": "#4A4A4A",
+          "pct": 0.133
+        },
+        {
+          "hex": "#CDCDCD",
+          "pct": 0.129
+        },
+        {
+          "hex": "#212121",
+          "pct": 0.128
+        },
+        {
+          "hex": "#898989",
+          "pct": 0.117
+        },
+        {
+          "hex": "#9A9A9A",
+          "pct": 0.093
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "LEAF-enabled asymmetric architecture.",
+    "page_link": "index.html#leaf-retrieval",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ]

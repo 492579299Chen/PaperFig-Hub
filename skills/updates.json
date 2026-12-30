@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 368,
+  "total": 369,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -176,6 +176,15 @@
         "trajectory-signatures"
       ],
       "total": 368
+    },
+    {
+      "file": "updates/0006.zip",
+      "bytes": 3616455,
+      "sha256": "1c6a6e25077fdbcfdba26850184ff7ec258634bdf895c3911b24de21d29e84fe",
+      "ids": [
+        "leaf-retrieval"
+      ],
+      "total": 369
     }
   ]
 }
