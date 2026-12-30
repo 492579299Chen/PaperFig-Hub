@@ -2906,3 +2906,753 @@ Ignacio Peis, Batuhan Koyuncu, Isabel Valera, Jes Frellsen，《Hyper-Transformi
 
 **重绘改动**　恢复分词、分组权重及模板公式和图注，重建线框立方体和平行传递路径。补充出处与许可。
 
+## One Step In-Context Gradient Descent (ICGD) with (2N + 4)-layer Transformer.
+
+Weimin Wu, Maojiang Su, Jerry Yao-Chieh Hu, Zhao Song, Han Liu，《In-Context Deep Learning via Transformer Models》。ICML 2025 · PMLR 267, pp. 67670–67718，Fig. 1。
+
+© 2025 Weimin Wu, Maojiang Su, Jerry Yao-Chieh Hu, Zhao Song, Han Liu
+
+[论文](https://proceedings.mlr.press/v267/wu25aa.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#icgd) · [本地图条目](index.html#icgd) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建输入箭头，分离上下标和括号，恢复引理、定理与投影算子并补齐被截断的原图注。补充出处与许可。
+
+## Framework of ICGNB.
+
+Chengyuan Li, Liangxiao Jiang, Wenjun Zhang, Liangjun Yu, Huan Zhang，《Instance Correlation Graph-based Naive Bayes》。ICML 2025 · PMLR 267, pp. 35021–35033，Fig. 1。
+
+© 2025 Chengyuan Li, Liangxiao Jiang, Wenjun Zhang, Liangjun Yu, Huan Zhang
+
+[论文](https://proceedings.mlr.press/v267/li25ar.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#icgnb) · [本地图条目](index.html#icgnb) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从论文页补回三个阶段标题、浅色分区和虚线边界，重绘七节点图、VGAE 及权重搜索。补充出处与许可。
+
+## Architecture of ID passport layer with the input upstream feature F and the output final feature F ′.
+
+Yunshu Dai, Jianwei Fei, Fangjun Huang, Chip Hong Chang，《Robust Secure Swap: Responsible Face Swap With Persons of Interest Redaction and Provenance Traceability》。ICML 2025 · PMLR 267, pp. 12047–12062，Fig. 3。
+
+© 2025 Yunshu Dai, Jianwei Fei, Fangjun Huang, Chip Hong Chang
+
+[论文](https://proceedings.mlr.press/v267/dai25f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#id-passport) · [本地图条目](index.html#id-passport) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三组卷积核与系数的入口，拆分水印位和加法符号，复原特征旁路。补充出处与许可。
+
+## Kernel generator (bottom), coefficient generator (top left) and watermark encoder (top right) for IDConv construction.
+
+Yunshu Dai, Jianwei Fei, Fangjun Huang, Chip Hong Chang，《Robust Secure Swap: Responsible Face Swap With Persons of Interest Redaction and Provenance Traceability》。ICML 2025 · PMLR 267, pp. 12047–12062，Fig. 4。
+
+© 2025 Yunshu Dai, Jianwei Fei, Fangjun Huang, Chip Hong Chang
+
+[论文](https://proceedings.mlr.press/v267/dai25f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#idconv) · [本地图条目](index.html#idconv) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三维特征网格和卷积块，横排卷积与激活标注，移开位串上的箭头。补充出处与许可。
+
+## Comparing traditional PEFT and distillation paradigms with our proposed InfoSAM.
+
+Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi，《InfoSAM: Fine-Tuning the Segment Anything Model from An Information-Theoretic Perspective》。ICML 2025 · PMLR 267, pp. 76655–76677，Fig. 1。
+
+© 2025 Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi
+
+[论文](https://proceedings.mlr.press/v267/zhang25ct.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#infosam) · [本地图条目](index.html#infosam) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　裁去论文标题和作者。重建师生网络、参数训练标记、图例和双向虚线，拉开火焰与训练标签的间隔。补充出处与许可。
+
+## The architecture of attention-based relation module.
+
+Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi，《InfoSAM: Fine-Tuning the Segment Anything Model from An Information-Theoretic Perspective》。ICML 2025 · PMLR 267, pp. 76655–76677，Fig. 3。
+
+© 2025 Yuanhong Zhang, Muyao Yuan, Weizhan Zhang, Tieliang Gong, Wen Wen, Jiangyong Ying, Weijie Shi
+
+[论文](https://proceedings.mlr.press/v267/zhang25ct.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#infosam-relation) · [本地图条目](index.html#infosam-relation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除重复的维度串，分别恢复 i 与 m 下标、投影层和直连支路。展开框、连线、相加符号和训练标记均可编辑。补充出处与许可。
+
+## Model architecture of the advanced SSL-based learning model like LLM4QPE.
+
+Yusheng Zhao, Chi Zhang, Yuxuan Du，《Rethink the Role of Deep Learning towards Large-scale Quantum Systems》。ICML 2025 · PMLR 267, pp. 77948–77975，Fig. 7。
+
+© 2025 Yusheng Zhao, Chi Zhang, Yuxuan Du
+
+[论文](https://proceedings.mlr.press/v267/zhao25ag.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#llm4qpe) · [本地图条目](index.html#llm4qpe) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉线，恢复三种嵌入、残差与加法节点。解码器标题改横排，原手写体统一为 Arial，训练符号用可编辑轮廓重画。补充出处与许可。
+
+## Our framework.
+
+Tomoharu Iwata, Shinsaku Sakaue，《Learning to Generate Projections for Reducing Dimensionality of Heterogeneous Linear Programming Problems》。ICML 2025 · PMLR 267, pp. 26627–26641，Fig. 1。
+
+© 2025 Tomoharu Iwata, Shinsaku Sakaue
+
+[论文](https://proceedings.mlr.press/v267/iwata25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lp-projection) · [本地图条目](index.html#lp-projection) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　复原训练集的首尾下标和实例参数，将训练和推断阶段拆为九组。补充出处与许可。
+
+## The selective learning framework of LTF on old-class data.
+
+Hanmo Liu, Shimin Di, Haoyang Li, Xun Jian, Yue Wang, Lei Chen，《A Selective Learning Method for Temporal Graph Continual Learning》。ICML 2025 · PMLR 267, pp. 38332–38350，Fig. 2。
+
+© 2025 Hanmo Liu, Shimin Di, Haoyang Li, Xun Jian, Yue Wang, Lei Chen
+
+[论文](https://proceedings.mlr.press/v267/liu25l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ltf) · [本地图条目](index.html#ltf) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补齐图注的三个子图符号与目标函数。重建节点和选择路径，反馈线在子图后方经过。补充出处与许可。
+
+## Overview of the approach: the LTL specification φ along with the graph learned through the application of Alg. 5 are used to reduce the general synthesis problem into a reach-avoid problem.
+
+R Majumdar, Mahmoud Salamati, Sadegh Soudjani，《Regret-Free Reinforcement Learning for Temporal Logic Specifications》。ICML 2025 · PMLR 267, pp. 42691–42711，Fig. 1。
+
+© 2025 R Majumdar, Mahmoud Salamati, Sadegh Soudjani
+
+[论文](https://proceedings.mlr.press/v267/majumdar25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ltl-synthesis) · [本地图条目](index.html#ltl-synthesis) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补全在 Alg. 处误截的标题，恢复公式索引和两条独立的策略与时域路径。补充出处与许可。
+
+## Illustration of neural architecture solving MCC.
+
+Zeqiong Lv, Chao Qian, Yun Liu, Jiahao Fan, Yanan Sun，《Runtime Analysis of Evolutionary NAS for Multiclass Classification》。ICML 2025 · PMLR 267, pp. 41648–41666，Fig. 2。
+
+© 2025 Zeqiong Lv, Chao Qian, Yun Liu, Jiahao Fan, Yanan Sun
+
+[论文](https://proceedings.mlr.press/v267/lv25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mcc) · [本地图条目](index.html#mcc) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页补齐三段图注。弧边用分段多边形近似，渐变背景采用分区色块，Softmax 和分类器标记改为横排。缩放三栏并错开引线、权重和输出文字。补充出处与许可。
+
+## The left side shows the Update and Generation Process of MemoryLLM (Wang et al., 2024a).
+
+Yu Wang, Dmitry Krotov, Yuanzhe Hu, Yifan Gao, Wangchunshu Zhou, Julian Mcauley, Dan Gutfreund, Rogerio Feris, Zexue He，《M+: Extending MemoryLLM with Scalable Long-Term Memory》。ICML 2025 · PMLR 267, pp. 63308–63323，Fig. 1。
+
+© 2025 Yu Wang, Dmitry Krotov, Yuanzhe Hu, Yifan Gao, Wangchunshu Zhou, Julian Mcauley, Dan Gutfreund, Rogerio Feris, Zexue He
+
+[论文](https://proceedings.mlr.press/v267/wang25au.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#memory-plus) · [本地图条目](index.html#memory-plus) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除页眉，补回图注末段。重建记忆池与 Transformer 层的下标、分流和写入线，保留两列之间的阶梯分隔。补充出处与许可。
+
+## Schematic overview of our new graph diffusion-based architecture.
+
+James Rowbottom, Georg Maierhofer, Teo Deveney, Eike Hermann Müller, Alberto Paganini, Katharina Schratz, Pietro Lio, Carola-Bibiane Schönlieb, Chris Budd，《G-Adaptivity: optimised graph-based mesh relocation for finite element methods》。ICML 2025 · PMLR 267, pp. 52173–52197，Fig. 2。
+
+© 2025 James Rowbottom, Georg Maierhofer, Teo Deveney, Eike Hermann Müller, Alberto Paganini, Katharina Schratz, Pietro Lio, Carola-Bibiane Schönlieb, Chris Budd
+
+[论文](https://proceedings.mlr.press/v267/rowbottom25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mesh-diffusion) · [本地图条目](index.html#mesh-diffusion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　拆分曲率、坐标及特征更新公式的上下标，重建两个加法节点与循环。补充出处与许可。
+
+## Overview of our Meta-Expert algorithm.
+
+Yaxin Hou, Yuheng Jia，《A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning》。ICML 2025 · PMLR 267, pp. 23960–23975，Fig. 2。
+
+© 2025 Yaxin Hou, Yuheng Jia
+
+[论文](https://proceedings.mlr.press/v267/hou25d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#meta-expert) · [本地图条目](index.html#meta-expert) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复截断的分区标题和带上下标的符号，补回四个加号、彩色特征路径和紫色权重回传线。右侧示意分布保留原图高低顺序。补充出处与许可。
+
+## Illustration of the proposed framework: (a) The first step involves sampling meta-paths to train a skip-gram model to learn the representation of users and items.
+
+Ting-Ji Huang, Jia-Qi Yang, Chunxu Shen, Kai-Qi Liu, De-Chuan Zhan, Han-Jia Ye，《Improving LLMs for Recommendation with Out-Of-Vocabulary Tokens》。ICML 2025 · PMLR 267, pp. 26041–26057，Fig. 3。
+
+© 2025 Ting-Ji Huang, Jia-Qi Yang, Chunxu Shen, Kai-Qi Liu, De-Chuan Zhan, Han-Jia Ye
+
+[论文](https://proceedings.mlr.press/v267/huang25ar.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#meta-id) · [本地图条目](index.html#meta-id) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用可编辑几何形状简化人物、鞋、眼镜和模型图标。拆分输入输出词元，调整放大框虚线、词表遮挡和箭头落点，将嵌入标注改为横排。补充出处与许可。
+
+## Overview of the architectures for KANs and MetaKANs.
+
+Zhangchi Zhao, Jun Shu, Deyu Meng, Zongben Xu，《Improving Memory Efficiency for Training KANs via Meta Learning》。ICML 2025 · PMLR 267, pp. 77657–77676，Fig. 1。
+
+© 2025 Zhangchi Zhao, Jun Shu, Deyu Meng, Zongben Xu
+
+[论文](https://proceedings.mlr.press/v267/zhao25s.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#metakan) · [本地图条目](index.html#metakan) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页恢复顶部图例、两棵树和参数图注。拉开曲线与公式的距离，生成器节点使用浅色填充。曲线按原图形态近似，不代表采样数值。补充出处与许可。
+
+## Overview of our approach for long video generation.
+
+Yuang Zhang, Jiaxi Gu, Li-Wen Wang, Han Wang, Junqi Cheng, Yuefeng Zhu, Fangyuan Zou，《MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance》。ICML 2025 · PMLR 267, pp. 74896–74910，Fig. 3。
+
+© 2025 Yuang Zhang, Jiaxi Gu, Li-Wen Wang, Han Wang, Junqi Cheng, Yuefeng Zhu, Fangyuan Zou
+
+[论文](https://proceedings.mlr.press/v267/zhang25v.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mimicmotion) · [本地图条目](index.html#mimicmotion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉页眉横线，恢复三排错开的斜平行四边形和两个融合窗口。片段名改为横排，时间和去噪方向保留独立箭头。补充出处与许可。
+
+## Model Architecture.
+
+Weikang Qiu, Zheng Huang, Haoyu Hu, Aosong Feng, Yujun Yan, Zhitao Ying，《MindLLM: A Subject-Agnostic and Versatile Model for fMRI-to-text Decoding》。ICML 2025 · PMLR 267, pp. 50572–50593，Fig. 3。
+
+© 2025 Weikang Qiu, Zheng Huang, Haoyu Hu, Aosong Feng, Yujun Yan, Zhitao Ying
+
+[论文](https://proceedings.mlr.press/v267/qiu25e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mindllm) · [本地图条目](index.html#mindllm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复 fMRI Encoder，重绘脑部示意轮廓与各个体素，分开绘制三枚脑区色块。为 Q 下方留出空隙。补充出处与许可。
+
+## The whole MoE-LoRA architecture and an insight into its gradient updating process.
+
+Mengyang Sun, Yihao Wang, Tao Feng, Dan Zhang, Yifan Zhu, Jie Tang，《A Stronger Mixture of Low-Rank Experts for Fine-Tuning Foundation Models》。ICML 2025 · PMLR 267, pp. 57712–57727，Fig. 1。
+
+© 2025 Mengyang Sun, Yihao Wang, Tao Feng, Dan Zhang, Yifan Zhu, Jie Tang
+
+[论文](https://proceedings.mlr.press/v267/sun25s.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#moe-lora) · [本地图条目](index.html#moe-lora) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重裁去掉页眉并按出版页补全图注。曲面和网格以原生形状近似，曲面文字加深，部分曲线改为折线。上下标分别可编辑。补充出处与许可。
+
+## Pipeline of MoE-SVD.
+
+Wei Li, Lujun Li, Hao Gu, You-Liang Huang, Mark G. Lee, Shengjie Sun, Wei Xue, Yike Guo，《MoE-SVD: Structured Mixture-of-Experts LLMs Compression via Singular Value Decomposition》。ICML 2025 · PMLR 267, pp. 35209–35230，Fig. 2。
+
+© 2025 Wei Li, Lujun Li, Hao Gu, You-Liang Huang, Mark G. Lee, Shengjie Sun, Wei Xue, Yike Guo
+
+[论文](https://proceedings.mlr.press/v267/li25az.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#moe-svd) · [本地图条目](index.html#moe-svd) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉线，恢复矩阵下标、共享路径和剪刀轮廓。增大层间距以容纳曲线箭头。补充出处与许可。
+
+## Overall framework of MOTIF(F) over the motif set F: Given a query r1(u, v), MOTIF(F) first applies the LIFTF operation to generate the relational hypergraph (VLIFT, ELIFT, RLIFT) over the set of motifs F. Then a relation encoder is applied to generate a relation representation (indicated by color) conditioned on query r1, followed by an entity encoder that conducts conditional message passing.
+
+Xingyue Huang, Pablo Barcelo, Michael M. Bronstein, Ismail Ilkan Ceylan, Mikhail Galkin, Juan L Reutter, Miguel Romero Orth，《How Expressive are Knowledge Graph Foundation Models?》。ICML 2025 · PMLR 267, pp. 25021–25058，Fig. 3。
+
+© 2025 Xingyue Huang, Pablo Barcelo, Michael M. Bronstein, Ismail Ilkan Ceylan, Mikhail Galkin, Juan L Reutter, Miguel Romero Orth
+
+[论文](https://proceedings.mlr.press/v267/huang25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#motif) · [本地图条目](index.html#motif) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复被裁掉的标题和关系下标。保留两条虚线查询弧，普通有向边与提升箭头改为直线，重绘重合区域、模体和目标双圈。补充出处与许可。
+
+## (a) The Attention mechanism based on High-order QK integration (HOI), multi-level vocabulary decomposition (MVA) and sliding window attention (SW).
+
+Wang Ning, Zekun Li, Tongxin Bai, Man Yao, Zhen Qin, Guoqi Li，《MVA: Linear Attention with High-order Query-Keys Integration and Multi-level Vocabulary Decomposition》。ICML 2025 · PMLR 267, pp. 46473–46497，Fig. 1。
+
+© 2025 Wang Ning, Zekun Li, Tongxin Bai, Man Yao, Zhen Qin, Guoqi Li
+
+[论文](https://proceedings.mlr.press/v267/ning25b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mqva) · [本地图条目](index.html#mqva) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除页眉线，拆分两处分式、三阶上下标与矩阵运算，调整虚线与除号间距，恢复图注对运算符的解释。补充出处与许可。
+
+## Diagram of the MT neuron.
+
+Zihan Huang, Wei Fang, Tong Bu, Peng Xue, Zecheng Hao, Wenxuan Liu, Yuanhong Tang, Zhaofei Yu, Tiejun Huang，《Differential Coding for Training-Free ANN-to-SNN Conversion》。ICML 2025 · PMLR 267, pp. 25235–25264，Fig. 1。
+
+© 2025 Zihan Huang, Wei Fang, Tong Bu, Peng Xue, Zecheng Hao, Wenxuan Liu, Yuanhong Tang, Zhaofei Yu, Tiejun Huang
+
+[论文](https://proceedings.mlr.press/v267/huang25i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mt-neuron) · [本地图条目](index.html#mt-neuron) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉文字，拆分膜电位、阈值和权值的上下标，缩窄两处求和点旁的箭头。补充出处与许可。
+
+## The framework of the N2GON model.
+
+Yejiang Wang, Yuhai Zhao, Zhengkui Wang, Wen Shan, Ling Li, Qian Li, Miaomiao Huang, Meixia Wang, Shirui Pan, Xingwei Wang，《N2GON: Neural Networks for Graph-of-Net with Position Awareness》。ICML 2025 · PMLR 267, pp. 65790–65801，Fig. 2。
+
+© 2025 Yejiang Wang, Yuhai Zhao, Zhengkui Wang, Wen Shan, Ling Li, Qian Li, Miaomiao Huang, Meixia Wang, Shirui Pan, Xingwei Wang
+
+[论文](https://proceedings.mlr.press/v267/wang25fa.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#n2gon) · [本地图条目](index.html#n2gon) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页恢复四种颜色和两类标签。纵排标题改为横排，层间箭头保留方向。渐变关系用 267 条可编辑色条表示。补充出处与许可。
+
+## The architecture of NeGo.
+
+Kuo Yang, Zhengyang Zhou, Qihe Huang, Wenjie Du, Limin Li, Wu Jiang, Yang Wang，《Enhancing Graph Invariant Learning from a Negative Inference Perspective》。ICML 2025 · PMLR 267, pp. 71593–71611，Fig. 2。
+
+© 2025 Kuo Yang, Zhengyang Zhou, Qihe Huang, Wenjie Du, Limin Li, Wu Jiang, Yang Wang
+
+[论文](https://proceedings.mlr.press/v267/yang25aw.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#nego) · [本地图条目](index.html#nego) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三组输入、提示行、正负损失和跨分支路线，移开覆盖绿色环境标签的灰色底图。补充出处与许可。
+
+## (a): How NTP works utilizing decoder-only model (DOM), for every input token tⱼ (0 ≤ j < m), we can get an output token t̂ⱼ₊₁ whose label is tⱼ₊₁, and the dashed line here represents the context used.
+
+Zhihao Li, Xue Jiang, Liyuan Liu, Xuelin Zhang, Hong Chen, Feng Zheng，《On the Generalization Ability of Next-Token-Prediction Pretraining》。ICML 2025 · PMLR 267, pp. 34943–34975，Fig. 1。
+
+© 2025 Zhihao Li, Xue Jiang, Liyuan Liu, Xuelin Zhang, Hong Chen, Feng Zheng
+
+[论文](https://proceedings.mlr.press/v267/li25ao.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ntp-decoder) · [本地图条目](index.html#ntp-decoder) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原文恢复预测帽号、词元索引、三处子图标记和两条残差回路。补充出处与许可。
+
+## Architectural overview of Packrat, highlighting its components and their interactions for the flow of inference requests (orange arrows) and for control messages such as configuration changes (blue arrows).
+
+Ankit Bhardwaj, Amar Phanishayee, Deepak Narayanan, Ryan Stutsman，《Auto-reconfiguration for Latency Minimization in CPU-based DNN Serving》。ICML 2025 · PMLR 267, pp. 4115–4129，Fig. 2。
+
+© 2025 Ankit Bhardwaj, Amar Phanishayee, Deepak Narayanan, Ryan Stutsman
+
+[论文](https://proceedings.mlr.press/v267/bhardwaj25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#packrat) · [本地图条目](index.html#packrat) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　竖排文字改为横排，曲线改为折线。重建三行队列、六个芯片和存储图标，按出版页合并图注的跨行断词。补充出处与许可。
+
+## The flowchart shows different design of the partial coloring algorithm of Larsen (2023) and ours.
+
+Yichuan Deng, Xiaoyu Li, Zhao Song, Omri Weinstein，《Discrepancy Minimization in Input-Sparsity Time》。ICML 2025 · PMLR 267, pp. 13181–13236，Fig. 4。
+
+© 2025 Yichuan Deng, Xiaoyu Li, Zhao Song, Omri Weinstein
+
+[论文](https://proceedings.mlr.press/v267/deng25f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#partial-coloring) · [本地图条目](index.html#partial-coloring) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复图注里的高斯向量和投影式，重绘左右两套判断、回跳和失败出口。补充出处与许可。
+
+## Left: Overview of model merging.
+
+Jing Xu, Jiazheng Li, Jingzhao Zhang，《Scalable Model Merging with Progressive Layer-wise Distillation》。ICML 2025 · PMLR 267, pp. 69451–69477，Fig. 2。
+
+© 2025 Jing Xu, Jiazheng Li, Jingzhao Zhang
+
+[论文](https://proceedings.mlr.press/v267/xu25r.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#prodistill) · [本地图条目](index.html#prodistill) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除页眉横线，重建专家与系数的对应关系、乘加节点和两组分层对照。三个任务改用独立折线连接。补充出处与许可。
+
+## Illustration of model training in a self-learning paradigm with PSKD.
+
+Yang Yang, Haonan Xu，《Strengthen Out-of-Distribution Detection Capability with Progressive Self-Knowledge Distillation》。ICML 2025 · PMLR 267, pp. 71441–71458，Fig. 2。
+
+© 2025 Yang Yang, Haonan Xu
+
+[论文](https://proceedings.mlr.press/v267/yang25ap.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#pskd) · [本地图条目](index.html#pskd) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页恢复训练、验证底色和箭头图例，改用横排显示模块名称，重画冻结与训练图标和三组数据容器。补充出处与许可。
+
+## The architecture of PTONet.
+
+Minqin Zhu, Zexu Sun, Ruoxuan Xiong, Anpeng Wu, Baohong Li, Caizhi Tang, Jun Zhou, Fei Wu, Kun Kuang，《Rethinking Causal Ranking: A Balanced Perspective on Uplift Model Evaluation》。ICML 2025 · PMLR 267, pp. 80134–80154，Fig. 4。
+
+© 2025 Minqin Zhu, Zexu Sun, Ruoxuan Xiong, Anpeng Wu, Baohong Li, Caizhi Tang, Jun Zhou, Fei Wu, Kun Kuang
+
+[论文](https://proceedings.mlr.press/v267/zhu25s.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ptonet) · [本地图条目](index.html#ptonet) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回表示学习和倾向得分标题，拆开重复叠印的损失上标，恢复底部汇合与提升曲线分支。补充出处与许可。
+
+## The training process of PTSD.
+
+Severi Rissanen, Ruikang Ouyang, Jiajun He, Wenlin Chen, Markus Heinonen, Arno Solin, José Miguel Hernández-Lobato，《Progressive Tempering Sampler with Diffusion》。ICML 2025 · PMLR 267, pp. 51724–51746，Fig. 3。
+
+© 2025 Severi Rissanen, Ruikang Ouyang, Jiajun He, Wenlin Chen, Markus Heinonen, Arno Solin, José Miguel Hernández-Lobato
+
+[论文](https://proceedings.mlr.press/v267/rissanen25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ptsd) · [本地图条目](index.html#ptsd) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页合并图注跨行断词，重画灰色模型、白色缓冲区、四个采样回路及两条引导线。补充出处与许可。
+
+## RAC pipeline, an interface between prediction and action for high-stakes applications.
+
+Shayan Kiyani, George J. Pappas, Aaron Roth, Hamed Hassani，《Decision Theoretic Foundations for Conformal Prediction: Optimal Uncertainty Quantification for Risk-Averse Agents》。ICML 2025 · PMLR 267, pp. 30943–30965，Fig. 1。
+
+© 2025 Shayan Kiyani, George J. Pappas, Aaron Roth, Hamed Hassani
+
+[论文](https://proceedings.mlr.press/v267/kiyani25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rac) · [本地图条目](index.html#rac) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页补全总标题和灰底，恢复三条主线、四个向下的箭头及定理编号。补充出处与许可。
+
+## Our RecFlow consists of three main components: Graph-based Collaborative Pattern Encoding responsible for obtaining embeddings of the collaborative graph and the social graph; RecFlow Module learns continuous velocity fields on the social graph to effectively denoise anisotropic structures; and Joint Optimization integrates the objectives of collaborative encoding and flow-based social representation learning.
+
+Yinxuan Huang, Ke Liang, Zhuofan Dong, Xiaodong Qu, Wang Tianxiang, Yue Han, Jingao Xu, Bin Zhou, Ye Wang，《Flow Matching for Denoised Social Recommendation》。ICML 2025 · PMLR 267, pp. 25474–25485，Fig. 2。
+
+© 2025 Yinxuan Huang, Ke Liang, Zhuofan Dong, Xiaodong Qu, Wang Tianxiang, Yue Han, Jingao Xu, Bin Zhou, Ye Wang
+
+[论文](https://proceedings.mlr.press/v267/huang25p.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#recflow) · [本地图条目](index.html#recflow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建协同与社交邻域、损失下标、前向过程和求解器连线。简化人物和物品图标，编码器标签改为横排，避开前向公式。补充出处与许可。
+
+## PGMs for the control-as-inference framework, offline MB planning, and RefPlan.
+
+Jihwan Jeong, Xiaoyu Wang, Jingmin Wang, Scott Sanner, Pascal Poupart，《Reflect-then-Plan: Offline Model-Based Planning through a Doubly Bayesian Lens》。ICML 2025 · PMLR 267, pp. 27113–27133，Fig. 2。
+
+© 2025 Jihwan Jeong, Xiaoyu Wang, Jingmin Wang, Scott Sanner, Pascal Poupart
+
+[论文](https://proceedings.mlr.press/v267/jeong25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#refplan) · [本地图条目](index.html#refplan) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页恢复灰底观测变量和两处黑色条件标记。状态到最优性的弧线以及历史和信念分支均改为附着连接，时间下标独立可改。补充出处与许可。
+
+## Pipeline of code generation framework with multiple LLM agents to obtain representations (Rep-CodeGen).
+
+Jiao Huang, Qianli Xing, Jinglong Ji, Bo Yang，《Code-Generated Graph Representations Using Multiple LLM Agents for Material Properties Prediction》。ICML 2025 · PMLR 267, pp. 25972–25986，Fig. 2。
+
+© 2025 Jiao Huang, Qianli Xing, Jinglong Ji, Bo Yang
+
+[论文](https://proceedings.mlr.press/v267/huang25an.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rep-codegen) · [本地图条目](index.html#rep-codegen) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将代码和提示词的条纹图标重建为独立矩形。保留计划、代码和理由的分区，以及底部回流至下一轮的附着连接。补充出处与许可。
+
+## Architecture connection between retriever/LLM (bi-encoder) and reranker/reward model (cross-encoder).
+
+Bowen Jin, Jinsung Yoon, Zhen Qin, Ziqi Wang, Wei Xiong, Yu Meng, Jiawei Han, Sercan O Arik，《LLM Alignment as Retriever Optimization: An Information Retrieval Perspective》。ICML 2025 · PMLR 267, pp. 28213–28232，Fig. 1。
+
+© 2025 Bowen Jin, Jinsung Yoon, Zhen Qin, Ziqi Wang, Wei Xiong, Yu Meng, Jiawei Han, Sercan O Arik
+
+[论文](https://proceedings.mlr.press/v267/jin25k.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#retriever-reranker) · [本地图条目](index.html#retriever-reranker) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除页眉和公式旁的多余边框，恢复四处下标与条件符号。放宽联合编码器中线处间距，自回归回路改用折线。补充出处与许可。
+
+## Workflow comparisons between our proposed image space based RisingAttacK (top) and the prior art (bottom), CW^{K} and AdvDistill (Zhang & Wu, 2020) and QuadAttacK (Paniagua et al., 2023) for learning ordered top-K targeted adversarial attacks (Zhang & Wu, 2020) for a benign image x^{benign} ∈ [0, 1]^{D} (e.g., D = 3 × 224 × 224).
+
+Thomas Paniagua, Chinmay Savadikar, Tianfu Wu，《Adversarial Perturbations Are Formed by Iteratively Learning Linear Combinations of the Right Singular Vectors of the Adversarial Jacobian》。ICML 2025 · PMLR 267, pp. 47859–47878，Fig. 1。
+
+© 2025 Thomas Paniagua, Chinmay Savadikar, Tianfu Wu
+
+[论文](https://proceedings.mlr.press/v267/paniagua25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rising-comparison) · [本地图条目](index.html#rising-comparison) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除页眉，补回上下标及紫色分区。渐变用可编辑色带重建，保留雪花符号，将线性头和既有方法标签改为横排。补充出处与许可。
+
+## A block diagram of multi-agent RLHF with two LLMs.
+
+Zhiyao Zhang, Myeung Suk Oh, Fnu Hairi, Ziyue Luo, Alvaro Velasquez, Jia Liu，《Finite-Time Global Optimality Convergence in Deep Neural Actor-Critic Methods for Decentralized Multi-Agent Reinforcement Learning》。ICML 2025 · PMLR 267, pp. 75853–75877，Fig. 3。
+
+© 2025 Zhiyao Zhang, Myeung Suk Oh, Fnu Hairi, Ziyue Luo, Alvaro Velasquez, Jia Liu
+
+[论文](https://proceedings.mlr.press/v267/zhang25bj.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rlhf-pair) · [本地图条目](index.html#rlhf-pair) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页补全浅灰底，重画四个气泡、人物及反馈路径。将通信标签横排并保留印刷拼写 Gossipping。补充出处与许可。
+
+## Sable architecture and execution.
+
+Omayma Mahjoub, Sasha Abramowitz, Ruan John De Kock, Wiem Khlifi, Simon Verster Du Toit, Jemma Daniel, Louay Ben Nessir, Louise Beyers, Juan Claude Formanek, Liam Clark, Arnu Pretorius，《Sable: a Performant, Efficient and Scalable Sequence Model for MARL》。ICML 2025 · PMLR 267, pp. 42579–42614，Fig. 2。
+
+© 2025 Omayma Mahjoub, Sasha Abramowitz, Ruan John De Kock, Wiem Khlifi, Simon Verster Du Toit, Jemma Daniel, Louay Ben Nessir, Louise Beyers, Juan Claude Formanek, Liam Clark, Arnu Pretorius
+
+[论文](https://proceedings.mlr.press/v267/mahjoub25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sable) · [本地图条目](index.html#sable) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分组重绘，重排上下标，重建五个加法节点、Q/K/V 和外侧动作回路。以直角折线表示回路，保留原始图注并按出版页另存完整图注。补充出处与许可。
+
+## Schematic illustration of inner-layer matching.
+
+Daniil Laptev, Nikita Balagansky, Yaroslav Aksenov, Daniil Gavrilov，《Analyze Feature Flow to Enhance Interpretation and Steering in Language Models》。ICML 2025 · PMLR 267, pp. 32593–32616，Fig. 1。
+
+© 2025 Daniil Laptev, Nikita Balagansky, Yaroslav Aksenov, Daniil Gavrilov
+
+[论文](https://proceedings.mlr.press/v267/laptev25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sae-match) · [本地图条目](index.html#sae-match) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按同页图注确认图号，恢复残差加法、三处匹配公式和选中列。上下标独立排版，拉开引线和公式的距离。补充出处与许可。
+
+## Workflow of SageAttention2.
+
+Jintao Zhang, Haofeng Huang, Pengle Zhang, Jia Wei, Jun Zhu, Jianfei Chen，《SageAttention2: Efficient Attention with Thorough Outlier Smoothing and Per-thread INT4 Quantization》。ICML 2025 · PMLR 267, pp. 75097–75119，Fig. 3。
+
+© 2025 Jintao Zhang, Haofeng Huang, Pengle Zhang, Jia Wei, Jun Zhu, Jianfei Chen
+
+[论文](https://proceedings.mlr.press/v267/zhang25ae.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sageattention2) · [本地图条目](index.html#sageattention2) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页补齐五步图注。分别重建矩阵格、尺度条、类型下标与编号，实线采用附着连接，空心运算箭头采用独立几何图形。补充出处与许可。
+
+## Block diagram of SEFA.
+
+Alexander Luke Ian Norcliffe, Changhee Lee, Fergus Imrie, Mihaela Van Der Schaar, Pietro Lio，《Stochastic Encodings for Active Feature Acquisition》。ICML 2025 · PMLR 267, pp. 46784–46814，Fig. 1。
+
+© 2025 Alexander Luke Ian Norcliffe, Changhee Lee, Fergus Imrie, Mihaela Van Der Schaar, Pietro Lio
+
+[论文](https://proceedings.mlr.press/v267/norcliffe25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sefa) · [本地图条目](index.html#sefa) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三路掩码、采样示意、预测概率和评分路径。依原图保留示例数值，调开梯度符号与下标间距。补充出处与许可。
+
+## Schematic illustration of the proposed line search method to identify the truncation intervals Z. The upper part shows the DAG representation of the pipeline and its topological sorting (i).
+
+Tomohiro Shiraishi, Tatsuya Matsukawa, Shuichi Nishino, Ichiro Takeuchi，《Statistical Test for Feature Selection Pipelines by Selective Inference》。ICML 2025 · PMLR 267, pp. 55283–55302，Fig. 2。
+
+© 2025 Tomohiro Shiraishi, Tatsuya Matsukawa, Shuichi Nishino, Ichiro Takeuchi
+
+[论文](https://proceedings.mlr.press/v267/shiraishi25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#selection-interval) · [本地图条目](index.html#selection-interval) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画分支、更新弧线、集合及跨列边界。放宽两条分支间距，把右侧竖排的截断区域定义移到底部横排，保留花体变量、条件和可编辑下标，补入来源。补充出处与许可。
+
+## Overall framework of the proposed SepLLM tailored for streaming applications.
+
+Guoxuan Chen, Han Shi, Jiawei Li, Yihang Gao, Xiaozhe Ren, Yimeng Chen, Xin Jiang, Zhenguo Li, Weiyang Liu, Chao Huang，《SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator》。ICML 2025 · PMLR 267, pp. 9008–9028，Fig. 4。
+
+© 2025 Guoxuan Chen, Han Shi, Jiawei Li, Yihang Gao, Xiaozhe Ren, Yimeng Chen, Xin Jiang, Zhenguo Li, Weiyang Liu, Chao Huang
+
+[论文](https://proceedings.mlr.press/v267/chen25bf.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sepllm) · [本地图条目](index.html#sepllm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移开四处丢弃标注，重排缓存公式和下标。保留两个换行符和标点，转移曲线改为折线，丢弃曲线改为直线。补充出处与许可。
+
+## Seqstruct attention module.
+
+Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu，《Elucidating the Design Space of Multimodal Protein Language Models》。ICML 2025 · PMLR 267, pp. 24156–24175，Fig. 4。
+
+© 2025 Cheng-Yen Hsieh, Xinyou Wang, Daiheng Zhang, Dongyu Xue, Fei Ye, Shujian Huang, Zaixiang Zheng, Quanquan Gu
+
+[论文](https://proceedings.mlr.press/v267/hsieh25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#seqstruct) · [本地图条目](index.html#seqstruct) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　对照出版页恢复断词和渐变矩阵。去掉多余箭头，将 LayerNorm 与 Linear 改为横排，避免文字挤压。补充出处与许可。
+
+## Single layer self-attention architecture.
+
+Yunjuan Wang, Raman Arora，《Backdoor Attacks in Token Selection of Attention Mechanism》。ICML 2025 · PMLR 267, pp. 62251–62296，Fig. 1。
+
+© 2025 Yunjuan Wang, Raman Arora
+
+[论文](https://proceedings.mlr.press/v267/wang25c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#single-attn) · [本地图条目](index.html#single-attn) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重裁去掉页眉，拆开主符号、投影下标和转置上标。按原图保留输入的两个维度。补充出处与许可。
+
+## The generation pipeline of SketchDNN.
+
+Sathvik Reddy Chereddy, John Femiani，《SketchDNN: Joint Continuous-Discrete Diffusion for CAD Sketch Generation》。ICML 2025 · PMLR 267, pp. 10199–10215，Fig. 3。
+
+© 2025 Sathvik Reddy Chereddy, John Femiani
+
+[论文](https://proceedings.mlr.press/v267/chereddy25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sketchdnn) · [本地图条目](index.html#sketchdnn) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用可编辑弧段、椭圆、线条和点重画不同噪声水平下的示例，保留两条输入曲线。补充出处与许可。
+
+## Architecture of SKOLR (Structured Koopman Operator Linear RNN) The input time series goes through an encoder with learnable frequency decomposition and a MLP that models the measurement functions.
+
+Yitian Zhang, Liheng Ma, Antonios Valkanas, Boris N. Oreshkin, Mark Coates，《SKOLR: Structured Koopman Operator Linear RNN for Time-Series Forecasting》。ICML 2025 · PMLR 267, pp. 75734–75756，Fig. 1。
+
+© 2025 Yitian Zhang, Liheng Ma, Antonios Valkanas, Boris N. Oreshkin, Mark Coates
+
+[论文](https://proceedings.mlr.press/v267/zhang25be.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#skolr) · [本地图条目](index.html#skolr) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分开描绘输入与预测信号，按原图采样并以可编辑的红色轮廓表示。重排双重求和、时间和支路下标，保留预测符号与算子帽标，略去投影阴影并补入来源。补充出处与许可。
+
+## The overall architecture of the proposed denoiser (a) and the E(2)-invariant spatial attention scheme (b).
+
+Tinglin Huang, Tianyu Liu, Mehrtash Babadi, Wengong Jin, Zhitao Ying，《Scalable Generation of Spatial Transcriptomics from Histology Images via Whole-Slide Flow Matching》。ICML 2025 · PMLR 267, pp. 25550–25565，Fig. 3。
+
+© 2025 Tinglin Huang, Tianyu Liu, Mehrtash Babadi, Wengong Jin, Zhitao Ying
+
+[论文](https://proceedings.mlr.press/v267/huang25t.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spatial-attention) · [本地图条目](index.html#spatial-attention) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　拆分上下标及残差回路，以两条矢量竖线表示拼接，修正底色覆盖和交叉线歧义。补充出处与许可。
+
+## SPECACHE use low-bit KV cache and speculative token to “guess” the top-k most relevant 16-bit KV pairs for the next token, and prefetch them before the next decoding step.
+
+Shibo Jie, Yehui Tang, Kai Han, Zhi-Hong Deng, Jing Han，《SpeCache: Speculative Key-Value Caching for Efficient Generation of LLMs》。ICML 2025 · PMLR 267, pp. 27917–27928，Fig. 1。
+
+© 2025 Shibo Jie, Yehui Tang, Kai Han, Zhi-Hong Deng, Jing Han
+
+[论文](https://proceedings.mlr.press/v267/jie25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#specache) · [本地图条目](index.html#specache) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建缓存块及图例，将穿过模型的虚线分成上下两段。按原图位置重接评分弧和载入箭头。补充出处与许可。
+
+## Illustration of SPECACHE.
+
+Shibo Jie, Yehui Tang, Kai Han, Zhi-Hong Deng, Jing Han，《SpeCache: Speculative Key-Value Caching for Efficient Generation of LLMs》。ICML 2025 · PMLR 267, pp. 27917–27928，Fig. 3。
+
+© 2025 Shibo Jie, Yehui Tang, Kai Han, Zhi-Hong Deng, Jing Han
+
+[论文](https://proceedings.mlr.press/v267/jie25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#specache-decoding) · [本地图条目](index.html#specache-decoding) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　清除原稿中混入的页眉线，恢复四个阶段的缓存、命中标记、方向箭头和右侧图例。补充出处与许可。
+
+## (a) Conversion of a linear layer followed by a nonlinear layer in an ANN into SNN modules.
+
+Zihan Huang, Wei Fang, Tong Bu, Peng Xue, Zecheng Hao, Wenxuan Liu, Yuanhong Tang, Zhaofei Yu, Tiejun Huang，《Differential Coding for Training-Free ANN-to-SNN Conversion》。ICML 2025 · PMLR 267, pp. 25235–25264，Fig. 3。
+
+© 2025 Zihan Huang, Wei Fang, Tong Bu, Peng Xue, Zecheng Hao, Wenxuan Liu, Yuanhong Tang, Zhaofei Yu, Tiejun Huang
+
+[论文](https://proceedings.mlr.press/v267/huang25i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spiking-conversion) · [本地图条目](index.html#spiking-conversion) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回模块名，逐项重排差分、分式与交叉项，恢复两类信号的图例。补充出处与许可。
+
+## Overall framework of Spotscape, which is trained with the SNN graph using (a) similarity telescope and reconstruction loss, while additionally utilizing (b) PCL and similarity scale matching loss in multi-slice SRT.
+
+Yunhak Oh, Junseok Lee, Yeongmin Kim, Sangwoo Seo, Namkyeong Lee, Chanyoung Park，《Global Context-aware Representation Learning for Spatially Resolved Transcriptomics》。ICML 2025 · PMLR 267, pp. 47017–47043，Fig. 2。
+
+© 2025 Yunhak Oh, Junseok Lee, Yeongmin Kim, Sangwoo Seo, Namkyeong Lee, Chanyoung Park
+
+[论文](https://proceedings.mlr.press/v267/oh25d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spotscape) · [本地图条目](index.html#spotscape) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　把竖排字转为横排，恢复增强标记、聚类下标与四个三角分格矩阵。邻域背景与点簇用矢量点示意。补充出处与许可。
+
+## An overview of SToFM architecture.
+
+Suyuan Zhao, Yizhen Luo, Ganbo Yang, Yan Zhong, Hao Zhou, Zaiqing Nie，《SToFM: a Multi-scale Foundation Model for Spatial Transcriptomics》。ICML 2025 · PMLR 267, pp. 77589–77607，Fig. 2。
+
+© 2025 Suyuan Zhao, Yizhen Luo, Ganbo Yang, Yan Zhong, Hao Zhou, Zaiqing Nie
+
+[论文](https://proceedings.mlr.press/v267/zhao25p.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#stofm) · [本地图条目](index.html#stofm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画两个分图、细胞标记与矩阵。将竖排的编码器、Transformer 和 Gaussian 标签转为横排，加深浅色标题，分层绘制受扰动的格子，保持白色对角格和遮蔽位置，补入来源。补充出处与许可。
+
+## Emergent Symbolic Architecture.
+
+Yukang Yang, Declan Iain Campbell, Kaixuan Huang, Mengdi Wang, Jonathan D. Cohen, Taylor Whittington Webb，《Emergent Symbolic Mechanisms Support Abstract Reasoning in Large Language Models》。ICML 2025 · PMLR 267, pp. 70515–70549，Fig. 1。
+
+© 2025 Yukang Yang, Declan Iain Campbell, Kaixuan Huang, Mengdi Wang, Jonathan D. Cohen, Taylor Whittington Webb
+
+[论文](https://proceedings.mlr.press/v267/yang25c.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#symbolic-heads) · [本地图条目](index.html#symbolic-heads) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复上下传递与回指，调整灰色路径以避开字母。缩细交叉弧线，给箭头留出空间。补充出处与许可。
+
+## TimePoint model architecture.
+
+Ron Shapira Weber, Shahar Benishay, Andrey Lavrinenko, Shahaf E. Finder, Oren Freifeld，《TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning》。ICML 2025 · PMLR 267, pp. 54275–54299，Fig. 6。
+
+© 2025 Ron Shapira Weber, Shahar Benishay, Andrey Lavrinenko, Shahaf E. Finder, Oren Freifeld
+
+[论文](https://proceedings.mlr.press/v267/shapira-weber25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#timepoint) · [本地图条目](index.html#timepoint) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将编码器和解码器的纵排标题改为横排，恢复三处虚线边界和维度下标，分开输出分支。补充出处与许可。
+
+## Overall framework of TLLC.
+
+Wenjun Zhang, Liangxiao Jiang, Chaoqun Li，《TLLC: Transfer Learning-based Label Completion for Crowdsourcing》。ICML 2025 · PMLR 267, pp. 75178–75191，Fig. 1。
+
+© 2025 Wenjun Zhang, Liangxiao Jiang, Chaoqun Li
+
+[论文](https://proceedings.mlr.press/v267/zhang25ah.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tllc) · [本地图条目](index.html#tllc) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回两域分支、汇合点与五个带圈序号。更正初审所写的六步，论文图 1 标注了五项操作。补充出处与许可。
+
+## The architecture of the proposed TQNet model.
+
+Shengsheng Lin, Haojun Chen, Haijie Wu, Chunyun Qiu, Weiwei Lin，《Temporal Query Network for Efficient Multivariate Time Series Forecasting》。ICML 2025 · PMLR 267, pp. 37797–37814，Fig. 2。
+
+© 2025 Shengsheng Lin, Haojun Chen, Haijie Wu, Chunyun Qiu, Weiwei Lin
+
+[论文](https://proceedings.mlr.press/v267/lin25e.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tqnet) · [本地图条目](index.html#tqnet) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将竖排标题改为横排，恢复虚线通路和两端序列。按原图转折点绘制可编辑曲线，无原始观测数值。补充出处与许可。
+
+## Architecture of Trajectory World Models.
+
+Shaofeng Yin, Jialong Wu, Siqiao Huang, Xingjian Su, Xu He, Jianye Hao, Mingsheng Long，《Trajectory World Models for Heterogeneous Environments》。ICML 2025 · PMLR 267, pp. 72462–72484，Fig. 3。
+
+© 2025 Shaofeng Yin, Jialong Wu, Siqiao Huang, Xingjian Su, Xu He, Jianye Hao, Mingsheng Long
+
+[论文](https://proceedings.mlr.press/v267/yin25f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#trajectory-world) · [本地图条目](index.html#trajectory-world) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画运动轨迹、齿轮与分箱示意。将竖排标签改为横排，弧线和大括号改为可编辑折线。按原图保留两个矩阵、灰色末列及注意力方向。补充出处与许可。
+
+## Left: Neural network and learning process of Truncated Q. The network of Truncated Q is primarily composed of an Encoder and a Decoder.
+
+Yuheng Jing, Kai Li, Bingyun Liu, Ziwen Zhang, Haobo Fu, Qiang Fu, Junliang Xing, Jian Cheng，《Offline Opponent Modeling with Truncated Q-driven Instant Policy Refinement》。ICML 2025 · PMLR 267, pp. 28256–28287，Fig. 2。
+
+© 2025 Yuheng Jing, Kai Li, Bingyun Liu, Ziwen Zhang, Haobo Fu, Qiang Fu, Junliang Xing, Jian Cheng
+
+[论文](https://proceedings.mlr.press/v267/jing25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#truncated-q) · [本地图条目](index.html#truncated-q) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重画编码器、解码器、预测头和策略分支。拆开短弧、帽标、上划线和上下标，在最长的动作下标两边留出间距。斜线底纹改为可编辑线条，补入来源。补充出处与许可。
+
+## The pipeline of the receiving and emitting stages.
+
+Lusen Zhao, Zihan Huang, Jianhao Ding, Zhaofei Yu，《TTFSFormer: A TTFS-based Lossless Conversion of Spiking Transformer》。ICML 2025 · PMLR 267, pp. 77558–77571，Fig. 1。
+
+© 2025 Lusen Zhao, Zihan Huang, Jianhao Ding, Zhaofei Yu
+
+[论文](https://proceedings.mlr.press/v267/zhao25n.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ttfs-pipeline) · [本地图条目](index.html#ttfs-pipeline) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三个层号、四根传递箭头与五条虚线。把接收、发射及结束时刻分别拆成可编辑的上下标。补充出处与许可。
+
+## UEFL flowchart.
+
+Tianyi Zhang, Yu Cao, Dianbo Liu，《Uncertainty-Based Extensible Codebook for Discrete Federated Learning in Heterogeneous Data Silos》。ICML 2025 · PMLR 267, pp. 74565–74582，Fig. 2。
+
+© 2025 Tianyi Zhang, Yu Cao, Dianbo Liu
+
+[论文](https://proceedings.mlr.press/v267/zhang25f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#uefl) · [本地图条目](index.html#uefl) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用可编辑曲线近似三组分布示意，重建齿轮、漏斗、阈值公式、参数上下标和反馈路径。补充出处与许可。
+
+## Pipeline Illustration of UNIMATE.
+
+Wangzhi Zhan, Jianpeng Chen, Dongqi Fu, Dawei Zhou，《UniMate: A Unified Model for Mechanical Metamaterial Generation, Property Prediction, and Condition Confirmation》。ICML 2025 · PMLR 267, pp. 74406–74421，Fig. 3。
+
+© 2025 Wangzhi Zhan, Jianpeng Chen, Dongqi Fu, Dawei Zhou
+
+[论文](https://proceedings.mlr.press/v267/zhan25b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#unimate) · [本地图条目](index.html#unimate) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复两栏标题和码本，分开编码器与解码器的下标。加噪说明改用横排。补充出处与许可。
+
+## The overall model architecture of VERBALTS, including multi-view noise estimator and multi-focal text processor.
+
+Shuqi Gu, Chuyue Li, Baoyu Jing, Kan Ren，《VerbalTS: Generating Time Series from Texts》。ICML 2025 · PMLR 267, pp. 20448–20476，Fig. 2。
+
+© 2025 Shuqi Gu, Chuyue Li, Baoyu Jing, Kan Ren
+
+[论文](https://proceedings.mlr.press/v267/gu25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#verbalts) · [本地图条目](index.html#verbalts) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三路张量、上下标、注意力和时间轴。TSA 改为横排，六段波形与噪声纹理由可编辑曲线示意，阶段指示改用虚线折线。补充出处与许可。
+
+## The overall framework of our proposed volume-aware distance based similarity learning.
+
+Shuo Chen, Chen Gong, Jun Li, Jian Yang，《Volume-Aware Distance for Robust Similarity Learning》。ICML 2025 · PMLR 267, pp. 8123–8144，Fig. 3。
+
+© 2025 Shuo Chen, Chen Gong, Jun Li, Jian Yang
+
+[论文](https://proceedings.mlr.press/v267/chen25u.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#volume-distance) · [本地图条目](index.html#volume-distance) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分开输入圆点与箭头，重画两套卷尺、直尺和铅笔。竖排标签改为横排，吸引曲线改用折线，简化阴影。补充出处与许可。
+
+## Model training pipeline.
+
+Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya Yamazaki, Kedar Hippalgaonkar，《Wyckoff Transformer: Generation of Symmetric Crystals》。ICML 2025 · PMLR 267, pp. 29495–29526，Fig. 5。
+
+© 2025 Nikita Kazeev, Wei Nong, Ignat Romanov, Ruiming Zhu, Andrey E Ustyuzhanin, Shuya Yamazaki, Kedar Hippalgaonkar
+
+[论文](https://proceedings.mlr.press/v267/kazeev25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#wyformer-training) · [本地图条目](index.html#wyformer-training) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复七个编号、混合层、编码器和虚线范围。空心箭头改成可连接的实心箭头。补充出处与许可。
+
+## FACTER Framework Workflow.
+
+Arya Fayyazi, Mehdi Kamal, Massoud Pedram，《FACTER: Fairness-Aware Conformal Thresholding and Prompt Engineering for Enabling Fair LLM-Based Recommender Systems》。ICML 2025 · PMLR 267, pp. 16407–16422，Fig. 2。
+
+© 2025 Arya Fayyazi, Mehdi Kamal, Massoud Pedram
+
+[论文](https://proceedings.mlr.press/v267/fayyazi25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#facter) · [本地图条目](index.html#facter) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复评分、分位数上取整和阈值迭代公式。腾出上标空间，错开反馈文字，用直线替代数据处理的波纹线，以原生形状绘制图标。补充出处与许可。
+
+## SimbaV2 architecture.
+
+Hojoon Lee, Youngdo Lee, Takuma Seno, Donghu Kim, Peter Stone, Jaegul Choo，《Hyperspherical Normalization for Scalable Deep Reinforcement Learning》。ICML 2025 · PMLR 267, pp. 33352–33403，Fig. 3。
+
+© 2025 Hojoon Lee, Youngdo Lee, Takuma Seno, Donghu Kim, Peter Stone, Jaegul Choo
+
+[论文](https://proceedings.mlr.press/v267/lee25u.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#simbav2) · [本地图条目](index.html#simbav2) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除页眉线，恢复两条通向 LERP 的路径、球面轮廓、四条投影箭头和插值标注。曲面用可编辑弧带近似。补充出处与许可。
+
+## HIREMATE takes a PyTorch nn.Module and creates a nn.Module, which provides same outputs while satisfying peak memory budget constraints B during training.
+
+Julia Gusak, Xunyi Zhao, Théotime Le Hellard, Zhe Li, Lionel Eyraud-Dubois, Olivier Beaumont，《HiRemate: Hierarchical Approach for Efficient Re-materialization of Neural Networks》。ICML 2025 · PMLR 267, pp. 21418–21443，Fig. 1。
+
+© 2025 Julia Gusak, Xunyi Zhao, Théotime Le Hellard, Zhe Li, Lionel Eyraud-Dubois, Olivier Beaumont
+
+[论文](https://proceedings.mlr.press/v267/gusak25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#hiremate) · [本地图条目](index.html#hiremate) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留五步说明，使用多边形分区轮廓和折线阶段箭头，重绘子图和调度坐标框。补充出处与许可。
+
+## The architecture of EPIC serving system.
+
+Junhao Hu, Wenrui Huang, Weidong Wang, Haoyi Wang, Tiancheng Hu, Zhang Qin, Hao Feng, Xusheng Chen, Yizhou Shan, Tao Xie，《EPIC: Efficient Position-Independent Caching for Serving Large Language Models》。ICML 2025 · PMLR 267, pp. 24391–24402，Fig. 3。
+
+© 2025 Junhao Hu, Wenrui Huang, Weidong Wang, Haoyi Wang, Tiancheng Hu, Zhang Qin, Hao Feng, Xusheng Chen, Yizhou Shan, Tao Xie
+
+[论文](https://proceedings.mlr.press/v267/hu25j.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#epic-serving) · [本地图条目](index.html#epic-serving) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从论文原页恢复用户、四个文档、两处编号和两个接口名。重画缓存硬件及不对称索引树，简化芯片和硬盘轮廓。补充出处与许可。
+
+## MERV architecture and performance.
+
+Jihoon Chung, Tyler Zhu, Max Gonzalez Saez-Diez, Juan Carlos Niebles, Honglu Zhou, Olga Russakovsky，《Unifying Specialized Visual Encoders for Video Language Models》。ICML 2025 · PMLR 267, pp. 10879–10900，Fig. 2。
+
+© 2025 Jihoon Chung, Tyler Zhu, Max Gonzalez Saez-Diez, Juan Carlos Niebles, Honglu Zhou, Olga Russakovsky
+
+[论文](https://proceedings.mlr.press/v267/chung25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#merv) · [本地图条目](index.html#merv) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留同页完整图和图注作出处，重新绘制左侧三阶段机制。省去右侧性能图，横排语言模型名称，重绘场记板和回答气泡，融合向量以每格代表色表示。补充出处与许可。
+
+## Illustration of the ETEM module: (a) the track handling module manages object entries and exits while processing query features, query positions, and splatted features to produce updated track embeddings qₜᵣⁱ⁺¹.
+
+Bishoy Galoaa, Somaieh Amraee, Sarah Ostadabbas，《More Than Meets the Eye: Enhancing Multi-Object Tracking Even with Prolonged Occlusions》。ICML 2025 · PMLR 267, pp. 18132–18142，Fig. 4。
+
+© 2025 Bishoy Galoaa, Somaieh Amraee, Sarah Ostadabbas
+
+[论文](https://proceedings.mlr.press/v267/galoaa25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#etem) · [本地图条目](index.html#etem) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　还原当前和下一时刻的轨迹查询，分开投影下标、两次归一化与旁路。补全印刷图注第二部分。补充出处与许可。
+
+## The adversarial server exploits self-attention mechanism to conduct inference attack of victim’s protected local training data D′ in FL:
+
+Quan Minh Nguyen, Minh N. Vu, Truc Nguyen, My T. Thai，《Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models》。ICML 2025 · PMLR 267, pp. 46211–46241，Fig. 3。
+
+© 2025 Quan Minh Nguyen, Minh N. Vu, Truc Nguyen, My T. Thai
+
+[论文](https://proceedings.mlr.press/v267/nguyen25j.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#privacy-contrast) · [本地图条目](index.html#privacy-contrast) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原页去掉页眉，保留双色路径和两个渐变框。去掉公式周围的淡灰细框，拆开上下标，补全跨行标题和图注。补充出处与许可。
+
+## The SLIM weight compression pipeline consists of three main steps: (1) Quantizing weights using the symmetric SLIM-Quant algorithm, producing quantized weights 𝒲^𝒬 and quantization error E_Q; (2) Sparsifying quantized weights 𝒲^𝒬 through a pruning method, resulting in compressed weights 𝒲^𝒞 and sparsity error E_S; (3) Mitigating compression errors through SLIM saliency-based low-rank approximation, generating left and right low-rank adapters L and R.
+
+Mohammad Mozaffari, Amir Yazdanbakhsh, Maryam Mehri Dehnavi，《SLiM: One-shot Quantization and Sparsity with Low-rank Approximation for LLM Weight Compression》。ICML 2025 · PMLR 267, pp. 45024–45049，Fig. 1。
+
+© 2025 Mohammad Mozaffari, Amir Yazdanbakhsh, Maryam Mehri Dehnavi
+
+[论文](https://proceedings.mlr.press/v267/mozaffari25a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#slim-weight) · [本地图条目](index.html#slim-weight) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除论文页眉，逐格重建矩阵与剪枝线，单独排版分数、方括号和上下标。补齐原页三段图注并保留采集版。补充出处与许可。
+
