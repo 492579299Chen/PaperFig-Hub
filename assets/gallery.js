@@ -253,6 +253,7 @@ function switchHub(key, scroll=false) {
       `<button data-group="${escape(g)}">${escape(g || (palettes?'全部色系':'全部类别'))}</button>`).join('');
     renderResources();
   }
+  get('toggle-filter').hidden=!library; get('jump-search').hidden=!library;
   if (scroll) get('library').scrollIntoView({block:'start'});
 }
 resourceQuery.addEventListener('input',()=>{
@@ -388,21 +389,31 @@ function swatches(figure) {
 
 function card(figure) {
   const id = escape(figure.id);
-  return '<article class="card"><button class="preview" data-open="' + id + '" aria-label="查看 ' +
-    escape(figure.name) + '"><img loading="lazy" ' + assetAttr(figure.files.thumb) + ' alt="' + escape(figure.name) +
-    '"></button><div class="card-body"><p class="meta">' + meta(figure) +
-    '</p><h3><button class="title-button" data-open="' + id + '">' + escape(originalTitle(figure)) +
-    '</button></h3><p class="purpose">' + escape(figure.function) + '</p><p class="palette-label">' +
-    escape(figure.palette.name) + ' · 点击复制 HEX</p><div class="swatches">' + swatches(figure) +
-    '</div>' + downloads(figure) + '</div></article>';
+  const title = escape(originalTitle(figure));
+  return `<article class="card figure-card">
+    <div class="fig-meta"><span lang="en"><b>${escape(figure.venue)} ${figure.year}</b><i></i>Fig. ${escape(figure.figure)}</span><span class="fig-type">${escape(figure.type)}</span></div>
+    <button class="preview" data-open="${id}" aria-label="查看 ${title}">
+      <img loading="lazy" ${assetAttr(figure.files.thumb)} alt="${title}">
+      <span class="expand" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"><path d="M14 4h6v6m0-6-7 7M10 20H4v-6m0 6 7-7"/></svg></span>
+    </button>
+    <div class="card-body">
+      <h3><button class="title-button" data-open="${id}" title="${title}" lang="en">${title}</button></h3>
+      <p class="purpose">${escape(figure.function)}</p>
+      <div class="tile-actions">
+        <div class="swatches" role="group" aria-label="${escape(figure.palette.name)}，点击复制色值">${swatches(figure)}</div>
+        ${downloads(figure)}
+      </div>
+    </div>
+  </article>`;
 }
+
 
 function render() {
   if (!figures.length) return;
   const keywords = query.value.toLowerCase().trim().split(/\s+/);
   const [venue, year, palette] = filters.map(filter => filter.value);
   const filtered = figures.filter(figure => {
-    const text = [figure.type, figure.function, figure.layout, figure.transfer, figure.name, figure.caption_title,
+    const text = [figure.id, figure.type, figure.function, figure.layout, figure.transfer, figure.name, figure.caption_title,
       figure.title, figure.authors, figure.venue, figure.year, ...figure.keywords, figure.palette.name,
       ...figure.palette.roles.flatMap(role => [role.hex, role.role]),
       ...figure.palette.top_pixels.map(entry => entry.hex)].join(' ').toLowerCase();
@@ -421,7 +432,7 @@ function render() {
     button.setAttribute('aria-pressed', String(type === activeType));
     button.disabled = !!type && !count && type !== activeType;
   }
-  get('count').textContent = '显示 ' + found.length + ' / ' + figures.length + ' 张';
+  syncFilters(found.length, venue, year, palette);
   get('grid').innerHTML = found.map(card).join('') || '<p class="empty">没有匹配的机制图。可缩短关键词或清除筛选。</p>';
   get('reset').hidden = !(query.value || activeType || filters.some(filter => filter.value));
 }
@@ -678,7 +689,7 @@ document.addEventListener('click', event => {
     query.value = '';
     for (const filter of filters) filter.value = '';
     render();
-    query.focus();
+    focusSearch();
   }
 });
 
@@ -701,7 +712,7 @@ document.addEventListener('keydown', event => {
   if (event.key === '/' && !modal.open && !event.altKey && !event.metaKey && !event.ctrlKey &&
       !event.target.closest('input,select,textarea,[contenteditable]')) {
     event.preventDefault();
-    (section==='library' ? query : resourceQuery).focus();
+    if (section==='library') focusSearch(); else resourceQuery.focus();
   }
 });
 for (const filter of filters) filter.addEventListener('change', render);
@@ -709,6 +720,79 @@ query.addEventListener('input', render);
 if (!figures.length) {
   document.querySelectorAll('.feature-button, .finder input, .finder select').forEach(el => el.disabled = true);
 }
+// The header and controls share the original catalog, filters and download handlers.
+get('papers').textContent = new Set(figures.map(f => f.url)).size;
+// Only the public page has the project film. Keep offline and private copies local.
+if (get('watch-film')) get('project-link').href = 'https://github.com/492579299Chen/PaperFig-Hub';
+else get('project-link').hidden = true;
+get('film-title')?.addEventListener('click',()=>{
+  const link=get('watch-film');
+  if(link && !link.hidden && matchMedia('(max-width:700px)').matches) link.click();
+});
+const compactSearch=matchMedia('(max-width:950px)');
+function adjustPrompt() {
+  query.placeholder=compactSearch.matches ? '搜方法、作者或 HEX 色值' : '搜索方法、用途、作者或 HEX 色值';
+}
+compactSearch.addEventListener('change',adjustPrompt);
+adjustPrompt();
+const toolbar = get('library');
+const filterToggle = get('toggle-filter');
+function syncFilters(count, venue, year, palette) {
+  const current = [venue,year,palette].filter(Boolean);
+  const terms = [query.value.trim(), activeType, ...current].filter(Boolean);
+  get('count').textContent = terms.length ? terms.join(' · ') + '  /  ' + count + ' 张' : '全部 ' + count + ' 张';
+  get('count').parentElement.classList.toggle('refined', !!terms.length);
+  filterToggle.querySelector('b').textContent = current.length;
+  filterToggle.querySelector('b').hidden = !current.length;
+}
+filterToggle.addEventListener('click', () => {
+  const panel = get('options');
+  panel.hidden = !panel.hidden;
+  filterToggle.setAttribute('aria-expanded',String(!panel.hidden));
+  if(toolbar.getBoundingClientRect().top<1) toolbar.scrollIntoView({block:'start'});
+});
+for (const item of document.querySelectorAll('[data-layout]')) {
+  item.addEventListener('click', () => {
+    document.body.classList.toggle('list-mode',item.dataset.layout === 'list');
+    for (const candidate of document.querySelectorAll('[data-layout]')) {
+      candidate.setAttribute('aria-pressed',String(item === candidate));
+    }
+    if (toolbar.getBoundingClientRect().top<1) toolbar.scrollIntoView({block:'start'});
+  });
+}
+function focusSearch(){
+  query.focus({preventScroll:true});
+  query.scrollIntoView({block:'center'});
+}
+get('jump-search').addEventListener('click',focusSearch);
+get('find-figure').addEventListener('submit',e=>{
+  e.preventDefault();
+  if (section!=='library') {
+    history.pushState(null, '', '#library');
+    switchHub('library');
+  }
+  query.blur();
+  toolbar.scrollIntoView({block:'start'});
+});
+query.addEventListener('input',()=>{
+  if (section!=='library') {
+    history.replaceState(null,'','#library');
+    switchHub('library');
+  }
+});
+if (window.IntersectionObserver) {
+  new IntersectionObserver(([entry])=>{
+    toolbar.classList.toggle('stuck',!entry.isIntersecting && entry.boundingClientRect.top<0);
+  }).observe(get('find-figure'));
+} else toolbar.classList.add('stuck');
+get('types').addEventListener('click',e=>{
+  const button=e.target.closest('button');
+  if (!button) return;
+  if (get('types').scrollWidth>get('types').clientWidth) {
+    get('types').scrollLeft=button.offsetLeft-get('types').clientWidth/2+button.offsetWidth/2;
+  }
+});
+
 switchHub("library");
 render();
 readFragment();
