@@ -720,8 +720,6 @@ query.addEventListener('input', render);
 if (!figures.length) {
   document.querySelectorAll('.feature-button, .finder input, .finder select').forEach(el => el.disabled = true);
 }
-// The header and controls share the original catalog, filters and download handlers.
-get('papers').textContent = new Set(figures.map(f => f.url)).size;
 // Only the public page has the project film. Keep offline and private copies local.
 if (get('watch-film')) get('project-link').href = 'https://github.com/492579299Chen/PaperFig-Hub';
 else get('project-link').hidden = true;
