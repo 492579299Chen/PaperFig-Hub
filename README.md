@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->366 张机制图 · 321 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->367 张机制图 · 322 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **321 篇论文中的 366 张机制图**。点击图注标题可核对论文原图。
+已收录 **322 篇论文中的 367 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -477,6 +477,7 @@
 | [Architecture of the proposed model.](figures/pass-twice/reference.png) | 模型结构图，展示零样本命名实体识别如何将类型定义和第二次输入的词元投影到同一空间，再逐词分类。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.526/) | [PPTX](figures/pass-twice/pass-twice.pptx) · [draw.io](figures/pass-twice/pass-twice.drawio) |
 | [Architecture of the joint context-backchannel model.](figures/dialogue-alignment/reference.png) | 模型结构图，把对话上下文和听者的简短反馈映射到同一个表示空间，用对称对比损失学习两者的对应关系。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.629/) | [PPTX](figures/dialogue-alignment/dialogue-alignment.pptx) · [draw.io](figures/dialogue-alignment/dialogue-alignment.drawio) |
 | [Extended language model (LM) architecture with our proposed Sigmoid Head.](figures/sigmoid-head/reference.png) | 模型结构图，展示同一末层状态如何同时送入冻结的原输出头与新增的 Sigmoid Head，后者为词表中每个词元独立估分。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.744/) | [PPTX](figures/sigmoid-head/sigmoid-head.pptx) · [draw.io](figures/sigmoid-head/sigmoid-head.drawio) |
+| [Mechanism of Spectral Orthogonal Exploration (SOE).](figures/soe-probe/reference.png) | 算法机制图，对照普通推理与 SOE 干预，展示学生模型作为正交探针如何使教师模型从收窄的推理空间中重新探索不同方向。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.761/) | [PPTX](figures/soe-probe/soe-probe.pptx) · [draw.io](figures/soe-probe/soe-probe.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

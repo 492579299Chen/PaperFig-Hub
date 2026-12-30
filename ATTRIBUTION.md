@@ -3686,3 +3686,13 @@ Tu Anh Dinh, Jan Niehues，《Sigmoid Head for Quality Estimation under Language
 
 **重绘改动**　按图 1 重建两条共享输入的输出路径，拆开参数和 logits 的上下标。将原图悬空短箭头延长至各行边界，保持第 4、第 7 行高亮位置与两列独热示例，恢复两枚冻结标记。补充出处与许可。
 
+## Mechanism of Spectral Orthogonal Exploration (SOE).
+
+Dayu Wang, Jiaye Yang, Weikang Li, Jiahui Liang, Yang Li, Deguo Xia, Jizhou Huang，《Student Guides Teacher: Weak-to-Strong Inference via Spectral Orthogonal Exploration》。ACL 2026 · Long Papers, pp. 16716–16733，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.761/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#soe-probe) · [本地图条目](index.html#soe-probe) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两排透镜、收缩锥、探针和展开扇形。增加文字与虚线的间距，将四条重新分化的路径改为直虚线，保留箭头方向与顺序。补充出处与许可。
+

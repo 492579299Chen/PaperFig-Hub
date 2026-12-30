@@ -44251,5 +44251,134 @@
     "caption_title": "Extended language model (LM) architecture with our proposed Sigmoid Head.",
     "page_link": "index.html#sigmoid-head",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "soe-probe",
+    "name": "Mechanism of Spectral Orthogonal Exploration (SOE).",
+    "title": "Student Guides Teacher: Weak-to-Strong Inference via Spectral Orthogonal Exploration",
+    "year": 2026,
+    "authors": "Dayu Wang, Jiaye Yang, Weikang Li, Jiahui Liang, Yang Li, Deguo Xia, Jizhou Huang",
+    "edition": "ACL 2026 · Long Papers, pp. 16716–16733",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.761/",
+    "pdf": "https://aclanthology.org/2026.acl-long.761.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 2",
+    "figure": "2",
+    "type": "算法机制图",
+    "layout": "上排三条候选路径经收缩后趋向重复输出。下排在收缩末端加入紫色探针，绿色扇形内的四条路径重新分开。",
+    "function": "对照普通推理与 SOE 干预，展示学生模型作为正交探针如何使教师模型从收窄的推理空间中重新探索不同方向。",
+    "transfer": "用上下两排相同的输入和收缩锥对齐干预前的过程，在分歧处用垂直箭头标出改变推理方向的操作。",
+    "keywords": [
+      "弱到强推理",
+      "谱正交探索",
+      "SOE",
+      "正交探针",
+      "推理塌缩",
+      "大语言模型"
+    ],
+    "changes": "重建两排透镜、收缩锥、探针和展开扇形。增加文字与虚线的间距，将四条重新分化的路径改为直虚线，保留箭头方向与顺序。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 78,
+      "texts": 29,
+      "drawio_edges": 15,
+      "ppt_attached": 15,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/soe-probe/thumb.png",
+      "reference": "figures/soe-probe/reference.png",
+      "ppt": "figures/soe-probe/ppt.png",
+      "drawing": "figures/soe-probe/drawio.png",
+      "pptx": "figures/soe-probe/soe-probe.pptx",
+      "drawio": "figures/soe-probe/soe-probe.drawio"
+    },
+    "palette": {
+      "name": "米黄色向红色过渡表示收缩，紫色标记干预，薄荷绿和青色表示空间重新展开及输出",
+      "roles": [
+        {
+          "hex": "#CB5C58",
+          "role": "推理塌缩"
+        },
+        {
+          "hex": "#BE322C",
+          "role": "塌缩后的单一输出"
+        },
+        {
+          "hex": "#6D3B96",
+          "role": "正交探针与介入箭头"
+        },
+        {
+          "hex": "#E2D8EA",
+          "role": "探针外框"
+        },
+        {
+          "hex": "#BEE9CF",
+          "role": "重新展开的空间"
+        },
+        {
+          "hex": "#339999",
+          "role": "重新分化的路径"
+        },
+        {
+          "hex": "#83E3EB",
+          "role": "高质量输出"
+        },
+        {
+          "hex": "#000000",
+          "role": "标签与分图标题"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.92
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.036
+        },
+        {
+          "hex": "#6D3B96",
+          "pct": 0.818
+        },
+        {
+          "hex": "#BEE9CF",
+          "pct": 0.306
+        },
+        {
+          "hex": "#BFE9D0",
+          "pct": 0.299
+        },
+        {
+          "hex": "#C2EAD2",
+          "pct": 0.258
+        },
+        {
+          "hex": "#C3EBD3",
+          "pct": 0.2
+        },
+        {
+          "hex": "#C0EAD1",
+          "pct": 0.193
+        },
+        {
+          "hex": "#C1EAD1",
+          "pct": 0.188
+        },
+        {
+          "hex": "#C6ECD5",
+          "pct": 0.165
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Mechanism of Spectral Orthogonal Exploration (SOE).",
+    "page_link": "index.html#soe-probe",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ]

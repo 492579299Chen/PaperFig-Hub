@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 366,
+  "total": 367,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -158,6 +158,15 @@
         "sigmoid-head"
       ],
       "total": 366
+    },
+    {
+      "file": "updates/0004.zip",
+      "bytes": 4665870,
+      "sha256": "e49179281f6e69331ea9508a75c6cf787b6995d2cfbe558921740512b3ac58e3",
+      "ids": [
+        "soe-probe"
+      ],
+      "total": 367
     }
   ]
 }
