@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->417 张机制图 · 356 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->435 张机制图 · 373 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **356 篇论文中的 417 张机制图**。点击图注标题可核对论文原图。
+已收录 **373 篇论文中的 435 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -528,6 +528,24 @@
 | [GSPO Training Workflow.](figures/gspo-training/reference.png) | 技术路线图，GSPO 将五条采样轨迹存入回放缓冲区，用二元奖励在组内计算优势，再用新旧策略的比值和带 KL 惩罚的目标更新投影层。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/gspo-training/gspo-training.pptx) · [draw.io](figures/gspo-training/gspo-training.drawio) |
 | [A taxonomy of intrinsic architectural designs for interpretable LLMs.](figures/interpretable-architectures/reference.png) | 模型结构图，可解释大语言模型的五种架构分别通过显式函数、概念对齐、表示分解、模块化与潜在稀疏性来展示决策依据。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/interpretable-architectures/interpretable-architectures.pptx) · [draw.io](figures/interpretable-architectures/interpretable-architectures.drawio) |
 | [Architectural strategies for intrinsically interpretable MoEs.](figures/expert-strategies/reference.png) | 模型结构图，混合专家模型在路由层用任务定义或几何约束对齐专家，在专家层用内部稀疏激活或细粒度组合提高可解释性。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/expert-strategies/expert-strategies.pptx) · [draw.io](figures/expert-strategies/expert-strategies.drawio) |
+| [Architectural Overview of the Simulation Pipeline.](figures/agent-cycle/reference.png) | 技术路线图，多智能体仿真从初始化和智能体创建开始。每轮更新环境、感知、决策、执行动作并更新状态，然后检查终止条件。 | [ACL 2026 · Fig. 11](https://aclanthology.org/2026.acl-long.1992/) | [PPTX](figures/agent-cycle/agent-cycle.pptx) · [draw.io](figures/agent-cycle/agent-cycle.drawio) |
+| [The overview of the Arenas module with QAT.](figures/arenas-qat/reference.png) | 模型结构图，Sherry 的 Arenas 模块在量化感知训练中加入全精度残差分支。退火系数逐渐减小到零，训练时通过残差分支向先前层传递异质梯度。 | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.513/) | [PPTX](figures/arenas-qat/arenas-qat.pptx) · [draw.io](figures/arenas-qat/arenas-qat.drawio) |
+| [Training and inference process of Arg-LLaDA.](figures/arg-masking/reference.png) | 技术路线图，Arg-LLaDA 用掩码去噪生成论证摘要。推理时根据论点与证据诊断词元的充分性，选择需要重新生成的位置。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.336/) | [PPTX](figures/arg-masking/arg-masking.pptx) · [draw.io](figures/arg-masking/arg-masking.drawio) |
+| [Overall Pipeline of CODERL+.](figures/coderl-alignment/reference.png) | 技术路线图，CODERL+ 同时训练代码生成与执行语义对齐。验证器检查采样结果，将失败程序、输入与验证信息送回样本构造环节，再用奖励与优势更新策略。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.164/) | [PPTX](figures/coderl-alignment/coderl-alignment.pptx) · [draw.io](figures/coderl-alignment/coderl-alignment.drawio) |
+| [Architecture of CUMA.](figures/cuma-adapters/reference.png) | 模型结构图，CuMA 将语义隐藏状态与人口特征嵌入拼接，由拓扑路由器选择适配器。适配器输出与冻结的预训练分支合并。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1265/) | [PPTX](figures/cuma-adapters/cuma-adapters.pptx) · [draw.io](figures/cuma-adapters/cuma-adapters.drawio) |
+| [Architecture of the GNN used for learning dominant embeddings.](figures/dominance-gnn/reference.png) | 模型结构图，SG-RAG 以中心节点和相邻节点的标签嵌入为输入，图注意力层聚合邻域信息，读出层和全连接层生成星形子图的支配嵌入。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1873/) | [PPTX](figures/dominance-gnn/dominance-gnn.pptx) · [draw.io](figures/dominance-gnn/dominance-gnn.drawio) |
+| [Illustration of our summarization pipeline.](figures/fincall-summary/reference.png) | 技术路线图，FinCall-Surprise 按发言角色组织电话会议文本。摘要流程用语言模型缩短分块并替换长文本，直到总词元数满足上限。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.610/) | [PPTX](figures/fincall-summary/fincall-summary.pptx) · [draw.io](figures/fincall-summary/fincall-summary.drawio) |
+| [Overview of GTCA (Gated Tree Cross-Attention) structural injection.](figures/gtca-injection/reference.png) | 模型结构图，GTCA 用句法树编码器构建分层记忆。主干网络的词元状态查询记忆，产生结构残差。更新掩码决定在哪些位置加入残差。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1629/) | [PPTX](figures/gtca-injection/gtca-injection.pptx) · [draw.io](figures/gtca-injection/gtca-injection.drawio) |
+| [Overview of the LMT framework.](figures/lmt-stages/reference.png) | 技术路线图，NiuTrans.LMT 从基础语言模型出发，依次进行持续预训练、监督微调和 GRPO 训练。下方展示数据构建、质量控制、多语言提示和降采样。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1153/) | [PPTX](figures/lmt-stages/lmt-stages.pptx) · [draw.io](figures/lmt-stages/lmt-stages.drawio) |
+| [The framework of LTE.](figures/lte-rollouts/reference.png) | 技术路线图，LTE 对初始回答全部未通过的样本检查截断情况，选择对应提示再采样。将其中正确的回答与原始回答组合，用于更新策略。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.363/) | [PPTX](figures/lte-rollouts/lte-rollouts.pptx) · [draw.io](figures/lte-rollouts/lte-rollouts.drawio) |
+| [The model architecture of OPTUNE.](figures/optune-gradient/reference.png) | 模型结构图，OPTUNE 把梯度分解为两个向量，归一化后通过降维、随机失活和升维模块，再与跳跃连接相加以预测权重更新。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.262/) | [PPTX](figures/optune-gradient/optune-gradient.pptx) · [draw.io](figures/optune-gradient/optune-gradient.drawio) |
+| [Overview of SharVeT.](figures/sharvet-sharing/reference.png) | 模型结构图，SharVeT 按相似度对投影模块分组，为不同组分配低秩或高秩参数，通过知识蒸馏缩小压缩权重与原始权重的差异。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2213/) | [PPTX](figures/sharvet-sharing/sharvet-sharing.pptx) · [draw.io](figures/sharvet-sharing/sharvet-sharing.drawio) |
+| [Overview of our framework.](figures/speech-rewards/reference.png) | 技术路线图，语音大模型对同一问题的文本和音频输入分别采样，用正确的文本回答作为参考，对语音回答计算表征和行为对齐奖励，再结合正确性计算优势并进行 GRPO 更新。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.857/) | [PPTX](figures/speech-rewards/speech-rewards.pptx) · [draw.io](figures/speech-rewards/speech-rewards.drawio) |
+| [Typical vector quantization pipeline.](figures/vector-codebook/reference.png) | 技术路线图，VecInfer 在第 2.2 节用这张图介绍常规向量量化。用 K-Means 训练码本，分割输入向量后编码，再按索引查表重建。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1454/) | [PPTX](figures/vector-codebook/vector-codebook.pptx) · [draw.io](figures/vector-codebook/vector-codebook.drawio) |
+| [Overview of the VL-MDR framework.](figures/vlmdr-weights/reference.png) | 模型结构图，VL-MDR 分别编码指令和两份候选回答。维度预测、权重分配与评分三个模块给出评价依据，再通过掩码和加权汇总得到两个分数。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.906/) | [PPTX](figures/vlmdr-weights/vlmdr-weights.pptx) · [draw.io](figures/vlmdr-weights/vlmdr-weights.drawio) |
+| [FC-TTS architecture.](figures/fctts-synthesis/reference.png) | 模型结构图，FC-TTS 第一阶段以音色为条件生成模糊的对数梅尔谱，第二阶段由韵律标记提取音素级和帧级风格，驱动流匹配解码器细化谱图。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-synthesis/fctts-synthesis.pptx) · [draw.io](figures/fctts-synthesis/fctts-synthesis.drawio) |
+| [Detailed architecture of the TCF module.](figures/fctts-tcf/reference.png) | 模块交互图，FC-TTS 的 TCF 先编码输入，用全局查询做交叉注意力，再做有限标量量化。训练时通过 ResNet 重建语音，抑制表示坍塌。 | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-tcf/fctts-tcf.pptx) · [draw.io](figures/fctts-tcf/fctts-tcf.drawio) |
+| [Method: A schematic visualization of our method, where each sub-component of the transformer architecture, including self-attention, LayerNorm, FFNs, input and output embedding layers, and the residual connection (which is omitted here for simplicity), is formulated as a data-controlled linear operator represented by high-order tensor in ℝ^{L×D×L×D}.](figures/tensorlens-blocks/reference.png) | 模型结构图，TensorLens 把自注意力、归一化和前馈网络写成数据控制的线性算子，先在层内复合，再跨层复合，得到整个 Transformer 的高阶张量表达。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.156/) | [PPTX](figures/tensorlens-blocks/tensorlens-blocks.pptx) · [draw.io](figures/tensorlens-blocks/tensorlens-blocks.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

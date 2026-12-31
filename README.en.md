@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->417 diagrams · 356 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->435 diagrams · 373 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**417 diagrams from 356 papers.** Select a caption to view the original figure.
+**435 diagrams from 373 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -527,6 +527,24 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [GSPO Training Workflow.](figures/gspo-training/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/gspo-training/gspo-training.pptx) · [draw.io](figures/gspo-training/gspo-training.drawio) |
 | [A taxonomy of intrinsic architectural designs for interpretable LLMs.](figures/interpretable-architectures/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/interpretable-architectures/interpretable-architectures.pptx) · [draw.io](figures/interpretable-architectures/interpretable-architectures.drawio) |
 | [Architectural strategies for intrinsically interpretable MoEs.](figures/expert-strategies/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/expert-strategies/expert-strategies.pptx) · [draw.io](figures/expert-strategies/expert-strategies.drawio) |
+| [Architectural Overview of the Simulation Pipeline.](figures/agent-cycle/reference.png) | Technical workflow | [ACL 2026 · Fig. 11](https://aclanthology.org/2026.acl-long.1992/) | [PPTX](figures/agent-cycle/agent-cycle.pptx) · [draw.io](figures/agent-cycle/agent-cycle.drawio) |
+| [The overview of the Arenas module with QAT.](figures/arenas-qat/reference.png) | Model architecture | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.513/) | [PPTX](figures/arenas-qat/arenas-qat.pptx) · [draw.io](figures/arenas-qat/arenas-qat.drawio) |
+| [Training and inference process of Arg-LLaDA.](figures/arg-masking/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.336/) | [PPTX](figures/arg-masking/arg-masking.pptx) · [draw.io](figures/arg-masking/arg-masking.drawio) |
+| [Overall Pipeline of CODERL+.](figures/coderl-alignment/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.164/) | [PPTX](figures/coderl-alignment/coderl-alignment.pptx) · [draw.io](figures/coderl-alignment/coderl-alignment.drawio) |
+| [Architecture of CUMA.](figures/cuma-adapters/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1265/) | [PPTX](figures/cuma-adapters/cuma-adapters.pptx) · [draw.io](figures/cuma-adapters/cuma-adapters.drawio) |
+| [Architecture of the GNN used for learning dominant embeddings.](figures/dominance-gnn/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1873/) | [PPTX](figures/dominance-gnn/dominance-gnn.pptx) · [draw.io](figures/dominance-gnn/dominance-gnn.drawio) |
+| [Illustration of our summarization pipeline.](figures/fincall-summary/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.610/) | [PPTX](figures/fincall-summary/fincall-summary.pptx) · [draw.io](figures/fincall-summary/fincall-summary.drawio) |
+| [Overview of GTCA (Gated Tree Cross-Attention) structural injection.](figures/gtca-injection/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1629/) | [PPTX](figures/gtca-injection/gtca-injection.pptx) · [draw.io](figures/gtca-injection/gtca-injection.drawio) |
+| [Overview of the LMT framework.](figures/lmt-stages/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1153/) | [PPTX](figures/lmt-stages/lmt-stages.pptx) · [draw.io](figures/lmt-stages/lmt-stages.drawio) |
+| [The framework of LTE.](figures/lte-rollouts/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.363/) | [PPTX](figures/lte-rollouts/lte-rollouts.pptx) · [draw.io](figures/lte-rollouts/lte-rollouts.drawio) |
+| [The model architecture of OPTUNE.](figures/optune-gradient/reference.png) | Model architecture | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.262/) | [PPTX](figures/optune-gradient/optune-gradient.pptx) · [draw.io](figures/optune-gradient/optune-gradient.drawio) |
+| [Overview of SharVeT.](figures/sharvet-sharing/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2213/) | [PPTX](figures/sharvet-sharing/sharvet-sharing.pptx) · [draw.io](figures/sharvet-sharing/sharvet-sharing.drawio) |
+| [Overview of our framework.](figures/speech-rewards/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.857/) | [PPTX](figures/speech-rewards/speech-rewards.pptx) · [draw.io](figures/speech-rewards/speech-rewards.drawio) |
+| [Typical vector quantization pipeline.](figures/vector-codebook/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1454/) | [PPTX](figures/vector-codebook/vector-codebook.pptx) · [draw.io](figures/vector-codebook/vector-codebook.drawio) |
+| [Overview of the VL-MDR framework.](figures/vlmdr-weights/reference.png) | Model architecture | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.906/) | [PPTX](figures/vlmdr-weights/vlmdr-weights.pptx) · [draw.io](figures/vlmdr-weights/vlmdr-weights.drawio) |
+| [FC-TTS architecture.](figures/fctts-synthesis/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-synthesis/fctts-synthesis.pptx) · [draw.io](figures/fctts-synthesis/fctts-synthesis.drawio) |
+| [Detailed architecture of the TCF module.](figures/fctts-tcf/reference.png) | Module interaction | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-tcf/fctts-tcf.pptx) · [draw.io](figures/fctts-tcf/fctts-tcf.drawio) |
+| [Method: A schematic visualization of our method, where each sub-component of the transformer architecture, including self-attention, LayerNorm, FFNs, input and output embedding layers, and the residual connection (which is omitted here for simplicity), is formulated as a data-controlled linear operator represented by high-order tensor in ℝ^{L×D×L×D}.](figures/tensorlens-blocks/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.156/) | [PPTX](figures/tensorlens-blocks/tensorlens-blocks.pptx) · [draw.io](figures/tensorlens-blocks/tensorlens-blocks.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

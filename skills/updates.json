@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 417,
+  "total": 435,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -280,6 +280,32 @@
         "expert-strategies"
       ],
       "total": 417
+    },
+    {
+      "file": "updates/0013.zip",
+      "bytes": 21473348,
+      "sha256": "09ec1c8c49a5a7f8dad6d7ac7733e4350bbf81293acb53023d4e4db84d4ed3d3",
+      "ids": [
+        "agent-cycle",
+        "arenas-qat",
+        "arg-masking",
+        "coderl-alignment",
+        "cuma-adapters",
+        "dominance-gnn",
+        "fincall-summary",
+        "gtca-injection",
+        "lmt-stages",
+        "lte-rollouts",
+        "optune-gradient",
+        "sharvet-sharing",
+        "speech-rewards",
+        "vector-codebook",
+        "vlmdr-weights",
+        "fctts-synthesis",
+        "fctts-tcf",
+        "tensorlens-blocks"
+      ],
+      "total": 435
     }
   ]
 }
