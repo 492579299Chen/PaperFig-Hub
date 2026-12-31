@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 448,
+  "total": 480,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -327,6 +327,46 @@
         "asw-distillation"
       ],
       "total": 448
+    },
+    {
+      "file": "updates/0015.zip",
+      "bytes": 38519507,
+      "sha256": "7428e741fda454e525f47a02b4d887e0d34771a236ab528ebbc8a0f40b68e48f",
+      "ids": [
+        "laugh-experts",
+        "phonological-layers",
+        "online-pruning",
+        "binskd-relations",
+        "hebrew-annotation",
+        "tlora-ranks",
+        "hcspec-tiers",
+        "nova-arc",
+        "maubert-phones",
+        "proactor-scheduling",
+        "cadft-rewrite",
+        "modal-scope",
+        "dits-rollouts",
+        "cognitive-scaffold",
+        "zoomr-selection",
+        "mpac-loso",
+        "charluma-router",
+        "gems-mapping",
+        "heuristic-auxiliaries",
+        "s2o-permutation",
+        "dackl-clipping",
+        "sada-distillation",
+        "dgpo-training",
+        "cross-block-error",
+        "discourse-acu",
+        "gmfl-mask",
+        "tadse-slots",
+        "web-planning",
+        "l2dir-contrast",
+        "deformation-tasks",
+        "steering-gain",
+        "debar-bridge"
+      ],
+      "total": 480
     }
   ]
 }
