@@ -49680,5 +49680,838 @@ window.FIGURES = [
     "caption_title": "The overall pipeline of naive QAT and proposed EfficientQAT.",
     "page_link": "index.html#efficient-qat",
     "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "stitch-scheduling",
+    "name": "StitchLLM System Architecture.",
+    "title": "StitchLLM: Serving LLMs, One Block at a Time",
+    "year": 2025,
+    "authors": "Bodun Hu, Shuozhe Li, Saurabh Agarwal, Myungjin Lee, Akshay Jajoo, Jiamin Li, Le Xu, Geon-Woo Kim, Donghyun Kim, Hong Xu, Amy Zhang, Aditya Akella",
+    "edition": "ACL 2025 · Long Papers, pp. 26887–26903",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1305/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1305.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 6",
+    "figure": "6",
+    "type": "模型结构图",
+    "layout": "从左侧模型池和下方请求队列读到调度器。上方节点从第二块经 Stitch 2 接到第八块，虚线保留原路径。下方节点按原顺序运行四块。",
+    "function": "StitchLLM 把模型拆成分块，由调度器依据资源和请求分配计算。拼接层让同一请求从一个模型的分块转到另一模型的分块。",
+    "transfer": "并排展示替换路径与常规路径，用相同的分块编号明确分叉发生的位置。",
+    "keywords": [
+      "StitchLLM",
+      "模型拼接",
+      "资源调度",
+      "大模型推理"
+    ],
+    "changes": "重建调度分支与分块下标，均分三个请求方块。替换路径留出拼接层的文字空间。空心箭头统一改为原生实心箭头，保留方向及虚实线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 104,
+      "texts": 46,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/stitch-scheduling/thumb.png",
+      "reference": "figures/stitch-scheduling/reference.png",
+      "ppt": "figures/stitch-scheduling/ppt.png",
+      "drawing": "figures/stitch-scheduling/drawio.png",
+      "pptx": "figures/stitch-scheduling/stitch-scheduling.pptx",
+      "drawio": "figures/stitch-scheduling/stitch-scheduling.drawio"
+    },
+    "palette": {
+      "name": "浅绿请求、紫色拼接与红色替换",
+      "roles": [
+        {
+          "hex": "#D5E7D4",
+          "role": "请求"
+        },
+        {
+          "hex": "#81B366",
+          "role": "模型与默认分块边框"
+        },
+        {
+          "hex": "#9573A6",
+          "role": "拼接层"
+        },
+        {
+          "hex": "#B8534F",
+          "role": "替换分块"
+        },
+        {
+          "hex": "#666666",
+          "role": "模型池虚线"
+        },
+        {
+          "hex": "#000000",
+          "role": "调度路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 89.821
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.385
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.122
+        },
+        {
+          "hex": "#81B366",
+          "pct": 0.293
+        },
+        {
+          "hex": "#9573A6",
+          "pct": 0.149
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.11
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.109
+        },
+        {
+          "hex": "#F6F9F4",
+          "pct": 0.107
+        },
+        {
+          "hex": "#D5E5CC",
+          "pct": 0.102
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.1
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "StitchLLM System Architecture.",
+    "page_link": "index.html#stitch-scheduling",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "helios-workflow",
+    "name": "High-level schematic workflow of HELIOS.",
+    "title": "HELIOS: Harmonizing Early Fusion, Late Fusion, and LLM Reasoning for Multi-Granular Table-Text Retrieval",
+    "year": 2025,
+    "authors": "Sungho Park, Joohyung Yun, Jongwuk Lee, Wook-Shin Han",
+    "edition": "ACL 2025 · Long Papers, pp. 32424–32444",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1559/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1559.pdf",
+    "page": 13,
+    "section": "PDF p. 13, Fig. 5",
+    "figure": "5",
+    "type": "技术路线图",
+    "layout": "沿阶梯状实线从左上读到右下。四个虚线椭圆指向需要微调的组件，最后一个同时指向聚合检测与段落验证。",
+    "function": "HELIOS 先检索二部图的边并重排，选择种子节点，再以扩展查询进行检索，交由语言模型细化和验证。",
+    "transfer": "用底色区分阶段与算子，用虚线表示训练对各算子的作用，保留两种查询扩展方向的下标。",
+    "keywords": [
+      "HELIOS",
+      "表格文本检索",
+      "查询扩展",
+      "微调"
+    ],
+    "changes": "重建四个虚线椭圆和六条分支，加大函数下标和标题行距，恢复双向检索标记。将细点线加粗为短虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 86,
+      "texts": 45,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/helios-workflow/thumb.png",
+      "reference": "figures/helios-workflow/reference.png",
+      "ppt": "figures/helios-workflow/ppt.png",
+      "drawing": "figures/helios-workflow/drawio.png",
+      "pptx": "figures/helios-workflow/helios-workflow.pptx",
+      "drawio": "figures/helios-workflow/helios-workflow.drawio"
+    },
+    "palette": {
+      "name": "灰蓝阶段底与黑白算子",
+      "roles": [
+        {
+          "hex": "#AFC3DD",
+          "role": "检索、扩展与推理阶段"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "算子及微调节点"
+        },
+        {
+          "hex": "#000000",
+          "role": "顺序与分支"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 91.421
+        },
+        {
+          "hex": "#AFC3DD",
+          "pct": 3.394
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.418
+        },
+        {
+          "hex": "#DEDEDE",
+          "pct": 0.125
+        },
+        {
+          "hex": "#767676",
+          "pct": 0.093
+        },
+        {
+          "hex": "#CDCDCD",
+          "pct": 0.09
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.09
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.079
+        },
+        {
+          "hex": "#212121",
+          "pct": 0.078
+        },
+        {
+          "hex": "#BCBCBC",
+          "pct": 0.077
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "High-level schematic workflow of HELIOS.",
+    "page_link": "index.html#helios-workflow",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "bridge-alignment",
+    "name": "Workflow for constructing control-flow-aware LLVM IR and assembly code pairs.",
+    "title": "Lifting Optimized Binaries to Canonical Compiler IR via Structure-Aware Retrieval and Iterative Verification",
+    "year": 2026,
+    "authors": "Xiaoao Zhu, Jie Ren, Zhiqiang Li, Jie Zheng, Zhanyong Tang, Zheng Wang",
+    "edition": "ACL 2026 · Long Papers, pp. 11498–11516",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.527/",
+    "pdf": "https://aclanthology.org/2026.acl-long.527.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "从左至右比对相同编号的探针。上半部的浅绿区域对应条件分支，下半部的浅蓝区域对应循环。两条双向箭头各连接一组表示。",
+    "function": "BRIDGE 在高级代码中插入带编号的锚点，将相同控制流片段的 LLVM 中间表示和汇编表示配成训练样本。",
+    "transfer": "三栏沿用同一组编号，用色块区分程序结构，用下划线标出对应位置。编号与结构色可以同时帮助定位。",
+    "keywords": [
+      "BRIDGE",
+      "LLVM IR",
+      "控制流",
+      "样本构造"
+    ],
+    "changes": "拉开锚点和伪探针标题与箭头的间距。重排三栏代码和十二个编号，分离红线与下划线，保留两组双向配对。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 100,
+      "texts": 59,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bridge-alignment/thumb.png",
+      "reference": "figures/bridge-alignment/reference.png",
+      "ppt": "figures/bridge-alignment/ppt.png",
+      "drawing": "figures/bridge-alignment/drawio.png",
+      "pptx": "figures/bridge-alignment/bridge-alignment.pptx",
+      "drawio": "figures/bridge-alignment/bridge-alignment.drawio"
+    },
+    "palette": {
+      "name": "浅绿分支、浅蓝循环与红色探针线",
+      "roles": [
+        {
+          "hex": "#E2E8D2",
+          "role": "分支源代码"
+        },
+        {
+          "hex": "#EFF2E6",
+          "role": "分支中间表示与汇编"
+        },
+        {
+          "hex": "#E1EBF3",
+          "role": "循环结构"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "探针对应行"
+        },
+        {
+          "hex": "#F2F2F2",
+          "role": "编号底色"
+        },
+        {
+          "hex": "#3F403F",
+          "role": "转换路径与双向配对"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 29.418
+        },
+        {
+          "hex": "#EFF2E6",
+          "pct": 26.26
+        },
+        {
+          "hex": "#E1EBF3",
+          "pct": 24.209
+        },
+        {
+          "hex": "#E2E8D2",
+          "pct": 4.645
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.623
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 1.534
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 1.464
+        },
+        {
+          "hex": "#3F403F",
+          "pct": 0.394
+        },
+        {
+          "hex": "#E6E6E6",
+          "pct": 0.27
+        },
+        {
+          "hex": "#F6817B",
+          "pct": 0.178
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow for constructing control-flow-aware LLVM IR and assembly code pairs.",
+    "page_link": "index.html#bridge-alignment",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "softcot-comparison",
+    "name": "Architectural Comparison.",
+    "title": "Self-SoftCoT: A Self-Consistent Framework via Position-Aware Latent Space Reinforcement Learning",
+    "year": 2026,
+    "authors": "Liangliang Dong, Lianlei Shan, Shuaimin Li",
+    "edition": "ACL 2026 · Long Papers, pp. 32393–32414",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1496/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1496.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "从左至右看三个方案。雪花与火焰标出冻结和训练部分，实线与虚线区分连续计算和语言空间解码。",
+    "function": "Self-SoftCoT 用冻结的语言模型和按位置独立的投影层生成连续推理表示。对照的 SoftCoT 使用辅助模型与共享投影，Coconut 需要全参数微调。",
+    "transfer": "将各方案的输入与输出序列对齐，用统一图例说明训练范围和中间表示如何返回模型。",
+    "keywords": [
+      "Self-SoftCoT",
+      "SoftCoT",
+      "Coconut",
+      "连续推理"
+    ],
+    "changes": "从原论文页补全顶部标题。重绘冻结与训练标记、词元序列和投影模块，拆分穿过模型框的路径，并保留解码虚线。阴影简化为平面填色。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 266,
+      "texts": 31,
+      "drawio_edges": 56,
+      "ppt_attached": 56,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/softcot-comparison/thumb.png",
+      "reference": "figures/softcot-comparison/reference.png",
+      "ppt": "figures/softcot-comparison/ppt.png",
+      "drawing": "figures/softcot-comparison/drawio.png",
+      "pptx": "figures/softcot-comparison/softcot-comparison.pptx",
+      "drawio": "figures/softcot-comparison/softcot-comparison.drawio"
+    },
+    "palette": {
+      "name": "浅绿主模型、杏色辅助模型与黄色投影",
+      "roles": [
+        {
+          "hex": "#D7F0D1",
+          "role": "主模型"
+        },
+        {
+          "hex": "#F7C6AD",
+          "role": "辅助模型"
+        },
+        {
+          "hex": "#FFE699",
+          "role": "独立投影"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "共享投影"
+        },
+        {
+          "hex": "#DBAADB",
+          "role": "推理步骤"
+        },
+        {
+          "hex": "#77CAEC",
+          "role": "投影后的连续表示"
+        },
+        {
+          "hex": "#397B21",
+          "role": "指令"
+        },
+        {
+          "hex": "#F0AA84",
+          "role": "问题"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 78.277
+        },
+        {
+          "hex": "#D7F0D1",
+          "pct": 4.931
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.501
+        },
+        {
+          "hex": "#F7C6AD",
+          "pct": 1.302
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 0.716
+        },
+        {
+          "hex": "#F0AA84",
+          "pct": 0.633
+        },
+        {
+          "hex": "#FFE699",
+          "pct": 0.6
+        },
+        {
+          "hex": "#DBAADB",
+          "pct": 0.399
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.326
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.281
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architectural Comparison.",
+    "page_link": "index.html#softcot-comparison",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "gspo-training",
+    "name": "GSPO Training Workflow.",
+    "title": "Self-SoftCoT: A Self-Consistent Framework via Position-Aware Latent Space Reinforcement Learning",
+    "year": 2026,
+    "authors": "Liangliang Dong, Lianlei Shan, Shuaimin Li",
+    "edition": "ACL 2026 · Long Papers, pp. 32393–32414",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1496/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1496.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "先看左侧的冻结主干与可训练投影，再沿回放缓冲区到右侧奖励、均值和样本标准差。底部红色虚线将梯度送回投影层。",
+    "function": "GSPO 将五条采样轨迹存入回放缓冲区，用二元奖励在组内计算优势，再用新旧策略的比值和带 KL 惩罚的目标更新投影层。",
+    "transfer": "把采样与参数更新放在两个分区，按行对应每个回答的奖励和优势，并用独立颜色突出反馈。",
+    "keywords": [
+      "GSPO",
+      "Self-SoftCoT",
+      "组内标准化",
+      "策略优化"
+    ],
+    "changes": "从原论文页恢复完整范围，将公式拆为可编辑文字和分数线。分开投影上下标与新旧策略标签。阴影与渐变改为平涂，红色回传线改用虚线折线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 214,
+      "texts": 96,
+      "drawio_edges": 19,
+      "ppt_attached": 19,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/gspo-training/thumb.png",
+      "reference": "figures/gspo-training/reference.png",
+      "ppt": "figures/gspo-training/ppt.png",
+      "drawing": "figures/gspo-training/drawio.png",
+      "pptx": "figures/gspo-training/gspo-training.pptx",
+      "drawio": "figures/gspo-training/gspo-training.drawio"
+    },
+    "palette": {
+      "name": "蓝灰采样、米色评估与红色梯度反馈",
+      "roles": [
+        {
+          "hex": "#EBEFF9",
+          "role": "采样与回放"
+        },
+        {
+          "hex": "#FFF9EF",
+          "role": "评估与更新"
+        },
+        {
+          "hex": "#E7E6E6",
+          "role": "输入序列"
+        },
+        {
+          "hex": "#C7E6C7",
+          "role": "正奖励回答"
+        },
+        {
+          "hex": "#FAE4D5",
+          "role": "真实答案"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式与层名"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#EBEFF9",
+          "pct": 26.769
+        },
+        {
+          "hex": "#FFF9EF",
+          "pct": 22.872
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 12.652
+        },
+        {
+          "hex": "#E7E6E6",
+          "pct": 1.782
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.593
+        },
+        {
+          "hex": "#EAEEF8",
+          "pct": 1.07
+        },
+        {
+          "hex": "#E8ECF6",
+          "pct": 1.041
+        },
+        {
+          "hex": "#FEF8EE",
+          "pct": 0.795
+        },
+        {
+          "hex": "#E7EBF5",
+          "pct": 0.732
+        },
+        {
+          "hex": "#FDF7ED",
+          "pct": 0.715
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "GSPO Training Workflow.",
+    "page_link": "index.html#gspo-training",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "interpretable-architectures",
+    "name": "A taxonomy of intrinsic architectural designs for interpretable LLMs.",
+    "title": "Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures",
+    "year": 2026,
+    "authors": "Yutong Gao, Qinglin Meng, Yuan Zhou, Liangming Pan",
+    "edition": "ACL 2026 · Long Papers, pp. 34741–34754",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1605/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1605.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "五栏共用从下到上的阅读方向。看左栏的函数如何汇入求和节点，再比对概念编码器、词元分解、两级路由和稀疏单元。",
+    "function": "可解释大语言模型的五种架构分别通过显式函数、概念对齐、表示分解、模块化与潜在稀疏性来展示决策依据。",
+    "transfer": "把同一任务的多种实现并排摆放，让读者沿着相同位置的输入和输出比较中间机制。",
+    "keywords": [
+      "大语言模型",
+      "内在可解释性",
+      "概念对齐",
+      "潜在稀疏性"
+    ],
+    "changes": "重建五栏输入输出和三组求和路径，灰线在底层，黑色箭头在上层。保留两级路由各自激活的专家和未激活虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 175,
+      "texts": 46,
+      "drawio_edges": 33,
+      "ppt_attached": 33,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/interpretable-architectures/thumb.png",
+      "reference": "figures/interpretable-architectures/reference.png",
+      "ppt": "figures/interpretable-architectures/ppt.png",
+      "drawing": "figures/interpretable-architectures/drawio.png",
+      "pptx": "figures/interpretable-architectures/interpretable-architectures.pptx",
+      "drawio": "figures/interpretable-architectures/interpretable-architectures.drawio"
+    },
+    "palette": {
+      "name": "灰底蓝框、浅黄算子与橙色激活",
+      "roles": [
+        {
+          "hex": "#B4C7E8",
+          "role": "模块内部"
+        },
+        {
+          "hex": "#EAEAE8",
+          "role": "五种机制的背景"
+        },
+        {
+          "hex": "#FFF2CD",
+          "role": "节点与算子"
+        },
+        {
+          "hex": "#F2AA84",
+          "role": "激活与被选专家"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "其余词元"
+        },
+        {
+          "hex": "#042433",
+          "role": "轮廓与连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#B4C7E8",
+          "pct": 28.758
+        },
+        {
+          "hex": "#EAEAE8",
+          "pct": 27.505
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 23.567
+        },
+        {
+          "hex": "#FFF2CD",
+          "pct": 6.842
+        },
+        {
+          "hex": "#F2AA84",
+          "pct": 1.761
+        },
+        {
+          "hex": "#042433",
+          "pct": 1.246
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.242
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 0.489
+        },
+        {
+          "hex": "#156082",
+          "pct": 0.375
+        },
+        {
+          "hex": "#A6A6A6",
+          "pct": 0.18
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "A taxonomy of intrinsic architectural designs for interpretable LLMs.",
+    "page_link": "index.html#interpretable-architectures",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "expert-strategies",
+    "name": "Architectural strategies for intrinsically interpretable MoEs.",
+    "title": "Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures",
+    "year": 2026,
+    "authors": "Yutong Gao, Qinglin Meng, Yuan Zhou, Liangming Pan",
+    "edition": "ACL 2026 · Long Papers, pp. 34741–34754",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1605/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1605.pdf",
+    "page": 7,
+    "section": "PDF p. 7, Fig. 4",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "上排两种路由产生权重，下排两种专家结构汇入加权求和及输出投影。柱形标记表示模型内部的路由权重。",
+    "function": "混合专家模型在路由层用任务定义或几何约束对齐专家，在专家层用内部稀疏激活或细粒度组合提高可解释性。",
+    "transfer": "用纵排层名区分决策和执行，在同一层横向比较两种设计，右端保留共同的输出。",
+    "keywords": [
+      "混合专家",
+      "可解释性",
+      "路由",
+      "专家组合"
+    ],
+    "changes": "从同版论文恢复完整边界与标题，将层名改为可编辑的旋转文字。对齐专家矩阵，保留连接到组合专家的两条虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 202,
+      "texts": 69,
+      "drawio_edges": 28,
+      "ppt_attached": 28,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/expert-strategies/thumb.png",
+      "reference": "figures/expert-strategies/reference.png",
+      "ppt": "figures/expert-strategies/ppt.png",
+      "drawing": "figures/expert-strategies/drawio.png",
+      "pptx": "figures/expert-strategies/expert-strategies.pptx",
+      "drawio": "figures/expert-strategies/expert-strategies.drawio"
+    },
+    "palette": {
+      "name": "浅黄路由、灰色层名与多色专家",
+      "roles": [
+        {
+          "hex": "#FFF2CD",
+          "role": "任务路由与投影"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "层级标题"
+        },
+        {
+          "hex": "#042433",
+          "role": "分区边界"
+        },
+        {
+          "hex": "#D6E0F2",
+          "role": "输出"
+        },
+        {
+          "hex": "#F6C6AD",
+          "role": "激活单元"
+        },
+        {
+          "hex": "#A6CAEC",
+          "role": "专家 Ek"
+        },
+        {
+          "hex": "#B4E5A1",
+          "role": "专家 E1"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 60.551
+        },
+        {
+          "hex": "#FFF2CD",
+          "pct": 8.887
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 5.096
+        },
+        {
+          "hex": "#042433",
+          "pct": 3.0
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.7
+        },
+        {
+          "hex": "#D6E0F2",
+          "pct": 1.402
+        },
+        {
+          "hex": "#FBE3D6",
+          "pct": 0.948
+        },
+        {
+          "hex": "#F2CFED",
+          "pct": 0.907
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 0.765
+        },
+        {
+          "hex": "#D9F2D0",
+          "pct": 0.729
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architectural strategies for intrinsically interpretable MoEs.",
+    "page_link": "index.html#expert-strategies",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ];

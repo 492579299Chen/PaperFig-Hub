@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->410 diagrams · 352 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->417 diagrams · 356 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**410 diagrams from 352 papers.** Select a caption to view the original figure.
+**417 diagrams from 356 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -520,6 +520,13 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The framework of Proxy-Driven Dynamic Injection at layer l.](figures/proxy-injection/reference.png) | Module interaction | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-injection/proxy-injection.pptx) · [draw.io](figures/proxy-injection/proxy-injection.drawio) |
 | [IRIS Model Architecture.](figures/iris-retrieval/reference.png) | Model architecture | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1461/) | [PPTX](figures/iris-retrieval/iris-retrieval.pptx) · [draw.io](figures/iris-retrieval/iris-retrieval.drawio) |
 | [The overall pipeline of naive QAT and proposed EfficientQAT.](figures/efficient-qat/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.498/) | [PPTX](figures/efficient-qat/efficient-qat.pptx) · [draw.io](figures/efficient-qat/efficient-qat.drawio) |
+| [StitchLLM System Architecture.](figures/stitch-scheduling/reference.png) | Model architecture | [ACL 2025 · Fig. 6](https://aclanthology.org/2025.acl-long.1305/) | [PPTX](figures/stitch-scheduling/stitch-scheduling.pptx) · [draw.io](figures/stitch-scheduling/stitch-scheduling.drawio) |
+| [High-level schematic workflow of HELIOS.](figures/helios-workflow/reference.png) | Technical workflow | [ACL 2025 · Fig. 5](https://aclanthology.org/2025.acl-long.1559/) | [PPTX](figures/helios-workflow/helios-workflow.pptx) · [draw.io](figures/helios-workflow/helios-workflow.drawio) |
+| [Workflow for constructing control-flow-aware LLVM IR and assembly code pairs.](figures/bridge-alignment/reference.png) | Technical workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/bridge-alignment/bridge-alignment.pptx) · [draw.io](figures/bridge-alignment/bridge-alignment.drawio) |
+| [Architectural Comparison.](figures/softcot-comparison/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/softcot-comparison/softcot-comparison.pptx) · [draw.io](figures/softcot-comparison/softcot-comparison.drawio) |
+| [GSPO Training Workflow.](figures/gspo-training/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/gspo-training/gspo-training.pptx) · [draw.io](figures/gspo-training/gspo-training.drawio) |
+| [A taxonomy of intrinsic architectural designs for interpretable LLMs.](figures/interpretable-architectures/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/interpretable-architectures/interpretable-architectures.pptx) · [draw.io](figures/interpretable-architectures/interpretable-architectures.drawio) |
+| [Architectural strategies for intrinsically interpretable MoEs.](figures/expert-strategies/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/expert-strategies/expert-strategies.pptx) · [draw.io](figures/expert-strategies/expert-strategies.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

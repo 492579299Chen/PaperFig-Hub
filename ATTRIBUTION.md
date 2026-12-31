@@ -4126,3 +4126,73 @@ Mengzhao Chen, Wenqi Shao, Peng Xu, Jiahao Wang, Peng Gao, Kaipeng Zhang, Ping L
 
 **重绘改动**　恢复三块灰色训练区、整数权重下标及反量化权重的帽符。用原生多边形另绘火焰与雪花，并按原图核对逐块冻结位置。补充出处与许可。
 
+## StitchLLM System Architecture.
+
+Bodun Hu, Shuozhe Li, Saurabh Agarwal, Myungjin Lee, Akshay Jajoo, Jiamin Li, Le Xu, Geon-Woo Kim, Donghyun Kim, Hong Xu, Amy Zhang, Aditya Akella，《StitchLLM: Serving LLMs, One Block at a Time》。ACL 2025 · Long Papers, pp. 26887–26903，Fig. 6。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1305/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#stitch-scheduling) · [本地图条目](index.html#stitch-scheduling) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建调度分支与分块下标，均分三个请求方块。替换路径留出拼接层的文字空间。空心箭头统一改为原生实心箭头，保留方向及虚实线。补充出处与许可。
+
+## High-level schematic workflow of HELIOS.
+
+Sungho Park, Joohyung Yun, Jongwuk Lee, Wook-Shin Han，《HELIOS: Harmonizing Early Fusion, Late Fusion, and LLM Reasoning for Multi-Granular Table-Text Retrieval》。ACL 2025 · Long Papers, pp. 32424–32444，Fig. 5。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1559/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#helios-workflow) · [本地图条目](index.html#helios-workflow) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建四个虚线椭圆和六条分支，加大函数下标和标题行距，恢复双向检索标记。将细点线加粗为短虚线。补充出处与许可。
+
+## Workflow for constructing control-flow-aware LLVM IR and assembly code pairs.
+
+Xiaoao Zhu, Jie Ren, Zhiqiang Li, Jie Zheng, Zhanyong Tang, Zheng Wang，《Lifting Optimized Binaries to Canonical Compiler IR via Structure-Aware Retrieval and Iterative Verification》。ACL 2026 · Long Papers, pp. 11498–11516，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.527/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bridge-alignment) · [本地图条目](index.html#bridge-alignment) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　拉开锚点和伪探针标题与箭头的间距。重排三栏代码和十二个编号，分离红线与下划线，保留两组双向配对。补充出处与许可。
+
+## Architectural Comparison.
+
+Liangliang Dong, Lianlei Shan, Shuaimin Li，《Self-SoftCoT: A Self-Consistent Framework via Position-Aware Latent Space Reinforcement Learning》。ACL 2026 · Long Papers, pp. 32393–32414，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1496/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#softcot-comparison) · [本地图条目](index.html#softcot-comparison) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从原论文页补全顶部标题。重绘冻结与训练标记、词元序列和投影模块，拆分穿过模型框的路径，并保留解码虚线。阴影简化为平面填色。补充出处与许可。
+
+## GSPO Training Workflow.
+
+Liangliang Dong, Lianlei Shan, Shuaimin Li，《Self-SoftCoT: A Self-Consistent Framework via Position-Aware Latent Space Reinforcement Learning》。ACL 2026 · Long Papers, pp. 32393–32414，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1496/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gspo-training) · [本地图条目](index.html#gspo-training) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从原论文页恢复完整范围，将公式拆为可编辑文字和分数线。分开投影上下标与新旧策略标签。阴影与渐变改为平涂，红色回传线改用虚线折线。补充出处与许可。
+
+## A taxonomy of intrinsic architectural designs for interpretable LLMs.
+
+Yutong Gao, Qinglin Meng, Yuan Zhou, Liangming Pan，《Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures》。ACL 2026 · Long Papers, pp. 34741–34754，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1605/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#interpretable-architectures) · [本地图条目](index.html#interpretable-architectures) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建五栏输入输出和三组求和路径，灰线在底层，黑色箭头在上层。保留两级路由各自激活的专家和未激活虚线。补充出处与许可。
+
+## Architectural strategies for intrinsically interpretable MoEs.
+
+Yutong Gao, Qinglin Meng, Yuan Zhou, Liangming Pan，《Towards Intrinsic Interpretability of Large Language Models: A Survey of Design Principles and Architectures》。ACL 2026 · Long Papers, pp. 34741–34754，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1605/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#expert-strategies) · [本地图条目](index.html#expert-strategies) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从同版论文恢复完整边界与标题，将层名改为可编辑的旋转文字。对齐专家矩阵，保留连接到组合专家的两条虚线。补充出处与许可。
+

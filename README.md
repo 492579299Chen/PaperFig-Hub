@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->410 张机制图 · 352 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->417 张机制图 · 356 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **352 篇论文中的 410 张机制图**。点击图注标题可核对论文原图。
+已收录 **356 篇论文中的 417 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -521,6 +521,13 @@
 | [The framework of Proxy-Driven Dynamic Injection at layer l.](figures/proxy-injection/reference.png) | 模块交互图，展示代理驱动的动态注入。上一层的代理表示提供查询，三路模态分别参与跨模态注意力，汇合后经归一化和前馈网络更新代理表示。 | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-injection/proxy-injection.pptx) · [draw.io](figures/proxy-injection/proxy-injection.drawio) |
 | [IRIS Model Architecture.](figures/iris-retrieval/reference.png) | 模型结构图，展示 IRIS 如何用可学习的查询向量检索文档分块嵌入，再用线性注意力聚合，组合多路查询后进行分类。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1461/) | [PPTX](figures/iris-retrieval/iris-retrieval.pptx) · [draw.io](figures/iris-retrieval/iris-retrieval.drawio) |
 | [The overall pipeline of naive QAT and proposed EfficientQAT.](figures/efficient-qat/reference.png) | 技术路线图，对照常规端到端量化感知训练和 EfficientQAT。后者先逐块训练全部参数，再对量化参数进行端到端训练。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.498/) | [PPTX](figures/efficient-qat/efficient-qat.pptx) · [draw.io](figures/efficient-qat/efficient-qat.drawio) |
+| [StitchLLM System Architecture.](figures/stitch-scheduling/reference.png) | 模型结构图，StitchLLM 把模型拆成分块，由调度器依据资源和请求分配计算。拼接层让同一请求从一个模型的分块转到另一模型的分块。 | [ACL 2025 · Fig. 6](https://aclanthology.org/2025.acl-long.1305/) | [PPTX](figures/stitch-scheduling/stitch-scheduling.pptx) · [draw.io](figures/stitch-scheduling/stitch-scheduling.drawio) |
+| [High-level schematic workflow of HELIOS.](figures/helios-workflow/reference.png) | 技术路线图，HELIOS 先检索二部图的边并重排，选择种子节点，再以扩展查询进行检索，交由语言模型细化和验证。 | [ACL 2025 · Fig. 5](https://aclanthology.org/2025.acl-long.1559/) | [PPTX](figures/helios-workflow/helios-workflow.pptx) · [draw.io](figures/helios-workflow/helios-workflow.drawio) |
+| [Workflow for constructing control-flow-aware LLVM IR and assembly code pairs.](figures/bridge-alignment/reference.png) | 技术路线图，BRIDGE 在高级代码中插入带编号的锚点，将相同控制流片段的 LLVM 中间表示和汇编表示配成训练样本。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/bridge-alignment/bridge-alignment.pptx) · [draw.io](figures/bridge-alignment/bridge-alignment.drawio) |
+| [Architectural Comparison.](figures/softcot-comparison/reference.png) | 模型结构图，Self-SoftCoT 用冻结的语言模型和按位置独立的投影层生成连续推理表示。对照的 SoftCoT 使用辅助模型与共享投影，Coconut 需要全参数微调。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/softcot-comparison/softcot-comparison.pptx) · [draw.io](figures/softcot-comparison/softcot-comparison.drawio) |
+| [GSPO Training Workflow.](figures/gspo-training/reference.png) | 技术路线图，GSPO 将五条采样轨迹存入回放缓冲区，用二元奖励在组内计算优势，再用新旧策略的比值和带 KL 惩罚的目标更新投影层。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1496/) | [PPTX](figures/gspo-training/gspo-training.pptx) · [draw.io](figures/gspo-training/gspo-training.drawio) |
+| [A taxonomy of intrinsic architectural designs for interpretable LLMs.](figures/interpretable-architectures/reference.png) | 模型结构图，可解释大语言模型的五种架构分别通过显式函数、概念对齐、表示分解、模块化与潜在稀疏性来展示决策依据。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/interpretable-architectures/interpretable-architectures.pptx) · [draw.io](figures/interpretable-architectures/interpretable-architectures.drawio) |
+| [Architectural strategies for intrinsically interpretable MoEs.](figures/expert-strategies/reference.png) | 模型结构图，混合专家模型在路由层用任务定义或几何约束对齐专家，在专家层用内部稀疏激活或细粒度组合提高可解释性。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1605/) | [PPTX](figures/expert-strategies/expert-strategies.pptx) · [draw.io](figures/expert-strategies/expert-strategies.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

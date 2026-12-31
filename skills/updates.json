@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 410,
+  "total": 417,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -265,6 +265,21 @@
         "efficient-qat"
       ],
       "total": 410
+    },
+    {
+      "file": "updates/0012.zip",
+      "bytes": 14145341,
+      "sha256": "03bdbcd53bf42ed8f6e5ac4a98f63b9548431b627d014ff2c8219a255f391d6e",
+      "ids": [
+        "stitch-scheduling",
+        "helios-workflow",
+        "bridge-alignment",
+        "softcot-comparison",
+        "gspo-training",
+        "interpretable-architectures",
+        "expert-strategies"
+      ],
+      "total": 417
     }
   ]
 }
