@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->435 张机制图 · 373 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->448 张机制图 · 384 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **373 篇论文中的 435 张机制图**。点击图注标题可核对论文原图。
+已收录 **384 篇论文中的 448 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -546,6 +546,19 @@
 | [FC-TTS architecture.](figures/fctts-synthesis/reference.png) | 模型结构图，FC-TTS 第一阶段以音色为条件生成模糊的对数梅尔谱，第二阶段由韵律标记提取音素级和帧级风格，驱动流匹配解码器细化谱图。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-synthesis/fctts-synthesis.pptx) · [draw.io](figures/fctts-synthesis/fctts-synthesis.drawio) |
 | [Detailed architecture of the TCF module.](figures/fctts-tcf/reference.png) | 模块交互图，FC-TTS 的 TCF 先编码输入，用全局查询做交叉注意力，再做有限标量量化。训练时通过 ResNet 重建语音，抑制表示坍塌。 | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-tcf/fctts-tcf.pptx) · [draw.io](figures/fctts-tcf/fctts-tcf.drawio) |
 | [Method: A schematic visualization of our method, where each sub-component of the transformer architecture, including self-attention, LayerNorm, FFNs, input and output embedding layers, and the residual connection (which is omitted here for simplicity), is formulated as a data-controlled linear operator represented by high-order tensor in ℝ^{L×D×L×D}.](figures/tensorlens-blocks/reference.png) | 模型结构图，TensorLens 把自注意力、归一化和前馈网络写成数据控制的线性算子，先在层内复合，再跨层复合，得到整个 Transformer 的高阶张量表达。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.156/) | [PPTX](figures/tensorlens-blocks/tensorlens-blocks.pptx) · [draw.io](figures/tensorlens-blocks/tensorlens-blocks.drawio) |
+| [Framework of Temporal Graph Construction and Partitioning.](figures/temporal-partitions/reference.png) | 技术路线图，模型先为事件对预测先后和同时关系，再用 EA-GNN 细化初始时间图，经过冲突校正后将事件分配到有序时间段。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1345/) | [PPTX](figures/temporal-partitions/temporal-partitions.pptx) · [draw.io](figures/temporal-partitions/temporal-partitions.drawio) |
+| [Framework of Temporal-aware Coreference Resolution.](figures/temporal-recovery/reference.png) | 模块交互图，模型将跨时间的先后关系交给 BERT-NLI 检验。引起性能下降的样本再由 GPT-4 判断，恢复出的事件对与同时关系候选合并，补入相邻时段的上下文后分类。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1345/) | [PPTX](figures/temporal-recovery/temporal-recovery.pptx) · [draw.io](figures/temporal-recovery/temporal-recovery.drawio) |
+| [KV Cache Absence problem for Early Exit in decoder-only LLM.](figures/river-cache/reference.png) | 模块交互图，相邻词元选择不同退出层时，先前被跳过的层没有生成所需键值缓存。图中对比了重新计算缓存的代价与 River-LLM 在退出路径沿用缓存的办法。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1746/) | [PPTX](figures/river-cache/river-cache.pptx) · [draw.io](figures/river-cache/river-cache.drawio) |
+| [Seamless exit architecture and inference paradigm: River-LLM.](figures/river-exit/reference.png) | 模型结构图，River-LLM 复制骨干层的权重，通过训练后量化形成轻量退出层。骨干网络与退出分支共享键值缓存，推理时按退出决策切换路径。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1746/) | [PPTX](figures/river-exit/river-exit.pptx) · [draw.io](figures/river-exit/river-exit.drawio) |
+| [Overall architecture of EXCEEDS.](figures/exceeds-grid/reference.png) | 模型结构图，EXCEEDS 把上下文词元两两组成网格，用多层卷积聚合邻域信息，再从细化后的关系网格解码事件触发词和论元。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.271/) | [PPTX](figures/exceeds-grid/exceeds-grid.pptx) · [draw.io](figures/exceeds-grid/exceeds-grid.drawio) |
+| [An example of the three-phase workflow of iTAG: inverse design for Text generAtion with causal Graph.](figures/itag-phases/reference.png) | 技术路线图，iTAG 先从控制参数生成因果图及邻接矩阵，再把节点映射为现实概念，最后生成体现这些关系的文本。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.364/) | [PPTX](figures/itag-phases/itag-phases.pptx) · [draw.io](figures/itag-phases/itag-phases.drawio) |
+| [The ToMMeR architecture.](figures/tommer-span/reference.png) | 模型结构图，ToMMeR 从冻结语言模型的早期层提取表示，计算词元间的匹配分值和每个词元的向量，判断哪些连续区间构成实体指称。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1268/) | [PPTX](figures/tommer-span/tommer-span.pptx) · [draw.io](figures/tommer-span/tommer-span.drawio) |
+| [The workflow of ALCA: Once the probe routes a generation step to latent mode, ALCA bypasses the lm_head and directly feeds the last-layer hidden state forward as the next-step latent input.](figures/alca-workflow/reference.png) | 模型结构图，ALCA 按探测结果在显式词元和潜在向量之间切换，自解码器把潜在序列还原成可读文本。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1570/) | [PPTX](figures/alca-workflow/alca-workflow.pptx) · [draw.io](figures/alca-workflow/alca-workflow.drawio) |
+| [An overview of our proposed empathetic dialogue generation framework.](figures/reg-retriever/reference.png) | 技术路线图，REG 从对话中提取属性，用首个生成器的词元分布训练检索器，再把增强候选和属性拼接给第二个生成器。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.860/) | [PPTX](figures/reg-retriever/reg-retriever.pptx) · [draw.io](figures/reg-retriever/reg-retriever.drawio) |
+| [The framework of SHIP.](figures/ship-framework/reference.png) | 模型结构图，SHIP 把任务指令编码为参数增量或软提示，接入冻结的任务模型，并通过解码器重建指令。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1269/) | [PPTX](figures/ship-framework/ship-framework.pptx) · [draw.io](figures/ship-framework/ship-framework.drawio) |
+| [The InstructDiff two-stage selection pipeline.](figures/instructdiff-selection/reference.png) | 技术路线图，InstructDiff 先校准模型，再比较状态变化，用负对数似然差过滤两端，按熵差选取样本并迭代。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.486/) | [PPTX](figures/instructdiff-selection/instructdiff-selection.pptx) · [draw.io](figures/instructdiff-selection/instructdiff-selection.drawio) |
+| [The overall architecture of the proposed SARK.](figures/sark-ranker/reference.png) | 模型结构图，SARK 从回答和列表排序中提取知识信号，做风格增强后联合训练段落和列表两个任务。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.302/) | [PPTX](figures/sark-ranker/sark-ranker.pptx) · [draw.io](figures/sark-ranker/sark-ranker.drawio) |
+| [An overview of our proposed distillation framework.](figures/asw-distillation/reference.png) | 技术路线图，教师模型读取完整上下文，学生模型拼接提示、可调桥接向量和近期词元，用输出分布蒸馏桥接向量。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.44/) | [PPTX](figures/asw-distillation/asw-distillation.pptx) · [draw.io](figures/asw-distillation/asw-distillation.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 435,
+  "total": 448,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -306,6 +306,27 @@
         "tensorlens-blocks"
       ],
       "total": 435
+    },
+    {
+      "file": "updates/0014.zip",
+      "bytes": 19490387,
+      "sha256": "7ca23d56e80a955b20dcca186273b2da4b4e13908bdbd5066daeaeb1fac3e78b",
+      "ids": [
+        "temporal-partitions",
+        "temporal-recovery",
+        "river-cache",
+        "river-exit",
+        "exceeds-grid",
+        "itag-phases",
+        "tommer-span",
+        "alca-workflow",
+        "reg-retriever",
+        "ship-framework",
+        "instructdiff-selection",
+        "sark-ranker",
+        "asw-distillation"
+      ],
+      "total": 448
     }
   ]
 }

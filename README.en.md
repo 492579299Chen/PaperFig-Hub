@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->435 diagrams · 373 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->448 diagrams · 384 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**435 diagrams from 373 papers.** Select a caption to view the original figure.
+**448 diagrams from 384 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -545,6 +545,19 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [FC-TTS architecture.](figures/fctts-synthesis/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-synthesis/fctts-synthesis.pptx) · [draw.io](figures/fctts-synthesis/fctts-synthesis.drawio) |
 | [Detailed architecture of the TCF module.](figures/fctts-tcf/reference.png) | Module interaction | [ACL 2026 · Fig. 5](https://aclanthology.org/2026.acl-long.173/) | [PPTX](figures/fctts-tcf/fctts-tcf.pptx) · [draw.io](figures/fctts-tcf/fctts-tcf.drawio) |
 | [Method: A schematic visualization of our method, where each sub-component of the transformer architecture, including self-attention, LayerNorm, FFNs, input and output embedding layers, and the residual connection (which is omitted here for simplicity), is formulated as a data-controlled linear operator represented by high-order tensor in ℝ^{L×D×L×D}.](figures/tensorlens-blocks/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.156/) | [PPTX](figures/tensorlens-blocks/tensorlens-blocks.pptx) · [draw.io](figures/tensorlens-blocks/tensorlens-blocks.drawio) |
+| [Framework of Temporal Graph Construction and Partitioning.](figures/temporal-partitions/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1345/) | [PPTX](figures/temporal-partitions/temporal-partitions.pptx) · [draw.io](figures/temporal-partitions/temporal-partitions.drawio) |
+| [Framework of Temporal-aware Coreference Resolution.](figures/temporal-recovery/reference.png) | Module interaction | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1345/) | [PPTX](figures/temporal-recovery/temporal-recovery.pptx) · [draw.io](figures/temporal-recovery/temporal-recovery.drawio) |
+| [KV Cache Absence problem for Early Exit in decoder-only LLM.](figures/river-cache/reference.png) | Module interaction | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1746/) | [PPTX](figures/river-cache/river-cache.pptx) · [draw.io](figures/river-cache/river-cache.drawio) |
+| [Seamless exit architecture and inference paradigm: River-LLM.](figures/river-exit/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.1746/) | [PPTX](figures/river-exit/river-exit.pptx) · [draw.io](figures/river-exit/river-exit.drawio) |
+| [Overall architecture of EXCEEDS.](figures/exceeds-grid/reference.png) | Model architecture | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.271/) | [PPTX](figures/exceeds-grid/exceeds-grid.pptx) · [draw.io](figures/exceeds-grid/exceeds-grid.drawio) |
+| [An example of the three-phase workflow of iTAG: inverse design for Text generAtion with causal Graph.](figures/itag-phases/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.364/) | [PPTX](figures/itag-phases/itag-phases.pptx) · [draw.io](figures/itag-phases/itag-phases.drawio) |
+| [The ToMMeR architecture.](figures/tommer-span/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1268/) | [PPTX](figures/tommer-span/tommer-span.pptx) · [draw.io](figures/tommer-span/tommer-span.drawio) |
+| [The workflow of ALCA: Once the probe routes a generation step to latent mode, ALCA bypasses the lm_head and directly feeds the last-layer hidden state forward as the next-step latent input.](figures/alca-workflow/reference.png) | Model architecture | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1570/) | [PPTX](figures/alca-workflow/alca-workflow.pptx) · [draw.io](figures/alca-workflow/alca-workflow.drawio) |
+| [An overview of our proposed empathetic dialogue generation framework.](figures/reg-retriever/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.860/) | [PPTX](figures/reg-retriever/reg-retriever.pptx) · [draw.io](figures/reg-retriever/reg-retriever.drawio) |
+| [The framework of SHIP.](figures/ship-framework/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1269/) | [PPTX](figures/ship-framework/ship-framework.pptx) · [draw.io](figures/ship-framework/ship-framework.drawio) |
+| [The InstructDiff two-stage selection pipeline.](figures/instructdiff-selection/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.486/) | [PPTX](figures/instructdiff-selection/instructdiff-selection.pptx) · [draw.io](figures/instructdiff-selection/instructdiff-selection.drawio) |
+| [The overall architecture of the proposed SARK.](figures/sark-ranker/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.302/) | [PPTX](figures/sark-ranker/sark-ranker.pptx) · [draw.io](figures/sark-ranker/sark-ranker.drawio) |
+| [An overview of our proposed distillation framework.](figures/asw-distillation/reference.png) | Technical workflow | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.44/) | [PPTX](figures/asw-distillation/asw-distillation.pptx) · [draw.io](figures/asw-distillation/asw-distillation.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

@@ -4376,3 +4376,133 @@ Ido Andrew Atad, Itamar Zimerman, Shahar Katz, Lior Wolf，《TensorLens: End-to
 
 **重绘改动**　补齐原图注和公式下标，恢复层序号、两个归一化下标、四维空间、乘积与求和范围。公式采用可编辑文字和独立帽符，空心箭头改为原生实心连接箭头。补充出处与许可。
 
+## Framework of Temporal Graph Construction and Partitioning.
+
+Xinyu Chen, Peifeng Li, Qiaoming Zhu，《Incorporating Temporal Coherence to Cross-Document Event Coreference Resolution》。ACL 2026 · Long Papers, pp. 29151–29168，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1345/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#temporal-partitions) · [本地图条目](index.html#temporal-partitions) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页补齐图框与上排两处标题，重排关系标签、撇号和下标，曲线改为可调整的折线。图内 Confict Correction 保留原图拼写，功能是冲突校正。补充出处与许可。
+
+## Framework of Temporal-aware Coreference Resolution.
+
+Xinyu Chen, Peifeng Li, Qiaoming Zhu，《Incorporating Temporal Coherence to Cross-Document Event Coreference Resolution》。ACL 2026 · Long Papers, pp. 29151–29168，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1345/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#temporal-recovery) · [本地图条目](index.html#temporal-recovery) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页补回两处标题、外框和合流路径，恢复事件与时间下标。原图写 Low-quantity samples，正文描述为 low-quality predictions，图中文字照原页保留。将曲线换为折线。补充出处与许可。
+
+## KV Cache Absence problem for Early Exit in decoder-only LLM.
+
+Yingtao Shen, An Zou，《River-LLM: Large Language Model Seamless Exit Based on KV Share》。ACL 2026 · Long Papers, pp. 37633–37645，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1746/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#river-cache) · [本地图条目](index.html#river-cache) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从同版论文排除误入的作者栏，重建四处缓存缺失标记、权重下标、恢复路径和共享分支。以原生形状绘制缓存与闪电，调整线型和间距。补充出处与许可。
+
+## Seamless exit architecture and inference paradigm: River-LLM.
+
+Yingtao Shen, An Zou，《River-LLM: Large Language Model Seamless Exit Based on KV Share》。ACL 2026 · Long Papers, pp. 37633–37645，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1746/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#river-exit) · [本地图条目](index.html#river-exit) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复 LM Head、Embedding 与各层下标，清除重影。重绘缓存、闪电和括号，连线改用原生连接箭头，省略号与箭头分离。补充出处与许可。
+
+## Overall architecture of EXCEEDS.
+
+Yi-Fan Lu, Xian-Ling Mao, Bo Wang, Xiao Liu, He-Yan Huang，《EXCEEDS: Extracting Complex Events via Nugget-based Grid Modeling in Scientific Domain》。ACL 2026 · Long Papers, pp. 5997–6022，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.271/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#exceeds-grid) · [本地图条目](index.html#exceeds-grid) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 6002 页逐格重建两块网格与高亮窗口，分开解码标签和输出，恢复条件输入与事件下标。循环箭头改为折线，略去原图边缘的淡色辅助轮廓。作者末名按目录 He-Yan Huang，论文署名 Heyan Huang。补充出处与许可。
+
+## An example of the three-phase workflow of iTAG: inverse design for Text generAtion with causal Graph.
+
+Wenshuo Wang, Boyu Cao, Nan Zhuang, Wei Li，《iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations》。ACL 2026 · Long Papers, pp. 8033–8063，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.364/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#itag-phases) · [本地图条目](index.html#itag-phases) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 8035 页修复首框乱码和消失的概念，重建两幅图和 25 个矩阵数字。两图均保留节点 1 与 2 间的无箭头线。第 3.2 节用 1 表示有向边，该线在矩阵中不计作因果关系。补充出处与许可。
+
+## The ToMMeR architecture.
+
+Victor Morand, Nadi Tomeh, Josiane Mothe, Benjamin Piwowarski，《ToMMeR - Efficient Entity Mention Detection from Large Language Models》。ACL 2026 · Long Papers, pp. 27489–27509，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1268/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tommer-span) · [本地图条目](index.html#tommer-span) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 27490 页恢复深蓝底上的白色变量与下标、层号和两个跨度框。用原生几何重绘雪花，错开层间箭头与特征提取线。保留采集图注，另存层符号和换行断词的核对版。补充出处与许可。
+
+## The workflow of ALCA: Once the probe routes a generation step to latent mode, ALCA bypasses the lm_head and directly feeds the last-layer hidden state forward as the next-step latent input.
+
+Guan Wang, Biyu Zhou, Xuehai Tang, Jizhong Han, Songlin Hu，《Resolving the Security-Auditability Dilemma with Auditable Latent Chain-of-Thought Alignment》。ACL 2026 · Long Papers, pp. 34051–34067，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1570/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#alca-workflow) · [本地图条目](index.html#alca-workflow) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 34054 页重绘放大镜、探测层和两条序列。跨层曲线分段连接，原图两处 Embdding 和特殊词元按印刷版保留。作者顺序采用出版目录，和正文首页排列有别。补充出处与许可。
+
+## An overview of our proposed empathetic dialogue generation framework.
+
+Xu Wang, Bo Wang, Yang Xiang, Yihong Tang, Dongming Zhao, Yuzifei, Yuexian Hou，《REG: Retrieval via Emotion Similarity for Guiding Empathetic Dialogue Generation》。ACL 2026 · Long Papers, pp. 18872–18883，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.860/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#reg-retriever) · [本地图条目](index.html#reg-retriever) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 18875 页恢复属性分支、训练回路和跨线桥。简化文档图标与渐变，保留图内 Responce、Nosie 拼法。目录 Yuzifei 与论文 Zifei Yu 分记。补充出处与许可。
+
+## The framework of SHIP.
+
+Wangtao Sun, Haotian Xu, Huanxuan Liao, Xuanqing Yu, Zhongtao Jiang, Shizhu He, Jun Zhao, Kang Liu，《Shuttle Between Symbolic Instructions and Neural Parameters of Large Language Models》。ACL 2026 · Long Papers, pp. 27510–27524，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1269/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ship-framework) · [本地图条目](index.html#ship-framework) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 27512 页重绘指令星标、冻结标志、目标与图例。主体 10 个块箭头保留为独立可编辑形状，弧形连接改为折线。补充出处与许可。
+
+## The InstructDiff two-stage selection pipeline.
+
+Junyou Su, He Zhu, Xiao Luo, Liyu Zhang, Hong-Yu Zhou, Yun Chen, Peng Li, Yang Liu, Guanhua Chen，《InstructDiff: Domain-Adaptive Data Selection via Contrastive Entropy for Efficient LLM Fine-Tuning》。ACL 2026 · Long Papers, pp. 10630–10648，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.486/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#instructdiff-selection) · [本地图条目](index.html#instructdiff-selection) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 10633 页把两条分布拆成连续可编辑色区，重绘更新路径。保留图上 Calibration Mode 和两端的 α，正文式（5）使用 γ。补充出处与许可。
+
+## The overall architecture of the proposed SARK.
+
+Ruwen Zhang, Bo Liu, Zhang Sheng Xiang, Yida Chen, Hantao Zhao, Ding Ding, Jiahui Jin, Jiuxin Cao，《Don’t Be Misled by Style: A Style-Adaptive Reranker for Capturing Effective Knowledge in Retrieval-Augmented Generation》。ACL 2026 · Long Papers, pp. 6665–6681，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.302/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sark-ranker) · [本地图条目](index.html#sark-ranker) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 6667 页恢复两排正负样本、风格转换、占位词和加权损失，简化神经网络图标并去掉初稿多余编号。出版目录 Zhang Sheng Xiang，正文 Shengxiang Zhang。补充出处与许可。
+
+## An overview of our proposed distillation framework.
+
+Ruiyi Yan, Shiao Meng, Yugo Murawaki，《Anchored Sliding Window: Toward Robust and Imperceptible Linguistic Steganography》。ACL 2026 · Long Papers, pp. 993–1012，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.44/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#asw-distillation) · [本地图条目](index.html#asw-distillation) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 997 页恢复完整图注、两个冻结标志、火焰及前一步索引。两组输出分布作为教学信号逐柱重绘，图标简化。补充出处与许可。
+
