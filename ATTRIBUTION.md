@@ -3906,3 +3906,183 @@ Yicheng Liu, Shumin Shi, Youchao Zhou, Xingchen Zhang，《Would LLMs be Good Hi
 
 **重绘改动**　重建三个输入、两层模型、冻结和训练标记及奖励计算器。曲线使用两端原生连接器，箭头移至端点，调整了上侧汇入间距和下方回路曲率。补充出处与许可。
 
+## The proposed stage-wise pipeline for STC, from word senses to sememe trees with parent-child relations labeled.
+
+Hansi Wang, Qiliang Liang, Yue Wang, Yang Liu，《Enhancing Lexical Relation Mining with Structured Sememe Knowledge》。ACL 2026 · Long Papers, pp. 4930–4947，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.224/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sememe-tree) · [本地图条目](index.html#sememe-tree) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排树枝旁的关系标签，加深橙色文字。保留原图三条关系和两条词义旁路，渐变粗箭头改成同色系实线连接器，微调字号和节点间距。补充出处与许可。
+
+## Illustration of the proposed SememeLRM.
+
+Hansi Wang, Qiliang Liang, Yue Wang, Yang Liu，《Enhancing Lexical Relation Mining with Structured Sememe Knowledge》。ACL 2026 · Long Papers, pp. 4930–4947，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.224/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sememe-lrm) · [本地图条目](index.html#sememe-lrm) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页恢复顶部任务头和损失计算模块。用独立文字重建上下标，修复乱码。重画 13 列、四条义项折线和树形结构，调整字号、虚线与间距。补充出处与许可。
+
+## Structure and Mechanism of the Memory Module.
+
+Pengchen Chen, Shi Chen, Qiming Ye, Xinli Chen, Xinran Li, Wei Xiang，《MaDS: Long-Horizon GUI Automation via Synergizing Dual-Layer Memory and Multi-Round Debate》。ACL 2026 · Long Papers, pp. 26158–26180，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1202/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mads-memory) · [本地图条目](index.html#mads-memory) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复蓝绿分区、检索和写入路径。改用可编辑横排文字表示未激活场景及规划端点。下区标题保留原图未闭合的括号，剪枝图标改用原生形状。补充出处与许可。
+
+## Workflow of the Multi-Round Debate.
+
+Pengchen Chen, Shi Chen, Qiming Ye, Xinli Chen, Xinran Li, Wei Xiang，《MaDS: Long-Horizon GUI Automation via Synergizing Dual-Layer Memory and Multi-Round Debate》。ACL 2026 · Long Papers, pp. 26158–26180，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1202/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mads-debate) · [本地图条目](index.html#mads-debate) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建置信度公式及阈值下标，修正屏幕输入符号和修订计划的撇号。重绘判断框、返回路径与回退路径，调整文字与箭头间距。补充出处与许可。
+
+## The architecture of SCLoRA
+
+Hyowon Wi, Noseong Park，《Can Spectral-Clipping Enable Better Learning While Forgetting Less for Low-Rank Adaptation?》。ACL 2026 · Long Papers, pp. 25708–25734，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1179/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sclora) · [本地图条目](index.html#sclora) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　统一顶部求和箭头，恢复权重维数、转置符号及阈值上划线。柱形和坐标轴可分别编辑，截去部分使用浅色描边。双格式弧线曲率略有不同。补充出处与许可。
+
+## The framework of TCSI-pp-V2.
+
+Pengyun Zhu, Qiheng Sun, Long Wen, Yanbo Wang, Yang Cao, Junxu Liu, Deyi Xiong, Jinfei Liu, Zhibo Wang, Kui Ren，《APPSI-139: A Parallel Corpus of English Application Privacy Policy Summarization and Interpretation》。ACL 2026 · Long Papers, pp. 3681–3706，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.168/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tcsi-pp) · [本地图条目](index.html#tcsi-pp) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回勾选符号和列表圆点，文档图标简化为纸张与四行文字。主题选择使用虚线折线，重排输出省略号。补充出处与许可。
+
+## Overview of the BiPRM Architecture.
+
+Lingyin Zhang, Jun Gao, Xiaoxue Ren, Ziqiang Cao，《The Bidirectional Process Reward Model》。ACL 2026 · Long Papers, pp. 12564–12580，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.572/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#biprm) · [本地图条目](index.html#biprm) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复反向隐状态和两侧奖励公式，重建步骤编号与方向上下标。用可连接箭头替代原图块箭头，调整门控符号间距并省去外框阴影。补充出处与许可。
+
+## CREDENCE architecture.
+
+Tanmoy Mukherjee, Thomas Bailleux, Pierre Marquis, Zied Bouraoui，《Credal Concept Bottleneck Models for Epistemic–Aleatoric Uncertainty Decomposition》。ACL 2026 · Long Papers, pp. 42961–42980，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1991/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#credence) · [本地图条目](index.html#credence) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复分类公式、上下界横线、方差与预测头参数。分开橙绿背景，加深灰色监督文字，调整公式间距。补充出处与许可。
+
+## PHOTON overview (left).
+
+Yuma Ichikawa, Naoya Takagi, Takumi Nakagawa, Yuzi Kanazawa, Akira Sakai，《PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation》。ACL 2026 · Long Papers, pp. 38365–38383，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1778/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#photon) · [本地图条目](index.html#photon) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复粉紫解码背景、分层树、虚实线、复合算子及上下标。花体字母改用可编辑的粗斜体，调整并行计算标签行距。补充出处与许可。
+
+## Illustration of the hierarchical distillation structure for LLMs, where each decoder layer is distilled progressively layer by layer.
+
+Siqing Song, Chuang Wang, Yong Lang, Yi Yang, Xu-Yao Zhang，《LBLLM: Lightweight Binarization of Large Language Models via Three-Stage Distillation》。ACL 2026 · Long Papers, pp. 35470–35484，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1640/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lbllm-layers) · [本地图条目](index.html#lbllm-layers) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建两排立体层、选框和损失公式，恢复 T、S 及范数上下标。雪花和火焰改为可编辑图形。补充出处与许可。
+
+## Two-Stage Training Framework.
+
+Yifan Wang, Shiyu Li, Peiming Li, Xiaochen Yang, Zheng Wei, Yang Tang，《Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning》。ACL 2026 · Long Papers, pp. 45236–45253，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2097/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rot-training) · [本地图条目](index.html#rot-training) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复阶段底色、两组冻结与训练标记、对齐弧线及损失下标。原图手写字换成可编辑字体，省去阴影。补充出处与许可。
+
+## Overview of the CIG pipeline.
+
+Ming-Bin Chen, Jey Han Lau, Lea Frermann，《CIG: Measuring Conversational Information Gain in Deliberative Dialogues with Semantic Memory Dynamics》。ACL 2026 · Long Papers, pp. 47702–47725，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2203/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cig-memory) · [本地图条目](index.html#cig-memory) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复四行评分、三条主张、记忆卡片层次与两路写回，重建人物及对话气泡，调整行距和圆角。补充出处与许可。
+
+## Value Estimate Pipeline.
+
+Linlin Yu, Xujiang Zhao, Dong Li, Yanchi Liu, Wei Cheng, Zhengzhang Chen, Chen Zhao, Feng Chen, Haifeng Chen，《Uncertainty-Aware Test-Time Search for Optimization Problem Solving》。ACL 2026 · Long Papers, pp. 42658–42669，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1975/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#umcts-value) · [本地图条目](index.html#umcts-value) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回检查框底色、两处估计符号及状态上下标。执行路径用直线代替波浪线，指向检查框的空心箭头改用可连接的实线箭头。补充出处与许可。
+
+## Inference pipeline of Red-Bandit.
+
+Christos Ziakas, Nicholas Loo, Nishita Jain, Alessandra Russo，《Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts》。ACL 2026 · Long Papers, pp. 46462–46478，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2156/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#bandit-selection) · [本地图条目](index.html#bandit-selection) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　以原生形状另绘简化图标，修复选择标记、类别文字间距及反馈路径。未嵌入原图或表情包位图。补充出处与许可。
+
+## Architecture of the dense and MoE models.
+
+Lei Yang, Leiyu Pan, Bojian Xiong, Renren Jin, Shaowei Zhang, Yue Chen, Ling Shi, Jiang Zhou, Junru Wu, Zhen Wang, Jianxiang Peng, Juesi Xiao, Tianyu Dong, Zhuowen Han, Zhuo Chen, Yuqi Ren, Deyi Xiong，《From Curated Data to Scalable Models: Continual Pre-training of Dense and MoE Large Language Models for Tibetan》。ACL 2026 · Long Papers, pp. 40167–40182，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1866/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tibetan-upcycling) · [本地图条目](index.html#tibetan-upcycling) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回右栏两处 RMSNorm、层数标记与转换箭杆，重建四条残差旁路。专家连线改用可编辑直角线，保留分支和汇入方向。补充出处与许可。
+
+## The architecture of Explainable Authorship Variational Autoencoder (EAVAE).
+
+Hieu Man, Van-Cuong Pham, Nghia Trung Ngo, Franck Dernoncourt, Thien Huu Nguyen，《Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI》。ACL 2026 · Long Papers, pp. 43592–43604，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2018/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#eavae-encoders) · [本地图条目](index.html#eavae-encoders) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　分开采样连线与分布参数，重建彩色卡片和共享双箭头，调整两处损失公式以及表示变量的上下标间距。补充出处与许可。
+
+## The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.
+
+Xiaoao Zhu, Jie Ren, Zhiqiang Li, Jie Zheng, Zhanyong Tang, Zheng Wang，《Lifting Optimized Binaries to Canonical Compiler IR via Structure-Aware Retrieval and Iterative Verification》。ACL 2026 · Long Papers, pp. 11498–11516，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.527/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#canonical-ir) · [本地图条目](index.html#canonical-ir) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　用原生多边形重建文件图标、折角和尖括号。居中放置 ASM 标识，拉开阶段说明和箭头，去除发光效果。补充出处与许可。
+
+## Adaptive viewpoint gating.
+
+Wenqing Hou, Hongkui Tu, Ye Wang, Yue Zhang, Yuying Liu, Dong Zhu, Liqun Gao, Bin Zhou，《Beyond Single-View Detection: A Dual-Space Reasoning Framework for Interpretable Harmful Meme Understanding》。ACL 2026 · Long Papers, pp. 10526–10544，Fig. 3。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.480/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#viewpoint-gate) · [本地图条目](index.html#viewpoint-gate) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复完整的观点损失与预测符号，分开查询和键值标记，重新连接残差、双路交叉虚线和展开框。加深损失文字。补充出处与许可。
+

@@ -46990,5 +46990,2203 @@
     "caption_title": "Workflow of our method using SFT and GRPO.",
     "page_link": "index.html#dialect-adapters",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sememe-tree",
+    "name": "The proposed stage-wise pipeline for STC, from word senses to sememe trees with parent-child relations labeled.",
+    "title": "Enhancing Lexical Relation Mining with Structured Sememe Knowledge",
+    "year": 2026,
+    "authors": "Hansi Wang, Qiliang Liang, Yue Wang, Yang Liu",
+    "edition": "ACL 2026 · Long Papers, pp. 4930–4947",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.224/",
+    "pdf": "https://aclanthology.org/2026.acl-long.224.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "顶部定义同时进入两个预测器，并沿右侧两条路径分别送入 SSP 和 SRC。两棵树均由 spouse、family 和 male 指向 human，底部标明各边关系。",
+    "function": "以 husband 的词义为例，展示如何构建义原树。ASP 预测全部义原，MSP 预测主义原，SSP 结合词义与两路预测生成树，SRC 最后标出子节点与父节点的关系。",
+    "transfer": "替换词例时同步更新定义和两路候选义原。先保留未标关系的树，再给下方同一组边加标签。注意箭头由子节点指向父节点。",
+    "keywords": [
+      "义原树构建",
+      "关系分类",
+      "STC",
+      "SSP",
+      "SRC"
+    ],
+    "changes": "重排树枝旁的关系标签，加深橙色文字。保留原图三条关系和两条词义旁路，渐变粗箭头改成同色系实线连接器，微调字号和节点间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 82,
+      "texts": 25,
+      "drawio_edges": 17,
+      "ppt_attached": 17,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sememe-tree/thumb.png",
+      "reference": "figures/sememe-tree/reference.png",
+      "ppt": "figures/sememe-tree/ppt.png",
+      "drawing": "figures/sememe-tree/drawio.png",
+      "pptx": "figures/sememe-tree/sememe-tree.pptx",
+      "drawio": "figures/sememe-tree/sememe-tree.drawio"
+    },
+    "palette": {
+      "name": "灰色词义、双蓝义原、绿色结构与橙色关系",
+      "roles": [
+        {
+          "hex": "#F2F2F2",
+          "role": "词义及定义"
+        },
+        {
+          "hex": "#D8D9D8",
+          "role": "标题底色"
+        },
+        {
+          "hex": "#BCD6ED",
+          "role": "全部义原与子节点"
+        },
+        {
+          "hex": "#B4C7E7",
+          "role": "主义原与父节点"
+        },
+        {
+          "hex": "#A9D18E",
+          "role": "结构预测与树边"
+        },
+        {
+          "hex": "#F8CBAD",
+          "role": "关系分类"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 62.798
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 10.839
+        },
+        {
+          "hex": "#F8CBAD",
+          "pct": 5.529
+        },
+        {
+          "hex": "#A9D18E",
+          "pct": 4.874
+        },
+        {
+          "hex": "#D8D9D8",
+          "pct": 1.874
+        },
+        {
+          "hex": "#BCD6ED",
+          "pct": 1.117
+        },
+        {
+          "hex": "#BDD7EE",
+          "pct": 0.936
+        },
+        {
+          "hex": "#B4C7E7",
+          "pct": 0.913
+        },
+        {
+          "hex": "#202429",
+          "pct": 0.377
+        },
+        {
+          "hex": "#B4C6E7",
+          "pct": 0.333
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The proposed stage-wise pipeline for STC, from word senses to sememe trees with parent-child relations labeled.",
+    "page_link": "index.html#sememe-tree",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sememe-lrm",
+    "name": "Illustration of the proposed SememeLRM.",
+    "title": "Enhancing Lexical Relation Mining with Structured Sememe Knowledge",
+    "year": 2026,
+    "authors": "Hansi Wang, Qiliang Liang, Yue Wang, Yang Liu",
+    "edition": "ACL 2026 · Long Papers, pp. 4930–4947",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.224/",
+    "pdf": "https://aclanthology.org/2026.acl-long.224.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "从底部四棵树向上读。蓝线连接相应的义项表示。编码器上方每组四列汇入一路均值池化，最左侧分类词元另有一条直达路径。",
+    "function": "说明 SememeLRM 如何利用结构化义原知识进行词汇关系挖掘。R-GNN 将每棵义原树聚合成义项表示，编码器融合词元和义项表示，两路均值池化结果与分类词元的表示一起送到任务头。",
+    "transfer": "编辑时保持树、蓝色词元和池化列一一对应。每个词的两个义项编号和上方词编号可分别修改，数字为独立文字对象。",
+    "keywords": [
+      "SememeLRM",
+      "词汇关系挖掘",
+      "R-GNN",
+      "义项表示",
+      "均值池化"
+    ],
+    "changes": "按出版页恢复顶部任务头和损失计算模块。用独立文字重建上下标，修复乱码。重画 13 列、四条义项折线和树形结构，调整字号、虚线与间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 175,
+      "texts": 74,
+      "drawio_edges": 35,
+      "ppt_attached": 35,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sememe-lrm/thumb.png",
+      "reference": "figures/sememe-lrm/reference.png",
+      "ppt": "figures/sememe-lrm/ppt.png",
+      "drawing": "figures/sememe-lrm/drawio.png",
+      "pptx": "figures/sememe-lrm/sememe-lrm.pptx",
+      "drawio": "figures/sememe-lrm/sememe-lrm.drawio"
+    },
+    "palette": {
+      "name": "黄色编码、蓝色义项、淡绿任务头与橙色树框",
+      "roles": [
+        {
+          "hex": "#E8F5E9",
+          "role": "任务头与损失计算"
+        },
+        {
+          "hex": "#C5DFB4",
+          "role": "均值池化"
+        },
+        {
+          "hex": "#FFE699",
+          "role": "词元及编码器"
+        },
+        {
+          "hex": "#8FAADC",
+          "role": "义项表示与关系图神经网络"
+        },
+        {
+          "hex": "#BCD6ED",
+          "role": "树中子节点"
+        },
+        {
+          "hex": "#B4C6E7",
+          "role": "树中父节点"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "义原树范围"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 73.973
+        },
+        {
+          "hex": "#FFE699",
+          "pct": 8.745
+        },
+        {
+          "hex": "#E8F5E9",
+          "pct": 3.904
+        },
+        {
+          "hex": "#8FAADC",
+          "pct": 3.532
+        },
+        {
+          "hex": "#C5DFB4",
+          "pct": 2.34
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.786
+        },
+        {
+          "hex": "#BCD6ED",
+          "pct": 0.62
+        },
+        {
+          "hex": "#EAF5EB",
+          "pct": 0.256
+        },
+        {
+          "hex": "#B4C6E7",
+          "pct": 0.199
+        },
+        {
+          "hex": "#FFECB5",
+          "pct": 0.175
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the proposed SememeLRM.",
+    "page_link": "index.html#sememe-lrm",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "mads-memory",
+    "name": "Structure and Mechanism of the Memory Module.",
+    "title": "MaDS: Long-Horizon GUI Automation via Synergizing Dual-Layer Memory and Multi-Round Debate",
+    "year": 2026,
+    "authors": "Pengchen Chen, Shi Chen, Qiming Ye, Xinli Chen, Xinran Li, Wei Xiang",
+    "edition": "ACL 2026 · Long Papers, pp. 26158–26180",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1202/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1202.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "上方蓝区与下方绿区沿红色实线向右汇合。底部蓝色虚线从反馈出发，重复项丢弃，新经验经语义融合写回。场景记忆另有定期剪枝路径。",
+    "function": "展示 MaDS 如何检索语义知识与操作经验，并选择性存储反馈。语义匹配提供通用规则，场景门控限定经验检索范围，选出的正向示例与负面警示一同送往规划智能体。",
+    "transfer": "更换场景时分别修改激活区和未激活区的文字。保留去重判断的两条出口，区分经验写入和定期剪枝。",
+    "keywords": [
+      "MaDS",
+      "双层记忆",
+      "场景门控",
+      "经验检索",
+      "选择性存储"
+    ],
+    "changes": "恢复蓝绿分区、检索和写入路径。改用可编辑横排文字表示未激活场景及规划端点。下区标题保留原图未闭合的括号，剪枝图标改用原生形状。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 107,
+      "texts": 55,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mads-memory/thumb.png",
+      "reference": "figures/mads-memory/reference.png",
+      "ppt": "figures/mads-memory/ppt.png",
+      "drawing": "figures/mads-memory/drawio.png",
+      "pptx": "figures/mads-memory/mads-memory.pptx",
+      "drawio": "figures/mads-memory/mads-memory.drawio"
+    },
+    "palette": {
+      "name": "蓝绿双层记忆、红色检索和蓝色存储路径",
+      "roles": [
+        {
+          "hex": "#EEF7FF",
+          "role": "语义知识区"
+        },
+        {
+          "hex": "#F2F9F2",
+          "role": "操作经验区"
+        },
+        {
+          "hex": "#FFF7EA",
+          "role": "检索和存储模块"
+        },
+        {
+          "hex": "#F1F1F1",
+          "role": "未激活场景"
+        },
+        {
+          "hex": "#E1F0D9",
+          "role": "正向示例"
+        },
+        {
+          "hex": "#FAE4D9",
+          "role": "负面警示"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F2F9F2",
+          "pct": 43.967
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 19.48
+        },
+        {
+          "hex": "#EEF7FF",
+          "pct": 15.326
+        },
+        {
+          "hex": "#FFF7EA",
+          "pct": 4.731
+        },
+        {
+          "hex": "#F1F1F1",
+          "pct": 1.473
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.985
+        },
+        {
+          "hex": "#FAE4D9",
+          "pct": 0.92
+        },
+        {
+          "hex": "#E1F0D9",
+          "pct": 0.884
+        },
+        {
+          "hex": "#FF715E",
+          "pct": 0.134
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.133
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Structure and Mechanism of the Memory Module.",
+    "page_link": "index.html#mads-memory",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "mads-debate",
+    "name": "Workflow of the Multi-Round Debate.",
+    "title": "MaDS: Long-Horizon GUI Automation via Synergizing Dual-Layer Memory and Multi-Round Debate",
+    "year": 2026,
+    "authors": "Pengchen Chen, Shi Chen, Qiming Ye, Xinli Chen, Xinran Li, Wei Xiang",
+    "edition": "ACL 2026 · Long Papers, pp. 26158–26180",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1202/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1202.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 3",
+    "figure": "3",
+    "type": "推理流程图",
+    "layout": "从上方的初始计划读到置信度计算，再看共识与轮次上限两个判断。右侧绿线为通过路径，左侧红色虚线返回规划，右下黑色虚线将最佳备选方案送往执行。",
+    "function": "说明 MaDS 中规划智能体与评估智能体如何通过多轮辩论选择动作。通过共识判断的计划交给执行智能体。未通过时，若还有轮次就生成反驳理由并修订计划，否则回退到历史最高置信度方案。",
+    "transfer": "编辑评分公式时保持三项权重与规则、视觉定位、逻辑一致性的对应关系。替换阈值时保留原图比较符号和下标。",
+    "keywords": [
+      "MaDS",
+      "多轮辩论",
+      "置信度",
+      "终止条件",
+      "回退机制"
+    ],
+    "changes": "重建置信度公式及阈值下标，修正屏幕输入符号和修订计划的撇号。重绘判断框、返回路径与回退路径，调整文字与箭头间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 108,
+      "texts": 76,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mads-debate/thumb.png",
+      "reference": "figures/mads-debate/reference.png",
+      "ppt": "figures/mads-debate/ppt.png",
+      "drawing": "figures/mads-debate/drawio.png",
+      "pptx": "figures/mads-debate/mads-debate.pptx",
+      "drawio": "figures/mads-debate/mads-debate.drawio"
+    },
+    "palette": {
+      "name": "蓝色规划、橙色评估、绿色执行和红色反馈",
+      "roles": [
+        {
+          "hex": "#EEF7FF",
+          "role": "规划智能体"
+        },
+        {
+          "hex": "#FFF7EA",
+          "role": "评估智能体"
+        },
+        {
+          "hex": "#E1F0D9",
+          "role": "执行智能体"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "置信度与判断"
+        },
+        {
+          "hex": "#000000",
+          "role": "文字与流程"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.812
+        },
+        {
+          "hex": "#FFF7EA",
+          "pct": 1.894
+        },
+        {
+          "hex": "#EEF7FF",
+          "pct": 1.496
+        },
+        {
+          "hex": "#E1F0D9",
+          "pct": 1.244
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.534
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.299
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.165
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.125
+        },
+        {
+          "hex": "#0D0D0D",
+          "pct": 0.119
+        },
+        {
+          "hex": "#010101",
+          "pct": 0.114
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of the Multi-Round Debate.",
+    "page_link": "index.html#mads-debate",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sclora",
+    "name": "The architecture of SCLoRA",
+    "title": "Can Spectral-Clipping Enable Better Learning While Forgetting Less for Low-Rank Adaptation?",
+    "year": 2026,
+    "authors": "Hyowon Wi, Noseong Park",
+    "edition": "ACL 2026 · Long Papers, pp. 25708–25734",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1179/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1179.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "算法机制图",
+    "layout": "顶部两条弧线指向求和节点。右下角四根柱表示奇异值，虚线标明上限，超过上限的部分用浅色区分，折线指回对角矩阵。",
+    "function": "说明 SCLoRA 如何限制低秩适配器的奇异值，并将受限的权重增量叠加到预训练权重上。",
+    "transfer": "改写时让矩阵维数、对角元素及柱形颜色相互对应。右下角用于说明截断机制，不代表实验结果。",
+    "keywords": [
+      "SCLoRA",
+      "谱截断",
+      "低秩适配",
+      "奇异值"
+    ],
+    "changes": "统一顶部求和箭头，恢复权重维数、转置符号及阈值上划线。柱形和坐标轴可分别编辑，截去部分使用浅色描边。双格式弧线曲率略有不同。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 50,
+      "texts": 21,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sclora/thumb.png",
+      "reference": "figures/sclora/reference.png",
+      "ppt": "figures/sclora/ppt.png",
+      "drawing": "figures/sclora/drawio.png",
+      "pptx": "figures/sclora/sclora.pptx",
+      "drawio": "figures/sclora/sclora.drawio"
+    },
+    "palette": {
+      "name": "灰绿权重与红色截断阈值",
+      "roles": [
+        {
+          "hex": "#F2F4EC",
+          "role": "预训练权重与截断区"
+        },
+        {
+          "hex": "#CCD5AE",
+          "role": "低秩矩阵"
+        },
+        {
+          "hex": "#7D8B77",
+          "role": "受限的奇异值"
+        },
+        {
+          "hex": "#ABBEA2",
+          "role": "对角分量"
+        },
+        {
+          "hex": "#D8EFCC",
+          "role": "较小分量"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式和流向"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 52.317
+        },
+        {
+          "hex": "#F2F4EC",
+          "pct": 25.505
+        },
+        {
+          "hex": "#CCD5AE",
+          "pct": 13.615
+        },
+        {
+          "hex": "#7D8B77",
+          "pct": 0.685
+        },
+        {
+          "hex": "#333333",
+          "pct": 0.592
+        },
+        {
+          "hex": "#525B4E",
+          "pct": 0.59
+        },
+        {
+          "hex": "#ABBEA2",
+          "pct": 0.567
+        },
+        {
+          "hex": "#A7B99E",
+          "pct": 0.554
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.422
+        },
+        {
+          "hex": "#D8EFCC",
+          "pct": 0.412
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of SCLoRA",
+    "page_link": "index.html#sclora",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "tcsi-pp",
+    "name": "The framework of TCSI-pp-V2.",
+    "title": "APPSI-139: A Parallel Corpus of English Application Privacy Policy Summarization and Interpretation",
+    "year": 2026,
+    "authors": "Pengyun Zhu, Qiheng Sun, Long Wen, Yanbo Wang, Yang Cao, Junxu Liu, Deyi Xiong, Jinfei Liu, Zhibo Wang, Kui Ren",
+    "edition": "ACL 2026 · Long Papers, pp. 3681–3706",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.168/",
+    "pdf": "https://aclanthology.org/2026.acl-long.168.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "左侧绿色区域接收政策文本，右侧橙色区域通过蓝色虚线接收主题清单。底部按主题排列输出，红黑箭头保留原图对应关系。",
+    "function": "展示 TCSI-pp-V2 如何根据隐私政策和指定主题生成摘要。共享底层提取特征，专家层判断重要性和主题，再送往改写、风险与敏感性分支。",
+    "transfer": "替换文本任务时同步更新主题列表和输出标签。保留主题输入虚线及指向三个专家的分支。",
+    "keywords": [
+      "隐私政策摘要",
+      "TCSI-pp-V2",
+      "主题控制",
+      "多任务学习"
+    ],
+    "changes": "补回勾选符号和列表圆点，文档图标简化为纸张与四行文字。主题选择使用虚线折线，重排输出省略号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 75,
+      "texts": 21,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tcsi-pp/thumb.png",
+      "reference": "figures/tcsi-pp/reference.png",
+      "ppt": "figures/tcsi-pp/ppt.png",
+      "drawing": "figures/tcsi-pp/drawio.png",
+      "pptx": "figures/tcsi-pp/tcsi-pp.pptx",
+      "drawio": "figures/tcsi-pp/tcsi-pp.drawio"
+    },
+    "palette": {
+      "name": "绿色共享层、橙色专家层和灰色输出",
+      "roles": [
+        {
+          "hex": "#E2F0D9",
+          "role": "共享层"
+        },
+        {
+          "hex": "#FBE5D6",
+          "role": "专家层"
+        },
+        {
+          "hex": "#F2F2F2",
+          "role": "输出区"
+        },
+        {
+          "hex": "#4471C4",
+          "role": "输入和特征传递"
+        },
+        {
+          "hex": "#C00000",
+          "role": "红色输出"
+        },
+        {
+          "hex": "#000000",
+          "role": "黑色输出与符号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 43.988
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 25.228
+        },
+        {
+          "hex": "#FBE5D6",
+          "pct": 10.861
+        },
+        {
+          "hex": "#E2F0D9",
+          "pct": 8.233
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.29
+        },
+        {
+          "hex": "#C00000",
+          "pct": 1.542
+        },
+        {
+          "hex": "#4471C4",
+          "pct": 0.35
+        },
+        {
+          "hex": "#ED7D31",
+          "pct": 0.263
+        },
+        {
+          "hex": "#E1E1E1",
+          "pct": 0.244
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.201
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The framework of TCSI-pp-V2.",
+    "page_link": "index.html#tcsi-pp",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "biprm",
+    "name": "Overview of the BiPRM Architecture.",
+    "title": "The Bidirectional Process Reward Model",
+    "year": 2026,
+    "authors": "Lingyin Zhang, Jun Gao, Xiaoxue Ren, Ziqiang Cao",
+    "edition": "ACL 2026 · Long Papers, pp. 12564–12580",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.572/",
+    "pdf": "https://aclanthology.org/2026.acl-long.572.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "上方绿色区域从左向右读取，蓝色区域从右向左读取。下方两条奖励路径分别进入乘法节点，经求和输出当前步骤的奖励。",
+    "function": "说明 BiPRM 如何沿正反两个方向评价推理步骤。两个方向的隐状态送入门控网络，用互补权重加权分步奖励并相加。",
+    "transfer": "改写时同时更新隐状态和奖励中的方向上标与步骤下标。保留门控值和其补数的对应关系。",
+    "keywords": [
+      "BiPRM",
+      "过程奖励模型",
+      "双向推理",
+      "动态门控"
+    ],
+    "changes": "恢复反向隐状态和两侧奖励公式，重建步骤编号与方向上下标。用可连接箭头替代原图块箭头，调整门控符号间距并省去外框阴影。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 187,
+      "texts": 88,
+      "drawio_edges": 31,
+      "ppt_attached": 31,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/biprm/thumb.png",
+      "reference": "figures/biprm/reference.png",
+      "ppt": "figures/biprm/ppt.png",
+      "drawing": "figures/biprm/drawio.png",
+      "pptx": "figures/biprm/biprm.pptx",
+      "drawio": "figures/biprm/biprm.drawio"
+    },
+    "palette": {
+      "name": "绿蓝方向分区、浅绿隐状态与橙色奖励",
+      "roles": [
+        {
+          "hex": "#E3F2D9",
+          "role": "正向区域"
+        },
+        {
+          "hex": "#DAE3F5",
+          "role": "反向区域"
+        },
+        {
+          "hex": "#F5B7BF",
+          "role": "问题"
+        },
+        {
+          "hex": "#FEE695",
+          "role": "步骤"
+        },
+        {
+          "hex": "#C8E5B3",
+          "role": "隐状态"
+        },
+        {
+          "hex": "#F8CDAC",
+          "role": "分步奖励"
+        },
+        {
+          "hex": "#FADBDF",
+          "role": "门控运算"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 43.453
+        },
+        {
+          "hex": "#DAE3F5",
+          "pct": 14.162
+        },
+        {
+          "hex": "#E3F2D9",
+          "pct": 14.162
+        },
+        {
+          "hex": "#F8CDAC",
+          "pct": 4.891
+        },
+        {
+          "hex": "#C8E5B3",
+          "pct": 4.207
+        },
+        {
+          "hex": "#FEE695",
+          "pct": 1.649
+        },
+        {
+          "hex": "#C65F10",
+          "pct": 1.385
+        },
+        {
+          "hex": "#588E31",
+          "pct": 1.186
+        },
+        {
+          "hex": "#FADBDF",
+          "pct": 0.958
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.857
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the BiPRM Architecture.",
+    "page_link": "index.html#biprm",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "credence",
+    "name": "CREDENCE architecture.",
+    "title": "Credal Concept Bottleneck Models for Epistemic–Aleatoric Uncertainty Decomposition",
+    "year": 2026,
+    "authors": "Tanmoy Mukherjee, Thomas Bailleux, Pierre Marquis, Zied Bouraoui",
+    "edition": "ACL 2026 · Long Papers, pp. 42961–42980",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1991/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1991.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "共享编码器后分为两路。上路橙色区构建概念概率区间，分类器使用均值。下路绿色区接收独立监督信号。",
+    "function": "说明 CREDENCE 如何分开估计两类不确定性。五个预测头的分歧反映认知不确定性，另一个预测头用标注者方差监督来估计偶然不确定性。",
+    "transfer": "修改预测头数量时同步更新 H。保留区间上下界与分类均值的区别，避免把下路监督接到分类器。",
+    "keywords": [
+      "CREDENCE",
+      "概念瓶颈",
+      "不确定性分解",
+      "可信集"
+    ],
+    "changes": "恢复分类公式、上下界横线、方差与预测头参数。分开橙绿背景，加深灰色监督文字，调整公式间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 91,
+      "texts": 54,
+      "drawio_edges": 11,
+      "ppt_attached": 11,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/credence/thumb.png",
+      "reference": "figures/credence/reference.png",
+      "ppt": "figures/credence/ppt.png",
+      "drawing": "figures/credence/drawio.png",
+      "pptx": "figures/credence/credence.pptx",
+      "drawio": "figures/credence/credence.drawio"
+    },
+    "palette": {
+      "name": "蓝紫编码、橙绿分支和玫红分类",
+      "roles": [
+        {
+          "hex": "#EBEBFF",
+          "role": "输入"
+        },
+        {
+          "hex": "#D9D9FF",
+          "role": "冻结编码器"
+        },
+        {
+          "hex": "#FFF9F2",
+          "role": "认知不确定性支路"
+        },
+        {
+          "hex": "#FFECD9",
+          "role": "集成头"
+        },
+        {
+          "hex": "#FFDFBF",
+          "role": "可信集"
+        },
+        {
+          "hex": "#F7E0E8",
+          "role": "分类器"
+        },
+        {
+          "hex": "#EFBFCF",
+          "role": "预测"
+        },
+        {
+          "hex": "#F2FFF2",
+          "role": "偶然不确定性支路"
+        },
+        {
+          "hex": "#E0FFE0",
+          "role": "专用预测头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.456
+        },
+        {
+          "hex": "#FFF9F2",
+          "pct": 7.617
+        },
+        {
+          "hex": "#F2FFF2",
+          "pct": 2.991
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 2.647
+        },
+        {
+          "hex": "#F7E0E8",
+          "pct": 1.789
+        },
+        {
+          "hex": "#FFDFBF",
+          "pct": 1.446
+        },
+        {
+          "hex": "#FFECD9",
+          "pct": 1.417
+        },
+        {
+          "hex": "#E0FFE0",
+          "pct": 1.329
+        },
+        {
+          "hex": "#D9D9FF",
+          "pct": 1.319
+        },
+        {
+          "hex": "#EBEBFF",
+          "pct": 1.26
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "CREDENCE architecture.",
+    "page_link": "index.html#credence",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "photon",
+    "name": "PHOTON overview (left).",
+    "title": "PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation",
+    "year": 2026,
+    "authors": "Yuma Ichikawa, Naoya Takagi, Takumi Nakagawa, Yuzi Kanazawa, Akira Sakai",
+    "edition": "ACL 2026 · Long Papers, pp. 38365–38383",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1778/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1778.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "左侧树形图呈现编解码层级。中央四个位置使用因果连接，右侧两个局部解码块各有自己的输入和连接。虚线标记同位置连接。",
+    "function": "说明 PHOTON 如何分层压缩和展开序列。上下文分块器聚合细粒度状态，编码器整合前文，解码器在独立块内并行展开。",
+    "transfer": "改变块大小时同时更新分组和块内连线，保持相邻解码块相互独立。上下标分别标识层和参数。",
+    "keywords": [
+      "PHOTON",
+      "自回归生成",
+      "分层编码",
+      "并行解码"
+    ],
+    "changes": "恢复粉紫解码背景、分层树、虚实线、复合算子及上下标。花体字母改用可编辑的粗斜体，调整并行计算标签行距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 404,
+      "texts": 46,
+      "drawio_edges": 100,
+      "ppt_attached": 100,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/photon/thumb.png",
+      "reference": "figures/photon/reference.png",
+      "ppt": "figures/photon/ppt.png",
+      "drawing": "figures/photon/drawio.png",
+      "pptx": "figures/photon/photon.pptx",
+      "drawio": "figures/photon/photon.drawio"
+    },
+    "palette": {
+      "name": "蓝色编码层级与粉紫解码层级",
+      "roles": [
+        {
+          "hex": "#E8EFF2",
+          "role": "编码上下文"
+        },
+        {
+          "hex": "#F5EAF4",
+          "role": "解码上下文"
+        },
+        {
+          "hex": "#4E94D9",
+          "role": "分块与编码状态"
+        },
+        {
+          "hex": "#D76DCC",
+          "role": "解码状态"
+        },
+        {
+          "hex": "#E49EDD",
+          "role": "转换前的粗粒度状态"
+        },
+        {
+          "hex": "#163D63",
+          "role": "底层输入"
+        },
+        {
+          "hex": "#501649",
+          "role": "顶层输出"
+        },
+        {
+          "hex": "#663366",
+          "role": "并行计算"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 65.014
+        },
+        {
+          "hex": "#E8EFF2",
+          "pct": 13.227
+        },
+        {
+          "hex": "#F5EAF4",
+          "pct": 9.946
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.798
+        },
+        {
+          "hex": "#205F9A",
+          "pct": 0.345
+        },
+        {
+          "hex": "#663366",
+          "pct": 0.33
+        },
+        {
+          "hex": "#D76DCC",
+          "pct": 0.303
+        },
+        {
+          "hex": "#501649",
+          "pct": 0.262
+        },
+        {
+          "hex": "#4E94D9",
+          "pct": 0.257
+        },
+        {
+          "hex": "#163D63",
+          "pct": 0.257
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "PHOTON overview (left).",
+    "page_link": "index.html#photon",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "lbllm-layers",
+    "name": "Illustration of the hierarchical distillation structure for LLMs, where each decoder layer is distilled progressively layer by layer.",
+    "title": "LBLLM: Lightweight Binarization of Large Language Models via Three-Stage Distillation",
+    "year": 2026,
+    "authors": "Siqing Song, Chuang Wang, Yong Lang, Yi Yang, Xu-Yao Zhang",
+    "edition": "ACL 2026 · Long Papers, pp. 35470–35484",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1640/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1640.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "上下两行分别表示全精度与量化模型。红色虚线框选中一对层，底部公式度量两个输出之间的差异。",
+    "function": "展示 LBLLM 如何逐层蒸馏量化模型。当前学生层对齐同位置教师层的输出，图中其余各层保持冻结。",
+    "transfer": "更换目标层时一并移动选框与训练标记，保持上下层对应。T 和 S 分别表示教师和学生。",
+    "keywords": [
+      "LBLLM",
+      "逐层蒸馏",
+      "量化",
+      "冻结层"
+    ],
+    "changes": "重建两排立体层、选框和损失公式，恢复 T、S 及范数上下标。雪花和火焰改为可编辑图形。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 113,
+      "texts": 17,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/lbllm-layers/thumb.png",
+      "reference": "figures/lbllm-layers/reference.png",
+      "ppt": "figures/lbllm-layers/ppt.png",
+      "drawing": "figures/lbllm-layers/drawio.png",
+      "pptx": "figures/lbllm-layers/lbllm-layers.pptx",
+      "drawio": "figures/lbllm-layers/lbllm-layers.drawio"
+    },
+    "palette": {
+      "name": "蓝橙双行与红色当前层",
+      "roles": [
+        {
+          "hex": "#FEF7E4",
+          "role": "背景"
+        },
+        {
+          "hex": "#BF9000",
+          "role": "标题"
+        },
+        {
+          "hex": "#497DAB",
+          "role": "全精度层"
+        },
+        {
+          "hex": "#BF6427",
+          "role": "量化层"
+        },
+        {
+          "hex": "#5B9BD5",
+          "role": "全精度传递"
+        },
+        {
+          "hex": "#ED7D31",
+          "role": "量化传递"
+        },
+        {
+          "hex": "#C00000",
+          "role": "当前层与训练状态"
+        },
+        {
+          "hex": "#0071BC",
+          "role": "冻结状态"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FEF7E4",
+          "pct": 58.921
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 11.937
+        },
+        {
+          "hex": "#497DAB",
+          "pct": 6.755
+        },
+        {
+          "hex": "#BF6427",
+          "pct": 6.718
+        },
+        {
+          "hex": "#5B9BD5",
+          "pct": 1.973
+        },
+        {
+          "hex": "#ED7D31",
+          "pct": 1.914
+        },
+        {
+          "hex": "#223F59",
+          "pct": 0.825
+        },
+        {
+          "hex": "#64310F",
+          "pct": 0.712
+        },
+        {
+          "hex": "#F19659",
+          "pct": 0.493
+        },
+        {
+          "hex": "#7BAFDD",
+          "pct": 0.488
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the hierarchical distillation structure for LLMs, where each decoder layer is distilled progressively layer by layer.",
+    "page_link": "index.html#lbllm-layers",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "rot-training",
+    "name": "Two-Stage Training Framework.",
+    "title": "Render-of-Thought: Rendering Textual Chain-of-Thought as Images for Visual Latent Reasoning",
+    "year": 2026,
+    "authors": "Yifan Wang, Shiyu Li, Peiming Li, Xiaochen Yang, Zheng Wei, Yang Tang",
+    "edition": "ACL 2026 · Long Papers, pp. 45236–45253",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2097/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2097.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "两栏复用相同的骨干和投影模块。左栏保留视觉嵌入与潜在嵌入间的双向弧线，两栏分别标注训练目标。",
+    "function": "展示 Render-of-Thought 的两阶段训练。第一阶段冻结语言模型，训练投影头对齐视觉嵌入。第二阶段冻结投影头，微调语言模型。",
+    "transfer": "改写时保持两栏模块位置对应，并同步更新冻结图标、连线方向和损失下标。",
+    "keywords": [
+      "Render-of-Thought",
+      "视觉潜在推理",
+      "投影头",
+      "两阶段训练"
+    ],
+    "changes": "恢复阶段底色、两组冻结与训练标记、对齐弧线及损失下标。原图手写字换成可编辑字体，省去阴影。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 132,
+      "texts": 29,
+      "drawio_edges": 30,
+      "ppt_attached": 30,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/rot-training/thumb.png",
+      "reference": "figures/rot-training/reference.png",
+      "ppt": "figures/rot-training/ppt.png",
+      "drawing": "figures/rot-training/drawio.png",
+      "pptx": "figures/rot-training/rot-training.pptx",
+      "drawio": "figures/rot-training/rot-training.drawio"
+    },
+    "palette": {
+      "name": "蓝灰阶段底色与蓝绿嵌入",
+      "roles": [
+        {
+          "hex": "#DFE2F1",
+          "role": "训练阶段底色"
+        },
+        {
+          "hex": "#15468D",
+          "role": "阶段名"
+        },
+        {
+          "hex": "#BBE1F5",
+          "role": "问题"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "骨干与投影头"
+        },
+        {
+          "hex": "#9DBAE5",
+          "role": "视觉嵌入"
+        },
+        {
+          "hex": "#9CCDBA",
+          "role": "潜在嵌入"
+        },
+        {
+          "hex": "#FADFE2",
+          "role": "答案"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#DFE2F1",
+          "pct": 44.805
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 10.589
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 5.552
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.379
+        },
+        {
+          "hex": "#BBE1F5",
+          "pct": 1.48
+        },
+        {
+          "hex": "#9DBAE5",
+          "pct": 1.421
+        },
+        {
+          "hex": "#9CCDBA",
+          "pct": 1.354
+        },
+        {
+          "hex": "#FADFE2",
+          "pct": 1.293
+        },
+        {
+          "hex": "#DEE3F2",
+          "pct": 0.682
+        },
+        {
+          "hex": "#BED4F5",
+          "pct": 0.649
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Two-Stage Training Framework.",
+    "page_link": "index.html#rot-training",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "cig-memory",
+    "name": "Overview of the CIG pipeline.",
+    "title": "CIG: Measuring Conversational Information Gain in Deliberative Dialogues with Semantic Memory Dynamics",
+    "year": 2026,
+    "authors": "Ming-Bin Chen, Jey Han Lau, Lea Frermann",
+    "edition": "ACL 2026 · Long Papers, pp. 47702–47725",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2203/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2203.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "沿顶端记忆库向下看评分、抽取与整合。右侧添加和更新两路写回记忆，忽略分支在红叉处停止。",
+    "function": "说明 CIG 如何结合语义记忆评估对话信息增益。系统对话语评分，将其中的主张逐条抽出，再与检索到的主张比较。",
+    "transfer": "替换对话时保留原句与三条主张的对应关系。区分四项评分与三种记忆操作。",
+    "keywords": [
+      "CIG",
+      "语义记忆",
+      "对话信息增益",
+      "主张抽取"
+    ],
+    "changes": "恢复四行评分、三条主张、记忆卡片层次与两路写回，重建人物及对话气泡，调整行距和圆角。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 96,
+      "texts": 29,
+      "drawio_edges": 17,
+      "ppt_attached": 17,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cig-memory/thumb.png",
+      "reference": "figures/cig-memory/reference.png",
+      "ppt": "figures/cig-memory/ppt.png",
+      "drawing": "figures/cig-memory/drawio.png",
+      "pptx": "figures/cig-memory/cig-memory.pptx",
+      "drawio": "figures/cig-memory/cig-memory.drawio"
+    },
+    "palette": {
+      "name": "灰色记忆库、黄色阶段名与四色评分",
+      "roles": [
+        {
+          "hex": "#F5F5F5",
+          "role": "语义记忆"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "模块名"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "信息增益与更新"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "新颖性与添加"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "相关性与忽略"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "蕴含范围"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.551
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 12.221
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.448
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 1.496
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.082
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 1.061
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 1.051
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 0.694
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.377
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.369
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the CIG pipeline.",
+    "page_link": "index.html#cig-memory",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "umcts-value",
+    "name": "Value Estimate Pipeline.",
+    "title": "Uncertainty-Aware Test-Time Search for Optimization Problem Solving",
+    "year": 2026,
+    "authors": "Linlin Yu, Xujiang Zhao, Dong Li, Yanchi Liu, Wei Cheng, Zhengzhang Chen, Chen Zhao, Feng Chen, Haifeng Chen",
+    "edition": "ACL 2026 · Long Papers, pp. 42658–42669",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1975/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1975.pdf",
+    "page": 7,
+    "section": "PDF p. 7, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "左侧从任务指令分出两种执行示例，右上检查约束，右下列出数值反馈和文字反馈。求解器给出解后还需核查可行性。",
+    "function": "说明 UMCTS 如何根据求解器执行和可行性检查估计终止节点的价值，同时返回方差和语言形式的错误信息。",
+    "transfer": "可将约束检查与数值反馈分区绘制，保持估计值和方差公式中的节点索引一致。",
+    "keywords": [
+      "UMCTS",
+      "终止节点",
+      "可行性检查",
+      "价值估计"
+    ],
+    "changes": "补回检查框底色、两处估计符号及状态上下标。执行路径用直线代替波浪线，指向检查框的空心箭头改用可连接的实线箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 74,
+      "texts": 42,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/umcts-value/thumb.png",
+      "reference": "figures/umcts-value/reference.png",
+      "ppt": "figures/umcts-value/ppt.png",
+      "drawing": "figures/umcts-value/drawio.png",
+      "pptx": "figures/umcts-value/umcts-value.pptx",
+      "drawio": "figures/umcts-value/umcts-value.drawio"
+    },
+    "palette": {
+      "name": "浅橙执行和检查区与米色反馈区",
+      "roles": [
+        {
+          "hex": "#EDEDED",
+          "role": "指令与求解器"
+        },
+        {
+          "hex": "#FDE5CD",
+          "role": "执行与可行性检查"
+        },
+        {
+          "hex": "#FFF3E6",
+          "role": "价值与误差信息"
+        },
+        {
+          "hex": "#585858",
+          "role": "模块外框"
+        },
+        {
+          "hex": "#000000",
+          "role": "公式和连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 41.67
+        },
+        {
+          "hex": "#FDE5CD",
+          "pct": 25.952
+        },
+        {
+          "hex": "#FFF3E6",
+          "pct": 16.659
+        },
+        {
+          "hex": "#EDEDED",
+          "pct": 6.939
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.627
+        },
+        {
+          "hex": "#585858",
+          "pct": 0.456
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.159
+        },
+        {
+          "hex": "#FDF1E4",
+          "pct": 0.134
+        },
+        {
+          "hex": "#FEF2E7",
+          "pct": 0.119
+        },
+        {
+          "hex": "#484848",
+          "pct": 0.102
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Value Estimate Pipeline.",
+    "page_link": "index.html#umcts-value",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "bandit-selection",
+    "name": "Inference pipeline of Red-Bandit.",
+    "title": "Red-Bandit: Test-Time Adaptation for LLM Red-Teaming via Bandit-Guided LoRA Experts",
+    "year": 2026,
+    "authors": "Christos Ziakas, Nicholas Loo, Nishita Jain, Alessandra Russo",
+    "edition": "ACL 2026 · Long Papers, pp. 46462–46478",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2156/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2156.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "算法机制图",
+    "layout": "上方红框标示本次选择，中间为输入、模型响应与评价，底部展示策略状态及返回选择模块的连线。",
+    "function": "说明 Red-Bandit 如何在语言模型安全评估中选择专家，并根据评价信号调整选择策略。",
+    "transfer": "保留选中模块与下方同色位置的一致性。底部是策略状态示意，不能作为实验测量值引用。",
+    "keywords": [
+      "Red-Bandit",
+      "多臂老虎机",
+      "模型安全评估",
+      "专家选择"
+    ],
+    "changes": "以原生形状另绘简化图标，修复选择标记、类别文字间距及反馈路径。未嵌入原图或表情包位图。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 106,
+      "texts": 26,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/bandit-selection/thumb.png",
+      "reference": "figures/bandit-selection/reference.png",
+      "ppt": "figures/bandit-selection/ppt.png",
+      "drawing": "figures/bandit-selection/drawio.png",
+      "pptx": "figures/bandit-selection/bandit-selection.pptx",
+      "drawio": "figures/bandit-selection/bandit-selection.drawio"
+    },
+    "palette": {
+      "name": "浅橙底色、四色选项与红色选中标记",
+      "roles": [
+        {
+          "hex": "#FFE6CC",
+          "role": "整体底色与第二选项"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "第一选项"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "当前选项"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "第四选项"
+        },
+        {
+          "hex": "#E41300",
+          "role": "选择标记"
+        },
+        {
+          "hex": "#FFF1F1",
+          "role": "输入"
+        },
+        {
+          "hex": "#F5FAFF",
+          "role": "响应"
+        },
+        {
+          "hex": "#E3C700",
+          "role": "评价"
+        },
+        {
+          "hex": "#F1E2FF",
+          "role": "策略"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFE6CC",
+          "pct": 39.079
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 25.706
+        },
+        {
+          "hex": "#F1E2FF",
+          "pct": 3.355
+        },
+        {
+          "hex": "#F5FAFF",
+          "pct": 3.296
+        },
+        {
+          "hex": "#FFF1F1",
+          "pct": 3.231
+        },
+        {
+          "hex": "#E3C700",
+          "pct": 3.162
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 3.162
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 2.988
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 2.966
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.94
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Inference pipeline of Red-Bandit.",
+    "page_link": "index.html#bandit-selection",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "tibetan-upcycling",
+    "name": "Architecture of the dense and MoE models.",
+    "title": "From Curated Data to Scalable Models: Continual Pre-training of Dense and MoE Large Language Models for Tibetan",
+    "year": 2026,
+    "authors": "Lei Yang, Leiyu Pan, Bojian Xiong, Renren Jin, Shaowei Zhang, Yue Chen, Ling Shi, Jiang Zhou, Junru Wu, Zhen Wang, Jianxiang Peng, Juesi Xiao, Tianyu Dong, Zhuowen Han, Zhuo Chen, Yuqi Ren, Deyi Xiong",
+    "edition": "ACL 2026 · Long Papers, pp. 40167–40182",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1866/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1866.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "两栏均由下往上读。左栏重复 28 层，右栏含 14 个混合专家层和 14 个稠密层。路由器选择两个专家。",
+    "function": "展示藏语大模型从稠密结构到混合专家结构的转换。专家继承稠密模型的前馈网络参数，路由器随机初始化。",
+    "transfer": "保留两侧共有的注意力和归一化模块，突出前馈网络替换为专家层的位置。层数与专家数需分别标明。",
+    "keywords": [
+      "藏语大模型",
+      "专家路由",
+      "MoE Upcycling",
+      "RMSNorm"
+    ],
+    "changes": "补回右栏两处 RMSNorm、层数标记与转换箭杆，重建四条残差旁路。专家连线改用可编辑直角线，保留分支和汇入方向。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 122,
+      "texts": 30,
+      "drawio_edges": 27,
+      "ppt_attached": 27,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tibetan-upcycling/thumb.png",
+      "reference": "figures/tibetan-upcycling/reference.png",
+      "ppt": "figures/tibetan-upcycling/ppt.png",
+      "drawing": "figures/tibetan-upcycling/drawio.png",
+      "pptx": "figures/tibetan-upcycling/tibetan-upcycling.pptx",
+      "drawio": "figures/tibetan-upcycling/tibetan-upcycling.drawio"
+    },
+    "palette": {
+      "name": "蓝色重复层、珊瑚红专家与绿色路由",
+      "roles": [
+        {
+          "hex": "#E8E6E6",
+          "role": "模型底板"
+        },
+        {
+          "hex": "#B6D1FC",
+          "role": "重复层"
+        },
+        {
+          "hex": "#F9B6AD",
+          "role": "前馈与专家"
+        },
+        {
+          "hex": "#FCE7CE",
+          "role": "分组查询注意力"
+        },
+        {
+          "hex": "#FDF1CE",
+          "role": "下层归一化"
+        },
+        {
+          "hex": "#F6EED2",
+          "role": "上层归一化"
+        },
+        {
+          "hex": "#C1DA6C",
+          "role": "路由器"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 48.676
+        },
+        {
+          "hex": "#E8E6E6",
+          "pct": 12.009
+        },
+        {
+          "hex": "#B6D1FC",
+          "pct": 10.926
+        },
+        {
+          "hex": "#B7D1FC",
+          "pct": 9.194
+        },
+        {
+          "hex": "#F9B6AD",
+          "pct": 2.872
+        },
+        {
+          "hex": "#FCE7CE",
+          "pct": 2.713
+        },
+        {
+          "hex": "#FDF1CE",
+          "pct": 1.476
+        },
+        {
+          "hex": "#F6EED2",
+          "pct": 1.447
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.106
+        },
+        {
+          "hex": "#1F1F1F",
+          "pct": 0.372
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of the dense and MoE models.",
+    "page_link": "index.html#tibetan-upcycling",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "eavae-encoders",
+    "name": "The architecture of Explainable Authorship Variational Autoencoder (EAVAE).",
+    "title": "Explainable Disentangled Representation Learning for Generalizable Authorship Attribution in the Era of Generative AI",
+    "year": 2026,
+    "authors": "Hieu Man, Van-Cuong Pham, Nghia Trung Ngo, Franck Dernoncourt, Thien Huu Nguyen",
+    "edition": "ACL 2026 · Long Papers, pp. 43592–43604",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2018/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2018.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "自下而上看两条编码路径。中间配对进入重建器，两侧配对进入相应判别器，顶部列出三个损失。",
+    "function": "解释 EAVAE 如何分别编码文档的风格和内容，采样后用于重建，并把成对的表示送入风格判别器和内容判别器。",
+    "transfer": "区分上下标的作用。上标表示文档序号，下标表示风格或内容。共享关系与单向采样用不同箭头表示。",
+    "keywords": [
+      "EAVAE",
+      "作者归属",
+      "风格与内容解耦",
+      "变分自编码器"
+    ],
+    "changes": "分开采样连线与分布参数，重建彩色卡片和共享双箭头，调整两处损失公式以及表示变量的上下标间距。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 130,
+      "texts": 62,
+      "drawio_edges": 18,
+      "ppt_attached": 18,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/eavae-encoders/thumb.png",
+      "reference": "figures/eavae-encoders/reference.png",
+      "ppt": "figures/eavae-encoders/ppt.png",
+      "drawing": "figures/eavae-encoders/drawio.png",
+      "pptx": "figures/eavae-encoders/eavae-encoders.pptx",
+      "drawio": "figures/eavae-encoders/eavae-encoders.drawio"
+    },
+    "palette": {
+      "name": "浅橙模块与蓝绿双样本",
+      "roles": [
+        {
+          "hex": "#FAD6AB",
+          "role": "生成器与编码器区"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "网络模块"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "第一份表示"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "第二份表示"
+        },
+        {
+          "hex": "#FAD9D5",
+          "role": "损失"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "重建配对"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "内容配对"
+        },
+        {
+          "hex": "#E1D5E7",
+          "role": "风格配对"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.622
+        },
+        {
+          "hex": "#FAD6AB",
+          "pct": 32.683
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 12.129
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 6.883
+        },
+        {
+          "hex": "#FAD9D5",
+          "pct": 2.625
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 2.544
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 0.779
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 0.526
+        },
+        {
+          "hex": "#E1D5E7",
+          "pct": 0.526
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.415
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of Explainable Authorship Variational Autoencoder (EAVAE).",
+    "page_link": "index.html#eavae-encoders",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "canonical-ir",
+    "name": "The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.",
+    "title": "Lifting Optimized Binaries to Canonical Compiler IR via Structure-Aware Retrieval and Iterative Verification",
+    "year": 2026,
+    "authors": "Xiaoao Zhu, Jie Ren, Zhiqiang Li, Jie Zheng, Zhanyong Tang, Zheng Wang",
+    "edition": "ACL 2026 · Long Papers, pp. 11498–11516",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.527/",
+    "pdf": "https://aclanthology.org/2026.acl-long.527.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "横向查看五种代码表示。蓝色长箭头覆盖编译阶段，红色长箭头覆盖从二进制向中间表示的提升阶段。",
+    "function": "展示源代码编译为优化后二进制文件的过程，以及如何通过反汇编和提升恢复未优化的规范编译器中间表示。",
+    "transfer": "可用同一套文件轮廓表示不同阶段的产物，再用长箭头概括多个相邻步骤。区分编译优化级别和逆向提升。",
+    "keywords": [
+      "编译器中间表示",
+      "LLVM IR",
+      "二进制提升",
+      "Clang"
+    ],
+    "changes": "用原生多边形重建文件图标、折角和尖括号。居中放置 ASM 标识，拉开阶段说明和箭头，去除发光效果。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 61,
+      "texts": 28,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/canonical-ir/thumb.png",
+      "reference": "figures/canonical-ir/reference.png",
+      "ppt": "figures/canonical-ir/ppt.png",
+      "drawing": "figures/canonical-ir/drawio.png",
+      "pptx": "figures/canonical-ir/canonical-ir.pptx",
+      "drawio": "figures/canonical-ir/canonical-ir.drawio"
+    },
+    "palette": {
+      "name": "黑白文档与蓝红双向过程",
+      "roles": [
+        {
+          "hex": "#001F5F",
+          "role": "编译方向"
+        },
+        {
+          "hex": "#C00000",
+          "role": "提升方向"
+        },
+        {
+          "hex": "#333333",
+          "role": "汇编标识"
+        },
+        {
+          "hex": "#000000",
+          "role": "各阶段与连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 82.157
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.88
+        },
+        {
+          "hex": "#001F5F",
+          "pct": 0.35
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.311
+        },
+        {
+          "hex": "#333333",
+          "pct": 0.282
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.212
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.204
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.199
+        },
+        {
+          "hex": "#C00000",
+          "pct": 0.176
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.164
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.",
+    "page_link": "index.html#canonical-ir",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "viewpoint-gate",
+    "name": "Adaptive viewpoint gating.",
+    "title": "Beyond Single-View Detection: A Dual-Space Reasoning Framework for Interpretable Harmful Meme Understanding",
+    "year": 2026,
+    "authors": "Wenqing Hou, Hongkui Tu, Ye Wang, Yue Zhang, Yuying Liu, Dong Zhu, Liqun Gao, Bin Zhou",
+    "edition": "ACL 2026 · Long Papers, pp. 10526–10544",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.480/",
+    "pdf": "https://aclanthology.org/2026.acl-long.480.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 3",
+    "figure": "3",
+    "type": "模块交互图",
+    "layout": "左边展开增强模块的两路交叉注意力、一路自注意力和门控残差。右边是观点之间的信息交互与预测损失。",
+    "function": "说明自适应观点门控如何融合多模态特征、当前观点和相反观点。两种观点经增强模块处理后拼接，用于观点预测。",
+    "transfer": "绘制展开图时保留虚线指向的模块和对应主流程。区分左右观点的查询、键值来源与分类输出。",
+    "keywords": [
+      "自适应观点门控",
+      "交叉注意力",
+      "VEM",
+      "多模态理解"
+    ],
+    "changes": "恢复完整的观点损失与预测符号，分开查询和键值标记，重新连接残差、双路交叉虚线和展开框。加深损失文字。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 153,
+      "texts": 39,
+      "drawio_edges": 25,
+      "ppt_attached": 25,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/viewpoint-gate/thumb.png",
+      "reference": "figures/viewpoint-gate/reference.png",
+      "ppt": "figures/viewpoint-gate/ppt.png",
+      "drawing": "figures/viewpoint-gate/drawio.png",
+      "pptx": "figures/viewpoint-gate/viewpoint-gate.pptx",
+      "drawio": "figures/viewpoint-gate/viewpoint-gate.drawio"
+    },
+    "palette": {
+      "name": "浅黄注意力、蓝色变换层与橙色门控",
+      "roles": [
+        {
+          "hex": "#FFF1CC",
+          "role": "注意力与增强模块"
+        },
+        {
+          "hex": "#DAE2F3",
+          "role": "变换层"
+        },
+        {
+          "hex": "#FAE4D5",
+          "role": "门控与拼接"
+        },
+        {
+          "hex": "#E1EFD9",
+          "role": "当前观点"
+        },
+        {
+          "hex": "#DEEBF7",
+          "role": "相反观点"
+        },
+        {
+          "hex": "#FFCCCC",
+          "role": "多模态特征"
+        },
+        {
+          "hex": "#172C51",
+          "role": "轮廓"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 75.969
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 5.589
+        },
+        {
+          "hex": "#DAE2F3",
+          "pct": 4.67
+        },
+        {
+          "hex": "#E1EFD9",
+          "pct": 1.243
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.205
+        },
+        {
+          "hex": "#FAE4D5",
+          "pct": 1.078
+        },
+        {
+          "hex": "#DEEBF7",
+          "pct": 0.907
+        },
+        {
+          "hex": "#172C51",
+          "pct": 0.843
+        },
+        {
+          "hex": "#FFCCCC",
+          "pct": 0.336
+        },
+        {
+          "hex": "#B6C1AD",
+          "pct": 0.299
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Adaptive viewpoint gating.",
+    "page_link": "index.html#viewpoint-gate",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ]

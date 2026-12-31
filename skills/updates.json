@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 388,
+  "total": 406,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -227,6 +227,32 @@
       "ids": [],
       "total": 388,
       "sha256": "1b667d53df478b2bdefdc1f584386e6bfd9f680d55329a52059033906cf47440"
+    },
+    {
+      "file": "updates/0010.zip",
+      "bytes": 19059285,
+      "sha256": "94c4c58aa9d5f26264ee33065274e69d7b26431c95c8cc10cfcabdc9ce9f584a",
+      "ids": [
+        "sememe-tree",
+        "sememe-lrm",
+        "mads-memory",
+        "mads-debate",
+        "sclora",
+        "tcsi-pp",
+        "biprm",
+        "credence",
+        "photon",
+        "lbllm-layers",
+        "rot-training",
+        "cig-memory",
+        "umcts-value",
+        "bandit-selection",
+        "tibetan-upcycling",
+        "eavae-encoders",
+        "canonical-ir",
+        "viewpoint-gate"
+      ],
+      "total": 406
     }
   ]
 }

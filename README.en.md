@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->388 diagrams · 335 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->406 diagrams · 349 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**388 diagrams from 335 papers.** Select a caption to view the original figure.
+**406 diagrams from 349 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -498,6 +498,24 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [An overview of the pipeline proposed by this article.](figures/dialect-pipeline/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-pipeline/dialect-pipeline.pptx) · [draw.io](figures/dialect-pipeline/dialect-pipeline.drawio) |
 | [Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.](figures/sound-pairs/reference.png) | Technical workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/sound-pairs/sound-pairs.pptx) · [draw.io](figures/sound-pairs/sound-pairs.drawio) |
 | [Workflow of our method using SFT and GRPO.](figures/dialect-adapters/reference.png) | Model architecture | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-adapters/dialect-adapters.pptx) · [draw.io](figures/dialect-adapters/dialect-adapters.drawio) |
+| [The proposed stage-wise pipeline for STC, from word senses to sememe trees with parent-child relations labeled.](figures/sememe-tree/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.224/) | [PPTX](figures/sememe-tree/sememe-tree.pptx) · [draw.io](figures/sememe-tree/sememe-tree.drawio) |
+| [Illustration of the proposed SememeLRM.](figures/sememe-lrm/reference.png) | Model architecture | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.224/) | [PPTX](figures/sememe-lrm/sememe-lrm.pptx) · [draw.io](figures/sememe-lrm/sememe-lrm.drawio) |
+| [Structure and Mechanism of the Memory Module.](figures/mads-memory/reference.png) | Module interaction | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1202/) | [PPTX](figures/mads-memory/mads-memory.pptx) · [draw.io](figures/mads-memory/mads-memory.drawio) |
+| [Workflow of the Multi-Round Debate.](figures/mads-debate/reference.png) | Inference workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1202/) | [PPTX](figures/mads-debate/mads-debate.pptx) · [draw.io](figures/mads-debate/mads-debate.drawio) |
+| [The architecture of SCLoRA](figures/sclora/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1179/) | [PPTX](figures/sclora/sclora.pptx) · [draw.io](figures/sclora/sclora.drawio) |
+| [The framework of TCSI-pp-V2.](figures/tcsi-pp/reference.png) | Model architecture | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.168/) | [PPTX](figures/tcsi-pp/tcsi-pp.pptx) · [draw.io](figures/tcsi-pp/tcsi-pp.drawio) |
+| [Overview of the BiPRM Architecture.](figures/biprm/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.572/) | [PPTX](figures/biprm/biprm.pptx) · [draw.io](figures/biprm/biprm.drawio) |
+| [CREDENCE architecture.](figures/credence/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1991/) | [PPTX](figures/credence/credence.pptx) · [draw.io](figures/credence/credence.drawio) |
+| [PHOTON overview (left).](figures/photon/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1778/) | [PPTX](figures/photon/photon.pptx) · [draw.io](figures/photon/photon.drawio) |
+| [Illustration of the hierarchical distillation structure for LLMs, where each decoder layer is distilled progressively layer by layer.](figures/lbllm-layers/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1640/) | [PPTX](figures/lbllm-layers/lbllm-layers.pptx) · [draw.io](figures/lbllm-layers/lbllm-layers.drawio) |
+| [Two-Stage Training Framework.](figures/rot-training/reference.png) | Technical workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.2097/) | [PPTX](figures/rot-training/rot-training.pptx) · [draw.io](figures/rot-training/rot-training.drawio) |
+| [Overview of the CIG pipeline.](figures/cig-memory/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2203/) | [PPTX](figures/cig-memory/cig-memory.pptx) · [draw.io](figures/cig-memory/cig-memory.drawio) |
+| [Value Estimate Pipeline.](figures/umcts-value/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1975/) | [PPTX](figures/umcts-value/umcts-value.pptx) · [draw.io](figures/umcts-value/umcts-value.drawio) |
+| [Inference pipeline of Red-Bandit.](figures/bandit-selection/reference.png) | Algorithm mechanism | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2156/) | [PPTX](figures/bandit-selection/bandit-selection.pptx) · [draw.io](figures/bandit-selection/bandit-selection.drawio) |
+| [Architecture of the dense and MoE models.](figures/tibetan-upcycling/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1866/) | [PPTX](figures/tibetan-upcycling/tibetan-upcycling.pptx) · [draw.io](figures/tibetan-upcycling/tibetan-upcycling.drawio) |
+| [The architecture of Explainable Authorship Variational Autoencoder (EAVAE).](figures/eavae-encoders/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2018/) | [PPTX](figures/eavae-encoders/eavae-encoders.pptx) · [draw.io](figures/eavae-encoders/eavae-encoders.drawio) |
+| [The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.](figures/canonical-ir/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/canonical-ir/canonical-ir.pptx) · [draw.io](figures/canonical-ir/canonical-ir.drawio) |
+| [Adaptive viewpoint gating.](figures/viewpoint-gate/reference.png) | Module interaction | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.480/) | [PPTX](figures/viewpoint-gate/viewpoint-gate.pptx) · [draw.io](figures/viewpoint-gate/viewpoint-gate.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

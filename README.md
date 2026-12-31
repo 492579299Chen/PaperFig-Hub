@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->388 张机制图 · 335 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->406 张机制图 · 349 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **335 篇论文中的 388 张机制图**。点击图注标题可核对论文原图。
+已收录 **349 篇论文中的 406 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -499,6 +499,24 @@
 | [An overview of the pipeline proposed by this article.](figures/dialect-pipeline/reference.png) | 技术路线图，展示如何从中古音字典和多音字句库构造音变规则、单字音变对及句子级训练数据。第一阶段联合训练两项任务，第二阶段用 GRPO 优化规则归纳。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-pipeline/dialect-pipeline.pptx) · [draw.io](figures/dialect-pipeline/dialect-pipeline.drawio) |
 | [Construction workflow for Character-level Sound Change and Sentence-level Pronunciation Data.](figures/sound-pairs/reference.png) | 技术路线图，说明如何从 MCPDict 中提取单音字音变对，并用这些音变对微调模型，反查多音字的中古读音。两类音变对合并后划分训练集和测试集，训练部分用于构造句子级数据。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/sound-pairs/sound-pairs.pptx) · [draw.io](figures/sound-pairs/sound-pairs.drawio) |
 | [Workflow of our method using SFT and GRPO.](figures/dialect-adapters/reference.png) | 模型结构图，展示监督微调和 GRPO 两阶段的参数更新范围。先冻结基础模型并联合训练蓝色 LoRA 适配器，再冻结已有适配器，用规则执行奖励训练绿色适配器。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.831/) | [PPTX](figures/dialect-adapters/dialect-adapters.pptx) · [draw.io](figures/dialect-adapters/dialect-adapters.drawio) |
+| [The proposed stage-wise pipeline for STC, from word senses to sememe trees with parent-child relations labeled.](figures/sememe-tree/reference.png) | 技术路线图，以 husband 的词义为例，展示如何构建义原树。ASP 预测全部义原，MSP 预测主义原，SSP 结合词义与两路预测生成树，SRC 最后标出子节点与父节点的关系。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.224/) | [PPTX](figures/sememe-tree/sememe-tree.pptx) · [draw.io](figures/sememe-tree/sememe-tree.drawio) |
+| [Illustration of the proposed SememeLRM.](figures/sememe-lrm/reference.png) | 模型结构图，说明 SememeLRM 如何利用结构化义原知识进行词汇关系挖掘。R-GNN 将每棵义原树聚合成义项表示，编码器融合词元和义项表示，两路均值池化结果与分类词元的表示一起送到任务头。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.224/) | [PPTX](figures/sememe-lrm/sememe-lrm.pptx) · [draw.io](figures/sememe-lrm/sememe-lrm.drawio) |
+| [Structure and Mechanism of the Memory Module.](figures/mads-memory/reference.png) | 模块交互图，展示 MaDS 如何检索语义知识与操作经验，并选择性存储反馈。语义匹配提供通用规则，场景门控限定经验检索范围，选出的正向示例与负面警示一同送往规划智能体。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1202/) | [PPTX](figures/mads-memory/mads-memory.pptx) · [draw.io](figures/mads-memory/mads-memory.drawio) |
+| [Workflow of the Multi-Round Debate.](figures/mads-debate/reference.png) | 推理流程图，说明 MaDS 中规划智能体与评估智能体如何通过多轮辩论选择动作。通过共识判断的计划交给执行智能体。未通过时，若还有轮次就生成反驳理由并修订计划，否则回退到历史最高置信度方案。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1202/) | [PPTX](figures/mads-debate/mads-debate.pptx) · [draw.io](figures/mads-debate/mads-debate.drawio) |
+| [The architecture of SCLoRA](figures/sclora/reference.png) | 算法机制图，说明 SCLoRA 如何限制低秩适配器的奇异值，并将受限的权重增量叠加到预训练权重上。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1179/) | [PPTX](figures/sclora/sclora.pptx) · [draw.io](figures/sclora/sclora.drawio) |
+| [The framework of TCSI-pp-V2.](figures/tcsi-pp/reference.png) | 模型结构图，展示 TCSI-pp-V2 如何根据隐私政策和指定主题生成摘要。共享底层提取特征，专家层判断重要性和主题，再送往改写、风险与敏感性分支。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.168/) | [PPTX](figures/tcsi-pp/tcsi-pp.pptx) · [draw.io](figures/tcsi-pp/tcsi-pp.drawio) |
+| [Overview of the BiPRM Architecture.](figures/biprm/reference.png) | 模型结构图，说明 BiPRM 如何沿正反两个方向评价推理步骤。两个方向的隐状态送入门控网络，用互补权重加权分步奖励并相加。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.572/) | [PPTX](figures/biprm/biprm.pptx) · [draw.io](figures/biprm/biprm.drawio) |
+| [CREDENCE architecture.](figures/credence/reference.png) | 模型结构图，说明 CREDENCE 如何分开估计两类不确定性。五个预测头的分歧反映认知不确定性，另一个预测头用标注者方差监督来估计偶然不确定性。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1991/) | [PPTX](figures/credence/credence.pptx) · [draw.io](figures/credence/credence.drawio) |
+| [PHOTON overview (left).](figures/photon/reference.png) | 模型结构图，说明 PHOTON 如何分层压缩和展开序列。上下文分块器聚合细粒度状态，编码器整合前文，解码器在独立块内并行展开。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1778/) | [PPTX](figures/photon/photon.pptx) · [draw.io](figures/photon/photon.drawio) |
+| [Illustration of the hierarchical distillation structure for LLMs, where each decoder layer is distilled progressively layer by layer.](figures/lbllm-layers/reference.png) | 算法机制图，展示 LBLLM 如何逐层蒸馏量化模型。当前学生层对齐同位置教师层的输出，图中其余各层保持冻结。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1640/) | [PPTX](figures/lbllm-layers/lbllm-layers.pptx) · [draw.io](figures/lbllm-layers/lbllm-layers.drawio) |
+| [Two-Stage Training Framework.](figures/rot-training/reference.png) | 技术路线图，展示 Render-of-Thought 的两阶段训练。第一阶段冻结语言模型，训练投影头对齐视觉嵌入。第二阶段冻结投影头，微调语言模型。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.2097/) | [PPTX](figures/rot-training/rot-training.pptx) · [draw.io](figures/rot-training/rot-training.drawio) |
+| [Overview of the CIG pipeline.](figures/cig-memory/reference.png) | 技术路线图，说明 CIG 如何结合语义记忆评估对话信息增益。系统对话语评分，将其中的主张逐条抽出，再与检索到的主张比较。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2203/) | [PPTX](figures/cig-memory/cig-memory.pptx) · [draw.io](figures/cig-memory/cig-memory.drawio) |
+| [Value Estimate Pipeline.](figures/umcts-value/reference.png) | 算法机制图，说明 UMCTS 如何根据求解器执行和可行性检查估计终止节点的价值，同时返回方差和语言形式的错误信息。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1975/) | [PPTX](figures/umcts-value/umcts-value.pptx) · [draw.io](figures/umcts-value/umcts-value.drawio) |
+| [Inference pipeline of Red-Bandit.](figures/bandit-selection/reference.png) | 算法机制图，说明 Red-Bandit 如何在语言模型安全评估中选择专家，并根据评价信号调整选择策略。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2156/) | [PPTX](figures/bandit-selection/bandit-selection.pptx) · [draw.io](figures/bandit-selection/bandit-selection.drawio) |
+| [Architecture of the dense and MoE models.](figures/tibetan-upcycling/reference.png) | 模型结构图，展示藏语大模型从稠密结构到混合专家结构的转换。专家继承稠密模型的前馈网络参数，路由器随机初始化。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1866/) | [PPTX](figures/tibetan-upcycling/tibetan-upcycling.pptx) · [draw.io](figures/tibetan-upcycling/tibetan-upcycling.drawio) |
+| [The architecture of Explainable Authorship Variational Autoencoder (EAVAE).](figures/eavae-encoders/reference.png) | 模型结构图，解释 EAVAE 如何分别编码文档的风格和内容，采样后用于重建，并把成对的表示送入风格判别器和内容判别器。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2018/) | [PPTX](figures/eavae-encoders/eavae-encoders.pptx) · [draw.io](figures/eavae-encoders/eavae-encoders.drawio) |
+| [The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.](figures/canonical-ir/reference.png) | 技术路线图，展示源代码编译为优化后二进制文件的过程，以及如何通过反汇编和提升恢复未优化的规范编译器中间表示。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/canonical-ir/canonical-ir.pptx) · [draw.io](figures/canonical-ir/canonical-ir.drawio) |
+| [Adaptive viewpoint gating.](figures/viewpoint-gate/reference.png) | 模块交互图，说明自适应观点门控如何融合多模态特征、当前观点和相反观点。两种观点经增强模块处理后拼接，用于观点预测。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.480/) | [PPTX](figures/viewpoint-gate/viewpoint-gate.pptx) · [draw.io](figures/viewpoint-gate/viewpoint-gate.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
