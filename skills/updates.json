@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 406,
+  "total": 410,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -253,6 +253,18 @@
         "viewpoint-gate"
       ],
       "total": 406
+    },
+    {
+      "file": "updates/0011.zip",
+      "bytes": 9765466,
+      "sha256": "ec7587600deb74d8a6d32dc958c5c00106dce9dd8637527b115e5f222f96ef6e",
+      "ids": [
+        "position-patch",
+        "proxy-injection",
+        "iris-retrieval",
+        "efficient-qat"
+      ],
+      "total": 410
     }
   ]
 }

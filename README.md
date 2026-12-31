@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->406 张机制图 · 349 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->410 张机制图 · 352 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **349 篇论文中的 406 张机制图**。点击图注标题可核对论文原图。
+已收录 **352 篇论文中的 410 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -517,6 +517,10 @@
 | [The architecture of Explainable Authorship Variational Autoencoder (EAVAE).](figures/eavae-encoders/reference.png) | 模型结构图，解释 EAVAE 如何分别编码文档的风格和内容，采样后用于重建，并把成对的表示送入风格判别器和内容判别器。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2018/) | [PPTX](figures/eavae-encoders/eavae-encoders.pptx) · [draw.io](figures/eavae-encoders/eavae-encoders.drawio) |
 | [The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.](figures/canonical-ir/reference.png) | 技术路线图，展示源代码编译为优化后二进制文件的过程，以及如何通过反汇编和提升恢复未优化的规范编译器中间表示。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/canonical-ir/canonical-ir.pptx) · [draw.io](figures/canonical-ir/canonical-ir.drawio) |
 | [Adaptive viewpoint gating.](figures/viewpoint-gate/reference.png) | 模块交互图，说明自适应观点门控如何融合多模态特征、当前观点和相反观点。两种观点经增强模块处理后拼接，用于观点预测。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.480/) | [PPTX](figures/viewpoint-gate/viewpoint-gate.pptx) · [draw.io](figures/viewpoint-gate/viewpoint-gate.drawio) |
+| [Illustration of the attention mechanism from the perspective of position 3.](figures/position-patch/reference.png) | 算法机制图，以位置 3 的注意力头为例，追踪替换首个值向量、首个键向量或位置 3 的查询向量时，影响如何经输出投影传入残差流。 | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.141/) | [PPTX](figures/position-patch/position-patch.pptx) · [draw.io](figures/position-patch/position-patch.drawio) |
+| [The framework of Proxy-Driven Dynamic Injection at layer l.](figures/proxy-injection/reference.png) | 模块交互图，展示代理驱动的动态注入。上一层的代理表示提供查询，三路模态分别参与跨模态注意力，汇合后经归一化和前馈网络更新代理表示。 | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-injection/proxy-injection.pptx) · [draw.io](figures/proxy-injection/proxy-injection.drawio) |
+| [IRIS Model Architecture.](figures/iris-retrieval/reference.png) | 模型结构图，展示 IRIS 如何用可学习的查询向量检索文档分块嵌入，再用线性注意力聚合，组合多路查询后进行分类。 | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1461/) | [PPTX](figures/iris-retrieval/iris-retrieval.pptx) · [draw.io](figures/iris-retrieval/iris-retrieval.drawio) |
+| [The overall pipeline of naive QAT and proposed EfficientQAT.](figures/efficient-qat/reference.png) | 技术路线图，对照常规端到端量化感知训练和 EfficientQAT。后者先逐块训练全部参数，再对量化参数进行端到端训练。 | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.498/) | [PPTX](figures/efficient-qat/efficient-qat.pptx) · [draw.io](figures/efficient-qat/efficient-qat.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

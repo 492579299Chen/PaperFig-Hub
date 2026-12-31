@@ -4086,3 +4086,43 @@ Wenqing Hou, Hongkui Tu, Ye Wang, Yue Zhang, Yuying Liu, Dong Zhu, Liqun Gao, Bi
 
 **重绘改动**　恢复完整的观点损失与预测符号，分开查询和键值标记，重新连接残差、双路交叉虚线和展开框。加深损失文字。补充出处与许可。
 
+## Illustration of the attention mechanism from the perspective of position 3.
+
+Tal Haklay, Hadas Orgad, David Bau, Aaron Mueller, Yonatan Belinkov，《Position-aware Automatic Circuit Discovery》。ACL 2025 · Long Papers, pp. 2792–2817，Fig. 3。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.141/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#position-patch) · [本地图条目](index.html#position-patch) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回两侧位置底色，消除标题重影，恢复向量下标、浅灰路径与三色干预标记。补充出处与许可。
+
+## The framework of Proxy-Driven Dynamic Injection at layer l.
+
+Aoqiang Zhu, Min Hu, Xiaohua Wang, Jiaoyun Yang, Yiming Tang, Ning An，《Proxy-Driven Robust Multimodal Sentiment Analysis with Incomplete Data》。ACL 2025 · Long Papers, pp. 22123–22138，Fig. 4。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1075/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proxy-injection) · [本地图条目](index.html#proxy-injection) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复上一层代理下标的减号、三路模态上下标与归一化颜色。分开查询箭头、虚线边界和右侧残差。补充出处与许可。
+
+## IRIS Model Architecture.
+
+Fengnan Li, Elliot D. Hill, Shu Jiang, Jiaxin Gao, Matthew M. Engelhard，《IRIS: Interpretable Retrieval-Augmented Classification for Long Interspersed Document Sequences》。ACL 2025 · Long Papers, pp. 30263–30283，Fig. 1。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.1461/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#iris-retrieval) · [本地图条目](index.html#iris-retrieval) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　另绘灰色向量库与两组嵌入，拉开双下标，恢复查询分支和虚实线型。图内沿用原图拼写 Query Combing Module。作者顺序和姓名按论文首页，第三作者 Shu Jiang 在 ACL 索引中列为 Jiang Shu。补充出处与许可。
+
+## The overall pipeline of naive QAT and proposed EfficientQAT.
+
+Mengzhao Chen, Wenqi Shao, Peng Xu, Jiahao Wang, Peng Gao, Kaipeng Zhang, Ping Luo，《EfficientQAT: Efficient Quantization-Aware Training for Large Language Models》。ACL 2025 · Long Papers, pp. 10081–10100，Fig. 2。
+
+© 2025 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2025.acl-long.498/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#efficient-qat) · [本地图条目](index.html#efficient-qat) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复三块灰色训练区、整数权重下标及反量化权重的帽符。用原生多边形另绘火焰与雪花，并按原图核对逐块冻结位置。补充出处与许可。
+

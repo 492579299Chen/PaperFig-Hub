@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->406 diagrams · 349 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->410 diagrams · 352 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**406 diagrams from 349 papers.** Select a caption to view the original figure.
+**410 diagrams from 352 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -516,6 +516,10 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [The architecture of Explainable Authorship Variational Autoencoder (EAVAE).](figures/eavae-encoders/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2018/) | [PPTX](figures/eavae-encoders/eavae-encoders.pptx) · [draw.io](figures/eavae-encoders/eavae-encoders.drawio) |
 | [The end-to-end compilation pipeline from source code to optimized binary code, as well as the reverse process in which the binary is lifted back into pre-optimized compiler IR.](figures/canonical-ir/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.527/) | [PPTX](figures/canonical-ir/canonical-ir.pptx) · [draw.io](figures/canonical-ir/canonical-ir.drawio) |
 | [Adaptive viewpoint gating.](figures/viewpoint-gate/reference.png) | Module interaction | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.480/) | [PPTX](figures/viewpoint-gate/viewpoint-gate.pptx) · [draw.io](figures/viewpoint-gate/viewpoint-gate.drawio) |
+| [Illustration of the attention mechanism from the perspective of position 3.](figures/position-patch/reference.png) | Algorithm mechanism | [ACL 2025 · Fig. 3](https://aclanthology.org/2025.acl-long.141/) | [PPTX](figures/position-patch/position-patch.pptx) · [draw.io](figures/position-patch/position-patch.drawio) |
+| [The framework of Proxy-Driven Dynamic Injection at layer l.](figures/proxy-injection/reference.png) | Module interaction | [ACL 2025 · Fig. 4](https://aclanthology.org/2025.acl-long.1075/) | [PPTX](figures/proxy-injection/proxy-injection.pptx) · [draw.io](figures/proxy-injection/proxy-injection.drawio) |
+| [IRIS Model Architecture.](figures/iris-retrieval/reference.png) | Model architecture | [ACL 2025 · Fig. 1](https://aclanthology.org/2025.acl-long.1461/) | [PPTX](figures/iris-retrieval/iris-retrieval.pptx) · [draw.io](figures/iris-retrieval/iris-retrieval.drawio) |
+| [The overall pipeline of naive QAT and proposed EfficientQAT.](figures/efficient-qat/reference.png) | Technical workflow | [ACL 2025 · Fig. 2](https://aclanthology.org/2025.acl-long.498/) | [PPTX](figures/efficient-qat/efficient-qat.pptx) · [draw.io](figures/efficient-qat/efficient-qat.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

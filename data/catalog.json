@@ -49188,5 +49188,497 @@
     "caption_title": "Adaptive viewpoint gating.",
     "page_link": "index.html#viewpoint-gate",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "position-patch",
+    "name": "Illustration of the attention mechanism from the perspective of position 3.",
+    "title": "Position-aware Automatic Circuit Discovery",
+    "year": 2025,
+    "authors": "Tal Haklay, Hadas Orgad, David Bau, Aaron Mueller, Yonatan Belinkov",
+    "edition": "ACL 2025 · Long Papers, pp. 2792–2817",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.141/",
+    "pdf": "https://aclanthology.org/2025.acl-long.141.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3",
+    "figure": "3",
+    "type": "算法机制图",
+    "layout": "从底部的三个位置出发。蓝紫、蓝和粉色分别突出三种干预，灰色保留其余路径。位置 3 的查询与不同位置的键逐一配对。",
+    "function": "以位置 3 的注意力头为例，追踪替换首个值向量、首个键向量或位置 3 的查询向量时，影响如何经输出投影传入残差流。",
+    "transfer": "可用较浅的连线保留上下文，再用颜色强调需要追踪的通路。不同位置的向量索引与配对顺序应保持对应。",
+    "keywords": [
+      "注意力头",
+      "位置感知",
+      "残差流",
+      "机制可解释性"
+    ],
+    "changes": "补回两侧位置底色，消除标题重影，恢复向量下标、浅灰路径与三色干预标记。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 80,
+      "texts": 39,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/position-patch/thumb.png",
+      "reference": "figures/position-patch/reference.png",
+      "ppt": "figures/position-patch/ppt.png",
+      "drawing": "figures/position-patch/drawio.png",
+      "pptx": "figures/position-patch/position-patch.pptx",
+      "drawio": "figures/position-patch/position-patch.drawio"
+    },
+    "palette": {
+      "name": "浅蓝位置底板与三色干预",
+      "roles": [
+        {
+          "hex": "#ECF4FF",
+          "role": "各位置的背景"
+        },
+        {
+          "hex": "#9290FF",
+          "role": "首个值向量"
+        },
+        {
+          "hex": "#6CB0FF",
+          "role": "首个键向量"
+        },
+        {
+          "hex": "#FF7FDE",
+          "role": "位置三的查询"
+        },
+        {
+          "hex": "#DEE2E7",
+          "role": "其余路径"
+        },
+        {
+          "hex": "#000000",
+          "role": "输出与索引"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#ECF4FF",
+          "pct": 54.486
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 33.23
+        },
+        {
+          "hex": "#DEE2E7",
+          "pct": 2.151
+        },
+        {
+          "hex": "#9290FF",
+          "pct": 0.874
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.667
+        },
+        {
+          "hex": "#F7FAFF",
+          "pct": 0.65
+        },
+        {
+          "hex": "#6CB0FF",
+          "pct": 0.5
+        },
+        {
+          "hex": "#CEE3FF",
+          "pct": 0.5
+        },
+        {
+          "hex": "#DDDDFF",
+          "pct": 0.334
+        },
+        {
+          "hex": "#F3D8FF",
+          "pct": 0.319
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the attention mechanism from the perspective of position 3.",
+    "page_link": "index.html#position-patch",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "proxy-injection",
+    "name": "The framework of Proxy-Driven Dynamic Injection at layer l.",
+    "title": "Proxy-Driven Robust Multimodal Sentiment Analysis with Incomplete Data",
+    "year": 2025,
+    "authors": "Aoqiang Zhu, Min Hu, Xiaohua Wang, Jiaoyun Yang, Yiming Tang, Ning An",
+    "edition": "ACL 2025 · Long Papers, pp. 22123–22138",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1075/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1075.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 4",
+    "figure": "4",
+    "type": "模块交互图",
+    "layout": "沿文本、视觉和音频的归一化分支向上读。右侧代理还直接进入动态融合，融合输出保留一条通向加法节点的残差路径。",
+    "function": "展示代理驱动的动态注入。上一层的代理表示提供查询，三路模态分别参与跨模态注意力，汇合后经归一化和前馈网络更新代理表示。",
+    "transfer": "用同一虚线框标示共享查询的范围。每路模态输入的两条分支和前后层号应同步保留。",
+    "keywords": [
+      "PDDI",
+      "代理模态",
+      "多模态情感分析",
+      "动态融合"
+    ],
+    "changes": "恢复上一层代理下标的减号、三路模态上下标与归一化颜色。分开查询箭头、虚线边界和右侧残差。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 88,
+      "texts": 36,
+      "drawio_edges": 20,
+      "ppt_attached": 20,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/proxy-injection/thumb.png",
+      "reference": "figures/proxy-injection/reference.png",
+      "ppt": "figures/proxy-injection/ppt.png",
+      "drawing": "figures/proxy-injection/drawio.png",
+      "pptx": "figures/proxy-injection/proxy-injection.pptx",
+      "drawio": "figures/proxy-injection/proxy-injection.drawio"
+    },
+    "palette": {
+      "name": "蓝绿红三模态和橙色代理",
+      "roles": [
+        {
+          "hex": "#BCD6ED",
+          "role": "文本归一化"
+        },
+        {
+          "hex": "#90D9B3",
+          "role": "视觉归一化"
+        },
+        {
+          "hex": "#FFA6A6",
+          "role": "音频归一化"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "代理输入归一化"
+        },
+        {
+          "hex": "#828AA2",
+          "role": "融合后的归一化"
+        },
+        {
+          "hex": "#ECECEC",
+          "role": "注意力与融合"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.473
+        },
+        {
+          "hex": "#ECECEC",
+          "pct": 7.712
+        },
+        {
+          "hex": "#828AA2",
+          "pct": 2.148
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.004
+        },
+        {
+          "hex": "#FFA6A6",
+          "pct": 1.113
+        },
+        {
+          "hex": "#BCD6ED",
+          "pct": 1.094
+        },
+        {
+          "hex": "#90D9B3",
+          "pct": 1.092
+        },
+        {
+          "hex": "#F4B083",
+          "pct": 0.609
+        },
+        {
+          "hex": "#585858",
+          "pct": 0.275
+        },
+        {
+          "hex": "#636363",
+          "pct": 0.113
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The framework of Proxy-Driven Dynamic Injection at layer l.",
+    "page_link": "index.html#proxy-injection",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "iris-retrieval",
+    "name": "IRIS Model Architecture.",
+    "title": "IRIS: Interpretable Retrieval-Augmented Classification for Long Interspersed Document Sequences",
+    "year": 2025,
+    "authors": "Fengnan Li, Elliot D. Hill, Shu Jiang, Jiaxin Gao, Matthew M. Engelhard",
+    "edition": "ACL 2025 · Long Papers, pp. 30263–30283",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.1461/",
+    "pdf": "https://aclanthology.org/2025.acl-long.1461.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "上部虚线代表计算图之外的检索。下方实线把每路查询与检索结果接到线性注意力，之后依次组合、通过多层感知机并输出分类概率。",
+    "function": "展示 IRIS 如何用可学习的查询向量检索文档分块嵌入，再用线性注意力聚合，组合多路查询后进行分类。",
+    "transfer": "区分检索操作和可微计算。并列保留首尾查询及其嵌入下标，省略号表示中间查询。",
+    "keywords": [
+      "IRIS",
+      "检索增强分类",
+      "长文档",
+      "线性注意力"
+    ],
+    "changes": "另绘灰色向量库与两组嵌入，拉开双下标，恢复查询分支和虚实线型。图内沿用原图拼写 Query Combing Module。作者顺序和姓名按论文首页，第三作者 Shu Jiang 在 ACL 索引中列为 Jiang Shu。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 89,
+      "texts": 34,
+      "drawio_edges": 12,
+      "ppt_attached": 12,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/iris-retrieval/thumb.png",
+      "reference": "figures/iris-retrieval/reference.png",
+      "ppt": "figures/iris-retrieval/ppt.png",
+      "drawing": "figures/iris-retrieval/drawio.png",
+      "pptx": "figures/iris-retrieval/iris-retrieval.pptx",
+      "drawio": "figures/iris-retrieval/iris-retrieval.drawio"
+    },
+    "palette": {
+      "name": "灰色检索区、蓝色聚合与绿黄分类",
+      "roles": [
+        {
+          "hex": "#F0F0F0",
+          "role": "检索区域"
+        },
+        {
+          "hex": "#7F7F7F",
+          "role": "向量数据库"
+        },
+        {
+          "hex": "#E4E8F1",
+          "role": "检索结果"
+        },
+        {
+          "hex": "#D0CECE",
+          "role": "分块嵌入"
+        },
+        {
+          "hex": "#91ACE0",
+          "role": "查询"
+        },
+        {
+          "hex": "#B6C7EA",
+          "role": "线性注意力"
+        },
+        {
+          "hex": "#8B9DB4",
+          "role": "查询组合"
+        },
+        {
+          "hex": "#A1C08C",
+          "role": "多层感知机"
+        },
+        {
+          "hex": "#FED961",
+          "role": "分类输出"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 52.121
+        },
+        {
+          "hex": "#F0F0F0",
+          "pct": 18.903
+        },
+        {
+          "hex": "#E4E8F1",
+          "pct": 5.187
+        },
+        {
+          "hex": "#8B9DB4",
+          "pct": 4.353
+        },
+        {
+          "hex": "#7F7F7F",
+          "pct": 4.118
+        },
+        {
+          "hex": "#A1C08C",
+          "pct": 3.957
+        },
+        {
+          "hex": "#B6C7EA",
+          "pct": 2.376
+        },
+        {
+          "hex": "#FED961",
+          "pct": 2.08
+        },
+        {
+          "hex": "#D0CECE",
+          "pct": 1.016
+        },
+        {
+          "hex": "#91ACE0",
+          "pct": 0.636
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "IRIS Model Architecture.",
+    "page_link": "index.html#iris-retrieval",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "efficient-qat",
+    "name": "The overall pipeline of naive QAT and proposed EfficientQAT.",
+    "title": "EfficientQAT: Efficient Quantization-Aware Training for Large Language Models",
+    "year": 2025,
+    "authors": "Mengzhao Chen, Wenqi Shao, Peng Xu, Jiahao Wang, Peng Gao, Kaipeng Zhang, Ping Luo",
+    "edition": "ACL 2025 · Long Papers, pp. 10081–10100",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2025.acl-long.498/",
+    "pdf": "https://aclanthology.org/2025.acl-long.498.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "左侧为基准流程。右边先看逐块训练，接着看整模型微调。火焰表示更新，雪花表示冻结，末阶段的整数权重和零点均冻结。",
+    "function": "对照常规端到端量化感知训练和 EfficientQAT。后者先逐块训练全部参数，再对量化参数进行端到端训练。",
+    "transfer": "保留各阶段权重的表示形式、量化与反量化箭头，以及可训练参数的标记。下方的分块示意用于说明当前更新范围。",
+    "keywords": [
+      "EfficientQAT",
+      "Block-AP",
+      "E2E-QP",
+      "量化感知训练"
+    ],
+    "changes": "恢复三块灰色训练区、整数权重下标及反量化权重的帽符。用原生多边形另绘火焰与雪花，并按原图核对逐块冻结位置。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 136,
+      "texts": 39,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/efficient-qat/thumb.png",
+      "reference": "figures/efficient-qat/reference.png",
+      "ppt": "figures/efficient-qat/ppt.png",
+      "drawing": "figures/efficient-qat/drawio.png",
+      "pptx": "figures/efficient-qat/efficient-qat.pptx",
+      "drawio": "figures/efficient-qat/efficient-qat.drawio"
+    },
+    "palette": {
+      "name": "灰色阶段底与红蓝参数状态",
+      "roles": [
+        {
+          "hex": "#F4F4F4",
+          "role": "训练区域"
+        },
+        {
+          "hex": "#F5FFED",
+          "role": "权重"
+        },
+        {
+          "hex": "#DEEBF7",
+          "role": "量化参数"
+        },
+        {
+          "hex": "#FFC492",
+          "role": "整模型"
+        },
+        {
+          "hex": "#C5DFB4",
+          "role": "分块"
+        },
+        {
+          "hex": "#C00000",
+          "role": "可训练"
+        },
+        {
+          "hex": "#2D73B3",
+          "role": "冻结"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F4F4F4",
+          "pct": 37.487
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 35.496
+        },
+        {
+          "hex": "#F5FFED",
+          "pct": 6.569
+        },
+        {
+          "hex": "#FFC492",
+          "pct": 4.758
+        },
+        {
+          "hex": "#C5DFB4",
+          "pct": 3.875
+        },
+        {
+          "hex": "#DEEBF7",
+          "pct": 2.659
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.902
+        },
+        {
+          "hex": "#172C51",
+          "pct": 0.772
+        },
+        {
+          "hex": "#C00000",
+          "pct": 0.517
+        },
+        {
+          "hex": "#F6F6F6",
+          "pct": 0.23
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The overall pipeline of naive QAT and proposed EfficientQAT.",
+    "page_link": "index.html#efficient-qat",
+    "copyright": "© 2025 Association for Computational Linguistics (ACL)"
   }
 ]
