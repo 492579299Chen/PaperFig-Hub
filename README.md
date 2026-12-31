@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->519 张机制图 · 453 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->528 张机制图 · 462 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **453 篇论文中的 519 张机制图**。点击图注标题可核对论文原图。
+已收录 **462 篇论文中的 528 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -630,6 +630,15 @@
 | [We select the backchannel uh-huh as an ex-ample to show how embeddings are obtained from language models.](figures/backchannel-embeddings/reference.png) | 技术路线图，将含有反馈词 uh-huh 的不同长度话语送入语言模型，抽取目标词的上下文嵌入，降维后聚类。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.241/) | [PPTX](figures/backchannel-embeddings/backchannel-embeddings.pptx) · [draw.io](figures/backchannel-embeddings/backchannel-embeddings.drawio) |
 | [The second stage of the SP3F pipeline is to perform RL (GRPO, Shao et al. (2024)) with feedback from verifiable rewards (Lambert et al., 2025) and a pairwise judge.](figures/sp3f-judges/reference.png) | 技术路线图，SP3F 第二阶段从模型采样多个回答。评判模型参考英文答案逐对比较，用每个回答的平均胜率构造强化学习奖励。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.393/) | [PPTX](figures/sp3f-judges/sp3f-judges.pptx) · [draw.io](figures/sp3f-judges/sp3f-judges.drawio) |
 | [Overview of our proposed framework.](figures/routergnn-edges/reference.png) | 模型结构图，AgentRouter 从问答样本构建异构知识图，用 RouterGNN 传递不同类型的消息，并为查询和智能体的边打分，得到智能体权重分布。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.33/) | [PPTX](figures/routergnn-edges/routergnn-edges.pptx) · [draw.io](figures/routergnn-edges/routergnn-edges.drawio) |
+| [Overview of the Offline Causal Analysis pipeline.](figures/dormant-experts/reference.png) | 模块交互图，按词元难度分层，识别对知识密集词元敏感的层，再通过虚拟消融比较专家贡献。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2187/) | [PPTX](figures/dormant-experts/dormant-experts.pptx) · [draw.io](figures/dormant-experts/dormant-experts.drawio) |
+| [Overview of the proposed framework, exemplified by the Game of 24.](figures/proposal-evaluation/reference.png) | 技术路线图，在 24 点示例中，扩散语言模型并行提出候选步骤，由语言模型评估并选出可继续推理的算式。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1231/) | [PPTX](figures/proposal-evaluation/proposal-evaluation.pptx) · [draw.io](figures/proposal-evaluation/proposal-evaluation.drawio) |
+| [Continuous trajectory supervision by perform-ing ∆τ consecutive refinement steps during training and applying supervision at each step, aligning the training objective with the inference process.](figures/trajectory-supervision/reference.png) | 技术路线图，连续轨迹监督在训练中模拟多个连续的细化步骤，并在每一步施加监督。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.315/) | [PPTX](figures/trajectory-supervision/trajectory-supervision.pptx) · [draw.io](figures/trajectory-supervision/trajectory-supervision.drawio) |
+| [Overall architecture of EVOTOOL.](figures/evotool-selection/reference.png) | 技术路线图，EVOTOOL 收集工具使用轨迹，归因到具体模块后按反馈做定向变异，再从候选种群中保留表现互补的策略。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2016/) | [PPTX](figures/evotool-selection/evotool-selection.pptx) · [draw.io](figures/evotool-selection/evotool-selection.drawio) |
+| [Overview of the proposed sample-centric RLVR framework.](figures/lppo-training/reference.png) | 技术路线图，LPPO 以通过率决定是否加入专家前缀，再根据样本的学习进度为优势加权。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.101/) | [PPTX](figures/lppo-training/lppo-training.pptx) · [draw.io](figures/lppo-training/lppo-training.drawio) |
+| [Overall architecture of the proposed OAR framework integrated into GRPO.](figures/advantage-reshape/reference.png) | 模型结构图，OAR 用逐词元扰动或单次反传估计词元重要性，再按重要性分段调整 GRPO 优势。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1132/) | [PPTX](figures/advantage-reshape/advantage-reshape.pptx) · [draw.io](figures/advantage-reshape/advantage-reshape.drawio) |
+| [Framework of MINER.](figures/miner-rewards/reference.png) | 模块交互图，MINER 从全对样本中提取序列不确定性作为内在奖励，将学习信号分给关键词元，再和其他样本组的优势对齐。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.237/) | [PPTX](figures/miner-rewards/miner-rewards.pptx) · [draw.io](figures/miner-rewards/miner-rewards.drawio) |
+| [DECOPO algorithm overview.](figures/decopo-pace/reference.png) | 技术路线图，DECOPO 按输入复杂度和输出歧义对偏好样本分箱，根据两个维度的掌握度分别调节训练进度。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.789/) | [PPTX](figures/decopo-pace/decopo-pace.pptx) · [draw.io](figures/decopo-pace/decopo-pace.drawio) |
+| [The overall framework of TEPOsparse and TEPOdense.](figures/tepo-rewards/reference.png) | 模块交互图，TEPO 对照按整条轨迹赋值的稀疏奖励与逐次工具调用赋值的稠密奖励。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1288/) | [PPTX](figures/tepo-rewards/tepo-rewards.pptx) · [draw.io](figures/tepo-rewards/tepo-rewards.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

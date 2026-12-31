@@ -62459,5 +62459,1137 @@ window.FIGURES = [
     "caption_title": "Overview of our proposed framework.",
     "page_link": "index.html#routergnn-edges",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dormant-experts",
+    "name": "Overview of the Offline Causal Analysis pipeline.",
+    "title": "Awakening Dormant Experts:Counterfactual Routing to Mitigate MoE Hallucinations",
+    "year": 2026,
+    "authors": "Wentao Hu, Yanbo Zhai, Xiaohui Hu, Mingkuan Zhao, Shanhong Yu, Xue Liu, Kaidong Yu, Shuangyong Song (宋双永), Xuelong Li",
+    "edition": "ACL 2026 · Long Papers, pp. 47257–47271",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2187/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2187.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 1",
+    "figure": "1",
+    "type": "模块交互图",
+    "layout": "参照难易图例看上方词元和右栏层级，再比较左下两种路由与 E3 的两处断边。",
+    "function": "按词元难度分层，识别对知识密集词元敏感的层，再通过虚拟消融比较专家贡献。",
+    "transfer": "用并排路由图展示干预前后差异，在断开的边上保留红叉。",
+    "keywords": [
+      "混合专家",
+      "反事实路由",
+      "离线因果分析",
+      "词元分层",
+      "虚拟消融"
+    ],
+    "changes": "按出版页 47259 图 1 恢复顶部完整分层、层号和专家路由。红叉处将虚线分段，缩小中部双向箭头防止两端重叠。印刷题名冒号后有空格，作者按印刷页记为 Shanhong Yu，保留采集元数据。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 114,
+      "texts": 31,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dormant-experts/thumb.png",
+      "reference": "figures/dormant-experts/reference.png",
+      "ppt": "figures/dormant-experts/ppt.png",
+      "drawing": "figures/dormant-experts/drawio.png",
+      "pptx": "figures/dormant-experts/dormant-experts.pptx",
+      "drawio": "figures/dormant-experts/dormant-experts.drawio"
+    },
+    "palette": {
+      "name": "黄色普通层和专家、橙粉难词与高亮项、浅绿易词、淡蓝输入和深蓝边框",
+      "roles": [
+        {
+          "hex": "#F9E29B",
+          "role": "普通层与专家"
+        },
+        {
+          "hex": "#FCC3AF",
+          "role": "难词及高亮层与专家"
+        },
+        {
+          "hex": "#D9F7BD",
+          "role": "易词与路由器"
+        },
+        {
+          "hex": "#E0EAF5",
+          "role": "输入表示"
+        },
+        {
+          "hex": "#2D53A0",
+          "role": "表示边界"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.075
+        },
+        {
+          "hex": "#F9E29B",
+          "pct": 6.228
+        },
+        {
+          "hex": "#FCC3AF",
+          "pct": 5.969
+        },
+        {
+          "hex": "#000000",
+          "pct": 5.049
+        },
+        {
+          "hex": "#D9F7BD",
+          "pct": 2.769
+        },
+        {
+          "hex": "#E0EAF5",
+          "pct": 1.577
+        },
+        {
+          "hex": "#2D53A0",
+          "pct": 0.496
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.263
+        },
+        {
+          "hex": "#101010",
+          "pct": 0.24
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.201
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the Offline Causal Analysis pipeline.",
+    "page_link": "index.html#dormant-experts",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "proposal-evaluation",
+    "name": "Overview of the proposed framework, exemplified by the Game of 24.",
+    "title": "Diffuse Thinking: Exploring Diffusion Language Models as Efficient Thought Proposers for Reasoning",
+    "year": 2026,
+    "authors": "Chenyang Shao, Sijian Ren, Fengli Xu, Yong Li",
+    "edition": "ACL 2026 · Long Papers, pp. 26739–26757",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1231/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1231.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "先沿左侧绿色节点找展开位置，再对照右侧两份候选清单和最终选择。",
+    "function": "在 24 点示例中，扩散语言模型并行提出候选步骤，由语言模型评估并选出可继续推理的算式。",
+    "transfer": "在搜索树中通过颜色标记选择路径，把提议、评估与结论分开。",
+    "keywords": [
+      "Diffuse Thinking",
+      "扩散语言模型",
+      "24 点",
+      "候选生成",
+      "推理评估"
+    ],
+    "changes": "按出版页 26742 图 2 恢复任务、各栏标题、候选编号和分支。调整虚线层级避免穿过算式。示例保留被否决的错误运算，包括首项 1 − 0.75 = 0.3。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 93,
+      "texts": 46,
+      "drawio_edges": 11,
+      "ppt_attached": 11,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/proposal-evaluation/thumb.png",
+      "reference": "figures/proposal-evaluation/reference.png",
+      "ppt": "figures/proposal-evaluation/ppt.png",
+      "drawing": "figures/proposal-evaluation/drawio.png",
+      "pptx": "figures/proposal-evaluation/proposal-evaluation.pptx",
+      "drawio": "figures/proposal-evaluation/proposal-evaluation.drawio"
+    },
+    "palette": {
+      "name": "浅蓝输出、浅米提示、桃色算式、深蓝框、浅绿选中项和粉色其他候选",
+      "roles": [
+        {
+          "hex": "#E8F1F9",
+          "role": "提议与评估结果"
+        },
+        {
+          "hex": "#FEF9F6",
+          "role": "模型提示"
+        },
+        {
+          "hex": "#FAE2D5",
+          "role": "问题和候选算式"
+        },
+        {
+          "hex": "#F2F7FC",
+          "role": "展开区域"
+        },
+        {
+          "hex": "#D9F1D0",
+          "role": "选中步骤"
+        },
+        {
+          "hex": "#042333",
+          "role": "分区轮廓"
+        },
+        {
+          "hex": "#FFCCCC",
+          "role": "其他分支"
+        },
+        {
+          "hex": "#C00000",
+          "role": "其他分支边界"
+        },
+        {
+          "hex": "#80350E",
+          "role": "搜索连线"
+        },
+        {
+          "hex": "#3A7C22",
+          "role": "选中边界"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 42.538
+        },
+        {
+          "hex": "#E8F1F9",
+          "pct": 11.275
+        },
+        {
+          "hex": "#FEF9F6",
+          "pct": 10.003
+        },
+        {
+          "hex": "#FAE2D5",
+          "pct": 9.538
+        },
+        {
+          "hex": "#F2F7FC",
+          "pct": 4.763
+        },
+        {
+          "hex": "#D9F1D0",
+          "pct": 2.448
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.987
+        },
+        {
+          "hex": "#042333",
+          "pct": 1.956
+        },
+        {
+          "hex": "#FFCCCD",
+          "pct": 1.626
+        },
+        {
+          "hex": "#FFCCCC",
+          "pct": 1.378
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed framework, exemplified by the Game of 24.",
+    "page_link": "index.html#proposal-evaluation",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "trajectory-supervision",
+    "name": "Continuous trajectory supervision by perform-ing ∆τ consecutive refinement steps during training and applying supervision at each step, aligning the training objective with the inference process.",
+    "title": "Beyond Hard Masks: Progressive Token Evolution for Diffusion Language Models",
+    "year": 2026,
+    "authors": "Linhao Zhong, Linyu Wu, Bozhen Fang, Tianjian Feng, Chenchen Jing, Wen Wang, Jiaheng Zhang, Hao Chen, Chunhua Shen",
+    "edition": "ACL 2026 · Long Papers, pp. 6936–6959",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.315/",
+    "pdf": "https://aclanthology.org/2026.acl-long.315.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 4",
+    "figure": "4",
+    "type": "技术路线图",
+    "layout": "按左、中、右三列比较词元状态，沿前向分支看损失项，再沿虚线检查反向回传。",
+    "function": "连续轨迹监督在训练中模拟多个连续的细化步骤，并在每一步施加监督。",
+    "transfer": "让各列使用相同的行位置，借灰色前缀与蓝色渐变表示更新状态。",
+    "keywords": [
+      "EvoToken-DLM",
+      "扩散语言模型",
+      "连续轨迹监督",
+      "词元演化",
+      "交叉熵"
+    ],
+    "changes": "按出版页 6939 图 4 的十倍裁区还原标题及图例，排除旁边的图 3。渐变由可编辑色带重建，恢复前向分叉、反向曲线和两组交叉熵下标。图注保留采集断行。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 287,
+      "texts": 20,
+      "drawio_edges": 6,
+      "ppt_attached": 6,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/trajectory-supervision/thumb.png",
+      "reference": "figures/trajectory-supervision/reference.png",
+      "ppt": "figures/trajectory-supervision/ppt.png",
+      "drawing": "figures/trajectory-supervision/drawio.png",
+      "pptx": "figures/trajectory-supervision/trajectory-supervision.pptx",
+      "drawio": "figures/trajectory-supervision/trajectory-supervision.drawio"
+    },
+    "palette": {
+      "name": "浅蓝底、灰蓝状态列、蓝白窗口、灰色前缀、蓝色首行、淡黄前向和深灰回传",
+      "roles": [
+        {
+          "hex": "#DAE2F3",
+          "role": "背景"
+        },
+        {
+          "hex": "#D5DCE4",
+          "role": "状态列"
+        },
+        {
+          "hex": "#EBF0F8",
+          "role": "监督窗口"
+        },
+        {
+          "hex": "#D0CECE",
+          "role": "未更新区间"
+        },
+        {
+          "hex": "#9DC3E6",
+          "role": "首行"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "前向更新"
+        },
+        {
+          "hex": "#AEABAB",
+          "role": "反向回传"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#DAE2F3",
+          "pct": 43.596
+        },
+        {
+          "hex": "#D5DCE4",
+          "pct": 20.221
+        },
+        {
+          "hex": "#EBF0F8",
+          "pct": 8.796
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 5.772
+        },
+        {
+          "hex": "#000000",
+          "pct": 4.409
+        },
+        {
+          "hex": "#D0CECE",
+          "pct": 4.278
+        },
+        {
+          "hex": "#9DC3E6",
+          "pct": 1.805
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 1.733
+        },
+        {
+          "hex": "#767070",
+          "pct": 0.242
+        },
+        {
+          "hex": "#AEABAB",
+          "pct": 0.216
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Continuous trajectory supervision by perform-ing ∆τ consecutive refinement steps during training and applying supervision at each step, aligning the training objective with the inference process.",
+    "page_link": "index.html#trajectory-supervision",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "evotool-selection",
+    "name": "Overall architecture of EVOTOOL.",
+    "title": "EVOTOOL: Self-Evolving Tool-Use Policy Optimization in LLM Agents via Blame-Aware Mutation and Diversity-Aware Selection",
+    "year": 2026,
+    "authors": "Shuo Yang, Caren Han, Xueqi Ma, Yan Li, Mohammad Reza Ghasemi Madani, Eduard Hovy",
+    "edition": "ACL 2026 · Long Papers, pp. 43553–43572",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2016/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2016.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "按四个编号读流程。右上角先对照候选和测试样本，再根据胜出矩阵检查去留与更新概率。",
+    "function": "EVOTOOL 收集工具使用轨迹，归因到具体模块后按反馈做定向变异，再从候选种群中保留表现互补的策略。",
+    "transfer": "为策略的四个模块固定颜色，在归因条、候选种群和迭代回路中保持对应。",
+    "keywords": [
+      "EVOTOOL",
+      "工具调用",
+      "责任归因",
+      "策略变异",
+      "种群选择"
+    ],
+    "changes": "按出版页 43556 图 2 原裁图重排标题与编号。恢复四种模块的色条、候选与样本的连接、胜出矩阵及回送箭头。用可编辑几何重绘任务图标，将弯折回线改为直角连接。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 414,
+      "texts": 94,
+      "drawio_edges": 44,
+      "ppt_attached": 44,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/evotool-selection/thumb.png",
+      "reference": "figures/evotool-selection/reference.png",
+      "ppt": "figures/evotool-selection/ppt.png",
+      "drawing": "figures/evotool-selection/drawio.png",
+      "pptx": "figures/evotool-selection/evotool-selection.pptx",
+      "drawio": "figures/evotool-selection/evotool-selection.drawio"
+    },
+    "palette": {
+      "name": "深蓝归因、紫红变异、浅黄工具、金色记录、粉紫综合器、青色调用器、浅红规划器与淡紫候选",
+      "roles": [
+        {
+          "hex": "#C64E8A",
+          "role": "变异模型"
+        },
+        {
+          "hex": "#203764",
+          "role": "归因模型"
+        },
+        {
+          "hex": "#FFE699",
+          "role": "轨迹记录"
+        },
+        {
+          "hex": "#F5AEE8",
+          "role": "综合器"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "工具环境"
+        },
+        {
+          "hex": "#F5DF81",
+          "role": "选择器"
+        },
+        {
+          "hex": "#DDCAE0",
+          "role": "反馈与候选"
+        },
+        {
+          "hex": "#A4DAD5",
+          "role": "调用器"
+        },
+        {
+          "hex": "#FDA7A3",
+          "role": "规划器"
+        },
+        {
+          "hex": "#BF9000",
+          "role": "采集阶段边界"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.4
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.68
+        },
+        {
+          "hex": "#C64E8A",
+          "pct": 1.323
+        },
+        {
+          "hex": "#203764",
+          "pct": 1.05
+        },
+        {
+          "hex": "#FFE699",
+          "pct": 0.958
+        },
+        {
+          "hex": "#F5AEE8",
+          "pct": 0.843
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 0.823
+        },
+        {
+          "hex": "#F5DF81",
+          "pct": 0.759
+        },
+        {
+          "hex": "#DDCAE0",
+          "pct": 0.758
+        },
+        {
+          "hex": "#A4DAD5",
+          "pct": 0.655
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall architecture of EVOTOOL.",
+    "page_link": "index.html#evotool-selection",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "lppo-training",
+    "name": "Overview of the proposed sample-centric RLVR framework.",
+    "title": "From Data-Centric to Sample-Centric: Enhancing LLM Reasoning via Progressive Optimization",
+    "year": 2026,
+    "authors": "Xinjie Chen, Minpeng Liao, Guoxin Chen, Chengxi Li, Biao Fu (付彪), Kai Fan, Xinggao Liu",
+    "edition": "ACL 2026 · Long Papers, pp. 2227–2242",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.101/",
+    "pdf": "https://aclanthology.org/2026.acl-long.101.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从左侧初始采样进入两条反馈路径，右侧分开看前缀引导和三种学习状态。",
+    "function": "LPPO 以通过率决定是否加入专家前缀，再根据样本的学习进度为优势加权。",
+    "transfer": "把前缀缓存与通过率反馈分成两种线色，使用三行对齐的权重标签。",
+    "keywords": [
+      "LPPO",
+      "强化学习",
+      "前缀引导",
+      "样本加权",
+      "策略更新"
+    ],
+    "changes": "按出版页 2228 图 1 恢复训练标题、专家前缀与三种权重。用独立图形重建缓存、剪贴板与方向标记，分开原图中的曲线支路。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 190,
+      "texts": 63,
+      "drawio_edges": 24,
+      "ppt_attached": 24,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/lppo-training/thumb.png",
+      "reference": "figures/lppo-training/reference.png",
+      "ppt": "figures/lppo-training/ppt.png",
+      "drawing": "figures/lppo-training/drawio.png",
+      "pptx": "figures/lppo-training/lppo-training.pptx",
+      "drawio": "figures/lppo-training/lppo-training.drawio"
+    },
+    "palette": {
+      "name": "灰色常规采样、淡紫模型、深紫前缀路径、淡绿优势和黄绿反馈",
+      "roles": [
+        {
+          "hex": "#D9D9D9",
+          "role": "采样与更新"
+        },
+        {
+          "hex": "#D7E4BD",
+          "role": "加权优势"
+        },
+        {
+          "hex": "#B3A1C7",
+          "role": "模型和样本分组"
+        },
+        {
+          "hex": "#7E7E7E",
+          "role": "训练路径边框"
+        },
+        {
+          "hex": "#C3D69B",
+          "role": "进度反馈"
+        },
+        {
+          "hex": "#604A7A",
+          "role": "前缀缓存"
+        },
+        {
+          "hex": "#403151",
+          "role": "前缀引导路径"
+        },
+        {
+          "hex": "#A6A6A6",
+          "role": "常规路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.602
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 3.118
+        },
+        {
+          "hex": "#D7E4BD",
+          "pct": 2.403
+        },
+        {
+          "hex": "#B3A1C7",
+          "pct": 1.248
+        },
+        {
+          "hex": "#7E7E7E",
+          "pct": 1.151
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 1.018
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.98
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.78
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.723
+        },
+        {
+          "hex": "#C3D69B",
+          "pct": 0.579
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed sample-centric RLVR framework.",
+    "page_link": "index.html#lppo-training",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "advantage-reshape",
+    "name": "Overall architecture of the proposed OAR framework integrated into GRPO.",
+    "title": "Outcome-Grounded Advantage Reshaping for Fine-Grained Credit Assignment in Mathematical Reasoning",
+    "year": 2026,
+    "authors": "Ziheng Li, Liu Kang, Feng Xiao, Luxi Xing, Qingyi Si, Zhuoran Li, Weikang Gong, Deqing Yang, YangHua Xiao, Hongcheng Guo",
+    "edition": "ACL 2026 · Long Papers, pp. 24681–24693",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1132/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1132.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "从上下两条支路读到重要性，再看阈值两侧的抑制和增强如何改变词元权重。",
+    "function": "OAR 用逐词元扰动或单次反传估计词元重要性，再按重要性分段调整 GRPO 优势。",
+    "transfer": "同一句子在处理前后保持词元对应，用蓝色深浅区分权重，实线和点线代表扰动前后分布。",
+    "keywords": [
+      "OAR",
+      "GRPO",
+      "词元重要性",
+      "优势整形",
+      "信用分配"
+    ],
+    "changes": "按出版页 24683 图 2 补齐 OAR-P 和 OAR-G 两种估计方法、求导标记、阈值图和图例。重构可编辑的概率曲线和掩码示意，示意曲线未用于数值拟合。按印刷页保留 YangHua Xiao。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 423,
+      "texts": 110,
+      "drawio_edges": 37,
+      "ppt_attached": 37,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/advantage-reshape/thumb.png",
+      "reference": "figures/advantage-reshape/reference.png",
+      "ppt": "figures/advantage-reshape/ppt.png",
+      "drawing": "figures/advantage-reshape/drawio.png",
+      "pptx": "figures/advantage-reshape/advantage-reshape.pptx",
+      "drawio": "figures/advantage-reshape/advantage-reshape.drawio"
+    },
+    "palette": {
+      "name": "浅蓝原始词元、深浅蓝分级权重、蓝紫重要性曲线、红绿紫扰动示意",
+      "roles": [
+        {
+          "hex": "#B0DDF0",
+          "role": "原始词元"
+        },
+        {
+          "hex": "#D6F0F7",
+          "role": "较小权重"
+        },
+        {
+          "hex": "#296F97",
+          "role": "较大权重"
+        },
+        {
+          "hex": "#89C2D9",
+          "role": "中等权重"
+        },
+        {
+          "hex": "#004E86",
+          "role": "重点词"
+        },
+        {
+          "hex": "#7EA5DE",
+          "role": "重要性函数"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 85.846
+        },
+        {
+          "hex": "#B0DDF0",
+          "pct": 3.132
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.7
+        },
+        {
+          "hex": "#252525",
+          "pct": 0.57
+        },
+        {
+          "hex": "#4D4D4D",
+          "pct": 0.399
+        },
+        {
+          "hex": "#D6F0F7",
+          "pct": 0.385
+        },
+        {
+          "hex": "#296F97",
+          "pct": 0.367
+        },
+        {
+          "hex": "#89C2D9",
+          "pct": 0.359
+        },
+        {
+          "hex": "#004E86",
+          "pct": 0.238
+        },
+        {
+          "hex": "#7EA5DE",
+          "pct": 0.171
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall architecture of the proposed OAR framework integrated into GRPO.",
+    "page_link": "index.html#advantage-reshape",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "miner-rewards",
+    "name": "Framework of MINER.",
+    "title": "Miner: Mining Intrinsic Mastery for Data-Efficient RL in Large Reasoning Models",
+    "year": 2026,
+    "authors": "Shuyang Jiang, Yuhao Wang, Ya Zhang, Yanfeng Wang, Yu Wang",
+    "edition": "ACL 2026 · Long Papers, pp. 5223–5246",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.237/",
+    "pdf": "https://aclanthology.org/2026.acl-long.237.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "沿上方的三个回答追踪词元概率和权重，再用下方参考组的优势计算比例。",
+    "function": "MINER 从全对样本中提取序列不确定性作为内在奖励，将学习信号分给关键词元，再和其他样本组的优势对齐。",
+    "transfer": "保留序列和词元的小型计算示例，用橙色标出难词并对照校准前后的高度。",
+    "keywords": [
+      "MINER",
+      "内在奖励",
+      "序列不确定性",
+      "词元权重",
+      "优势校准"
+    ],
+    "changes": "按出版页 5226 图 2 恢复首个回答、奖励公式、词元概率和校准比例。用蓝紫分区替代渐变，保留小柱形、对应标签与选中标志。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 340,
+      "texts": 151,
+      "drawio_edges": 22,
+      "ppt_attached": 22,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/miner-rewards/thumb.png",
+      "reference": "figures/miner-rewards/reference.png",
+      "ppt": "figures/miner-rewards/ppt.png",
+      "drawing": "figures/miner-rewards/drawio.png",
+      "pptx": "figures/miner-rewards/miner-rewards.pptx",
+      "drawio": "figures/miner-rewards/miner-rewards.drawio"
+    },
+    "palette": {
+      "name": "蓝紫正同质组、灰色其他组、淡蓝奖励与校准、橙色难词和绿色正确标记",
+      "roles": [
+        {
+          "hex": "#E6EFF8",
+          "role": "内在奖励"
+        },
+        {
+          "hex": "#E3ECF6",
+          "role": "优势校准"
+        },
+        {
+          "hex": "#CDDDEC",
+          "role": "序列示例"
+        },
+        {
+          "hex": "#DCDCDC",
+          "role": "其他组"
+        },
+        {
+          "hex": "#EAEAEA",
+          "role": "样本"
+        },
+        {
+          "hex": "#FBDFC5",
+          "role": "难词"
+        },
+        {
+          "hex": "#773D9B",
+          "role": "正同质组"
+        },
+        {
+          "hex": "#8FAADC",
+          "role": "边框"
+        },
+        {
+          "hex": "#00BA00",
+          "role": "正确回答"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#E6EFF8",
+          "pct": 24.448
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 24.44
+        },
+        {
+          "hex": "#E3ECF6",
+          "pct": 10.046
+        },
+        {
+          "hex": "#CDDDEC",
+          "pct": 4.27
+        },
+        {
+          "hex": "#DCDCDC",
+          "pct": 4.088
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 2.297
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.24
+        },
+        {
+          "hex": "#E3ECF7",
+          "pct": 1.132
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.814
+        },
+        {
+          "hex": "#FBDFC5",
+          "pct": 0.685
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Framework of MINER.",
+    "page_link": "index.html#miner-rewards",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "decopo-pace",
+    "name": "DECOPO algorithm overview.",
+    "title": "What Do LLMs Learn First? Asymmetric Learning Dynamics of Input Complexity and Output Ambiguity in Preference Alignment",
+    "year": 2026,
+    "authors": "Mengyang Li, Jingwen Wang, Pinlong Zhao",
+    "edition": "ACL 2026 · Long Papers, pp. 17373–17388",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.789/",
+    "pdf": "https://aclanthology.org/2026.acl-long.789.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "先看横纵两轴的激活范围，再沿训练和评估回路回到进度更新。",
+    "function": "DECOPO 按输入复杂度和输出歧义对偏好样本分箱，根据两个维度的掌握度分别调节训练进度。",
+    "transfer": "将指向两个维度的箭头分开，保留矩形激活区、两种进度参数和参考策略。",
+    "keywords": [
+      "DECOPO",
+      "偏好优化",
+      "DPO",
+      "二维分箱",
+      "课程学习"
+    ],
+    "changes": "按出版页 17378 图 2 重新制作隔离稿，修复分箱下标、训练目标与绿色箭头。将被卡片遮住的并行支路改为外绕，用原生几何重建仪表和反馈弧。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 172,
+      "texts": 83,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/decopo-pace/thumb.png",
+      "reference": "figures/decopo-pace/reference.png",
+      "ppt": "figures/decopo-pace/ppt.png",
+      "drawing": "figures/decopo-pace/drawio.png",
+      "pptx": "figures/decopo-pace/decopo-pace.pptx",
+      "drawio": "figures/decopo-pace/decopo-pace.drawio"
+    },
+    "palette": {
+      "name": "浅蓝底、蓝色输入复杂度、薄荷绿输出歧义、米色进度更新、淡黄扩展区",
+      "roles": [
+        {
+          "hex": "#E5EEF3",
+          "role": "背景"
+        },
+        {
+          "hex": "#C1DED0",
+          "role": "偏好歧义与激活区"
+        },
+        {
+          "hex": "#C1DAEB",
+          "role": "输入复杂度"
+        },
+        {
+          "hex": "#EFE1C7",
+          "role": "进度更新"
+        },
+        {
+          "hex": "#F8ECD1",
+          "role": "扩展区"
+        },
+        {
+          "hex": "#769CC0",
+          "role": "输入掌握度"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#F6F7F7",
+          "pct": 31.744
+        },
+        {
+          "hex": "#E5EEF3",
+          "pct": 9.486
+        },
+        {
+          "hex": "#C1DED0",
+          "pct": 4.497
+        },
+        {
+          "hex": "#C1DAEB",
+          "pct": 4.074
+        },
+        {
+          "hex": "#EFE1C7",
+          "pct": 3.541
+        },
+        {
+          "hex": "#EFF6F4",
+          "pct": 2.72
+        },
+        {
+          "hex": "#EEF6F4",
+          "pct": 2.439
+        },
+        {
+          "hex": "#E4EEF3",
+          "pct": 1.446
+        },
+        {
+          "hex": "#E9F1F4",
+          "pct": 1.219
+        },
+        {
+          "hex": "#E8F0F3",
+          "pct": 1.156
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "DECOPO algorithm overview.",
+    "page_link": "index.html#decopo-pace",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "tepo-rewards",
+    "name": "The overall framework of TEPOsparse and TEPOdense.",
+    "title": "Rethinking the Role of Entropy in Optimizing Tool-Use Behaviors for Large Language Model Agents",
+    "year": 2026,
+    "authors": "Zeping Li (李泽平), Hongru Wang, Yiwen Zhao, Guanhua Chen, Yixia Li, Keyang Chen, Yixin Cao, Guangnan Ye (叶广楠), Hongfeng Chai (柴洪峰), Zhenfei Yin",
+    "edition": "ACL 2026 · Long Papers, pp. 27955–27967",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1288/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1288.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模块交互图",
+    "layout": "先对照三条轨迹中的熵变化，再读效率缩放和逐工具奖励中的指示函数。",
+    "function": "TEPO 对照按整条轨迹赋值的稀疏奖励与逐次工具调用赋值的稠密奖励。",
+    "transfer": "上下两区复用推理、调用、观察的颜色顺序，分数线和下标可分开修改。",
+    "keywords": [
+      "TEPO",
+      "工具调用",
+      "稀疏奖励",
+      "稠密奖励",
+      "优势分配"
+    ],
+    "changes": "按出版页 27958 图 2 重建三行词元、检查符号、两个分式和底部优势分配。修正轨迹下标和省略号间距，保留参数与标记的原始对应。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 338,
+      "texts": 157,
+      "drawio_edges": 19,
+      "ppt_attached": 19,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tepo-rewards/thumb.png",
+      "reference": "figures/tepo-rewards/reference.png",
+      "ppt": "figures/tepo-rewards/ppt.png",
+      "drawing": "figures/tepo-rewards/drawio.png",
+      "pptx": "figures/tepo-rewards/tepo-rewards.pptx",
+      "drawio": "figures/tepo-rewards/tepo-rewards.drawio"
+    },
+    "palette": {
+      "name": "浅蓝工具、浅橙观察、淡蓝轨迹、绿色熵降低、红色熵未降低",
+      "roles": [
+        {
+          "hex": "#FBE3D6",
+          "role": "策略模型与观察"
+        },
+        {
+          "hex": "#DCEAF7",
+          "role": "工具与环境"
+        },
+        {
+          "hex": "#F4F8FE",
+          "role": "轨迹"
+        },
+        {
+          "hex": "#4E95D9",
+          "role": "流程边框"
+        },
+        {
+          "hex": "#09B285",
+          "role": "熵降低"
+        },
+        {
+          "hex": "#C72214",
+          "role": "熵未降低"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 74.675
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 4.879
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.488
+        },
+        {
+          "hex": "#FBE3D6",
+          "pct": 1.752
+        },
+        {
+          "hex": "#DAEAFC",
+          "pct": 1.651
+        },
+        {
+          "hex": "#FDFFFA",
+          "pct": 1.638
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 0.878
+        },
+        {
+          "hex": "#BFBFBF",
+          "pct": 0.868
+        },
+        {
+          "hex": "#FFDFD4",
+          "pct": 0.755
+        },
+        {
+          "hex": "#DCEAF7",
+          "pct": 0.723
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The overall framework of TEPOsparse and TEPOdense.",
+    "page_link": "index.html#tepo-rewards",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ];

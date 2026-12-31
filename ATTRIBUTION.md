@@ -5216,3 +5216,93 @@ Zheyuan Zhang, Kaiwen Shi, Zhengqing Yuan, Zehong Wang, Tianyi Ma, Keerthiram Mu
 
 **重绘改动**　按出版页 791 图 2 恢复标题、四种关系、重要性向量公式和 KL 下标。重建两个竖排标签，将问号和目标边分开。用原生图元重绘向量堆叠。补充出处与许可。
 
+## Overview of the Offline Causal Analysis pipeline.
+
+Wentao Hu, Yanbo Zhai, Xiaohui Hu, Mingkuan Zhao, Shanhong Yu, Xue Liu, Kaidong Yu, Shuangyong Song (宋双永), Xuelong Li，《Awakening Dormant Experts:Counterfactual Routing to Mitigate MoE Hallucinations》。ACL 2026 · Long Papers, pp. 47257–47271，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2187/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dormant-experts) · [本地图条目](index.html#dormant-experts) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 47259 图 1 恢复顶部完整分层、层号和专家路由。红叉处将虚线分段，缩小中部双向箭头防止两端重叠。印刷题名冒号后有空格，作者按印刷页记为 Shanhong Yu，保留采集元数据。补充出处与许可。
+
+## Overview of the proposed framework, exemplified by the Game of 24.
+
+Chenyang Shao, Sijian Ren, Fengli Xu, Yong Li，《Diffuse Thinking: Exploring Diffusion Language Models as Efficient Thought Proposers for Reasoning》。ACL 2026 · Long Papers, pp. 26739–26757，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1231/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#proposal-evaluation) · [本地图条目](index.html#proposal-evaluation) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 26742 图 2 恢复任务、各栏标题、候选编号和分支。调整虚线层级避免穿过算式。示例保留被否决的错误运算，包括首项 1 − 0.75 = 0.3。补充出处与许可。
+
+## Continuous trajectory supervision by perform-ing ∆τ consecutive refinement steps during training and applying supervision at each step, aligning the training objective with the inference process.
+
+Linhao Zhong, Linyu Wu, Bozhen Fang, Tianjian Feng, Chenchen Jing, Wen Wang, Jiaheng Zhang, Hao Chen, Chunhua Shen，《Beyond Hard Masks: Progressive Token Evolution for Diffusion Language Models》。ACL 2026 · Long Papers, pp. 6936–6959，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.315/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#trajectory-supervision) · [本地图条目](index.html#trajectory-supervision) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 6939 图 4 的十倍裁区还原标题及图例，排除旁边的图 3。渐变由可编辑色带重建，恢复前向分叉、反向曲线和两组交叉熵下标。图注保留采集断行。补充出处与许可。
+
+## Overall architecture of EVOTOOL.
+
+Shuo Yang, Caren Han, Xueqi Ma, Yan Li, Mohammad Reza Ghasemi Madani, Eduard Hovy，《EVOTOOL: Self-Evolving Tool-Use Policy Optimization in LLM Agents via Blame-Aware Mutation and Diversity-Aware Selection》。ACL 2026 · Long Papers, pp. 43553–43572，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2016/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#evotool-selection) · [本地图条目](index.html#evotool-selection) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 43556 图 2 原裁图重排标题与编号。恢复四种模块的色条、候选与样本的连接、胜出矩阵及回送箭头。用可编辑几何重绘任务图标，将弯折回线改为直角连接。补充出处与许可。
+
+## Overview of the proposed sample-centric RLVR framework.
+
+Xinjie Chen, Minpeng Liao, Guoxin Chen, Chengxi Li, Biao Fu (付彪), Kai Fan, Xinggao Liu，《From Data-Centric to Sample-Centric: Enhancing LLM Reasoning via Progressive Optimization》。ACL 2026 · Long Papers, pp. 2227–2242，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.101/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lppo-training) · [本地图条目](index.html#lppo-training) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 2228 图 1 恢复训练标题、专家前缀与三种权重。用独立图形重建缓存、剪贴板与方向标记，分开原图中的曲线支路。补充出处与许可。
+
+## Overall architecture of the proposed OAR framework integrated into GRPO.
+
+Ziheng Li, Liu Kang, Feng Xiao, Luxi Xing, Qingyi Si, Zhuoran Li, Weikang Gong, Deqing Yang, YangHua Xiao, Hongcheng Guo，《Outcome-Grounded Advantage Reshaping for Fine-Grained Credit Assignment in Mathematical Reasoning》。ACL 2026 · Long Papers, pp. 24681–24693，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1132/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#advantage-reshape) · [本地图条目](index.html#advantage-reshape) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 24683 图 2 补齐 OAR-P 和 OAR-G 两种估计方法、求导标记、阈值图和图例。重构可编辑的概率曲线和掩码示意，示意曲线未用于数值拟合。按印刷页保留 YangHua Xiao。补充出处与许可。
+
+## Framework of MINER.
+
+Shuyang Jiang, Yuhao Wang, Ya Zhang, Yanfeng Wang, Yu Wang，《Miner: Mining Intrinsic Mastery for Data-Efficient RL in Large Reasoning Models》。ACL 2026 · Long Papers, pp. 5223–5246，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.237/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#miner-rewards) · [本地图条目](index.html#miner-rewards) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 5226 图 2 恢复首个回答、奖励公式、词元概率和校准比例。用蓝紫分区替代渐变，保留小柱形、对应标签与选中标志。补充出处与许可。
+
+## DECOPO algorithm overview.
+
+Mengyang Li, Jingwen Wang, Pinlong Zhao，《What Do LLMs Learn First? Asymmetric Learning Dynamics of Input Complexity and Output Ambiguity in Preference Alignment》。ACL 2026 · Long Papers, pp. 17373–17388，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.789/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#decopo-pace) · [本地图条目](index.html#decopo-pace) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 17378 图 2 重新制作隔离稿，修复分箱下标、训练目标与绿色箭头。将被卡片遮住的并行支路改为外绕，用原生几何重建仪表和反馈弧。补充出处与许可。
+
+## The overall framework of TEPOsparse and TEPOdense.
+
+Zeping Li (李泽平), Hongru Wang, Yiwen Zhao, Guanhua Chen, Yixia Li, Keyang Chen, Yixin Cao, Guangnan Ye (叶广楠), Hongfeng Chai (柴洪峰), Zhenfei Yin，《Rethinking the Role of Entropy in Optimizing Tool-Use Behaviors for Large Language Model Agents》。ACL 2026 · Long Papers, pp. 27955–27967，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1288/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tepo-rewards) · [本地图条目](index.html#tepo-rewards) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 27958 图 2 重建三行词元、检查符号、两个分式和底部优势分配。修正轨迹下标和省略号间距，保留参数与标记的原始对应。补充出处与许可。
+

@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 519,
+  "total": 528,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -414,6 +414,23 @@
         "routergnn-edges"
       ],
       "total": 519
+    },
+    {
+      "file": "updates/0017.zip",
+      "bytes": 19143550,
+      "sha256": "4cb5d35587d65fa950422dd70fa12236cc8a0246b0b9d07a957fef8348b0d010",
+      "ids": [
+        "dormant-experts",
+        "proposal-evaluation",
+        "trajectory-supervision",
+        "evotool-selection",
+        "lppo-training",
+        "advantage-reshape",
+        "miner-rewards",
+        "decopo-pace",
+        "tepo-rewards"
+      ],
+      "total": 528
     }
   ]
 }

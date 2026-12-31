@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->519 diagrams · 453 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->528 diagrams · 462 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**519 diagrams from 453 papers.** Select a caption to view the original figure.
+**528 diagrams from 462 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -629,6 +629,15 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [We select the backchannel uh-huh as an ex-ample to show how embeddings are obtained from language models.](figures/backchannel-embeddings/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.241/) | [PPTX](figures/backchannel-embeddings/backchannel-embeddings.pptx) · [draw.io](figures/backchannel-embeddings/backchannel-embeddings.drawio) |
 | [The second stage of the SP3F pipeline is to perform RL (GRPO, Shao et al. (2024)) with feedback from verifiable rewards (Lambert et al., 2025) and a pairwise judge.](figures/sp3f-judges/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.393/) | [PPTX](figures/sp3f-judges/sp3f-judges.pptx) · [draw.io](figures/sp3f-judges/sp3f-judges.drawio) |
 | [Overview of our proposed framework.](figures/routergnn-edges/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.33/) | [PPTX](figures/routergnn-edges/routergnn-edges.pptx) · [draw.io](figures/routergnn-edges/routergnn-edges.drawio) |
+| [Overview of the Offline Causal Analysis pipeline.](figures/dormant-experts/reference.png) | Module interaction | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.2187/) | [PPTX](figures/dormant-experts/dormant-experts.pptx) · [draw.io](figures/dormant-experts/dormant-experts.drawio) |
+| [Overview of the proposed framework, exemplified by the Game of 24.](figures/proposal-evaluation/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1231/) | [PPTX](figures/proposal-evaluation/proposal-evaluation.pptx) · [draw.io](figures/proposal-evaluation/proposal-evaluation.drawio) |
+| [Continuous trajectory supervision by perform-ing ∆τ consecutive refinement steps during training and applying supervision at each step, aligning the training objective with the inference process.](figures/trajectory-supervision/reference.png) | Technical workflow | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.315/) | [PPTX](figures/trajectory-supervision/trajectory-supervision.pptx) · [draw.io](figures/trajectory-supervision/trajectory-supervision.drawio) |
+| [Overall architecture of EVOTOOL.](figures/evotool-selection/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2016/) | [PPTX](figures/evotool-selection/evotool-selection.pptx) · [draw.io](figures/evotool-selection/evotool-selection.drawio) |
+| [Overview of the proposed sample-centric RLVR framework.](figures/lppo-training/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.101/) | [PPTX](figures/lppo-training/lppo-training.pptx) · [draw.io](figures/lppo-training/lppo-training.drawio) |
+| [Overall architecture of the proposed OAR framework integrated into GRPO.](figures/advantage-reshape/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1132/) | [PPTX](figures/advantage-reshape/advantage-reshape.pptx) · [draw.io](figures/advantage-reshape/advantage-reshape.drawio) |
+| [Framework of MINER.](figures/miner-rewards/reference.png) | Module interaction | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.237/) | [PPTX](figures/miner-rewards/miner-rewards.pptx) · [draw.io](figures/miner-rewards/miner-rewards.drawio) |
+| [DECOPO algorithm overview.](figures/decopo-pace/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.789/) | [PPTX](figures/decopo-pace/decopo-pace.pptx) · [draw.io](figures/decopo-pace/decopo-pace.drawio) |
+| [The overall framework of TEPOsparse and TEPOdense.](figures/tepo-rewards/reference.png) | Module interaction | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1288/) | [PPTX](figures/tepo-rewards/tepo-rewards.pptx) · [draw.io](figures/tepo-rewards/tepo-rewards.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
