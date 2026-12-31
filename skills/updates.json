@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 480,
+  "total": 519,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -367,6 +367,53 @@
         "debar-bridge"
       ],
       "total": 480
+    },
+    {
+      "file": "updates/0016.zip",
+      "bytes": 44488386,
+      "sha256": "25377406bfe720b055a308473c6952e8d5ad0205b4d4c66aa791703bce00eb48",
+      "ids": [
+        "hca-adapters",
+        "arf-feedback",
+        "ticket-pruning",
+        "decocal-unmask",
+        "meanaudio-attention",
+        "ram-skimming",
+        "pacore-loop",
+        "ftd-cauchy",
+        "robsa-cache",
+        "moa-peft",
+        "sftmix-training",
+        "asymmetric-embed",
+        "guide-iteration",
+        "m2po-rewards",
+        "mil-views",
+        "hybrid-neighbors",
+        "upfront-cot",
+        "paper-orchestrator",
+        "linuxfl-selection",
+        "bias-fitting",
+        "flair-rules",
+        "amadeus-decoder",
+        "step-grpo",
+        "logo-merging",
+        "sae-identification",
+        "expert-mixing",
+        "stapo-outliers",
+        "drinq-pipeline",
+        "kg-synthetic",
+        "cpt-processing",
+        "chairo-inference",
+        "dpo-explanations",
+        "keystroke-features",
+        "evosparse-cache",
+        "cropi-guidance",
+        "target-checking",
+        "backchannel-embeddings",
+        "sp3f-judges",
+        "routergnn-edges"
+      ],
+      "total": 519
     }
   ]
 }
