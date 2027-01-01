@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 528,
+  "total": 534,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -431,6 +431,20 @@
         "tepo-rewards"
       ],
       "total": 528
+    },
+    {
+      "file": "updates/0018.zip",
+      "bytes": 18812143,
+      "sha256": "d88079b9be609fe4bb8514b22eef636a39e31c34f7a5a71659a8f5290b8a16bd",
+      "ids": [
+        "mixkvq-cache",
+        "moe-ctc",
+        "tlsa-induction",
+        "linksyn-pipeline",
+        "dreams-draft",
+        "heterospec-tree"
+      ],
+      "total": 534
     }
   ]
 }

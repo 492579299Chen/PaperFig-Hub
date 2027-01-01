@@ -63591,5 +63591,772 @@
     "caption_title": "The overall framework of TEPOsparse and TEPOdense.",
     "page_link": "index.html#tepo-rewards",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "mixkvq-cache",
+    "name": "Workflow of MixKVQ.",
+    "title": "MixKVQ: Query-Aware Mixed-Precision KV Cache Quantization for Long-Context Reasoning",
+    "year": 2026,
+    "authors": "Tao Zhang, Ziqian Zeng, Hao Peng, Huiping Zhuang, Cen Chen",
+    "edition": "ACL 2026 · Long Papers, pp. 7189–7204",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.326/",
+    "pdf": "https://aclanthology.org/2026.acl-long.326.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 4",
+    "figure": "4",
+    "type": "技术路线图",
+    "layout": "从解码与全精度缓冲区读到长度判断，再对照下方六列点积与混合位宽。",
+    "function": "MixKVQ 在解码时更新键通道的重要性分数，按分数混合量化并打包缓存。",
+    "transfer": "保留每列的数值、色块顺序和右侧未满时的累加器。",
+    "keywords": [
+      "MixKVQ",
+      "KV Cache",
+      "混合精度",
+      "量化",
+      "显著性分数"
+    ],
+    "changes": "按出版页 7194 图 4 重建隔离稿。修复长度判断下标、平均值分式和六列数值，补全图注末句。大块方向箭头为可移动的矢量形状。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 187,
+      "texts": 82,
+      "drawio_edges": 9,
+      "ppt_attached": 9,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mixkvq-cache/thumb.png",
+      "reference": "figures/mixkvq-cache/reference.png",
+      "ppt": "figures/mixkvq-cache/ppt.png",
+      "drawing": "figures/mixkvq-cache/drawio.png",
+      "pptx": "figures/mixkvq-cache/mixkvq-cache.pptx",
+      "drawio": "figures/mixkvq-cache/mixkvq-cache.drawio"
+    },
+    "palette": {
+      "name": "灰蓝解码、薄荷查询、浅橙 BF16、米黄 UINT4、绿色 UINT2、橙色累加器、金黄缓存",
+      "roles": [
+        {
+          "hex": "#D6DCE5",
+          "role": "解码与缓存读取"
+        },
+        {
+          "hex": "#DAE3F3",
+          "role": "量化与打包"
+        },
+        {
+          "hex": "#FBE5D6",
+          "role": "全精度缓存"
+        },
+        {
+          "hex": "#FFF2CC",
+          "role": "4 位无符号整数"
+        },
+        {
+          "hex": "#E3F2D9",
+          "role": "2 位缓冲区"
+        },
+        {
+          "hex": "#A9D18E",
+          "role": "2 位无符号整数"
+        },
+        {
+          "hex": "#FFC000",
+          "role": "缓存读写"
+        },
+        {
+          "hex": "#F5DCF5",
+          "role": "长度判断"
+        },
+        {
+          "hex": "#D4F4F1",
+          "role": "查询"
+        },
+        {
+          "hex": "#ED7D31",
+          "role": "累加器"
+        },
+        {
+          "hex": "#F5B482",
+          "role": "缩放因子"
+        },
+        {
+          "hex": "#FED961",
+          "role": "通道缩放值"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 24.874
+        },
+        {
+          "hex": "#D6DCE5",
+          "pct": 16.813
+        },
+        {
+          "hex": "#DAE3F3",
+          "pct": 14.566
+        },
+        {
+          "hex": "#FBE5D6",
+          "pct": 9.125
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 6.457
+        },
+        {
+          "hex": "#FFF2CC",
+          "pct": 2.866
+        },
+        {
+          "hex": "#E3F2D9",
+          "pct": 1.768
+        },
+        {
+          "hex": "#A9D18E",
+          "pct": 1.703
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.627
+        },
+        {
+          "hex": "#FFC000",
+          "pct": 1.488
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Workflow of MixKVQ.",
+    "page_link": "index.html#mixkvq-cache",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "moe-ctc",
+    "name": "Overview of the proposed MOE-CTC architecture.",
+    "title": "Mixture-of-Experts with Intermediate CTC Supervision for Accented Speech Recognition",
+    "year": 2026,
+    "authors": "Wonjun Lee, Hyounghun Kim, Gary Geunbae Lee",
+    "edition": "ACL 2026 · Long Papers, pp. 26015–26027",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1194/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1194.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 1",
+    "figure": "1",
+    "type": "模型结构图",
+    "layout": "沿底部语音信号向上读，实线给出前向路径，右侧虚线给出训练损失。",
+    "function": "MOE-CTC 在编码器块之间插入四专家示例，用局部 CTC 监督和口音偏置训练路由。",
+    "transfer": "四列对齐两层前馈网络、CTC 头与预测框，训练支路使用虚线。",
+    "keywords": [
+      "MOE-CTC",
+      "语音识别",
+      "口音偏置",
+      "专家路由",
+      "CTC"
+    ],
+    "changes": "按出版页 26018 图 1 重做隔离稿。恢复四列专家、残差旁路、带上下标的求和式及口音损失。渐变简化为实色，训练辅助曲线改为直线，空心箭头统一为实心。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 225,
+      "texts": 71,
+      "drawio_edges": 49,
+      "ppt_attached": 49,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/moe-ctc/thumb.png",
+      "reference": "figures/moe-ctc/reference.png",
+      "ppt": "figures/moe-ctc/ppt.png",
+      "drawing": "figures/moe-ctc/drawio.png",
+      "pptx": "figures/moe-ctc/moe-ctc.pptx",
+      "drawio": "figures/moe-ctc/moe-ctc.drawio"
+    },
+    "palette": {
+      "name": "浅蓝语音与 CTC 头、淡紫专家模块、粉色前馈层、蓝色预测、浅橙训练损失",
+      "roles": [
+        {
+          "hex": "#CFE2F3",
+          "role": "语音信号和 CTC 头"
+        },
+        {
+          "hex": "#D9D2E9",
+          "role": "专家模块"
+        },
+        {
+          "hex": "#9FC5E8",
+          "role": "CTC logit 与分支损失"
+        },
+        {
+          "hex": "#FCE5CD",
+          "role": "训练损失"
+        },
+        {
+          "hex": "#C9DAF8",
+          "role": "投影层"
+        },
+        {
+          "hex": "#EAD1DC",
+          "role": "前馈网络"
+        },
+        {
+          "hex": "#6D9EEB",
+          "role": "中间预测"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 64.935
+        },
+        {
+          "hex": "#CFE2F3",
+          "pct": 5.887
+        },
+        {
+          "hex": "#D9D2E9",
+          "pct": 5.122
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 2.307
+        },
+        {
+          "hex": "#9FC5E8",
+          "pct": 2.144
+        },
+        {
+          "hex": "#FCE5CD",
+          "pct": 1.782
+        },
+        {
+          "hex": "#C9DAF8",
+          "pct": 1.619
+        },
+        {
+          "hex": "#EAD1DC",
+          "pct": 1.263
+        },
+        {
+          "hex": "#6D9EEB",
+          "pct": 0.942
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.888
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the proposed MOE-CTC architecture.",
+    "page_link": "index.html#moe-ctc",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "tlsa-induction",
+    "name": "Overall architecture of TLSA.",
+    "title": "TLSA: LLM-Guided Text-Label Space Alignment with Contrastive Learning for Generalized Category Discovery",
+    "year": 2026,
+    "authors": "Wenxi Xu, Chuan Qin, Xi Chen, Chuyu Fang, Yuanchun Zhou, Hengshu Zhu",
+    "edition": "ACL 2026 · Long Papers, pp. 19030–19046",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.869/",
+    "pdf": "https://aclanthology.org/2026.acl-long.869.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 1",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "从共享 BERT 看起，经匈牙利算法定位新簇，比较两条提示与最终筛选。",
+    "function": "TLSA 先对齐文本和标签，再用原型样本生成与细化新类标签，分置信度抽样后执行半监督训练。",
+    "transfer": "把未选样本的虚线和拉近、推开箭头分开编码，图例与样本点保持对应。",
+    "keywords": [
+      "TLSA",
+      "广义类别发现",
+      "标签归纳",
+      "伪标签",
+      "半监督学习"
+    ],
+    "changes": "按出版页 19032 图 1 恢复双编码器、三组提示与聚类样本。重建散点、虚线和推拉方向。机器人图标和文字粗细做了简化。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 364,
+      "texts": 69,
+      "drawio_edges": 31,
+      "ppt_attached": 31,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/tlsa-induction/thumb.png",
+      "reference": "figures/tlsa-induction/reference.png",
+      "ppt": "figures/tlsa-induction/ppt.png",
+      "drawing": "figures/tlsa-induction/drawio.png",
+      "pptx": "figures/tlsa-induction/tlsa-induction.pptx",
+      "drawio": "figures/tlsa-induction/tlsa-induction.drawio"
+    },
+    "palette": {
+      "name": "浅灰蓝阶段、浅橙未知簇、薄荷已知簇、粉红标签、浅蓝文本",
+      "roles": [
+        {
+          "hex": "#E9EFF5",
+          "role": "训练阶段背景"
+        },
+        {
+          "hex": "#FFE6CC",
+          "role": "共享编码与未知簇"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "已知簇"
+        },
+        {
+          "hex": "#F7CDCC",
+          "role": "标签"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "文本"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#E9EFF5",
+          "pct": 37.445
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 31.286
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 7.214
+        },
+        {
+          "hex": "#FFE6CC",
+          "pct": 7.129
+        },
+        {
+          "hex": "#F1F1F1",
+          "pct": 4.553
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.949
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 0.85
+        },
+        {
+          "hex": "#666666",
+          "pct": 0.236
+        },
+        {
+          "hex": "#F7CDCC",
+          "pct": 0.23
+        },
+        {
+          "hex": "#333333",
+          "pct": 0.191
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall architecture of TLSA.",
+    "page_link": "index.html#tlsa-induction",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "linksyn-pipeline",
+    "name": "An overview of the LinkSyn pipeline.",
+    "title": "LinkQA: Synthesizing Diverse QA from Multiple Seeds Strongly Linked by Knowledge Points",
+    "year": 2026,
+    "authors": "Xuemiao Zhang, Can Ren, Chengying Tu, Rongxiang Weng, Hongfei Yan, Jingang Wang, Xunliang Cai",
+    "edition": "ACL 2026 · Long Papers, pp. 22620–22651",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1036/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1036.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "从左上构图顺时针读到左下 LinkQA。曲线与阴影解释路径选择，不展示实验结果。",
+    "function": "LinkSyn 从种子问答建立知识点共现图，按覆盖度和流行度采样路径，再控制难度、学科和问答合成。",
+    "transfer": "分区颜色对应四步，池用圆柱表示。上行向右、下行向左，路径按阶段编号衔接。",
+    "keywords": [
+      "LinkSyn",
+      "LinkQA",
+      "知识点图",
+      "路径采样",
+      "问答合成"
+    ],
+    "changes": "按出版页 22622 图 2 展开互相遮挡的两张标注卡，恢复图内第四步。保留第二条种子与实例的不同学科和难度原文。背景斜纹简化为浅色分区，采样区域保留红色斜线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 230,
+      "texts": 80,
+      "drawio_edges": 26,
+      "ppt_attached": 26,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/linksyn-pipeline/thumb.png",
+      "reference": "figures/linksyn-pipeline/reference.png",
+      "ppt": "figures/linksyn-pipeline/ppt.png",
+      "drawing": "figures/linksyn-pipeline/drawio.png",
+      "pptx": "figures/linksyn-pipeline/linksyn-pipeline.pptx",
+      "drawio": "figures/linksyn-pipeline/linksyn-pipeline.drawio"
+    },
+    "palette": {
+      "name": "薄荷构图、浅蓝路径、粉红实例、浅黄合成、暗红采样区域",
+      "roles": [
+        {
+          "hex": "#D1FFE8",
+          "role": "知识点图构建"
+        },
+        {
+          "hex": "#D0E6FF",
+          "role": "路径采样"
+        },
+        {
+          "hex": "#FFF1CC",
+          "role": "数据扩散"
+        },
+        {
+          "hex": "#D5B556",
+          "role": "合成方向"
+        },
+        {
+          "hex": "#F6C6C4",
+          "role": "实例采样"
+        },
+        {
+          "hex": "#B8534F",
+          "role": "属性采样路径"
+        },
+        {
+          "hex": "#990000",
+          "role": "路径采样区"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 40.863
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.657
+        },
+        {
+          "hex": "#FEFFFE",
+          "pct": 2.122
+        },
+        {
+          "hex": "#FDFFFE",
+          "pct": 1.744
+        },
+        {
+          "hex": "#FEFEFF",
+          "pct": 1.124
+        },
+        {
+          "hex": "#FFFEFE",
+          "pct": 0.705
+        },
+        {
+          "hex": "#FCFFFD",
+          "pct": 0.69
+        },
+        {
+          "hex": "#FAFFFC",
+          "pct": 0.677
+        },
+        {
+          "hex": "#F7FFFB",
+          "pct": 0.639
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 0.626
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "An overview of the LinkSyn pipeline.",
+    "page_link": "index.html#linksyn-pipeline",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "dreams-draft",
+    "name": "DREAM-S framework overview.",
+    "title": "DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation",
+    "year": 2026,
+    "authors": "Zining Liu, Yunhai Hu, Tianhua Xia, Bo Bao, Eric Sather, Vithursan Thangarasa, Sai Qian Zhang",
+    "edition": "ACL 2026 · Long Papers, pp. 47031–47045",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.2177/",
+    "pdf": "https://aclanthology.org/2026.acl-long.2177.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "依次查看两阶段训练、蒸馏和注入、架构搜索及推理。比较最右侧两个模型预测的相邻词元。",
+    "function": "DREAM-S 先训练超网并抽样子网，以三种损失指导草稿模型，再搜索注意力头、词元和目标特征注入配置用于推测解码。",
+    "transfer": "以灰紫底区分训练与搜索，以红绿边框区分目标模型和草稿模型，保持各层的上下标结构。",
+    "keywords": [
+      "DREAM-S",
+      "多模态生成",
+      "推测解码",
+      "架构搜索",
+      "知识蒸馏"
+    ],
+    "changes": "按出版页 47034 图 2 重排四个子图，补齐采集截断的图注和三项损失。加宽推理区以容纳预测下标，曲线改为短直线，循环图标简化为矢量箭头。图注中损失名称保留平排。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 689,
+      "texts": 257,
+      "drawio_edges": 135,
+      "ppt_attached": 135,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/dreams-draft/thumb.png",
+      "reference": "figures/dreams-draft/reference.png",
+      "ppt": "figures/dreams-draft/ppt.png",
+      "drawing": "figures/dreams-draft/drawio.png",
+      "pptx": "figures/dreams-draft/dreams-draft.pptx",
+      "drawio": "figures/dreams-draft/dreams-draft.drawio"
+    },
+    "palette": {
+      "name": "灰色训练与搜索、淡紫模型区、紫色输出头、蓝色词元、红色目标、绿色草稿模型",
+      "roles": [
+        {
+          "hex": "#E0DCEB",
+          "role": "训练与推理"
+        },
+        {
+          "hex": "#D9D9D9",
+          "role": "渐进训练与架构搜索"
+        },
+        {
+          "hex": "#B4A7D6",
+          "role": "输出头与 KL 损失"
+        },
+        {
+          "hex": "#CCCCCC",
+          "role": "隐藏状态"
+        },
+        {
+          "hex": "#6AA84F",
+          "role": "活跃子网"
+        },
+        {
+          "hex": "#38761D",
+          "role": "草稿模型"
+        },
+        {
+          "hex": "#990000",
+          "role": "目标模型"
+        },
+        {
+          "hex": "#6FA8DC",
+          "role": "草稿词元"
+        },
+        {
+          "hex": "#B6D7A8",
+          "role": "候选架构"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#E0DCEB",
+          "pct": 28.337
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 24.296
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 20.951
+        },
+        {
+          "hex": "#B4A7D6",
+          "pct": 3.392
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.635
+        },
+        {
+          "hex": "#CCCCCC",
+          "pct": 2.165
+        },
+        {
+          "hex": "#6AA84F",
+          "pct": 1.192
+        },
+        {
+          "hex": "#38761D",
+          "pct": 0.992
+        },
+        {
+          "hex": "#990000",
+          "pct": 0.981
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 0.796
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "DREAM-S framework overview.",
+    "page_link": "index.html#dreams-draft",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "heterospec-tree",
+    "name": "Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.",
+    "title": "HeteroSpec: Leveraging Contextual Heterogeneity for Efficient Speculative Decoding",
+    "year": 2026,
+    "authors": "Siran Liu, Yang Ye, Qianchao Zhu, Zane Cao, Yongchao He",
+    "edition": "ACL 2026 · Long Papers, pp. 12930–12947",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.589/",
+    "pdf": "https://aclanthology.org/2026.acl-long.589.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "先沿粉色路径读出草稿序列，再对照概率排序、熵分桶和路径扩展。",
+    "function": "HeteroSpec 用草稿树示例说明如何根据上下文差异分配分支、裁剪候选并动态扩展路径。",
+    "transfer": "同一高亮色追踪被选路径，用分区比较两套解码方法。",
+    "keywords": [
+      "HeteroSpec",
+      "推测解码",
+      "草稿树",
+      "熵分桶"
+    ],
+    "changes": "按出版页 12934 图 2 重建概率树和对照流程，核正图注中的圈号与空格。两端用斜体 P 和 B 表示原花体字母，避免缺字，保留星号与下标。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 350,
+      "texts": 157,
+      "drawio_edges": 32,
+      "ppt_attached": 32,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/heterospec-tree/thumb.png",
+      "reference": "figures/heterospec-tree/reference.png",
+      "ppt": "figures/heterospec-tree/ppt.png",
+      "drawing": "figures/heterospec-tree/drawio.png",
+      "pptx": "figures/heterospec-tree/heterospec-tree.pptx",
+      "drawio": "figures/heterospec-tree/heterospec-tree.drawio"
+    },
+    "palette": {
+      "name": "粉色选中路径、蓝色排序、绿色熵分桶与保留节点、淡黄候选、浅红置信度",
+      "roles": [
+        {
+          "hex": "#FFF1CC",
+          "role": "候选路径"
+        },
+        {
+          "hex": "#F9F6EC",
+          "role": "执行阶段"
+        },
+        {
+          "hex": "#F5F5F5",
+          "role": "草稿模型"
+        },
+        {
+          "hex": "#D9E7FB",
+          "role": "排序后概率"
+        },
+        {
+          "hex": "#D5E7D4",
+          "role": "保留节点"
+        },
+        {
+          "hex": "#60A817",
+          "role": "熵分桶"
+        },
+        {
+          "hex": "#FAD9D5",
+          "role": "置信度"
+        },
+        {
+          "hex": "#647586",
+          "role": "章节编号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 57.107
+        },
+        {
+          "hex": "#FFF1CC",
+          "pct": 13.868
+        },
+        {
+          "hex": "#F9F6EC",
+          "pct": 7.043
+        },
+        {
+          "hex": "#F5F5F5",
+          "pct": 3.747
+        },
+        {
+          "hex": "#D9E7FB",
+          "pct": 1.338
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.299
+        },
+        {
+          "hex": "#D5E7D4",
+          "pct": 1.229
+        },
+        {
+          "hex": "#60A817",
+          "pct": 0.657
+        },
+        {
+          "hex": "#333333",
+          "pct": 0.522
+        },
+        {
+          "hex": "#FAD9D5",
+          "pct": 0.508
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.",
+    "page_link": "index.html#heterospec-tree",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ]

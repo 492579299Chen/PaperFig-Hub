@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->528 diagrams · 462 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->534 diagrams · 468 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**528 diagrams from 462 papers.** Select a caption to view the original figure.
+**534 diagrams from 468 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -638,6 +638,12 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Framework of MINER.](figures/miner-rewards/reference.png) | Module interaction | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.237/) | [PPTX](figures/miner-rewards/miner-rewards.pptx) · [draw.io](figures/miner-rewards/miner-rewards.drawio) |
 | [DECOPO algorithm overview.](figures/decopo-pace/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.789/) | [PPTX](figures/decopo-pace/decopo-pace.pptx) · [draw.io](figures/decopo-pace/decopo-pace.drawio) |
 | [The overall framework of TEPOsparse and TEPOdense.](figures/tepo-rewards/reference.png) | Module interaction | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1288/) | [PPTX](figures/tepo-rewards/tepo-rewards.pptx) · [draw.io](figures/tepo-rewards/tepo-rewards.drawio) |
+| [Workflow of MixKVQ.](figures/mixkvq-cache/reference.png) | Technical workflow | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.326/) | [PPTX](figures/mixkvq-cache/mixkvq-cache.pptx) · [draw.io](figures/mixkvq-cache/mixkvq-cache.drawio) |
+| [Overview of the proposed MOE-CTC architecture.](figures/moe-ctc/reference.png) | Model architecture | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1194/) | [PPTX](figures/moe-ctc/moe-ctc.pptx) · [draw.io](figures/moe-ctc/moe-ctc.drawio) |
+| [Overall architecture of TLSA.](figures/tlsa-induction/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.869/) | [PPTX](figures/tlsa-induction/tlsa-induction.pptx) · [draw.io](figures/tlsa-induction/tlsa-induction.drawio) |
+| [An overview of the LinkSyn pipeline.](figures/linksyn-pipeline/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1036/) | [PPTX](figures/linksyn-pipeline/linksyn-pipeline.pptx) · [draw.io](figures/linksyn-pipeline/linksyn-pipeline.drawio) |
+| [DREAM-S framework overview.](figures/dreams-draft/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2177/) | [PPTX](figures/dreams-draft/dreams-draft.pptx) · [draw.io](figures/dreams-draft/dreams-draft.drawio) |
+| [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

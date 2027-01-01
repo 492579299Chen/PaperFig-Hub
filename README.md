@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->528 张机制图 · 462 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->534 张机制图 · 468 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **462 篇论文中的 528 张机制图**。点击图注标题可核对论文原图。
+已收录 **468 篇论文中的 534 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -639,6 +639,12 @@
 | [Framework of MINER.](figures/miner-rewards/reference.png) | 模块交互图，MINER 从全对样本中提取序列不确定性作为内在奖励，将学习信号分给关键词元，再和其他样本组的优势对齐。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.237/) | [PPTX](figures/miner-rewards/miner-rewards.pptx) · [draw.io](figures/miner-rewards/miner-rewards.drawio) |
 | [DECOPO algorithm overview.](figures/decopo-pace/reference.png) | 技术路线图，DECOPO 按输入复杂度和输出歧义对偏好样本分箱，根据两个维度的掌握度分别调节训练进度。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.789/) | [PPTX](figures/decopo-pace/decopo-pace.pptx) · [draw.io](figures/decopo-pace/decopo-pace.drawio) |
 | [The overall framework of TEPOsparse and TEPOdense.](figures/tepo-rewards/reference.png) | 模块交互图，TEPO 对照按整条轨迹赋值的稀疏奖励与逐次工具调用赋值的稠密奖励。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1288/) | [PPTX](figures/tepo-rewards/tepo-rewards.pptx) · [draw.io](figures/tepo-rewards/tepo-rewards.drawio) |
+| [Workflow of MixKVQ.](figures/mixkvq-cache/reference.png) | 技术路线图，MixKVQ 在解码时更新键通道的重要性分数，按分数混合量化并打包缓存。 | [ACL 2026 · Fig. 4](https://aclanthology.org/2026.acl-long.326/) | [PPTX](figures/mixkvq-cache/mixkvq-cache.pptx) · [draw.io](figures/mixkvq-cache/mixkvq-cache.drawio) |
+| [Overview of the proposed MOE-CTC architecture.](figures/moe-ctc/reference.png) | 模型结构图，MOE-CTC 在编码器块之间插入四专家示例，用局部 CTC 监督和口音偏置训练路由。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.1194/) | [PPTX](figures/moe-ctc/moe-ctc.pptx) · [draw.io](figures/moe-ctc/moe-ctc.drawio) |
+| [Overall architecture of TLSA.](figures/tlsa-induction/reference.png) | 技术路线图，TLSA 先对齐文本和标签，再用原型样本生成与细化新类标签，分置信度抽样后执行半监督训练。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.869/) | [PPTX](figures/tlsa-induction/tlsa-induction.pptx) · [draw.io](figures/tlsa-induction/tlsa-induction.drawio) |
+| [An overview of the LinkSyn pipeline.](figures/linksyn-pipeline/reference.png) | 技术路线图，LinkSyn 从种子问答建立知识点共现图，按覆盖度和流行度采样路径，再控制难度、学科和问答合成。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1036/) | [PPTX](figures/linksyn-pipeline/linksyn-pipeline.pptx) · [draw.io](figures/linksyn-pipeline/linksyn-pipeline.drawio) |
+| [DREAM-S framework overview.](figures/dreams-draft/reference.png) | 模型结构图，DREAM-S 先训练超网并抽样子网，以三种损失指导草稿模型，再搜索注意力头、词元和目标特征注入配置用于推测解码。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2177/) | [PPTX](figures/dreams-draft/dreams-draft.pptx) · [draw.io](figures/dreams-draft/dreams-draft.drawio) |
+| [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | 技术路线图，HeteroSpec 用草稿树示例说明如何根据上下文差异分配分支、裁剪候选并动态扩展路径。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

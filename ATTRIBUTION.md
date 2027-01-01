@@ -5306,3 +5306,63 @@ Zeping Li (李泽平), Hongru Wang, Yiwen Zhao, Guanhua Chen, Yixia Li, Keyang C
 
 **重绘改动**　按出版页 27958 图 2 重建三行词元、检查符号、两个分式和底部优势分配。修正轨迹下标和省略号间距，保留参数与标记的原始对应。补充出处与许可。
 
+## Workflow of MixKVQ.
+
+Tao Zhang, Ziqian Zeng, Hao Peng, Huiping Zhuang, Cen Chen，《MixKVQ: Query-Aware Mixed-Precision KV Cache Quantization for Long-Context Reasoning》。ACL 2026 · Long Papers, pp. 7189–7204，Fig. 4。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.326/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mixkvq-cache) · [本地图条目](index.html#mixkvq-cache) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 7194 图 4 重建隔离稿。修复长度判断下标、平均值分式和六列数值，补全图注末句。大块方向箭头为可移动的矢量形状。补充出处与许可。
+
+## Overview of the proposed MOE-CTC architecture.
+
+Wonjun Lee, Hyounghun Kim, Gary Geunbae Lee，《Mixture-of-Experts with Intermediate CTC Supervision for Accented Speech Recognition》。ACL 2026 · Long Papers, pp. 26015–26027，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1194/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#moe-ctc) · [本地图条目](index.html#moe-ctc) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 26018 图 1 重做隔离稿。恢复四列专家、残差旁路、带上下标的求和式及口音损失。渐变简化为实色，训练辅助曲线改为直线，空心箭头统一为实心。补充出处与许可。
+
+## Overall architecture of TLSA.
+
+Wenxi Xu, Chuan Qin, Xi Chen, Chuyu Fang, Yuanchun Zhou, Hengshu Zhu，《TLSA: LLM-Guided Text-Label Space Alignment with Contrastive Learning for Generalized Category Discovery》。ACL 2026 · Long Papers, pp. 19030–19046，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.869/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tlsa-induction) · [本地图条目](index.html#tlsa-induction) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 19032 图 1 恢复双编码器、三组提示与聚类样本。重建散点、虚线和推拉方向。机器人图标和文字粗细做了简化。补充出处与许可。
+
+## An overview of the LinkSyn pipeline.
+
+Xuemiao Zhang, Can Ren, Chengying Tu, Rongxiang Weng, Hongfei Yan, Jingang Wang, Xunliang Cai，《LinkQA: Synthesizing Diverse QA from Multiple Seeds Strongly Linked by Knowledge Points》。ACL 2026 · Long Papers, pp. 22620–22651，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1036/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#linksyn-pipeline) · [本地图条目](index.html#linksyn-pipeline) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 22622 图 2 展开互相遮挡的两张标注卡，恢复图内第四步。保留第二条种子与实例的不同学科和难度原文。背景斜纹简化为浅色分区，采样区域保留红色斜线。补充出处与许可。
+
+## DREAM-S framework overview.
+
+Zining Liu, Yunhai Hu, Tianhua Xia, Bo Bao, Eric Sather, Vithursan Thangarasa, Sai Qian Zhang，《DREAM-S: Speculative Decoding with Searchable Drafting and Target-Aware Refinement for Multimodal Generation》。ACL 2026 · Long Papers, pp. 47031–47045，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.2177/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#dreams-draft) · [本地图条目](index.html#dreams-draft) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 47034 图 2 重排四个子图，补齐采集截断的图注和三项损失。加宽推理区以容纳预测下标，曲线改为短直线，循环图标简化为矢量箭头。图注中损失名称保留平排。补充出处与许可。
+
+## Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.
+
+Siran Liu, Yang Ye, Qianchao Zhu, Zane Cao, Yongchao He，《HeteroSpec: Leveraging Contextual Heterogeneity for Efficient Speculative Decoding》。ACL 2026 · Long Papers, pp. 12930–12947，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.589/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#heterospec-tree) · [本地图条目](index.html#heterospec-tree) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 12934 图 2 重建概率树和对照流程，核正图注中的圈号与空格。两端用斜体 P 和 B 表示原花体字母，避免缺字，保留星号与下标。补充出处与许可。
+
