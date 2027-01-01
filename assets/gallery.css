@@ -578,4 +578,46 @@ dialog::backdrop { background:#0e251fb3; }
   #film-title span { margin-left:0; }
   .lookup .search { font-size:14px; }
 }
+/* Results pagination */
+.page-tools,.page-switch,.page-numbers { display:flex; align-items:center; gap:8px; }
+.page-tools,.page-numbers { color:var(--muted); font-size:15px; font-variant-numeric:tabular-nums; }
+.page-tools { margin-bottom:16px; gap:14px; }
+.page-range { margin-right:auto; white-space:nowrap; }
+.page-range strong { font-size:16px; color:var(--forest); }
+.page-numbers { margin-top:28px; justify-content:center; }
+.page-numbers span { width:22px; text-align:center; }
+.page-tools select,.page-tools button,.page-numbers button {
+  border:1px solid var(--line); border-radius:8px; height:36px; padding:0 9px;
+  color:var(--forest); background-color:#fff; font-weight:600;
+}
+.page-tools button,.page-numbers button { display:inline-grid; place-items:center; min-width:36px; }
+.page-switch { gap:0; }
+.page-switch select { border-radius:0; border-inline:0; text-align:center; }
+.page-switch :focus-visible { position:relative; z-index:1; outline-offset:-3px; }
+.page-switch button:first-child { border-radius:8px 0 0 8px; }
+.page-switch button:last-child { border-radius:0 8px 8px 0; }
+.page-tools select:hover,.page-tools button:enabled:hover,.page-numbers button:enabled:hover {
+  background-color:var(--tint); color:var(--accent);
+}
+.page-numbers button[aria-current=page],.page-numbers button[aria-current=page]:hover {
+  background:var(--forest); color:#fff; border-color:var(--forest); cursor:default;
+}
+.page-tools button:disabled,.page-numbers button:disabled { color:#a5b7b0; background:transparent; cursor:default; }
+@media(max-width:520px) {
+  .page-tools,.page-numbers { font-size:14px; gap:5px; }
+  .page-tools { margin-bottom:12px; }
+  .page-range strong { font-size:15px; }
+  .page-tools select,.page-tools button,.page-numbers button { padding:0 4px; }
+  .page-tools button,.page-numbers button { min-width:32px; }
+  .page-numbers span { width:14px; }
+}
+@media(max-width:370px) {
+  .page-tools { flex-wrap:wrap; }
+  .page-range { line-height:1.2; }
+  .page-range strong { display:block; }
+  .page-range span { display:none; }
+  .page-tools select { padding:0 1px; }
+  .page-numbers { gap:3px; }
+  .page-numbers button { min-width:28px; }
+}
 @media(prefers-reduced-motion:reduce) { * { transition:none!important; } }

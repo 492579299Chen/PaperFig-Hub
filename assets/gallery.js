@@ -77,6 +77,7 @@ const hubs = {
   components: {items: resources.filter(r=>r.kind==='component'),label: '可独立取用的绘图组件',hint: '搜素材、论文、作者或 HEX 色值'}
 };
 const prefs = Object.fromEntries(Object.keys(hubs).map(k=>[k,{q:'',group:'',near:null}]));
+const paging = Object.fromEntries(Object.keys(hubs).map(key=>[key,{page:1,size:24}]));
 let section = 'library';
 const resourceQuery = get('resource-query');
 const dataKey = () => get('color-set').value;
@@ -199,7 +200,114 @@ function savePalette(f) {
   setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 }
 
-function renderResources() {
+// Keep the filtered order intact. Only the visible slice needs card markup and previews.
+function createPager(id) {
+  const grid = get(id);
+  const tools = document.createElement('div');
+  const nav = document.createElement('nav');
+  tools.className = 'page-tools';
+  nav.className = 'page-numbers';
+  nav.setAttribute('aria-label', '结果分页');
+  tools.hidden = nav.hidden = true;
+  grid.before(tools);
+  grid.after(nav);
+  const arrow = (step, label) => `<button type="button" data-step="${step}" aria-label="${label}" aria-controls="${id}">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="${step<0?'M10 3L5 8l5 5':'M6 3l5 5-5 5'}"/></svg></button>`;
+  tools.innerHTML = `<span class="page-range" aria-live="polite" aria-atomic="true"></span>
+    <select class="page-size" aria-label="每页数量" aria-controls="${id}">
+      ${[12,24,48].map(n=>`<option value="${n}">每页 ${n}</option>`).join('')}
+    </select>
+    <div class="page-switch">
+      ${arrow(-1,'上一页')}
+      <select class="page-jump" aria-label="跳转到页码" aria-controls="${id}"></select>
+      ${arrow(1,'下一页')}
+    </div>`;
+  const size = tools.querySelector('.page-size');
+  const jump = tools.querySelector('.page-jump');
+  const range = tools.querySelector('.page-range');
+  let state, rows, cardTemplate, emptyText, unit;
+
+  function drawPage() {
+    const total = rows.length;
+    const last = Math.max(1, Math.ceil(total / state.size));
+    const page = state.page = Math.max(1, Math.min(state.page, last));
+    const start = (page - 1) * state.size;
+    const visible = rows.slice(start, start + state.size);
+    grid.innerHTML = visible.map(cardTemplate).join('') || `<p class="empty">${emptyText}</p>`;
+    tools.hidden = total <= 12;
+    nav.hidden = last === 1;
+    if (tools.hidden) return;
+    range.innerHTML = `<strong>${start + 1}–${start + visible.length}</strong><span> / </span>${total} ${unit}`;
+    size.value = state.size;
+    jump.parentElement.hidden = nav.hidden;
+    if (nav.hidden) return;
+    if (jump.length !== last) {
+      jump.innerHTML = Array.from({length:last}, (_,i)=>
+        `<option value="${i+1}">${i+1} / ${last}</option>`).join('');
+    }
+    jump.value = page;
+    // Keep both endpoints and at most seven positions, including the ellipses.
+    const pages = last <= 7 ? Array.from({length:last}, (_,i)=>i+1)
+      : page <= 4 ? [1,2,3,4,5,null,last]
+      : page >= last-3 ? [1,null,last-4,last-3,last-2,last-1,last]
+      : [1,null,page-1,page,page+1,null,last];
+    const numbers = pages.map(n=>n === null ? '<span aria-hidden="true">…</span>' :
+      `<button type="button" data-page="${n}" aria-label="第 ${n} 页" aria-controls="${id}"${n===page?' aria-current="page"':''}>${n}</button>`
+    ).join('');
+    nav.innerHTML = arrow(-1,'上一页') + numbers + arrow(1,'下一页');
+    for (const bar of [tools,nav]) {
+      bar.querySelector('[data-step="-1"]').disabled = page === 1;
+      bar.querySelector('[data-step="1"]').disabled = page === last;
+    }
+  }
+
+  function move(page, focus) {
+    state.page = page;
+    drawPage();
+    (focus.disabled ? jump : focus).focus({preventScroll:true});
+    // The dock is sticky, so use the actual panel position when returning from the footer.
+    window.scrollBy({top:grid.parentElement.getBoundingClientRect().top - get('library').offsetHeight, behavior:'instant'});
+  }
+  for (const bar of [tools,nav]) {
+    bar.addEventListener('click', event=>{
+      const button = event.target.closest('button');
+      if (!button) return;
+      const target = Number(button.dataset.page) || state.page + Number(button.dataset.step);
+      if (target !== state.page) move(target, bar === nav ? jump : button);
+    });
+  }
+  jump.addEventListener('change', ()=>move(Number(jump.value), jump));
+  size.addEventListener('change', ()=>{
+    const start = (state.page - 1) * state.size;
+    state.size = Number(size.value);
+    move(Math.floor(start / state.size) + 1, size);
+  });
+  function render(key, results, template, empty, resetPage=true) {
+    state = paging[key];
+    if (resetPage) state.page = 1;
+    unit = key === 'library' ? '张' : key === 'components' ? '件' : '套';
+    rows = results;
+    cardTemplate = template;
+    emptyText = empty;
+    drawPage();
+  }
+  // Direct links can point beyond page one, including in the offline gallery.
+  function reveal(item) {
+    const index = rows.indexOf(item);
+    if (index < 0) return;
+    const page = Math.floor(index / state.size) + 1;
+    if (page !== state.page) {
+      state.page = page;
+      drawPage();
+    }
+  }
+  return {render, reveal};
+}
+const figurePager = createPager('grid');
+const resourcePager = createPager('resource-grid');
+
+function renderResources(resetPage=true) {
   if (section==='library') return;
   const {items}=hubs[section];
   const pref=prefs[section];
@@ -221,9 +329,8 @@ function renderResources() {
     const score=f=>Math.min(...f.palette[dataKey()].map(c=>rgb(c.hex).reduce((s,n,i)=>s+(n-dest[i])**2,0)));
     matches.sort((a,b)=>score(a)-score(b));
   }
-  get('resource-count').textContent='显示 '+matches.length+' / '+items.length+(section==='components'?' 件':' 套');
-  get('resource-grid').innerHTML=matches.map(palettes ? paletteCard : assetCard).join('') ||
-    '<p class="empty">没有匹配的资源。请调整关键词或清除筛选。</p>';
+  get('resource-count').textContent=(matches.length===items.length ? '共 '+items.length : '匹配 '+matches.length+' / '+items.length)+(section==='components'?' 件':' 套');
+  resourcePager.render(section, matches, palettes ? paletteCard : assetCard, '没有匹配的资源。请调整关键词或清除筛选。', resetPage);
   get('resource-reset').hidden=!(pref.q || pref.group || pref.near);
   get('color-controls').classList.toggle('sorted',!!pref.near);
   for (const b of get('resource-groups').children) b.setAttribute('aria-pressed', String(pref.group===b.dataset.group));
@@ -251,7 +358,7 @@ function switchHub(key, scroll=false) {
     if (key==='components' && current.items.some(i=>i.origin)) groups.unshift('通用素材');
     get('resource-groups').innerHTML=['',...groups].map(g=>
       `<button data-group="${escape(g)}">${escape(g || (palettes?'全部色系':'全部类别'))}</button>`).join('');
-    renderResources();
+    renderResources(false);
   }
   get('toggle-filter').hidden=!library; get('jump-search').hidden=!library;
   if (scroll) get('library').scrollIntoView({block:'start'});
@@ -264,7 +371,7 @@ get('near-color').addEventListener('input',e=>{
   prefs.palettes.near=e.target.value;
   renderResources();
 });
-get('color-set').addEventListener('change',renderResources);
+get('color-set').addEventListener('change',()=>renderResources());
 
 let activeType = '';
 let opened = '';
@@ -433,7 +540,7 @@ function render() {
     button.disabled = !!type && !count && type !== activeType;
   }
   syncFilters(found.length, venue, year, palette);
-  get('grid').innerHTML = found.map(card).join('') || '<p class="empty">没有匹配的机制图。可缩短关键词或清除筛选。</p>';
+  figurePager.render('library', found, card, '没有匹配的机制图。可缩短关键词或清除筛选。');
   get('reset').hidden = !(query.value || activeType || filters.some(filter => filter.value));
 }
 
@@ -558,10 +665,13 @@ function readFragment() {
   const id = location.hash.slice(1);
   if (byId.has(id)) {
     if (history.state?.hub) switchHub(history.state.hub);
+    if (section === 'library') figurePager.reveal(byId.get(id));
+    if (section === 'palettes') resourcePager.reveal(byId.get(id));
     openFigure(id, history.state?.figure === id ? history.state.view : 'reference');
   } else if (assetsById.has(id)) {
     const tab = assetsById.get(id).kind === 'template' ? 'templates' : 'components';
     if (section !== tab) switchHub(tab);
+    resourcePager.reveal(assetsById.get(id));
     openAsset(id);
   } else {
     const closing = modal.open;
