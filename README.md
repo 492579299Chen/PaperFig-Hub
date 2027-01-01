@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->545 张机制图 · 475 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->559 张机制图 · 483 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **475 篇论文中的 545 张机制图**。点击图注标题可核对论文原图。
+已收录 **483 篇论文中的 559 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -656,6 +656,20 @@
 | [CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.](figures/cofrnet-ffn/reference.png) | 模型结构图，CoFrNet 用两组连分式梯形网络替换前馈网络。各组经线性层投影后按元素相乘，此处无需转置。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ffn/cofrnet-ffn.pptx) · [draw.io](figures/cofrnet-ffn/cofrnet-ffn.drawio) |
 | [Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).](figures/cofrnet-ladders/reference.png) | 模型结构图，CoFrNet 将输入分别送入各线性层与连分式层，再用 V 汇合各路输出，将其与直接映射 Ux 相加。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ladders/cofrnet-ladders.pptx) · [draw.io](figures/cofrnet-ladders/cofrnet-ladders.drawio) |
 | [Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.](figures/rotation-prediction/reference.png) | 模型结构图，共享权重的 EqNR 和 VSM 处理目标视图与源视图，将两路符号预测拼接交给 MLP 进行五类判别。仅推理时根据旋转类别更新源视图潜表示。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-prediction/rotation-prediction.pptx) · [draw.io](figures/rotation-prediction/rotation-prediction.drawio) |
+| [Pretraining architecture of TABULARBERT.](figures/tabular-pretrain/reference.png) | 技术路线图，TabularBERT 将连续数值映射到分箱词元，组合变量和分箱嵌入。掩码预训练同时学习数值重建与条件词元建模。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/park26a.html) | [PPTX](figures/tabular-pretrain/tabular-pretrain.pptx) · [draw.io](figures/tabular-pretrain/tabular-pretrain.drawio) |
+| [Fine-tuning architecture of TABULARBERT.](figures/tabular-finetune/reference.png) | 模型结构图，TabularBERT 微调时保留分箱嵌入的融合惩罚，使用分类词元的上下文表示进行下游预测。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/park26a.html) | [PPTX](figures/tabular-finetune/tabular-finetune.pptx) · [draw.io](figures/tabular-finetune/tabular-finetune.drawio) |
+| [Wavelet Consistency Unfolding Decoder architecture with Upsampling Branch (top) and Data Fidelity and Wavelet Prior Branch (bottom) for iterative observation-consistent refinement.](figures/langprecip-decoder/reference.png) | 模型结构图，LangPrecip 解码器上路用时间移位与上采样恢复时空结构，下路用低分辨率观测约束高分辨率重建。两路拼接后再卷积并激活。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-decoder/langprecip-decoder.pptx) · [draw.io](figures/langprecip-decoder/langprecip-decoder.drawio) |
+| [Wavelet Consistency Unfolding Block.](figures/langprecip-wcub/reference.png) | 模型结构图，单个 WCUB 先把观测残差经伴随算子投回高分辨率空间，再执行离散小波变换、系数收缩和逆变换。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-wcub/langprecip-wcub.pptx) · [draw.io](figures/langprecip-wcub/langprecip-wcub.drawio) |
+| [Denoising network architecture](figures/langprecip-denoiser/reference.png) | 模型结构图，时空 DiT 把条件和噪声的潜特征分块，结合时间步与运动描述进行去噪。语言交叉注意力以时空自注意力的输出为查询。 | [ICML 2026 · Fig. 13](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-denoiser/langprecip-denoiser.pptx) · [draw.io](figures/langprecip-denoiser/langprecip-denoiser.drawio) |
+| [Architecture of CaDRe.](figures/cadre-prior/reference.png) | 模型结构图，CaDRe 将序列分别编码为潜变量和噪声表示，二者共同送入解码器重建输入。右侧先验网络利用相邻时刻的潜变量计算对数密度所需的雅可比行列式项。 | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/fu26i.html) | [PPTX](figures/cadre-prior/cadre-prior.pptx) · [draw.io](figures/cadre-prior/cadre-prior.drawio) |
+| [System overview.](figures/sol-workers/reference.png) | 技术路线图，SOL 的多个执行单元向学习端提交批量轨迹，学习端按策略并行计算回报、价值损失和策略损失，再将权重传回执行端。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/henaff26a.html) | [PPTX](figures/sol-workers/sol-workers.pptx) · [draw.io](figures/sol-workers/sol-workers.drawio) |
+| [SOL’s single neural network architecture.](figures/sol-network/reference.png) | 模型结构图，SOL 用策略指示向量和观测共享同一网络。输出包括对应策略的价值估计，以及对选项、持续步数和环境动作的三组分布。 | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/henaff26a.html) | [PPTX](figures/sol-network/sol-network.pptx) · [draw.io](figures/sol-network/sol-network.drawio) |
+| [Pipeline of our approach.](figures/ruleplanner-sampling/reference.png) | 技术路线图，RulePlanner 从设计规则矩阵和网表图提取特征，分别预测位置和宽高比。宽高比采样和二值约束掩码共同限制可选位置。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhong26f.html) | [PPTX](figures/ruleplanner-sampling/ruleplanner-sampling.pptx) · [draw.io](figures/ruleplanner-sampling/ruleplanner-sampling.drawio) |
+| [Model architecture of our approach.](figures/ruleplanner-actor/reference.png) | 模型结构图，RulePlanner 的策略网络和价值网络共享矩阵编码器。局部特征与解码输出融合为位置概率，池化特征送入宽高比与状态价值分支。 | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/zhong26f.html) | [PPTX](figures/ruleplanner-actor/ruleplanner-actor.pptx) · [draw.io](figures/ruleplanner-actor/ruleplanner-actor.drawio) |
+| [Architecture of the Audio–Visual Encoder.](figures/neurosc-encoder/reference.png) | 模型结构图，Neuro-SCNet 在每个编码块中先选择与视觉线索相符的声音，再用视觉特征补偿。首个块与末块分列两侧，展示音视频表示如何更新。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26bt.html) | [PPTX](figures/neurosc-encoder/neurosc-encoder.pptx) · [draw.io](figures/neurosc-encoder/neurosc-encoder.drawio) |
+| [LC-QAT training pipeline with a linear-constrained parameterization.](figures/lcqat-training/reference.png) | 技术路线图，LC-QAT 将最近邻查表替换为直接取整和仿射投影。权重从四进制向量恢复，训练时可以反向传播。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wang26kc.html) | [PPTX](figures/lcqat-training/lcqat-training.pptx) · [draw.io](figures/lcqat-training/lcqat-training.drawio) |
+| [Module I: The encoder of the Equivariant Neural Renderer consists of a cascade of 2D residual convolutional blocks, an inverse 2D-to-3D projection, and a cascade of 3D residual convolutional blocks to produce a structured 3D latent representation of a view.](figures/rotation-encoding/reference.png) | 模型结构图，等变神经渲染器把输入视图编码为三维潜表示，旋转后解码为新视图。视觉符号模型把旋转前的潜表示转为符号序列。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-encoding/rotation-encoding.pptx) · [draw.io](figures/rotation-encoding/rotation-encoding.drawio) |
+| [a. Illustration of AI-assisted content generation, where an AI model is prompted with human input and generates output.](figures/human-contribution/reference.png) | 技术路线图，用生成示例定义输入和输出，再以二者的互信息除以输出自信息，度量人对生成内容的贡献。 | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.279/) | [PPTX](figures/human-contribution/human-contribution.pptx) · [draw.io](figures/human-contribution/human-contribution.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

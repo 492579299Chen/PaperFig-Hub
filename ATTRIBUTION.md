@@ -5476,3 +5476,143 @@ Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny，�
 
 **重绘改动**　按图 5 恢复两个物体的朝向、上下分支、九格符号列和五种类别。类别底纹改用淡蓝底，保留红色推理反馈。作者按印刷署名 Stéphane Deny，索引页无重音。补充出处与许可。
 
+## Pretraining architecture of TABULARBERT.
+
+Beomjin Park, Seunghwan An, Sungchul Hong, Hosik Choi，《TabularBERT: Binning-Based Self-Supervised Learning for Tabular Representation》。ICML 2026 · PMLR 306, pp. 96581–96595，Fig. 1。
+
+© 2026 Beomjin Park, Seunghwan An, Sungchul Hong, Hosik Choi
+
+[论文](https://proceedings.mlr.press/v306/park26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tabular-pretrain) · [本地图条目](index.html#tabular-pretrain) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按原图恢复三组矩阵的彩色和灰阶单元、七处分箱界点、局部距离和回归帽号。两端小图解释分箱与分类操作，随主图保留。补充出处与许可。
+
+## Fine-tuning architecture of TABULARBERT.
+
+Beomjin Park, Seunghwan An, Sungchul Hong, Hosik Choi，《TabularBERT: Binning-Based Self-Supervised Learning for Tabular Representation》。ICML 2026 · PMLR 306, pp. 96581–96595，Fig. 2。
+
+© 2026 Beomjin Park, Seunghwan An, Sungchul Hong, Hosik Choi
+
+[论文](https://proceedings.mlr.press/v306/park26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tabular-finetune) · [本地图条目](index.html#tabular-finetune) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复四个输入和五个输出下标，清除虚线框之间的杂字。重建分箱细化灰阶与三个相邻编号，保留原图中变量和分箱两种底色的顺序。补充出处与许可。
+
+## Wavelet Consistency Unfolding Decoder architecture with Upsampling Branch (top) and Data Fidelity and Wavelet Prior Branch (bottom) for iterative observation-consistent refinement.
+
+Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan，《LangPrecip: Language-Aware Multimodal Precipitation Nowcasting》。ICML 2026 · PMLR 306, pp. 75211–75239，Fig. 3。
+
+© 2026 Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan
+
+[论文](https://proceedings.mlr.press/v306/ling26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#langprecip-decoder) · [本地图条目](index.html#langprecip-decoder) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按正式版重取裁区，恢复 TSM、Conv fusion、Tanh Activation 的纵排文字，重排梯度和迭代上标。上路保留 Stage 0、1、虚线和 3。补充出处与许可。
+
+## Wavelet Consistency Unfolding Block.
+
+Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan，《LangPrecip: Language-Aware Multimodal Precipitation Nowcasting》。ICML 2026 · PMLR 306, pp. 75211–75239，Fig. 4。
+
+© 2026 Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan
+
+[论文](https://proceedings.mlr.press/v306/ling26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#langprecip-wcub) · [本地图条目](index.html#langprecip-wcub) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回转置、迭代指标、学习参数、恒等支路和循环箭头，调整底板图层防止遮住加法节点。更新式沿用图内简式，完整梯度见正文式 (5)–(7)。补充出处与许可。
+
+## Denoising network architecture
+
+Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan，《LangPrecip: Language-Aware Multimodal Precipitation Nowcasting》。ICML 2026 · PMLR 306, pp. 75211–75239，Fig. 13。
+
+© 2026 Xudong Ling, Chaorong Li, Tianxi Huang, Qian Dong, Guiduo Duan
+
+[论文](https://proceedings.mlr.press/v306/ling26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#langprecip-denoiser) · [本地图条目](index.html#langprecip-denoiser) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复输入、四个标记和输出的立体网格，分离丢失的竖排投影与注意力标签，重建查询和键值路径。补充出处与许可。
+
+## Architecture of CaDRe.
+
+Minghao Fu, Biwei Huang, Zijian Li, Yujia Zheng, Ignavier Ng, Guangyi Chen, Yingyao Hu, Kun Zhang，《Learning General Causal Structures with Hidden Dynamic Process for Climate Analysis》。ICML 2026 · PMLR 306, pp. 31897–31940，Fig. 7。
+
+© 2026 Minghao Fu, Biwei Huang, Zijian Li, Yujia Zheng, Ignavier Ng, Guangyi Chen, Yingyao Hu, Kun Zhang
+
+[论文](https://proceedings.mlr.press/v306/fu26i.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cadre-prior) · [本地图条目](index.html#cadre-prior) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　修复标签与斜箭头相交、帽号和下标错位、行列式竖线缺失。图注沿用采集的 φ，图内编码器按原页标 ϕ。补充出处与许可。
+
+## System overview.
+
+Mikael Henaff, Scott Fujimoto, Michael Matthews, Michael Rabbat，《Scalable Option Learning in High-Throughput Environments》。ICML 2026 · PMLR 306, pp. 42722–42761，Fig. 1。
+
+© 2026 Mikael Henaff, Scott Fujimoto, Michael Matthews, Michael Rabbat
+
+[论文](https://proceedings.mlr.press/v306/henaff26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sol-workers) · [本地图条目](index.html#sol-workers) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复十个 5 × 12 矩阵，修正丢失的黄色奖励格和策略索引灰阶。重建策略输入和优势通向损失的两条弧线。补充出处与许可。
+
+## SOL’s single neural network architecture.
+
+Mikael Henaff, Scott Fujimoto, Michael Matthews, Michael Rabbat，《Scalable Option Learning in High-Throughput Environments》。ICML 2026 · PMLR 306, pp. 42722–42761，Fig. 8。
+
+© 2026 Mikael Henaff, Scott Fujimoto, Michael Matthews, Michael Rabbat
+
+[论文](https://proceedings.mlr.press/v306/henaff26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sol-network) · [本地图条目](index.html#sol-network) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复右上方的价值说明和指向箭头，按原图深浅重建选项和动作向量，环境动作沿用原有下划线。补充出处与许可。
+
+## Pipeline of our approach.
+
+Ruizhe Zhong, Xingbo Du, Junchi Yan，《RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning》。ICML 2026 · PMLR 306, pp. 164332–164359，Fig. 2。
+
+© 2026 Ruizhe Zhong, Xingbo Du, Junchi Yan
+
+[论文](https://proceedings.mlr.press/v306/zhong26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ruleplanner-sampling) · [本地图条目](index.html#ruleplanner-sampling) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　从论文原页取回 6 层设计规则矩阵、4 层二值约束掩码和两幅概率图，保留原始遮挡顺序。另用矢量元素重建截断分布、边界、网表、纵排模块与上横线。沿用图内拼法 Unconstrainted。补充出处与许可。
+
+## Model architecture of our approach.
+
+Ruizhe Zhong, Xingbo Du, Junchi Yan，《RulePlanner: All-in-One Reinforcement Learner for Unifying Design Rules in 3D Floorplanning》。ICML 2026 · PMLR 306, pp. 164332–164359，Fig. 6。
+
+© 2026 Ruizhe Zhong, Xingbo Du, Junchi Yan
+
+[论文](https://proceedings.mlr.press/v306/zhong26f.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ruleplanner-actor) · [本地图条目](index.html#ruleplanner-actor) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　保留 6 层设计规则矩阵和完整位置概率图，重建两组特征层、纵排模块、展开和还原路径、均值和对数尺度。沿用图内拼法 unconstrainted。补充出处与许可。
+
+## Architecture of the Audio–Visual Encoder.
+
+Xinmeng Xu, Haoran Xie, Xiaohui Tao, Lin Li, S. Joe Qin，《Neural-Inspired Modeling of Auditory Selection and Compensation for Audio-Visual Speech Separation》。ICML 2026 · PMLR 306, pp. 142346–142370，Fig. 3。
+
+© 2026 Xinmeng Xu, Haoran Xie, Xiaohui Tao, Lin Li, S. Joe Qin
+
+[论文](https://proceedings.mlr.press/v306/xu26bt.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#neurosc-encoder) · [本地图条目](index.html#neurosc-encoder) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按正式版重取完整图区，补齐纵排的 ASM、CCM 和卷积块文字，重建两组跨层分流、上下标和四个括号。补充出处与许可。
+
+## LC-QAT training pipeline with a linear-constrained parameterization.
+
+Haoyu Wang, Xingyu Yu, Haiyan Zhao, Fengxiang Wang, Xu Han，《LC-QAT: Data-Efficient 2-Bit QAT for LLMs via Linear-Constrained Vector Quantization》。ICML 2026 · PMLR 306, pp. 132007–132020，Fig. 1。
+
+© 2026 Haoyu Wang, Xingyu Yu, Haiyan Zhao, Fengxiang Wang, Xu Han
+
+[论文](https://proceedings.mlr.press/v306/wang26kc.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lcqat-training) · [本地图条目](index.html#lcqat-training) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建输入和反量化权重的 128 个色块，补回查表索引 9 与四进制向量。渐变按行取色，搜索、取整和可微性图标用基本图形另绘。式 (3) 含偏置 B，图内按原图只标 A。补充出处与许可。
+
+## Module I: The encoder of the Equivariant Neural Renderer consists of a cascade of 2D residual convolutional blocks, an inverse 2D-to-3D projection, and a cascade of 3D residual convolutional blocks to produce a structured 3D latent representation of a view.
+
+Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny，《A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments》。ICML 2026 · PMLR 306, pp. 56916–56940，Fig. 4。
+
+© 2026 Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny
+
+[论文](https://proceedings.mlr.press/v306/khazoum26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rotation-encoding) · [本地图条目](index.html#rotation-encoding) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 4 重建两个视角、三维潜表示和旋转方向，恢复 6 ×、3 ×、起始符和九格输出。按印刷页合并断词，署名保留 Stéphane Deny。补充出处与许可。
+
+## a. Illustration of AI-assisted content generation, where an AI model is prompted with human input and generates output.
+
+Yueqi Xie, Tao Qi, Jingwei Yi, Xiyuan Yang, Ryan Whalen, Junming Huang, Qian Ding, Yu Xie, Xing Xie, Fangzhao Wu，《Measuring Human Contribution in AI-Assisted Content Generation》。ACL 2026 · Long Papers, pp. 6168–6190，Fig. 1。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.279/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#human-contribution) · [本地图条目](index.html#human-contribution) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 6169 图 1(a)(b) 恢复生成实例与度量，删除 (c) 的实验结果，分式移至右侧。交集使用独立几何近似，保留示例原文及标点。补充出处与许可。
+

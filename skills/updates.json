@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 545,
+  "total": 559,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -479,6 +479,28 @@
         "rotation-prediction"
       ],
       "total": 545
+    },
+    {
+      "file": "updates/0022.zip",
+      "bytes": 18822995,
+      "sha256": "93b47e4bf477c4bef1d53e21a92ad3914073b5f4c17e7cb9957967c7b5e2d540",
+      "ids": [
+        "tabular-pretrain",
+        "tabular-finetune",
+        "langprecip-decoder",
+        "langprecip-wcub",
+        "langprecip-denoiser",
+        "cadre-prior",
+        "sol-workers",
+        "sol-network",
+        "ruleplanner-sampling",
+        "ruleplanner-actor",
+        "neurosc-encoder",
+        "lcqat-training",
+        "rotation-encoding",
+        "human-contribution"
+      ],
+      "total": 559
     }
   ]
 }

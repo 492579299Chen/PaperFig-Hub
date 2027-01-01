@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->545 diagrams · 475 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->559 diagrams · 483 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**545 diagrams from 475 papers.** Select a caption to view the original figure.
+**559 diagrams from 483 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -655,6 +655,20 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.](figures/cofrnet-ffn/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ffn/cofrnet-ffn.pptx) · [draw.io](figures/cofrnet-ffn/cofrnet-ffn.drawio) |
 | [Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).](figures/cofrnet-ladders/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ladders/cofrnet-ladders.pptx) · [draw.io](figures/cofrnet-ladders/cofrnet-ladders.drawio) |
 | [Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.](figures/rotation-prediction/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-prediction/rotation-prediction.pptx) · [draw.io](figures/rotation-prediction/rotation-prediction.drawio) |
+| [Pretraining architecture of TABULARBERT.](figures/tabular-pretrain/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/park26a.html) | [PPTX](figures/tabular-pretrain/tabular-pretrain.pptx) · [draw.io](figures/tabular-pretrain/tabular-pretrain.drawio) |
+| [Fine-tuning architecture of TABULARBERT.](figures/tabular-finetune/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/park26a.html) | [PPTX](figures/tabular-finetune/tabular-finetune.pptx) · [draw.io](figures/tabular-finetune/tabular-finetune.drawio) |
+| [Wavelet Consistency Unfolding Decoder architecture with Upsampling Branch (top) and Data Fidelity and Wavelet Prior Branch (bottom) for iterative observation-consistent refinement.](figures/langprecip-decoder/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-decoder/langprecip-decoder.pptx) · [draw.io](figures/langprecip-decoder/langprecip-decoder.drawio) |
+| [Wavelet Consistency Unfolding Block.](figures/langprecip-wcub/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-wcub/langprecip-wcub.pptx) · [draw.io](figures/langprecip-wcub/langprecip-wcub.drawio) |
+| [Denoising network architecture](figures/langprecip-denoiser/reference.png) | Model architecture | [ICML 2026 · Fig. 13](https://proceedings.mlr.press/v306/ling26a.html) | [PPTX](figures/langprecip-denoiser/langprecip-denoiser.pptx) · [draw.io](figures/langprecip-denoiser/langprecip-denoiser.drawio) |
+| [Architecture of CaDRe.](figures/cadre-prior/reference.png) | Model architecture | [ICML 2026 · Fig. 7](https://proceedings.mlr.press/v306/fu26i.html) | [PPTX](figures/cadre-prior/cadre-prior.pptx) · [draw.io](figures/cadre-prior/cadre-prior.drawio) |
+| [System overview.](figures/sol-workers/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/henaff26a.html) | [PPTX](figures/sol-workers/sol-workers.pptx) · [draw.io](figures/sol-workers/sol-workers.drawio) |
+| [SOL’s single neural network architecture.](figures/sol-network/reference.png) | Model architecture | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/henaff26a.html) | [PPTX](figures/sol-network/sol-network.pptx) · [draw.io](figures/sol-network/sol-network.drawio) |
+| [Pipeline of our approach.](figures/ruleplanner-sampling/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zhong26f.html) | [PPTX](figures/ruleplanner-sampling/ruleplanner-sampling.pptx) · [draw.io](figures/ruleplanner-sampling/ruleplanner-sampling.drawio) |
+| [Model architecture of our approach.](figures/ruleplanner-actor/reference.png) | Model architecture | [ICML 2026 · Fig. 6](https://proceedings.mlr.press/v306/zhong26f.html) | [PPTX](figures/ruleplanner-actor/ruleplanner-actor.pptx) · [draw.io](figures/ruleplanner-actor/ruleplanner-actor.drawio) |
+| [Architecture of the Audio–Visual Encoder.](figures/neurosc-encoder/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/xu26bt.html) | [PPTX](figures/neurosc-encoder/neurosc-encoder.pptx) · [draw.io](figures/neurosc-encoder/neurosc-encoder.drawio) |
+| [LC-QAT training pipeline with a linear-constrained parameterization.](figures/lcqat-training/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/wang26kc.html) | [PPTX](figures/lcqat-training/lcqat-training.pptx) · [draw.io](figures/lcqat-training/lcqat-training.drawio) |
+| [Module I: The encoder of the Equivariant Neural Renderer consists of a cascade of 2D residual convolutional blocks, an inverse 2D-to-3D projection, and a cascade of 3D residual convolutional blocks to produce a structured 3D latent representation of a view.](figures/rotation-encoding/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-encoding/rotation-encoding.pptx) · [draw.io](figures/rotation-encoding/rotation-encoding.drawio) |
+| [a. Illustration of AI-assisted content generation, where an AI model is prompted with human input and generates output.](figures/human-contribution/reference.png) | Technical workflow | [ACL 2026 · Fig. 1](https://aclanthology.org/2026.acl-long.279/) | [PPTX](figures/human-contribution/human-contribution.pptx) · [draw.io](figures/human-contribution/human-contribution.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes
