@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->536 张机制图 · 470 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->545 张机制图 · 475 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **470 篇论文中的 536 张机制图**。点击图注标题可核对论文原图。
+已收录 **475 篇论文中的 545 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -647,6 +647,15 @@
 | [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | 技术路线图，HeteroSpec 用草稿树示例说明如何根据上下文差异分配分支、裁剪候选并动态扩展路径。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
 | [Overview of the annotation pipeline.](figures/annotation-rounds/reference.png) | 技术路线图，句子标注分为两轮，第一轮按一致性从 2 名标注者逐步增加到 4 名和 6 名，第二轮过滤标注者后固定为每例 3 人。多数投票结果用于回答级忠实性判定。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.680/) | [PPTX](figures/annotation-rounds/annotation-rounds.pptx) · [draw.io](figures/annotation-rounds/annotation-rounds.drawio) |
 | [Overall architecture of the proposed LGSA.](figures/lgsa-geometry/reference.png) | 模型结构图，LGSA 构造层级标签的几何原型，用四种约束对齐学习表示，并把原型引入层级提示调优。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1322/) | [PPTX](figures/lgsa-geometry/lgsa-geometry.pptx) · [draw.io](figures/lgsa-geometry/lgsa-geometry.drawio) |
+| [Overview of the inference process for MVR-cache.](figures/mvrcache-inference/reference.png) | 技术路线图，MVR-cache 将提示分段并逐段嵌入，用 SMaxSim 匹配缓存中的多向量表示。vCache 依据最近邻、相似度和误差界决定返回缓存响应或调用语言模型。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/noshad26a.html) | [PPTX](figures/mvrcache-inference/mvrcache-inference.pptx) · [draw.io](figures/mvrcache-inference/mvrcache-inference.drawio) |
+| [Model architecture for prompt segmentation.](figures/mvrcache-segmentation/reference.png) | 模型结构图，MVR-cache 用 BERT 编码提示，经投影和 LSTM 形成上下文，注意力层只对候选分段位置分配概率。所选位置的上下文反馈给 LSTM，再次选择直至停止标记。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/noshad26a.html) | [PPTX](figures/mvrcache-segmentation/mvrcache-segmentation.pptx) · [draw.io](figures/mvrcache-segmentation/mvrcache-segmentation.drawio) |
+| [Model architecture of Fθ.](figures/supermesh-primary/reference.png) | 模型结构图，SuperMeshNet 的主模型在低分辨率网格上编码和传递消息，再对潜表示上采样并在高分辨率网格处理。解码结果与输入直接插值的结果相加。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/kim26q.html) | [PPTX](figures/supermesh-primary/supermesh-primary.pptx) · [draw.io](figures/supermesh-primary/supermesh-primary.drawio) |
+| [Model architecture of Gφ.](figures/supermesh-auxiliary/reference.png) | 模型结构图，辅助模型分别提取两份低分辨率输入的共享特征。两份网格不一致时先做插值对齐。特征差解码与原始输入差上采样的结果相加，预测高分辨率差值。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/kim26q.html) | [PPTX](figures/supermesh-auxiliary/supermesh-auxiliary.pptx) · [draw.io](figures/supermesh-auxiliary/supermesh-auxiliary.drawio) |
+| [Efficient waste feature extraction (EWFE) layer is shown in Fig. a).](figures/ewfe-features/reference.png) | 模型结构图，EWSegNet 的 EWFE 层依次通过空间上下文、频域上下文和多层感知机，各阶段加回该阶段输入。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/javaid26a.html) | [PPTX](figures/ewfe-features/ewfe-features.pptx) · [draw.io](figures/ewfe-features/ewfe-features.drawio) |
+| [This figure demonstrates the auxiliary feature enhancement module (AFEM) that has dual functions: boundaries enhancement (BE) and blob amplification (BA).](figures/afem-branches/reference.png) | 模型结构图，AFEM 用两种尺度的高斯滤波之差强调边界，再用池化注意力增强区域。两条分支拼接后经卷积得到输出。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/javaid26a.html) | [PPTX](figures/afem-branches/afem-branches.pptx) · [draw.io](figures/afem-branches/afem-branches.drawio) |
+| [CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.](figures/cofrnet-ffn/reference.png) | 模型结构图，CoFrNet 用两组连分式梯形网络替换前馈网络。各组经线性层投影后按元素相乘，此处无需转置。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ffn/cofrnet-ffn.pptx) · [draw.io](figures/cofrnet-ffn/cofrnet-ffn.drawio) |
+| [Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).](figures/cofrnet-ladders/reference.png) | 模型结构图，CoFrNet 将输入分别送入各线性层与连分式层，再用 V 汇合各路输出，将其与直接映射 Ux 相加。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ladders/cofrnet-ladders.pptx) · [draw.io](figures/cofrnet-ladders/cofrnet-ladders.drawio) |
+| [Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.](figures/rotation-prediction/reference.png) | 模型结构图，共享权重的 EqNR 和 VSM 处理目标视图与源视图，将两路符号预测拼接交给 MLP 进行五类判别。仅推理时根据旋转类别更新源视图潜表示。 | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-prediction/rotation-prediction.pptx) · [draw.io](figures/rotation-prediction/rotation-prediction.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色

@@ -5386,3 +5386,93 @@ Shuai Zhang, Weibo Xu, Jiahao Nie, Kecheng Huang，《LGSA: Label Geometry Struc
 
 **重绘改动**　按出版页 28657 图 2 重建标记、矩阵和几何示意。保留原图 Label 3、父子与同级下标、损失组合、三处 Mask 及 V 标记。弧线、集合和角度按原图近似。补充出处与许可。
 
+## Overview of the inference process for MVR-cache.
+
+Ali Noshad, Zishan Zheng, Yinjun Wu，《MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation》。ICML 2026 · PMLR 306, pp. 93883–93907，Fig. 2。
+
+© 2026 Ali Noshad, Zishan Zheng, Yinjun Wu
+
+[论文](https://proceedings.mlr.press/v306/noshad26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mvrcache-inference) · [本地图条目](index.html#mvrcache-inference) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 5 页图 2 去除页顶横线。补齐两个模型符号、分段示例和缓存下标。重新布置命中路径，误差界标注改用直箭头。补充出处与许可。
+
+## Model architecture for prompt segmentation.
+
+Ali Noshad, Zishan Zheng, Yinjun Wu，《MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation》。ICML 2026 · PMLR 306, pp. 93883–93907，Fig. 3。
+
+© 2026 Ali Noshad, Zishan Zheng, Yinjun Wu
+
+[论文](https://proceedings.mlr.press/v306/noshad26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#mvrcache-segmentation) · [本地图条目](index.html#mvrcache-segmentation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　第 5 页图 3 补齐三排变量、11 个掩码、分段位置及反馈撇号。指向分布的斜线改走折线避让文字。顶部三柱表示选择概率，不是实验比较。补充出处与许可。
+
+## Model architecture of Fθ.
+
+Jiyeon Kim, Youngjoon Hong, Won-Yong Shin，《Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations》。ICML 2026 · PMLR 306, pp. 57560–57614，Fig. 4。
+
+© 2026 Jiyeon Kim, Youngjoon Hong, Won-Yong Shin
+
+[论文](https://proceedings.mlr.press/v306/kim26q.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#supermesh-primary) · [本地图条目](index.html#supermesh-primary) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 5 页图 4 补全右端箭头。重绘 7 节点和 19 节点网格，保留竖排 LR、HR 处理器及主路与旁路两个上采样器。补充出处与许可。
+
+## Model architecture of Gφ.
+
+Jiyeon Kim, Youngjoon Hong, Won-Yong Shin，《Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations》。ICML 2026 · PMLR 306, pp. 57560–57614，Fig. 5。
+
+© 2026 Jiyeon Kim, Youngjoon Hong, Won-Yong Shin
+
+[论文](https://proceedings.mlr.press/v306/kim26q.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#supermesh-auxiliary) · [本地图条目](index.html#supermesh-auxiliary) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按第 5 页图 5 清除左侧邻图箭头，补回两处减法标记和输出加法。图注沿用采集的 φ，PDF 文本提取为 ϕ。补充出处与许可。
+
+## Efficient waste feature extraction (EWFE) layer is shown in Fig. a).
+
+Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar，《Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background》。ICML 2026 · PMLR 306, pp. 50853–50863，Fig. 2。
+
+© 2026 Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar
+
+[论文](https://proceedings.mlr.press/v306/javaid26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ewfe-features) · [本地图条目](index.html#ewfe-features) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 2 恢复残差旁路、单横线和双横线特征、帽号与维度。按式 (3) 下文将图内 sofmax 更正为 softmax，原图注另存。补充出处与许可。
+
+## This figure demonstrates the auxiliary feature enhancement module (AFEM) that has dual functions: boundaries enhancement (BE) and blob amplification (BA).
+
+Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar，《Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background》。ICML 2026 · PMLR 306, pp. 50853–50863，Fig. 3。
+
+© 2026 Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar
+
+[论文](https://proceedings.mlr.press/v306/javaid26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#afem-branches) · [本地图条目](index.html#afem-branches) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 3 补齐两个滤波尺度、残差、池化与融合路径。保留图内 AFE 与图注 AFEM 的差异，合并图注跨行断词。按正文将 sofmax 更正为 softmax。补充出处与许可。
+
+## CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.
+
+Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair，《CoFrGeNet: Continued Fraction Architectures for Language Generation》。ICML 2026 · PMLR 306, pp. 24576–24593，Fig. 3。
+
+© 2026 Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair
+
+[论文](https://proceedings.mlr.press/v306/dhurandhar26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cofrnet-ffn) · [本地图条目](index.html#cofrnet-ffn) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　修复左侧两个游离节点，重建四条输入路径和十二个倒数单元。浅蓝曲线取样 #77CBEF，保留矩形内的节点及顶部虚线。补充出处与许可。
+
+## Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).
+
+Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair，《CoFrGeNet: Continued Fraction Architectures for Language Generation》。ICML 2026 · PMLR 306, pp. 24576–24593，Fig. 4。
+
+© 2026 Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair
+
+[论文](https://proceedings.mlr.press/v306/dhurandhar26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#cofrnet-ladders) · [本地图条目](index.html#cofrnet-ladders) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排首末支路的上标，补齐两个带波浪号的函数标签及两排省略点，保留直接映射和求和。补充出处与许可。
+
+## Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.
+
+Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny，《A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments》。ICML 2026 · PMLR 306, pp. 56916–56940，Fig. 5。
+
+© 2026 Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny
+
+[论文](https://proceedings.mlr.press/v306/khazoum26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rotation-prediction) · [本地图条目](index.html#rotation-prediction) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按图 5 恢复两个物体的朝向、上下分支、九格符号列和五种类别。类别底纹改用淡蓝底，保留红色推理反馈。作者按印刷署名 Stéphane Deny，索引页无重音。补充出处与许可。
+

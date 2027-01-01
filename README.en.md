@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->536 diagrams · 470 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->545 diagrams · 475 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**536 diagrams from 470 papers.** Select a caption to view the original figure.
+**545 diagrams from 475 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -646,6 +646,15 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
 | [Overview of the annotation pipeline.](figures/annotation-rounds/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.680/) | [PPTX](figures/annotation-rounds/annotation-rounds.pptx) · [draw.io](figures/annotation-rounds/annotation-rounds.drawio) |
 | [Overall architecture of the proposed LGSA.](figures/lgsa-geometry/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1322/) | [PPTX](figures/lgsa-geometry/lgsa-geometry.pptx) · [draw.io](figures/lgsa-geometry/lgsa-geometry.drawio) |
+| [Overview of the inference process for MVR-cache.](figures/mvrcache-inference/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/noshad26a.html) | [PPTX](figures/mvrcache-inference/mvrcache-inference.pptx) · [draw.io](figures/mvrcache-inference/mvrcache-inference.drawio) |
+| [Model architecture for prompt segmentation.](figures/mvrcache-segmentation/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/noshad26a.html) | [PPTX](figures/mvrcache-segmentation/mvrcache-segmentation.pptx) · [draw.io](figures/mvrcache-segmentation/mvrcache-segmentation.drawio) |
+| [Model architecture of Fθ.](figures/supermesh-primary/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/kim26q.html) | [PPTX](figures/supermesh-primary/supermesh-primary.pptx) · [draw.io](figures/supermesh-primary/supermesh-primary.drawio) |
+| [Model architecture of Gφ.](figures/supermesh-auxiliary/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/kim26q.html) | [PPTX](figures/supermesh-auxiliary/supermesh-auxiliary.pptx) · [draw.io](figures/supermesh-auxiliary/supermesh-auxiliary.drawio) |
+| [Efficient waste feature extraction (EWFE) layer is shown in Fig. a).](figures/ewfe-features/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/javaid26a.html) | [PPTX](figures/ewfe-features/ewfe-features.pptx) · [draw.io](figures/ewfe-features/ewfe-features.drawio) |
+| [This figure demonstrates the auxiliary feature enhancement module (AFEM) that has dual functions: boundaries enhancement (BE) and blob amplification (BA).](figures/afem-branches/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/javaid26a.html) | [PPTX](figures/afem-branches/afem-branches.pptx) · [draw.io](figures/afem-branches/afem-branches.drawio) |
+| [CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.](figures/cofrnet-ffn/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ffn/cofrnet-ffn.pptx) · [draw.io](figures/cofrnet-ffn/cofrnet-ffn.drawio) |
+| [Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).](figures/cofrnet-ladders/reference.png) | Model architecture | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/dhurandhar26a.html) | [PPTX](figures/cofrnet-ladders/cofrnet-ladders.pptx) · [draw.io](figures/cofrnet-ladders/cofrnet-ladders.drawio) |
+| [Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.](figures/rotation-prediction/reference.png) | Model architecture | [ICML 2026 · Fig. 5](https://proceedings.mlr.press/v306/khazoum26a.html) | [PPTX](figures/rotation-prediction/rotation-prediction.pptx) · [draw.io](figures/rotation-prediction/rotation-prediction.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

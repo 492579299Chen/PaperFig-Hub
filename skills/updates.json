@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 536,
+  "total": 545,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -462,6 +462,23 @@
         "lgsa-geometry"
       ],
       "total": 536
+    },
+    {
+      "file": "updates/0021.zip",
+      "bytes": 15436912,
+      "sha256": "f103271e98982d1a8e4b396a738d445c29a9a0ae4d8eccdeafaddde4380084c4",
+      "ids": [
+        "mvrcache-inference",
+        "mvrcache-segmentation",
+        "supermesh-primary",
+        "supermesh-auxiliary",
+        "ewfe-features",
+        "afem-branches",
+        "cofrnet-ffn",
+        "cofrnet-ladders",
+        "rotation-prediction"
+      ],
+      "total": 545
     }
   ]
 }

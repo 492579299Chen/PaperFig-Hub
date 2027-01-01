@@ -64617,5 +64617,1010 @@ window.FIGURES = [
     "caption_title": "Overall architecture of the proposed LGSA.",
     "page_link": "index.html#lgsa-geometry",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "mvrcache-inference",
+    "name": "Overview of the inference process for MVR-cache.",
+    "title": "MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation",
+    "year": 2026,
+    "authors": "Ali Noshad, Zishan Zheng, Yinjun Wu",
+    "edition": "ICML 2026 · PMLR 306, pp. 93883–93907",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/noshad26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/noshad26a/noshad26a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 2 · §3.1",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "从左侧提示读到分段、嵌入和检索。沿下方判定框区分命中、未命中以及回答回写。",
+    "function": "MVR-cache 将提示分段并逐段嵌入，用 SMaxSim 匹配缓存中的多向量表示。vCache 依据最近邻、相似度和误差界决定返回缓存响应或调用语言模型。",
+    "transfer": "把多向量匹配与缓存判定分层，实线和虚线区分匹配方向及回写。",
+    "keywords": [
+      "MVR-cache",
+      "语义缓存",
+      "多向量检索",
+      "SMaxSim"
+    ],
+    "changes": "按第 5 页图 2 去除页顶横线。补齐两个模型符号、分段示例和缓存下标。重新布置命中路径，误差界标注改用直箭头。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 173,
+      "texts": 74,
+      "drawio_edges": 17,
+      "ppt_attached": 17,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mvrcache-inference/thumb.png",
+      "reference": "figures/mvrcache-inference/reference.png",
+      "ppt": "figures/mvrcache-inference/ppt.png",
+      "drawing": "figures/mvrcache-inference/drawio.png",
+      "pptx": "figures/mvrcache-inference/mvrcache-inference.pptx",
+      "drawio": "figures/mvrcache-inference/mvrcache-inference.drawio"
+    },
+    "palette": {
+      "name": "浅蓝流程、灰蓝分段、深青模型、绿色查询与橙色缓存",
+      "roles": [
+        {
+          "hex": "#C5DDF3",
+          "role": "提示、缓存和决策"
+        },
+        {
+          "hex": "#DCEAF7",
+          "role": "分段提示"
+        },
+        {
+          "hex": "#156082",
+          "role": "分段与嵌入模型"
+        },
+        {
+          "hex": "#00B050",
+          "role": "查询向量"
+        },
+        {
+          "hex": "#E97132",
+          "role": "缓存向量"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 37.392
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 26.42
+        },
+        {
+          "hex": "#C5DDF3",
+          "pct": 18.196
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.886
+        },
+        {
+          "hex": "#DCEAF7",
+          "pct": 2.488
+        },
+        {
+          "hex": "#042433",
+          "pct": 1.104
+        },
+        {
+          "hex": "#E97132",
+          "pct": 1.057
+        },
+        {
+          "hex": "#156082",
+          "pct": 0.798
+        },
+        {
+          "hex": "#00B050",
+          "pct": 0.533
+        },
+        {
+          "hex": "#404040",
+          "pct": 0.278
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the inference process for MVR-cache.",
+    "page_link": "index.html#mvrcache-inference",
+    "copyright": "© 2026 Ali Noshad, Zishan Zheng, Yinjun Wu"
+  },
+  {
+    "id": "mvrcache-segmentation",
+    "name": "Model architecture for prompt segmentation.",
+    "title": "MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned Prompt Segmentation",
+    "year": 2026,
+    "authors": "Ali Noshad, Zishan Zheng, Yinjun Wu",
+    "edition": "ICML 2026 · PMLR 306, pp. 93883–93907",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/noshad26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/noshad26a/noshad26a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3 · §3.2",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "自下而上核对 14 个位置的嵌入、隐藏状态和注意力分数，再看两个逗号与停止标记对应的三个候选。",
+    "function": "MVR-cache 用 BERT 编码提示，经投影和 LSTM 形成上下文，注意力层只对候选分段位置分配概率。所选位置的上下文反馈给 LSTM，再次选择直至停止标记。",
+    "transfer": "将示例输入与各层的下标纵向对齐，用掩码说明可选位置如何产生。",
+    "keywords": [
+      "MVR-cache",
+      "提示分段",
+      "指针网络",
+      "注意力掩码"
+    ],
+    "changes": "第 5 页图 3 补齐三排变量、11 个掩码、分段位置及反馈撇号。指向分布的斜线改走折线避让文字。顶部三柱表示选择概率，不是实验比较。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 403,
+      "texts": 143,
+      "drawio_edges": 95,
+      "ppt_attached": 95,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/mvrcache-segmentation/thumb.png",
+      "reference": "figures/mvrcache-segmentation/reference.png",
+      "ppt": "figures/mvrcache-segmentation/ppt.png",
+      "drawing": "figures/mvrcache-segmentation/drawio.png",
+      "pptx": "figures/mvrcache-segmentation/mvrcache-segmentation.pptx",
+      "drawio": "figures/mvrcache-segmentation/mvrcache-segmentation.drawio"
+    },
+    "palette": {
+      "name": "浅绿模型层、浅蓝候选带、橙色变量、蓝色掩码、金黄概率",
+      "roles": [
+        {
+          "hex": "#C2F1C8",
+          "role": "编码器、投影、循环层与注意力层"
+        },
+        {
+          "hex": "#C1E5F5",
+          "role": "候选位置带"
+        },
+        {
+          "hex": "#E97132",
+          "role": "状态和注意力变量"
+        },
+        {
+          "hex": "#46B1E1",
+          "role": "掩蔽位置"
+        },
+        {
+          "hex": "#FFC000",
+          "role": "候选分段位置概率"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 30.545
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 28.634
+        },
+        {
+          "hex": "#C2F1C8",
+          "pct": 12.847
+        },
+        {
+          "hex": "#C1E5F5",
+          "pct": 3.875
+        },
+        {
+          "hex": "#E97132",
+          "pct": 3.643
+        },
+        {
+          "hex": "#46B1E1",
+          "pct": 1.112
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.443
+        },
+        {
+          "hex": "#FFC000",
+          "pct": 0.351
+        },
+        {
+          "hex": "#072735",
+          "pct": 0.298
+        },
+        {
+          "hex": "#042433",
+          "pct": 0.184
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Model architecture for prompt segmentation.",
+    "page_link": "index.html#mvrcache-segmentation",
+    "copyright": "© 2026 Ali Noshad, Zishan Zheng, Yinjun Wu"
+  },
+  {
+    "id": "supermesh-primary",
+    "name": "Model architecture of Fθ.",
+    "title": "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations",
+    "year": 2026,
+    "authors": "Jiyeon Kim, Youngjoon Hong, Won-Yong Shin",
+    "edition": "ICML 2026 · PMLR 306, pp. 57560–57614",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/kim26q.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26q/kim26q.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 4 · §2.3",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "从左到右对照两级网格，沿下方旁路核对第二个上采样器与输出求和。",
+    "function": "SuperMeshNet 的主模型在低分辨率网格上编码和传递消息，再对潜表示上采样并在高分辨率网格处理。解码结果与输入直接插值的结果相加。",
+    "transfer": "用共享特征框圈定可复用模块，把输入插值画在框外，便于区分两条路径。",
+    "keywords": [
+      "SuperMeshNet",
+      "网格超分辨率",
+      "MPNN",
+      "上采样"
+    ],
+    "changes": "按第 5 页图 4 补全右端箭头。重绘 7 节点和 19 节点网格，保留竖排 LR、HR 处理器及主路与旁路两个上采样器。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 116,
+      "texts": 12,
+      "drawio_edges": 7,
+      "ppt_attached": 7,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/supermesh-primary/thumb.png",
+      "reference": "figures/supermesh-primary/reference.png",
+      "ppt": "figures/supermesh-primary/ppt.png",
+      "drawing": "figures/supermesh-primary/drawio.png",
+      "pptx": "figures/supermesh-primary/supermesh-primary.pptx",
+      "drawio": "figures/supermesh-primary/supermesh-primary.drawio"
+    },
+    "palette": {
+      "name": "浅绿编解码、粉色消息传递、灰蓝上采样、橄榄色共享范围",
+      "roles": [
+        {
+          "hex": "#DBE0D2",
+          "role": "编码与解码器"
+        },
+        {
+          "hex": "#EBD2DC",
+          "role": "低、高分辨率处理器"
+        },
+        {
+          "hex": "#CCD7E7",
+          "role": "主路与旁路上采样器"
+        },
+        {
+          "hex": "#43493A",
+          "role": "共享特征提取范围"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 69.735
+        },
+        {
+          "hex": "#EBD2DC",
+          "pct": 9.713
+        },
+        {
+          "hex": "#000000",
+          "pct": 7.158
+        },
+        {
+          "hex": "#CCD7E7",
+          "pct": 5.281
+        },
+        {
+          "hex": "#DBE0D2",
+          "pct": 4.513
+        },
+        {
+          "hex": "#43493A",
+          "pct": 0.921
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.157
+        },
+        {
+          "hex": "#545454",
+          "pct": 0.11
+        },
+        {
+          "hex": "#323232",
+          "pct": 0.098
+        },
+        {
+          "hex": "#777777",
+          "pct": 0.042
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Model architecture of Fθ.",
+    "page_link": "index.html#supermesh-primary",
+    "copyright": "© 2026 Jiyeon Kim, Youngjoon Hong, Won-Yong Shin"
+  },
+  {
+    "id": "supermesh-auxiliary",
+    "name": "Model architecture of Gφ.",
+    "title": "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations",
+    "year": 2026,
+    "authors": "Jiyeon Kim, Youngjoon Hong, Won-Yong Shin",
+    "edition": "ICML 2026 · PMLR 306, pp. 57560–57614",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/kim26q.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26q/kim26q.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 5 · §2.3",
+    "figure": "5",
+    "type": "模型结构图",
+    "layout": "从左侧两份输入看共享特征提取与插值。沿两处减号读到解码、上采样和右侧加号。",
+    "function": "辅助模型分别提取两份低分辨率输入的共享特征。两份网格不一致时先做插值对齐。特征差解码与原始输入差上采样的结果相加，预测高分辨率差值。",
+    "transfer": "在上下两条路径使用相同的插值配色，区分特征空间与输入空间的对齐。",
+    "keywords": [
+      "SuperMeshNet",
+      "辅助模型",
+      "共享特征",
+      "网格对齐"
+    ],
+    "changes": "按第 5 页图 5 清除左侧邻图箭头，补回两处减法标记和输出加法。图注沿用采集的 φ，PDF 文本提取为 ϕ。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 86,
+      "texts": 9,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/supermesh-auxiliary/thumb.png",
+      "reference": "figures/supermesh-auxiliary/reference.png",
+      "ppt": "figures/supermesh-auxiliary/ppt.png",
+      "drawing": "figures/supermesh-auxiliary/drawio.png",
+      "pptx": "figures/supermesh-auxiliary/supermesh-auxiliary.pptx",
+      "drawio": "figures/supermesh-auxiliary/supermesh-auxiliary.drawio"
+    },
+    "palette": {
+      "name": "浅绿解码、浅橙插值、灰蓝上采样、橄榄色共享范围",
+      "roles": [
+        {
+          "hex": "#DBE0D2",
+          "role": "解码器"
+        },
+        {
+          "hex": "#F9DBB5",
+          "role": "两层网格插值"
+        },
+        {
+          "hex": "#CCD7E7",
+          "role": "旁路上采样器"
+        },
+        {
+          "hex": "#43493A",
+          "role": "共享特征提取器边框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 81.008
+        },
+        {
+          "hex": "#F9DBB5",
+          "pct": 4.305
+        },
+        {
+          "hex": "#000000",
+          "pct": 3.327
+        },
+        {
+          "hex": "#CCD7E7",
+          "pct": 2.147
+        },
+        {
+          "hex": "#DBE0D2",
+          "pct": 2.0
+        },
+        {
+          "hex": "#43493A",
+          "pct": 0.259
+        },
+        {
+          "hex": "#656565",
+          "pct": 0.205
+        },
+        {
+          "hex": "#999999",
+          "pct": 0.194
+        },
+        {
+          "hex": "#888888",
+          "pct": 0.173
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.15
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Model architecture of Gφ.",
+    "page_link": "index.html#supermesh-auxiliary",
+    "copyright": "© 2026 Jiyeon Kim, Youngjoon Hong, Won-Yong Shin"
+  },
+  {
+    "id": "ewfe-features",
+    "name": "Efficient waste feature extraction (EWFE) layer is shown in Fig. a).",
+    "title": "Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background",
+    "year": 2026,
+    "authors": "Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar",
+    "edition": "ICML 2026 · PMLR 306, pp. 50853–50863",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/javaid26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/javaid26a/javaid26a.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2 · §3.2 · Eq. (3)",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "左侧看三条残差线，中间追踪空间均值和通道均值怎样加权同一特征，右侧核对两路 FFT 相乘后做 IFFT。",
+    "function": "EWSegNet 的 EWFE 层依次通过空间上下文、频域上下文和多层感知机，各阶段加回该阶段输入。",
+    "transfer": "把总览、展开子模块和维度图例并列，用同色背景标出对应关系。",
+    "keywords": [
+      "EWFE",
+      "SCM",
+      "FCM",
+      "EWSegNet",
+      "傅里叶变换"
+    ],
+    "changes": "按图 2 恢复残差旁路、单横线和双横线特征、帽号与维度。按式 (3) 下文将图内 sofmax 更正为 softmax，原图注另存。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 177,
+      "texts": 66,
+      "drawio_edges": 31,
+      "ppt_attached": 31,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/ewfe-features/thumb.png",
+      "reference": "figures/ewfe-features/reference.png",
+      "ppt": "figures/ewfe-features/ppt.png",
+      "drawing": "figures/ewfe-features/drawio.png",
+      "pptx": "figures/ewfe-features/ewfe-features.pptx",
+      "drawio": "figures/ewfe-features/ewfe-features.drawio"
+    },
+    "palette": {
+      "name": "浅蓝空间分支、米黄频域分支、灰色 MLP 和亮蓝残差线",
+      "roles": [
+        {
+          "hex": "#E9F0F6",
+          "role": "空间上下文"
+        },
+        {
+          "hex": "#FEF6E3",
+          "role": "频域上下文"
+        },
+        {
+          "hex": "#F2F2F2",
+          "role": "多层感知机"
+        },
+        {
+          "hex": "#00ACEC",
+          "role": "残差连接"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 51.802
+        },
+        {
+          "hex": "#E9F0F6",
+          "pct": 18.004
+        },
+        {
+          "hex": "#FEF6E3",
+          "pct": 11.94
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 0.845
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.282
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.245
+        },
+        {
+          "hex": "#FEFFFF",
+          "pct": 0.232
+        },
+        {
+          "hex": "#FFFEFF",
+          "pct": 0.215
+        },
+        {
+          "hex": "#FEFFFE",
+          "pct": 0.214
+        },
+        {
+          "hex": "#FFFFFE",
+          "pct": 0.19
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Efficient waste feature extraction (EWFE) layer is shown in Fig. a).",
+    "page_link": "index.html#ewfe-features",
+    "copyright": "© 2026 Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar"
+  },
+  {
+    "id": "afem-branches",
+    "name": "This figure demonstrates the auxiliary feature enhancement module (AFEM) that has dual functions: boundaries enhancement (BE) and blob amplification (BA).",
+    "title": "Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background",
+    "year": 2026,
+    "authors": "Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar",
+    "edition": "ICML 2026 · PMLR 306, pp. 50853–50863",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/javaid26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/javaid26a/javaid26a.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3 · §3.3",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "沿上方 BE 区分两次逆变换和作差。下方 BA 由 Q 做平均池化、K 做最大池化，结合 V 后送入拼接点。",
+    "function": "AFEM 用两种尺度的高斯滤波之差强调边界，再用池化注意力增强区域。两条分支拼接后经卷积得到输出。",
+    "transfer": "用圆内叉号和实心点区分逐元素与矩阵乘法，并在底部设置图例。",
+    "keywords": [
+      "AFEM",
+      "EWSegNet",
+      "高斯差分",
+      "池化注意力"
+    ],
+    "changes": "按图 3 补齐两个滤波尺度、残差、池化与融合路径。保留图内 AFE 与图注 AFEM 的差异，合并图注跨行断词。按正文将 sofmax 更正为 softmax。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 142,
+      "texts": 54,
+      "drawio_edges": 26,
+      "ppt_attached": 26,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/afem-branches/thumb.png",
+      "reference": "figures/afem-branches/reference.png",
+      "ppt": "figures/afem-branches/ppt.png",
+      "drawing": "figures/afem-branches/drawio.png",
+      "pptx": "figures/afem-branches/afem-branches.pptx",
+      "drawio": "figures/afem-branches/afem-branches.drawio"
+    },
+    "palette": {
+      "name": "浅桃外框、浅绿边界增强、浅蓝区域放大",
+      "roles": [
+        {
+          "hex": "#FDEEE7",
+          "role": "增强模块"
+        },
+        {
+          "hex": "#EBF4EF",
+          "role": "边界增强"
+        },
+        {
+          "hex": "#E9F0F6",
+          "role": "区域放大"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 42.984
+        },
+        {
+          "hex": "#EBF4EF",
+          "pct": 19.256
+        },
+        {
+          "hex": "#FDEEE7",
+          "pct": 13.771
+        },
+        {
+          "hex": "#E9F0F6",
+          "pct": 10.674
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.476
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.149
+        },
+        {
+          "hex": "#FDEFE6",
+          "pct": 0.14
+        },
+        {
+          "hex": "#EAF5F0",
+          "pct": 0.109
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 0.109
+        },
+        {
+          "hex": "#F9EFE9",
+          "pct": 0.106
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "This figure demonstrates the auxiliary feature enhancement module (AFEM) that has dual functions: boundaries enhancement (BE) and blob amplification (BA).",
+    "page_link": "index.html#afem-branches",
+    "copyright": "© 2026 Mamoona Javaid, Mubashir Noman, Abdul Hannan, Shah Nawaz, Mustansar Fiaz, Sajid Ghuffar"
+  },
+  {
+    "id": "cofrnet-ffn",
+    "name": "CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.",
+    "title": "CoFrGeNet: Continued Fraction Architectures for Language Generation",
+    "year": 2026,
+    "authors": "Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair",
+    "edition": "ICML 2026 · PMLR 306, pp. 24576–24593",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/dhurandhar26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dhurandhar26a/dhurandhar26a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3 · §4.1.2",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "从四个输入示意往上读，沿旁路和倒数单元来到两个线性层，再看两组输出怎样相乘。",
+    "function": "CoFrNet 用两组连分式梯形网络替换前馈网络。各组经线性层投影后按元素相乘，此处无需转置。",
+    "transfer": "在重复单元中用函数图标标出运算，把省略号放在旁路之间。",
+    "keywords": [
+      "CoFrNet",
+      "Cffn",
+      "前馈网络",
+      "连分式"
+    ],
+    "changes": "修复左侧两个游离节点，重建四条输入路径和十二个倒数单元。浅蓝曲线取样 #77CBEF，保留矩形内的节点及顶部虚线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 205,
+      "texts": 26,
+      "drawio_edges": 46,
+      "ppt_attached": 46,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cofrnet-ffn/thumb.png",
+      "reference": "figures/cofrnet-ffn/reference.png",
+      "ppt": "figures/cofrnet-ffn/ppt.png",
+      "drawing": "figures/cofrnet-ffn/drawio.png",
+      "pptx": "figures/cofrnet-ffn/cofrnet-ffn.pptx",
+      "drawio": "figures/cofrnet-ffn/cofrnet-ffn.drawio"
+    },
+    "palette": {
+      "name": "灰紫坐标轴、浅蓝曲线、白底黑线",
+      "roles": [
+        {
+          "hex": "#A4A1C7",
+          "role": "倒数函数坐标轴"
+        },
+        {
+          "hex": "#FFFFFF",
+          "role": "神经元背景"
+        },
+        {
+          "hex": "#000000",
+          "role": "线性层、旁路和乘法"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 86.366
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.323
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.21
+        },
+        {
+          "hex": "#EAEAEA",
+          "pct": 0.199
+        },
+        {
+          "hex": "#828282",
+          "pct": 0.185
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.185
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.17
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.157
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 0.15
+        },
+        {
+          "hex": "#636363",
+          "pct": 0.132
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "CoFrNet architecture to simulate FFNs – Cffn – in a transformer block.",
+    "page_link": "index.html#cofrnet-ffn",
+    "copyright": "© 2026 Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair"
+  },
+  {
+    "id": "cofrnet-ladders",
+    "name": "Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).",
+    "title": "CoFrGeNet: Continued Fraction Architectures for Language Generation",
+    "year": 2026,
+    "authors": "Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair",
+    "edition": "ICML 2026 · PMLR 306, pp. 24576–24593",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/dhurandhar26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/dhurandhar26a/dhurandhar26a.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 4 · §4.2 · Eq. (8)",
+    "figure": "4",
+    "type": "模型结构图",
+    "layout": "从下方 x 看第 1 与第 L 条支路，经 CF、V 到加法器。另一路经 U 直接送入加法器。",
+    "function": "CoFrNet 将输入分别送入各线性层与连分式层，再用 V 汇合各路输出，将其与直接映射 Ux 相加。",
+    "transfer": "用同色矩形区分线性映射和梯形非线性运算，用上下标表示支路编号。",
+    "keywords": [
+      "CoFrNet",
+      "CF",
+      "连分式",
+      "线性组合"
+    ],
+    "changes": "重排首末支路的上标，补齐两个带波浪号的函数标签及两排省略点，保留直接映射和求和。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 68,
+      "texts": 31,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/cofrnet-ladders/thumb.png",
+      "reference": "figures/cofrnet-ladders/reference.png",
+      "ppt": "figures/cofrnet-ladders/ppt.png",
+      "drawing": "figures/cofrnet-ladders/drawio.png",
+      "pptx": "figures/cofrnet-ladders/cofrnet-ladders.pptx",
+      "drawio": "figures/cofrnet-ladders/cofrnet-ladders.drawio"
+    },
+    "palette": {
+      "name": "浅蓝线性层、粉色连分式层、黑色连线",
+      "roles": [
+        {
+          "hex": "#CFDFFF",
+          "role": "线性投影"
+        },
+        {
+          "hex": "#FDDBDD",
+          "role": "连分式层"
+        },
+        {
+          "hex": "#000000",
+          "role": "旁路、求和与符号"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 81.082
+        },
+        {
+          "hex": "#CFDFFF",
+          "pct": 11.572
+        },
+        {
+          "hex": "#FDDBDD",
+          "pct": 2.812
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.238
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 0.206
+        },
+        {
+          "hex": "#0D0E10",
+          "pct": 0.189
+        },
+        {
+          "hex": "#434343",
+          "pct": 0.12
+        },
+        {
+          "hex": "#969696",
+          "pct": 0.099
+        },
+        {
+          "hex": "#595959",
+          "pct": 0.096
+        },
+        {
+          "hex": "#BBBBBB",
+          "pct": 0.094
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture for implementing a linear combination of CoFrNet ladders (CF stands for continued fraction).",
+    "page_link": "index.html#cofrnet-ladders",
+    "copyright": "© 2026 Amit Dhurandhar, Vijil Chenthamarakshan, Dennis Wei, Tejaswini Pedapati, Karthikeyan Natesan Ramamurthy, Rahul Nair"
+  },
+  {
+    "id": "rotation-prediction",
+    "name": "Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.",
+    "title": "A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments",
+    "year": 2026,
+    "authors": "Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny",
+    "edition": "ICML 2026 · PMLR 306, pp. 56916–56940",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/khazoum26a.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/khazoum26a/khazoum26a.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 5 · §4.1 · Module III",
+    "figure": "5",
+    "type": "模型结构图",
+    "layout": "从两幅物体视图向右读到分类器，核对高亮的逆时针一象限动作，沿红色虚线回看下方潜表示。",
+    "function": "共享权重的 EqNR 和 VSM 处理目标视图与源视图，将两路符号预测拼接交给 MLP 进行五类判别。仅推理时根据旋转类别更新源视图潜表示。",
+    "transfer": "共享权重用双向箭头表示。训练路径和推理动作使用不同线型与颜色。",
+    "keywords": [
+      "心理旋转",
+      "EqNR",
+      "VSM",
+      "孪生网络",
+      "MLP"
+    ],
+    "changes": "按图 5 恢复两个物体的朝向、上下分支、九格符号列和五种类别。类别底纹改用淡蓝底，保留红色推理反馈。作者按印刷署名 Stéphane Deny，索引页无重音。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 120,
+      "texts": 22,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/rotation-prediction/thumb.png",
+      "reference": "figures/rotation-prediction/reference.png",
+      "ppt": "figures/rotation-prediction/ppt.png",
+      "drawing": "figures/rotation-prediction/drawio.png",
+      "pptx": "figures/rotation-prediction/rotation-prediction.pptx",
+      "drawio": "figures/rotation-prediction/rotation-prediction.drawio"
+    },
+    "palette": {
+      "name": "蓝色编码器、浅蓝解码器、蓝灰 MLP、米黄符号列、青绿高亮、深红反馈",
+      "roles": [
+        {
+          "hex": "#A1B6CF",
+          "role": "空间与符号编码器"
+        },
+        {
+          "hex": "#D7E0EB",
+          "role": "符号解码器"
+        },
+        {
+          "hex": "#A7C9D9",
+          "role": "分类器"
+        },
+        {
+          "hex": "#EEE3BF",
+          "role": "符号向量"
+        },
+        {
+          "hex": "#A9DFDD",
+          "role": "选中类别"
+        },
+        {
+          "hex": "#671F1B",
+          "role": "推理阶段的旋转反馈"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 46.214
+        },
+        {
+          "hex": "#F1F2F1",
+          "pct": 13.163
+        },
+        {
+          "hex": "#D8D9D8",
+          "pct": 10.239
+        },
+        {
+          "hex": "#F3F1F1",
+          "pct": 4.305
+        },
+        {
+          "hex": "#F3F2F2",
+          "pct": 4.097
+        },
+        {
+          "hex": "#A1B6CF",
+          "pct": 2.538
+        },
+        {
+          "hex": "#A7C9D9",
+          "pct": 1.312
+        },
+        {
+          "hex": "#A2B6D1",
+          "pct": 1.202
+        },
+        {
+          "hex": "#D7E0EB",
+          "pct": 1.179
+        },
+        {
+          "hex": "#EEE3BF",
+          "pct": 0.979
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Module III: The Multi-Layer Perceptron (MLP) consists of three layers, each followed by a BatchNorm layer and a ReLU activation, except for the final layer, which uses a Softmax.",
+    "page_link": "index.html#rotation-prediction",
+    "copyright": "© 2026 Raymond Khazoum, Daniela Fernandes, Aleksandr Krylov, Qin Li, Stéphane Deny"
   }
 ];
