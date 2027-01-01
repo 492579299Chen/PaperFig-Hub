@@ -6236,3 +6236,123 @@ Han Weng, Zhou Liu, Yuanfeng Song, Xiaoming Yin, Xing Chen, Wentao Zhang，《Un
 
 **重绘改动**　公开版调整：参考裁片中的灰色区域已隐去部分素材或示例，完整原图请查阅论文 PDF 第 6 页。 原始重绘记录：按出版页 33760 图 3 重排重叠标题，恢复 9 个子问题、4 个代码步骤和销售示例。保留原图循环方向及步骤编号。人物、图表和界面图标以原生形状示意，不代表实验测量。补充出处与许可。
 
+## The workflow overview of two existing multi-LLM collaboration paradigms (Immediate Routing and Model Cascades) and the proposed Selective Deferred Routing.
+
+Qijun Miao, Zhixuan Fang，《Selective Deferred Routing: Enabling Cost-Efficient Collaboration between Local SLMs and Remote LLMs》。ICML 2026 · PMLR 306, pp. 88615–88636，Fig. 1。
+
+© 2026 Qijun Miao, Zhixuan Fang
+
+[论文](https://proceedings.mlr.press/v306/miao26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sdr-workflow) · [本地图条目](index.html#sdr-workflow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复有色模块上的白字、三组收益计算和级联阈值比较符，按原图分别画出实线路径和虚线分支。补充出处与许可。
+
+## The architecture of the scoring model.
+
+Qijun Miao, Zhixuan Fang，《Selective Deferred Routing: Enabling Cost-Efficient Collaboration between Local SLMs and Remote LLMs》。ICML 2026 · PMLR 306, pp. 88615–88636，Fig. 3。
+
+© 2026 Qijun Miao, Zhixuan Fang
+
+[论文](https://proceedings.mlr.press/v306/miao26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#sdr-scoring) · [本地图条目](index.html#sdr-scoring) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补全绿色主干和蓝色评分模块上的白字，区分 k 层引出的数据通路与 n 层下方的结构对应线。补充出处与许可。
+
+## Overview of R2R2.
+
+Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon，《R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning》。ICML 2026 · PMLR 306, pp. 114658–114686，Fig. 2。
+
+© 2026 Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon
+
+[论文](https://proceedings.mlr.press/v306/song26j.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#r2r2-overview) · [本地图条目](index.html#r2r2-overview) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将旧稿误写的损失恢复成带 Var、RR、SPL 下标的三个独立公式。恢复预测撇号、下一时刻下标、停止梯度标志及反向虚线。展示图注合并 representation 的断词。补充出处与许可。
+
+## SimbaV2-SPL.
+
+Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon，《R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning》。ICML 2026 · PMLR 306, pp. 114658–114686，Fig. 3。
+
+© 2026 Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon
+
+[论文](https://proceedings.mlr.press/v306/song26j.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#r2r2-simba) · [本地图条目](index.html#r2r2-simba) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重排四组输入、两个投影框和底部四条双向虚线，补回预测值撇号和时标。展示图注合并 tailored 和 ensuring 两处断词。补充出处与许可。
+
+## Overall architecture of ZEUS.
+
+Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang，《Zeus: Towards Tuning-Free Foundation Model for Time Series Analysis》。ICML 2026 · PMLR 306, pp. 32009–32039，Fig. 2。
+
+© 2026 Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang
+
+[论文](https://proceedings.mlr.press/v306/fu26n.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#zeus-architecture) · [本地图条目](index.html#zeus-architecture) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复旧稿缺失的池化层、两次 RMSNorm 和注意力标注。用可编辑轮廓分别画输入曲线、异常区与缺失区，校正两级残差连接和纵排分类头。示意曲线用于解释输入，不作为测量数据。补充出处与许可。
+
+## The MOTM pipeline.
+
+Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang，《Zeus: Towards Tuning-Free Foundation Model for Time Series Analysis》。ICML 2026 · PMLR 306, pp. 32009–32039，Fig. 3。
+
+© 2026 Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang
+
+[论文](https://proceedings.mlr.press/v306/fu26n.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#zeus-masking) · [本地图条目](index.html#zeus-masking) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补齐时间范围、五种策略、抽样权重及箭头。展示图注仅合并 interpolation 的印刷换行。补充出处与许可。
+
+## Flow Matching VLA architecture.
+
+Yuanchun Guo, Bingyan Liu，《Reflex: Real-Time Vision-Language-Action Control through Streaming Inference》。ICML 2026 · PMLR 306, pp. 38093–38108，Fig. 2。
+
+© 2026 Yuanchun Guo, Bingyan Liu
+
+[论文](https://proceedings.mlr.press/v306/guo26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#reflex-flow) · [本地图条目](index.html#reflex-flow) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　公开参考裁片以灰色标明省略的独立图标。完整原图见论文 PDF 第 3 页图 2。 原始重绘记录：补全相机、指令、时钟与机械臂图标，使用原生形状重新绘制。恢复交叉注意力、速度场下标、两处时间下标及缓存失效叉号。补充出处与许可。
+
+## The Reflex System Architecture.
+
+Yuanchun Guo, Bingyan Liu，《Reflex: Real-Time Vision-Language-Action Control through Streaming Inference》。ICML 2026 · PMLR 306, pp. 38093–38108，Fig. 3。
+
+© 2026 Yuanchun Guo, Bingyan Liu
+
+[论文](https://proceedings.mlr.press/v306/guo26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#reflex-stream) · [本地图条目](index.html#reflex-stream) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　公开参考裁片以灰色标明省略的独立图标。完整原图见论文 PDF 第 4 页图 3。 原始重绘记录：按原图恢复机械臂、相机、计时与循环图标，修正上方箭头越界。重建三个缓存分区、动态后缀与去噪器之间的双向关系以及动作块。补充出处与许可。
+
+## Certification workflow.
+
+Sara Taheri, Majid Zamani，《Probabilistic Robustness Certificates against Adversarial Attacks》。ICML 2026 · PMLR 306, pp. 118037–118055，Fig. 2。
+
+© 2026 Sara Taheri, Majid Zamani
+
+[论文](https://proceedings.mlr.press/v306/taheri26b.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#nnbc-certification) · [本地图条目](index.html#nnbc-certification) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　恢复证书验证框、替代模型帽号、上下标和两处分支。印刷图保留 Eq. (26) 与 Theorem 4.4，另加可独立编辑的说明。正文第 6 页将 RCP 列为式 (25)，第 7 页保证为定理 4.3，第 8 页的 4.4 为备注。图注原文仅有减号后空格差异，采集版保留。补充出处与许可。
+
+## Architecture of our action-based latent action model.
+
+Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang，《From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models》。ICML 2026 · PMLR 306, pp. 74560–74584，Fig. 2。
+
+© 2026 Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang
+
+[论文](https://proceedings.mlr.press/v306/lin26s.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#latent-encoding) · [本地图条目](index.html#latent-encoding) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除旧稿误带的论文页眉。按论文重裁区域恢复频率波形和卷积示意，保留相反朝向的两只梯形、四个彩色词元与省略号。补充出处与许可。
+
+## Architectural instantiations of the Baseline and four VLM supervision strategies.
+
+Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang，《From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models》。ICML 2026 · PMLR 306, pp. 74560–74584，Fig. 3。
+
+© 2026 Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang
+
+[论文](https://proceedings.mlr.press/v306/lin26s.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#latent-supervision) · [本地图条目](index.html#latent-supervision) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除原裁图外的横线，补回基线并行解码区、两组浅色底板和条件解码底部的两个占位框。逐格保留观测、指令与占位词元。补充出处与许可。
+
+## The automated synthesis pipeline for video-to-video editing.
+
+Shitong Shao, Zikai Zhou, Haopeng Li, Yingwei Song, Wenliang Zhong, Lichen Bai, Zeke Xie，《LIVEditor-14B: Lightning Unified Video Editing via In-Context Sparse Attention》。ICML 2026 · PMLR 306, pp. 110374–110396，Fig. 11。
+
+© 2026 Shitong Shao, Zikai Zhou, Haopeng Li, Yingwei Song, Wenliang Zhong, Lichen Bai, Zeke Xie
+
+[论文](https://proceedings.mlr.press/v306/shao26k.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#liveditor-synthesis) · [本地图条目](index.html#liveditor-synthesis) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回旧稿遗失的四个阶段标题及底色，重画六项编辑任务、五个 VLM 节点、图像和视频两次筛选、缩放采样与编码支路。补充出处与许可。
+

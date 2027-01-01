@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->621 diagrams · 535 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->633 diagrams · 542 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**621 diagrams from 535 papers.** Select a caption to view the original figure.
+**633 diagrams from 542 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -731,6 +731,18 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [TimeRCD Architecture](figures/timercd-encoder/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lan26b.html) | [PPTX](figures/timercd-encoder/timercd-encoder.pptx) · [draw.io](figures/timercd-encoder/timercd-encoder.drawio) |
 | [Synthetic data generation procedure.](figures/timercd-synthesis/reference.png) | Technical workflow | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/lan26b.html) | [PPTX](figures/timercd-synthesis/timercd-synthesis.pptx) · [draw.io](figures/timercd-synthesis/timercd-synthesis.drawio) |
 | [The workflow starts with (I) multi-source data exploration and cross-source linkage discovery, proceeds to (II) ReAct-style hierarchical planning that decomposes the analytical goal into sub-questions, continues with (III) automatic code generation augmented by an iterative self-correction loop, and culminates in (IV) insight synthesis that distills visual evidence and answers into conclusions.](figures/unidata-analysis/reference.png) | Technical workflow | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1556/) | [PPTX](figures/unidata-analysis/unidata-analysis.pptx) · [draw.io](figures/unidata-analysis/unidata-analysis.drawio) |
+| [The workflow overview of two existing multi-LLM collaboration paradigms (Immediate Routing and Model Cascades) and the proposed Selective Deferred Routing.](figures/sdr-workflow/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/miao26b.html) | [PPTX](figures/sdr-workflow/sdr-workflow.pptx) · [draw.io](figures/sdr-workflow/sdr-workflow.drawio) |
+| [The architecture of the scoring model.](figures/sdr-scoring/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/miao26b.html) | [PPTX](figures/sdr-scoring/sdr-scoring.pptx) · [draw.io](figures/sdr-scoring/sdr-scoring.drawio) |
+| [Overview of R2R2.](figures/r2r2-overview/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/song26j.html) | [PPTX](figures/r2r2-overview/r2r2-overview.pptx) · [draw.io](figures/r2r2-overview/r2r2-overview.drawio) |
+| [SimbaV2-SPL.](figures/r2r2-simba/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/song26j.html) | [PPTX](figures/r2r2-simba/r2r2-simba.pptx) · [draw.io](figures/r2r2-simba/r2r2-simba.drawio) |
+| [Overall architecture of ZEUS.](figures/zeus-architecture/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/fu26n.html) | [PPTX](figures/zeus-architecture/zeus-architecture.pptx) · [draw.io](figures/zeus-architecture/zeus-architecture.drawio) |
+| [The MOTM pipeline.](figures/zeus-masking/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/fu26n.html) | [PPTX](figures/zeus-masking/zeus-masking.pptx) · [draw.io](figures/zeus-masking/zeus-masking.drawio) |
+| [Flow Matching VLA architecture.](figures/reflex-flow/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/guo26l.html) | [PPTX](figures/reflex-flow/reflex-flow.pptx) · [draw.io](figures/reflex-flow/reflex-flow.drawio) |
+| [The Reflex System Architecture.](figures/reflex-stream/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/guo26l.html) | [PPTX](figures/reflex-stream/reflex-stream.pptx) · [draw.io](figures/reflex-stream/reflex-stream.drawio) |
+| [Certification workflow.](figures/nnbc-certification/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/taheri26b.html) | [PPTX](figures/nnbc-certification/nnbc-certification.pptx) · [draw.io](figures/nnbc-certification/nnbc-certification.drawio) |
+| [Architecture of our action-based latent action model.](figures/latent-encoding/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-encoding/latent-encoding.pptx) · [draw.io](figures/latent-encoding/latent-encoding.drawio) |
+| [Architectural instantiations of the Baseline and four VLM supervision strategies.](figures/latent-supervision/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-supervision/latent-supervision.pptx) · [draw.io](figures/latent-supervision/latent-supervision.drawio) |
+| [The automated synthesis pipeline for video-to-video editing.](figures/liveditor-synthesis/reference.png) | Technical workflow | [ICML 2026 · Fig. 11](https://proceedings.mlr.press/v306/shao26k.html) | [PPTX](figures/liveditor-synthesis/liveditor-synthesis.pptx) · [draw.io](figures/liveditor-synthesis/liveditor-synthesis.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 621,
+  "total": 633,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -571,6 +571,26 @@
         "unidata-analysis"
       ],
       "total": 621
+    },
+    {
+      "file": "updates/0024.zip",
+      "bytes": 19249682,
+      "sha256": "93aeb1fe534d394a8a6372c305bd7b9dbb0ba30b07f965bdc203b31d5b73e9bc",
+      "ids": [
+        "sdr-workflow",
+        "sdr-scoring",
+        "r2r2-overview",
+        "r2r2-simba",
+        "zeus-architecture",
+        "zeus-masking",
+        "reflex-flow",
+        "reflex-stream",
+        "nnbc-certification",
+        "latent-encoding",
+        "latent-supervision",
+        "liveditor-synthesis"
+      ],
+      "total": 633
     }
   ]
 }

@@ -74855,5 +74855,1464 @@ window.FIGURES = [
     "caption_title": "The workflow starts with (I) multi-source data exploration and cross-source linkage discovery, proceeds to (II) ReAct-style hierarchical planning that decomposes the analytical goal into sub-questions, continues with (III) automatic code generation augmented by an iterative self-correction loop, and culminates in (IV) insight synthesis that distills visual evidence and answers into conclusions.",
     "page_link": "index.html#unidata-analysis",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "sdr-workflow",
+    "name": "The workflow overview of two existing multi-LLM collaboration paradigms (Immediate Routing and Model Cascades) and the proposed Selective Deferred Routing.",
+    "title": "Selective Deferred Routing: Enabling Cost-Efficient Collaboration between Local SLMs and Remote LLMs",
+    "year": 2026,
+    "authors": "Qijun Miao, Zhixuan Fang",
+    "edition": "ICML 2026 · PMLR 306, pp. 88615–88636",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/miao26b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/miao26b/miao26b.pdf",
+    "page": 2,
+    "section": "PDF p. 2, Fig. 1 · §1 · Introduction and §3 · Selective Deferred Routing",
+    "figure": "1",
+    "type": "技术路线图",
+    "layout": "左栏按表现减成本选第二个模型，中栏对比 0.8 阈值并在第二步停止，右栏从本地模型经决策器看三条可选远端路径。",
+    "function": "三栏比较即时路由、级联调用和选择性延后路由。后者先让本地小模型处理请求，再决定是否交给远端模型。",
+    "transfer": "将实际调用画成实线，备选调用画成虚线。把分数、成本和阈值紧挨对应决策放置。",
+    "keywords": [
+      "Selective Deferred Routing",
+      "多模型协同",
+      "模型级联",
+      "本地小模型",
+      "路由决策"
+    ],
+    "changes": "恢复有色模块上的白字、三组收益计算和级联阈值比较符，按原图分别画出实线路径和虚线分支。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 143,
+      "texts": 64,
+      "drawio_edges": 22,
+      "ppt_attached": 22,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sdr-workflow/thumb.png",
+      "reference": "figures/sdr-workflow/reference.png",
+      "ppt": "figures/sdr-workflow/ppt.png",
+      "drawing": "figures/sdr-workflow/drawio.png",
+      "pptx": "figures/sdr-workflow/sdr-workflow.pptx",
+      "drawio": "figures/sdr-workflow/sdr-workflow.drawio"
+    },
+    "palette": {
+      "name": "蓝色预测、评估和决策模块，绿色本地模型，黄色远端模型，灰色候选模型",
+      "roles": [
+        {
+          "hex": "#A5A5A5",
+          "role": "候选模型"
+        },
+        {
+          "hex": "#5B9BD5",
+          "role": "预测、评估和决策模块"
+        },
+        {
+          "hex": "#92D050",
+          "role": "本地模型"
+        },
+        {
+          "hex": "#FFD966",
+          "role": "远端模型"
+        },
+        {
+          "hex": "#162B50",
+          "role": "数据流图例边框"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 82.707
+        },
+        {
+          "hex": "#A5A5A5",
+          "pct": 3.798
+        },
+        {
+          "hex": "#5B9BD5",
+          "pct": 3.462
+        },
+        {
+          "hex": "#FFD966",
+          "pct": 1.397
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.48
+        },
+        {
+          "hex": "#92D050",
+          "pct": 0.41
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 0.285
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.204
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 0.14
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.129
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The workflow overview of two existing multi-LLM collaboration paradigms (Immediate Routing and Model Cascades) and the proposed Selective Deferred Routing.",
+    "page_link": "index.html#sdr-workflow",
+    "copyright": "© 2026 Qijun Miao, Zhixuan Fang"
+  },
+  {
+    "id": "sdr-scoring",
+    "name": "The architecture of the scoring model.",
+    "title": "Selective Deferred Routing: Enabling Cost-Efficient Collaboration between Local SLMs and Remote LLMs",
+    "year": 2026,
+    "authors": "Qijun Miao, Zhixuan Fang",
+    "edition": "ICML 2026 · PMLR 306, pp. 88615–88636",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/miao26b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/miao26b/miao26b.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3 · §3.3 · Scoring Model Design",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "从第 k 层沿实线拐向评分模型。第 n 层与评分层之间的双向虚线只表示结构相同。上方主干仍通向语言模型头。",
+    "function": "评分模型从本地小模型第 k 层获取中间表示，经与第 n 层同构的 Transformer 层和多层感知机产生评分。",
+    "transfer": "为数据流和结构对应关系各设图例，避免读者把结构复用误读成额外输入。",
+    "keywords": [
+      "Selective Deferred Routing",
+      "评分模型",
+      "Transformer",
+      "本地小模型",
+      "模型协同"
+    ],
+    "changes": "补全绿色主干和蓝色评分模块上的白字，区分 k 层引出的数据通路与 n 层下方的结构对应线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 53,
+      "texts": 18,
+      "drawio_edges": 10,
+      "ppt_attached": 10,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/sdr-scoring/thumb.png",
+      "reference": "figures/sdr-scoring/reference.png",
+      "ppt": "figures/sdr-scoring/ppt.png",
+      "drawing": "figures/sdr-scoring/drawio.png",
+      "pptx": "figures/sdr-scoring/sdr-scoring.pptx",
+      "drawio": "figures/sdr-scoring/sdr-scoring.drawio"
+    },
+    "palette": {
+      "name": "绿色本地主干、蓝色评分模型和黑色关系线",
+      "roles": [
+        {
+          "hex": "#70AD47",
+          "role": "本地小模型主干"
+        },
+        {
+          "hex": "#5B9BD5",
+          "role": "评分模型"
+        },
+        {
+          "hex": "#000000",
+          "role": "数据流和结构关系"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 71.26
+        },
+        {
+          "hex": "#70AD47",
+          "pct": 10.551
+        },
+        {
+          "hex": "#5B9BD5",
+          "pct": 4.716
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.034
+        },
+        {
+          "hex": "#FBFBFB",
+          "pct": 0.478
+        },
+        {
+          "hex": "#1F1F1F",
+          "pct": 0.34
+        },
+        {
+          "hex": "#1E1E1E",
+          "pct": 0.283
+        },
+        {
+          "hex": "#949494",
+          "pct": 0.263
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.253
+        },
+        {
+          "hex": "#E4E4E4",
+          "pct": 0.243
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The architecture of the scoring model.",
+    "page_link": "index.html#sdr-scoring",
+    "copyright": "© 2026 Qijun Miao, Zhixuan Fang"
+  },
+  {
+    "id": "r2r2-overview",
+    "name": "Overview of R2R2.",
+    "title": "R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning",
+    "year": 2026,
+    "authors": "Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon",
+    "edition": "ICML 2026 · PMLR 306, pp. 114658–114686",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/song26j.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/song26j/song26j.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2 · §4 · Method",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "从两次编码读出当前和下一时刻的表示，沿橙色路径找到预测值，再对照三项红色损失。红虚线上的叉号表示目标分支停止梯度。",
+    "function": "R2R2 对当前状态的潜在表示直接施加方差和冗余约束，并用当前表示和动作预测下一步表示。自预测损失比较预测值和停止梯度的目标。",
+    "transfer": "用表示的颜色区分编码值和预测值，分别标出前向计算与被截断的梯度路径。",
+    "keywords": [
+      "R2R2",
+      "自预测学习",
+      "冗余约减",
+      "表征学习",
+      "强化学习"
+    ],
+    "changes": "将旧稿误写的损失恢复成带 Var、RR、SPL 下标的三个独立公式。恢复预测撇号、下一时刻下标、停止梯度标志及反向虚线。展示图注合并 representation 的断词。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 70,
+      "texts": 27,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/r2r2-overview/thumb.png",
+      "reference": "figures/r2r2-overview/reference.png",
+      "ppt": "figures/r2r2-overview/ppt.png",
+      "drawing": "figures/r2r2-overview/drawio.png",
+      "pptx": "figures/r2r2-overview/r2r2-overview.pptx",
+      "drawio": "figures/r2r2-overview/r2r2-overview.drawio"
+    },
+    "palette": {
+      "name": "蓝色编码、橙色预测、灰色策略和价值网络、淡粉损失框",
+      "roles": [
+        {
+          "hex": "#D1E0F4",
+          "role": "编码器"
+        },
+        {
+          "hex": "#3372CA",
+          "role": "潜变量路径"
+        },
+        {
+          "hex": "#FAE1CC",
+          "role": "预测器"
+        },
+        {
+          "hex": "#FD7507",
+          "role": "预测路径"
+        },
+        {
+          "hex": "#FFF1F1",
+          "role": "损失项"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "正则项与截断梯度"
+        },
+        {
+          "hex": "#F4F4F4",
+          "role": "策略与价值头"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 73.0
+        },
+        {
+          "hex": "#FFF1F1",
+          "pct": 7.203
+        },
+        {
+          "hex": "#D1E0F4",
+          "pct": 4.536
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 3.027
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.827
+        },
+        {
+          "hex": "#FAE1CC",
+          "pct": 2.236
+        },
+        {
+          "hex": "#3372CA",
+          "pct": 2.024
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 1.196
+        },
+        {
+          "hex": "#FD7507",
+          "pct": 0.709
+        },
+        {
+          "hex": "#6F6F6F",
+          "pct": 0.46
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of R2R2.",
+    "page_link": "index.html#r2r2-overview",
+    "copyright": "© 2026 Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon"
+  },
+  {
+    "id": "r2r2-simba",
+    "name": "SimbaV2-SPL.",
+    "title": "R2R2: Robust Representation for Intensive Experience Reuse via Redundancy Reduction in Self-Predictive Learning",
+    "year": 2026,
+    "authors": "Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon",
+    "edition": "ICML 2026 · PMLR 306, pp. 114658–114686",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/song26j.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/song26j/song26j.pdf",
+    "page": 5,
+    "section": "PDF p. 5, Fig. 3 · §4.3 · Architecture: SimbaV2-SPL",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "从上方依次检查四列的输入，尤其是 Critic 的动作、当前表示和下一时刻预测表示。向下比较投影器的串接与归一化顺序，再看底部两个目标。",
+    "function": "SimbaV2-SPL 将编码器与预测器加入强化学习主干，在 Actor 和 Critic 入口分别投影输入。两组网络分别对应自预测学习和强化学习。",
+    "transfer": "纵向对齐功能相近的层，将有差异的输入与拼接层保留在各自列中。",
+    "keywords": [
+      "R2R2",
+      "SimbaV2-SPL",
+      "Actor-Critic",
+      "自预测学习",
+      "投影器"
+    ],
+    "changes": "重排四组输入、两个投影框和底部四条双向虚线，补回预测值撇号和时标。展示图注合并 tailored 和 ensuring 两处断词。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 101,
+      "texts": 57,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/r2r2-simba/thumb.png",
+      "reference": "figures/r2r2-simba/reference.png",
+      "ppt": "figures/r2r2-simba/ppt.png",
+      "drawing": "figures/r2r2-simba/drawio.png",
+      "pptx": "figures/r2r2-simba/r2r2-simba.pptx",
+      "drawio": "figures/r2r2-simba/r2r2-simba.drawio"
+    },
+    "palette": {
+      "name": "蓝色编码、浅橙预测、浅灰策略和价值网络、浅粉目标框",
+      "roles": [
+        {
+          "hex": "#D1E0F4",
+          "role": "编码器"
+        },
+        {
+          "hex": "#FBE1CD",
+          "role": "特征预测器"
+        },
+        {
+          "hex": "#F4F4F4",
+          "role": "策略与价值网络"
+        },
+        {
+          "hex": "#FFF1F1",
+          "role": "自预测和强化学习损失"
+        },
+        {
+          "hex": "#3372CA",
+          "role": "真实特征"
+        },
+        {
+          "hex": "#FD7507",
+          "role": "预测特征"
+        },
+        {
+          "hex": "#FF0000",
+          "role": "损失边界"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 66.241
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 11.223
+        },
+        {
+          "hex": "#000000",
+          "pct": 7.023
+        },
+        {
+          "hex": "#D1E0F4",
+          "pct": 4.091
+        },
+        {
+          "hex": "#FBE1CD",
+          "pct": 3.726
+        },
+        {
+          "hex": "#FFF1F1",
+          "pct": 2.53
+        },
+        {
+          "hex": "#3372CA",
+          "pct": 0.362
+        },
+        {
+          "hex": "#FD7507",
+          "pct": 0.299
+        },
+        {
+          "hex": "#FF0000",
+          "pct": 0.235
+        },
+        {
+          "hex": "#BCBCBC",
+          "pct": 0.201
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "SimbaV2-SPL.",
+    "page_link": "index.html#r2r2-simba",
+    "copyright": "© 2026 Sanghyeob Song, Donghyeok Lee, Jinsik Kim, Sungroh Yoon"
+  },
+  {
+    "id": "zeus-architecture",
+    "name": "Overall architecture of ZEUS.",
+    "title": "Zeus: Towards Tuning-Free Foundation Model for Time Series Analysis",
+    "year": 2026,
+    "authors": "Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang",
+    "edition": "ICML 2026 · PMLR 306, pp. 32009–32039",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/fu26n.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/fu26n/fu26n.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2 · §§3.1–3.3 · Overall Framework, Tokenization and Multi-Scale Architecture",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "先看左侧四组输入中哪些时间点被遮住，再沿下采样、底部瓶颈和上采样读到两个输出。中间放大框展开单个 Transformer 块。",
+    "function": "ZEUS 把插补、预测、异常检测与分类统一为时间词元序列，用多尺度 Transformer 处理。分位数头给出概率输出，分类分支汇聚多尺度表示。",
+    "transfer": "将原始时间序列和对应的掩码逐行对齐，旁边用四种图例区分时间点、掩码、填充和表示。",
+    "keywords": [
+      "ZEUS",
+      "多任务时间序列",
+      "多尺度 Transformer",
+      "分位数预测",
+      "异常检测"
+    ],
+    "changes": "恢复旧稿缺失的池化层、两次 RMSNorm 和注意力标注。用可编辑轮廓分别画输入曲线、异常区与缺失区，校正两级残差连接和纵排分类头。示意曲线用于解释输入，不作为测量数据。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 238,
+      "texts": 41,
+      "drawio_edges": 33,
+      "ppt_attached": 33,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/zeus-architecture/thumb.png",
+      "reference": "figures/zeus-architecture/reference.png",
+      "ppt": "figures/zeus-architecture/ppt.png",
+      "drawing": "figures/zeus-architecture/drawio.png",
+      "pptx": "figures/zeus-architecture/zeus-architecture.pptx",
+      "drawio": "figures/zeus-architecture/zeus-architecture.drawio"
+    },
+    "palette": {
+      "name": "杏色 Transformer、米白池化、灰色任务头、黄色表示和红色异常区",
+      "roles": [
+        {
+          "hex": "#F9E6DA",
+          "role": "Transformer 编解码块"
+        },
+        {
+          "hex": "#FBF9F6",
+          "role": "池化与上采样"
+        },
+        {
+          "hex": "#E8E8E8",
+          "role": "分词器与输出层"
+        },
+        {
+          "hex": "#FDDC8E",
+          "role": "隐表示"
+        },
+        {
+          "hex": "#FFCCCC",
+          "role": "异常范围"
+        },
+        {
+          "hex": "#7E7E7E",
+          "role": "掩码位置"
+        },
+        {
+          "hex": "#5497D3",
+          "role": "可见时间点"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 59.965
+        },
+        {
+          "hex": "#FDFBF4",
+          "pct": 8.719
+        },
+        {
+          "hex": "#F9E6DA",
+          "pct": 7.892
+        },
+        {
+          "hex": "#FBF9F6",
+          "pct": 3.64
+        },
+        {
+          "hex": "#E8E8E8",
+          "pct": 2.988
+        },
+        {
+          "hex": "#EAE2D6",
+          "pct": 1.494
+        },
+        {
+          "hex": "#FFFFF0",
+          "pct": 1.232
+        },
+        {
+          "hex": "#FDDC8E",
+          "pct": 1.15
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.074
+        },
+        {
+          "hex": "#747474",
+          "pct": 0.544
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall architecture of ZEUS.",
+    "page_link": "index.html#zeus-architecture",
+    "copyright": "© 2026 Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang"
+  },
+  {
+    "id": "zeus-masking",
+    "name": "The MOTM pipeline.",
+    "title": "Zeus: Towards Tuning-Free Foundation Model for Time Series Analysis",
+    "year": 2026,
+    "authors": "Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang",
+    "edition": "ICML 2026 · PMLR 306, pp. 32009–32039",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/fu26n.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/fu26n/fu26n.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3 · §3.4 · Multi-Objective Temporal Masking",
+    "figure": "3",
+    "type": "技术路线图",
+    "layout": "从左侧均匀分布出发，比较短、中、长三种范围，按连线查右侧五种候选掩码。长时范围只连向后三种策略。",
+    "function": "MOTM 先抽取掩码比例，再选时间范围，最后按可用路径确定掩码策略，以涵盖外推、插值和局部及全局表征。",
+    "transfer": "将抽样权重与对应名称贴邻排列，用箭头单独编码允许的组合。",
+    "keywords": [
+      "ZEUS",
+      "MOTM",
+      "掩码策略",
+      "多目标预训练",
+      "时间序列"
+    ],
+    "changes": "补齐时间范围、五种策略、抽样权重及箭头。展示图注仅合并 interpolation 的印刷换行。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 87,
+      "texts": 21,
+      "drawio_edges": 16,
+      "ppt_attached": 16,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/zeus-masking/thumb.png",
+      "reference": "figures/zeus-masking/reference.png",
+      "ppt": "figures/zeus-masking/ppt.png",
+      "drawing": "figures/zeus-masking/drawio.png",
+      "pptx": "figures/zeus-masking/zeus-masking.pptx",
+      "drawio": "figures/zeus-masking/zeus-masking.drawio"
+    },
+    "palette": {
+      "name": "米白策略框、杏色权重格和深青色箭头",
+      "roles": [
+        {
+          "hex": "#FBF9F6",
+          "role": "时间范围与掩码名称"
+        },
+        {
+          "hex": "#F9E6DA",
+          "role": "抽样权重"
+        },
+        {
+          "hex": "#156082",
+          "role": "条件选择路径"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 58.82
+        },
+        {
+          "hex": "#FBF9F6",
+          "pct": 14.82
+        },
+        {
+          "hex": "#F9E6DA",
+          "pct": 6.102
+        },
+        {
+          "hex": "#FAE7DA",
+          "pct": 1.877
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 1.085
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.062
+        },
+        {
+          "hex": "#FDFDFD",
+          "pct": 0.993
+        },
+        {
+          "hex": "#FCFCFC",
+          "pct": 0.763
+        },
+        {
+          "hex": "#156082",
+          "pct": 0.406
+        },
+        {
+          "hex": "#F8F8F8",
+          "pct": 0.367
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The MOTM pipeline.",
+    "page_link": "index.html#zeus-masking",
+    "copyright": "© 2026 Yisong Fu, Zezhi Shao, Chengqing Yu, Yujie Li, Yongjun Xu, Xueqi Cheng, Fei Wang"
+  },
+  {
+    "id": "reflex-flow",
+    "name": "Flow Matching VLA architecture.",
+    "title": "Reflex: Real-Time Vision-Language-Action Control through Streaming Inference",
+    "year": 2026,
+    "authors": "Yuanchun Guo, Bingyan Liu",
+    "edition": "ICML 2026 · PMLR 306, pp. 38093–38108",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/guo26l.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/guo26l/guo26l.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2 · §2.2 · The Cache Reuse Dilemma",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "沿蓝色输入看视觉与指令如何汇合，在右侧跟踪时间嵌入和逐步去噪，再看两个时刻的缓存之间为何标叉。",
+    "function": "该图说明常规流匹配视觉语言动作模型的缓存限制。主干上下文与去噪时刻无关，动作专家的表示随时间步变化，跨步复用受限。",
+    "transfer": "把可缓存和逐步更新的部分放在并排的色块中，显式标注条件和不可复用的位置。",
+    "keywords": [
+      "Reflex",
+      "流匹配",
+      "VLA",
+      "KV 缓存",
+      "动作专家"
+    ],
+    "changes": "公开参考裁片以灰色标明省略的独立图标。完整原图见论文 PDF 第 3 页图 2。 原始重绘记录：补全相机、指令、时钟与机械臂图标，使用原生形状重新绘制。恢复交叉注意力、速度场下标、两处时间下标及缓存失效叉号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 140,
+      "texts": 38,
+      "drawio_edges": 14,
+      "ppt_attached": 14,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/reflex-flow/thumb.png",
+      "reference": "figures/reflex-flow/reference.png",
+      "ppt": "figures/reflex-flow/ppt.png",
+      "drawing": "figures/reflex-flow/drawio.png",
+      "pptx": "figures/reflex-flow/reflex-flow.pptx",
+      "drawio": "figures/reflex-flow/reflex-flow.drawio"
+    },
+    "palette": {
+      "name": "浅蓝视觉和指令输入、浅黄时间条件、绿色主干、红色动作专家与蓝色输出",
+      "roles": [
+        {
+          "hex": "#E3EAF7",
+          "role": "视觉与指令输入"
+        },
+        {
+          "hex": "#F9E9C0",
+          "role": "时间条件"
+        },
+        {
+          "hex": "#E0F7EC",
+          "role": "可缓存主干"
+        },
+        {
+          "hex": "#B3E4CD",
+          "role": "上下文表示"
+        },
+        {
+          "hex": "#FAD7D3",
+          "role": "逐步更新的动作专家"
+        },
+        {
+          "hex": "#C4DAF5",
+          "role": "动作输出"
+        },
+        {
+          "hex": "#F54A58",
+          "role": "不可复用标记"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 39.883
+        },
+        {
+          "hex": "#E0F7EC",
+          "pct": 19.454
+        },
+        {
+          "hex": "#FAD7D3",
+          "pct": 14.211
+        },
+        {
+          "hex": "#E3EAF7",
+          "pct": 5.075
+        },
+        {
+          "hex": "#B3E4CD",
+          "pct": 2.909
+        },
+        {
+          "hex": "#F9E9C0",
+          "pct": 2.615
+        },
+        {
+          "hex": "#C4DAF5",
+          "pct": 1.881
+        },
+        {
+          "hex": "#000000",
+          "pct": 1.78
+        },
+        {
+          "hex": "#F54A58",
+          "pct": 0.602
+        },
+        {
+          "hex": "#B64A5B",
+          "pct": 0.595
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Flow Matching VLA architecture.",
+    "page_link": "index.html#reflex-flow",
+    "copyright": "© 2026 Yuanchun Guo, Bingyan Liu"
+  },
+  {
+    "id": "reflex-stream",
+    "name": "The Reflex System Architecture.",
+    "title": "Reflex: Real-Time Vision-Language-Action Control through Streaming Inference",
+    "year": 2026,
+    "authors": "Yuanchun Guo, Bingyan Liu",
+    "edition": "ICML 2026 · PMLR 306, pp. 38093–38108",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/guo26l.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/guo26l/guo26l.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3 · §§3.1–3.3 · Partitioned Attention and Asynchronous Pipeline",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "先看顶部的双向异步关系，再沿视觉编码器向下区分三个缓存区。右侧看预测、动作专家、去噪器和底部控制输出。",
+    "function": "Reflex 将视觉编码与策略生成分成两条异步流，环形缓存按静态指令、滑动视觉历史和每周期重置的流状态分区。策略端预测未来状态并迭代去噪生成动作块。",
+    "transfer": "让缓存区的生命周期与功能逐行对齐，用双向虚线区分异步交换和普通数据流。",
+    "keywords": [
+      "Reflex",
+      "流式推理",
+      "分区注意力",
+      "环形缓存",
+      "异步控制",
+      "AdaRMSNorm"
+    ],
+    "changes": "公开参考裁片以灰色标明省略的独立图标。完整原图见论文 PDF 第 4 页图 3。 原始重绘记录：按原图恢复机械臂、相机、计时与循环图标，修正上方箭头越界。重建三个缓存分区、动态后缀与去噪器之间的双向关系以及动作块。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 135,
+      "texts": 42,
+      "drawio_edges": 8,
+      "ppt_attached": 8,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/reflex-stream/thumb.png",
+      "reference": "figures/reflex-stream/reference.png",
+      "ppt": "figures/reflex-stream/ppt.png",
+      "drawing": "figures/reflex-stream/drawio.png",
+      "pptx": "figures/reflex-stream/reflex-stream.pptx",
+      "drawio": "figures/reflex-stream/reflex-stream.drawio"
+    },
+    "palette": {
+      "name": "蓝色视觉、橙色策略、浅绿缓存，分区依次为紫、杏和珊瑚色",
+      "roles": [
+        {
+          "hex": "#1167AF",
+          "role": "视觉流"
+        },
+        {
+          "hex": "#B9CDE5",
+          "role": "视觉编码"
+        },
+        {
+          "hex": "#E27109",
+          "role": "策略流"
+        },
+        {
+          "hex": "#FDEDC7",
+          "role": "预测与去噪"
+        },
+        {
+          "hex": "#E9F2DF",
+          "role": "环形缓存"
+        },
+        {
+          "hex": "#F3E0FC",
+          "role": "静态前缀"
+        },
+        {
+          "hex": "#FFDAAE",
+          "role": "滑动历史"
+        },
+        {
+          "hex": "#FF9E85",
+          "role": "动态后缀"
+        },
+        {
+          "hex": "#488225",
+          "role": "分区注意力"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 48.185
+        },
+        {
+          "hex": "#FDEDC7",
+          "pct": 12.034
+        },
+        {
+          "hex": "#E9F2DF",
+          "pct": 5.155
+        },
+        {
+          "hex": "#B9CDE5",
+          "pct": 4.929
+        },
+        {
+          "hex": "#F6F6F5",
+          "pct": 3.636
+        },
+        {
+          "hex": "#1167AF",
+          "pct": 2.392
+        },
+        {
+          "hex": "#FFDAAE",
+          "pct": 2.366
+        },
+        {
+          "hex": "#E27109",
+          "pct": 2.358
+        },
+        {
+          "hex": "#F9F9F9",
+          "pct": 2.357
+        },
+        {
+          "hex": "#F3E0FC",
+          "pct": 2.166
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The Reflex System Architecture.",
+    "page_link": "index.html#reflex-stream",
+    "copyright": "© 2026 Yuanchun Guo, Bingyan Liu"
+  },
+  {
+    "id": "nnbc-certification",
+    "name": "Certification workflow.",
+    "title": "Probabilistic Robustness Certificates against Adversarial Attacks",
+    "year": 2026,
+    "authors": "Sara Taheri, Majid Zamani",
+    "edition": "ICML 2026 · PMLR 306, pp. 118037–118055",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/taheri26b.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/taheri26b/taheri26b.pdf",
+    "page": 7,
+    "section": "PDF p. 7, Fig. 2 · §§4.1–4.4 · Certificate Verification and Formal Probabilistic Guarantees",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "沿上路找到候选证书，沿下路读到 SCP。可行时得到认证结果，不可行时缩小半径。归零时未能得出结论，否则回到合成步骤。",
+    "function": "将模型鲁棒性转为安全验证问题。上路训练神经网络屏障证书，下路用独立数据检验证书。逐步近似到场景凸问题后，按可行性及候选半径决定输出或重试。",
+    "transfer": "用上下两路区分生成和验证样本，保留两个判断条件和返回路径。核对引用时请按正文定位。",
+    "keywords": [
+      "神经网络屏障证书",
+      "NNBC",
+      "概率保证",
+      "场景凸问题",
+      "安全验证"
+    ],
+    "changes": "恢复证书验证框、替代模型帽号、上下标和两处分支。印刷图保留 Eq. (26) 与 Theorem 4.4，另加可独立编辑的说明。正文第 6 页将 RCP 列为式 (25)，第 7 页保证为定理 4.3，第 8 页的 4.4 为备注。图注原文仅有减号后空格差异，采集版保留。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 104,
+      "texts": 57,
+      "drawio_edges": 15,
+      "ppt_attached": 15,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/nnbc-certification/thumb.png",
+      "reference": "figures/nnbc-certification/reference.png",
+      "ppt": "figures/nnbc-certification/ppt.png",
+      "drawing": "figures/nnbc-certification/drawio.png",
+      "pptx": "figures/nnbc-certification/nnbc-certification.pptx",
+      "drawio": "figures/nnbc-certification/nnbc-certification.drawio"
+    },
+    "palette": {
+      "name": "砖红问题、蓝色合成、绿色验证、浅灰判断和粉色结论",
+      "roles": [
+        {
+          "hex": "#953735",
+          "role": "鲁棒性问题"
+        },
+        {
+          "hex": "#F2DCDB",
+          "role": "安全验证"
+        },
+        {
+          "hex": "#B9CDE5",
+          "role": "合成数据"
+        },
+        {
+          "hex": "#1F497D",
+          "role": "屏障证书"
+        },
+        {
+          "hex": "#4F6228",
+          "role": "证书验证"
+        },
+        {
+          "hex": "#D7E4BD",
+          "role": "场景近似"
+        },
+        {
+          "hex": "#D99694",
+          "role": "结果与未决出口"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 77.732
+        },
+        {
+          "hex": "#D99694",
+          "pct": 3.49
+        },
+        {
+          "hex": "#953735",
+          "pct": 2.334
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.182
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 2.049
+        },
+        {
+          "hex": "#D7E4BD",
+          "pct": 1.629
+        },
+        {
+          "hex": "#F2DCDB",
+          "pct": 1.361
+        },
+        {
+          "hex": "#4F6228",
+          "pct": 1.252
+        },
+        {
+          "hex": "#B9CDE5",
+          "pct": 1.175
+        },
+        {
+          "hex": "#1F497D",
+          "pct": 0.908
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Certification workflow.",
+    "page_link": "index.html#nnbc-certification",
+    "copyright": "© 2026 Sara Taheri, Majid Zamani"
+  },
+  {
+    "id": "latent-encoding",
+    "name": "Architecture of our action-based latent action model.",
+    "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+    "year": 2026,
+    "authors": "Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 74560–74584",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/lin26s.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26s/lin26s.pdf",
+    "page": 3,
+    "section": "PDF p. 3, Fig. 2 · §3.2.2 · Action-Based Latent Action Models",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "从左端动作沿四条箭头读到解码器，比较上方频率变换与下方时域卷积，注意掩码和重建分别位于编码器和解码器一侧。",
+    "function": "动作序列经过频率变换和时域卷积提取动态特征，编码后离散为潜在动作词元。图中同时标出随机掩码、向量量化约束与重建。",
+    "transfer": "用相反朝向的梯形表示编码与解码，用同一竖框中的彩色词元表示离散表示。",
+    "keywords": [
+      "潜在动作",
+      "动作编码",
+      "VLA",
+      "向量量化",
+      "时域卷积"
+    ],
+    "changes": "去除旧稿误带的论文页眉。按论文重裁区域恢复频率波形和卷积示意，保留相反朝向的两只梯形、四个彩色词元与省略号。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 57,
+      "texts": 15,
+      "drawio_edges": 4,
+      "ppt_attached": 4,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/latent-encoding/thumb.png",
+      "reference": "figures/latent-encoding/reference.png",
+      "ppt": "figures/latent-encoding/ppt.png",
+      "drawing": "figures/latent-encoding/drawio.png",
+      "pptx": "figures/latent-encoding/latent-encoding.pptx",
+      "drawio": "figures/latent-encoding/latent-encoding.drawio"
+    },
+    "palette": {
+      "name": "浅蓝频域、浅杏时域、灰色编解码器、蓝字约束和彩色词元",
+      "roles": [
+        {
+          "hex": "#D0CECE",
+          "role": "动作编码器与解码器"
+        },
+        {
+          "hex": "#DAE2F5",
+          "role": "频率变换"
+        },
+        {
+          "hex": "#FBE6D4",
+          "role": "时域卷积"
+        },
+        {
+          "hex": "#EE939E",
+          "role": "潜在动作词元"
+        },
+        {
+          "hex": "#FDE694",
+          "role": "末尾词元"
+        },
+        {
+          "hex": "#4774CA",
+          "role": "掩码、码本约束与重建"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 80.352
+        },
+        {
+          "hex": "#D0CECE",
+          "pct": 5.003
+        },
+        {
+          "hex": "#FBE6D4",
+          "pct": 3.107
+        },
+        {
+          "hex": "#DAE2F5",
+          "pct": 2.91
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.824
+        },
+        {
+          "hex": "#4774CA",
+          "pct": 0.348
+        },
+        {
+          "hex": "#EE939E",
+          "pct": 0.279
+        },
+        {
+          "hex": "#FDE694",
+          "pct": 0.271
+        },
+        {
+          "hex": "#F5B482",
+          "pct": 0.27
+        },
+        {
+          "hex": "#F8CDAC",
+          "pct": 0.27
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architecture of our action-based latent action model.",
+    "page_link": "index.html#latent-encoding",
+    "copyright": "© 2026 Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang"
+  },
+  {
+    "id": "latent-supervision",
+    "name": "Architectural instantiations of the Baseline and four VLM supervision strategies.",
+    "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+    "year": 2026,
+    "authors": "Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang",
+    "edition": "ICML 2026 · PMLR 306, pp. 74560–74584",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/lin26s.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26s/lin26s.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 3 · §§3.3, 4.1–4.3 · Unified VLA Baseline and Supervision Strategies",
+    "figure": "3",
+    "type": "模型结构图",
+    "layout": "从左侧基线读出动作头的三路输入，再看右侧四个分图中的对齐、直接解码、条件解码和词元映射。各分图省略了基线中共用的其他模块。",
+    "function": "在共享的视觉语言动作基线上比较四种监督方式。前三种利用图像推断潜在动作，最后一种用动作序列生成监督词元。",
+    "transfer": "固定输入条带的顺序，用不同颜色和线型标出潜在动作是对齐目标、预测对象或条件。",
+    "keywords": [
+      "潜在动作",
+      "视觉语言动作模型",
+      "LA-Align",
+      "LA-Direct",
+      "LA-Cond",
+      "LA-Tok"
+    ],
+    "changes": "去除原裁图外的横线，补回基线并行解码区、两组浅色底板和条件解码底部的两个占位框。逐格保留观测、指令与占位词元。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 158,
+      "texts": 57,
+      "drawio_edges": 5,
+      "ppt_attached": 5,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/latent-supervision/thumb.png",
+      "reference": "figures/latent-supervision/reference.png",
+      "ppt": "figures/latent-supervision/ppt.png",
+      "drawing": "figures/latent-supervision/drawio.png",
+      "pptx": "figures/latent-supervision/latent-supervision.pptx",
+      "drawio": "figures/latent-supervision/latent-supervision.drawio"
+    },
+    "palette": {
+      "name": "灰蓝模型、杏色观测、淡绿指令、青色占位、紫色图像来源与黄色动作来源",
+      "roles": [
+        {
+          "hex": "#D5DCE4",
+          "role": "视觉语言模型"
+        },
+        {
+          "hex": "#F8CDAC",
+          "role": "观测词元"
+        },
+        {
+          "hex": "#E2F1D9",
+          "role": "指令"
+        },
+        {
+          "hex": "#A9E9E3",
+          "role": "动作占位词元"
+        },
+        {
+          "hex": "#DBC5FF",
+          "role": "从图像推断的潜在动作"
+        },
+        {
+          "hex": "#FDE694",
+          "role": "从动作提取的潜在动作"
+        },
+        {
+          "hex": "#FFF1C9",
+          "role": "状态输入"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 38.795
+        },
+        {
+          "hex": "#D5DCE4",
+          "pct": 18.792
+        },
+        {
+          "hex": "#D5DCE6",
+          "pct": 5.953
+        },
+        {
+          "hex": "#DBC5FF",
+          "pct": 4.513
+        },
+        {
+          "hex": "#F8CDAC",
+          "pct": 3.403
+        },
+        {
+          "hex": "#D3F4F1",
+          "pct": 2.791
+        },
+        {
+          "hex": "#FDE694",
+          "pct": 2.448
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.303
+        },
+        {
+          "hex": "#D9D9D9",
+          "pct": 2.227
+        },
+        {
+          "hex": "#F2F2F2",
+          "pct": 2.021
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Architectural instantiations of the Baseline and four VLM supervision strategies.",
+    "page_link": "index.html#latent-supervision",
+    "copyright": "© 2026 Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang"
+  },
+  {
+    "id": "liveditor-synthesis",
+    "name": "The automated synthesis pipeline for video-to-video editing.",
+    "title": "LIVEditor-14B: Lightning Unified Video Editing via In-Context Sparse Attention",
+    "year": 2026,
+    "authors": "Shitong Shao, Zikai Zhou, Haopeng Li, Yingwei Song, Wenliang Zhong, Lichen Bai, Zeke Xie",
+    "edition": "ICML 2026 · PMLR 306, pp. 110374–110396",
+    "venue": "ICML",
+    "url": "https://proceedings.mlr.press/v306/shao26k.html",
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/shao26k/shao26k.pdf",
+    "page": 13,
+    "section": "PDF p. 13, Fig. 11 · Appendix C–C.1 · Data Processing Pipeline",
+    "figure": "11",
+    "type": "技术路线图",
+    "layout": "按四种底色从左往右看。先从六项任务选择编辑类型，随后分别生成并筛选图像和视频，最后检查视频对和指令的去向。",
+    "function": "LIVEditor-14B 从源视频和编辑任务生成图像指令、目标帧和目标视频，再整理视频对与指令，经变分自编码器得到训练表示。",
+    "transfer": "将跨阶段共享条件放在顶部，在不同阶段保留生成、筛选和编码这些动词。",
+    "keywords": [
+      "LIVEditor-14B",
+      "视频编辑",
+      "数据合成",
+      "目标帧",
+      "视频生成",
+      "VAE"
+    ],
+    "changes": "补回旧稿遗失的四个阶段标题及底色，重画六项编辑任务、五个 VLM 节点、图像和视频两次筛选、缩放采样与编码支路。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://proceedings.mlr.press/pmlr-license-agreement.pdf",
+    "objects": {
+      "nodes": 145,
+      "texts": 50,
+      "drawio_edges": 31,
+      "ppt_attached": 31,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/liveditor-synthesis/thumb.png",
+      "reference": "figures/liveditor-synthesis/reference.png",
+      "ppt": "figures/liveditor-synthesis/ppt.png",
+      "drawing": "figures/liveditor-synthesis/drawio.png",
+      "pptx": "figures/liveditor-synthesis/liveditor-synthesis.pptx",
+      "drawio": "figures/liveditor-synthesis/liveditor-synthesis.drawio"
+    },
+    "palette": {
+      "name": "浅紫指令、浅蓝目标帧、浅黄视频和浅红后处理",
+      "roles": [
+        {
+          "hex": "#F6F2F7",
+          "role": "指令准备"
+        },
+        {
+          "hex": "#F3F7FD",
+          "role": "目标帧生成"
+        },
+        {
+          "hex": "#FFF7EF",
+          "role": "目标视频生成"
+        },
+        {
+          "hex": "#FCF0EF",
+          "role": "后处理与潜在编码"
+        },
+        {
+          "hex": "#E7DDEB",
+          "role": "任务与指令生成"
+        },
+        {
+          "hex": "#E0EBFB",
+          "role": "图像生成和筛选"
+        },
+        {
+          "hex": "#FFEBD6",
+          "role": "视频生成和筛选"
+        },
+        {
+          "hex": "#F8D7D6",
+          "role": "视频整理、指令和编码"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FCF0EF",
+          "pct": 26.709
+        },
+        {
+          "hex": "#F3F7FD",
+          "pct": 17.662
+        },
+        {
+          "hex": "#F6F2F7",
+          "pct": 15.851
+        },
+        {
+          "hex": "#FFFFFF",
+          "pct": 13.448
+        },
+        {
+          "hex": "#FFF7EF",
+          "pct": 9.458
+        },
+        {
+          "hex": "#F8D7D6",
+          "pct": 2.686
+        },
+        {
+          "hex": "#E0EBFB",
+          "pct": 2.497
+        },
+        {
+          "hex": "#FFEBD6",
+          "pct": 1.686
+        },
+        {
+          "hex": "#E7DDEB",
+          "pct": 0.897
+        },
+        {
+          "hex": "#000000",
+          "pct": 0.836
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "The automated synthesis pipeline for video-to-video editing.",
+    "page_link": "index.html#liveditor-synthesis",
+    "copyright": "© 2026 Shitong Shao, Zikai Zhou, Haopeng Li, Yingwei Song, Wenliang Zhong, Lichen Bai, Zeke Xie"
   }
 ];

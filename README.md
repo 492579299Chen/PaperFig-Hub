@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->621 张机制图 · 535 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->633 张机制图 · 542 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **535 篇论文中的 621 张机制图**。点击图注标题可核对论文原图。
+已收录 **542 篇论文中的 633 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -732,6 +732,18 @@
 | [TimeRCD Architecture](figures/timercd-encoder/reference.png) | 模型结构图，TimeRCD 将多变量序列切分为词元，在重复编码层中使用跨变量注意力。输出投影连接异常检测头和辅助重建头。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lan26b.html) | [PPTX](figures/timercd-encoder/timercd-encoder.pptx) · [draw.io](figures/timercd-encoder/timercd-encoder.drawio) |
 | [Synthetic data generation procedure.](figures/timercd-synthesis/reference.png) | 技术路线图，TimeRCD 先将趋势、季节性和噪声相加，再引入变量间的依赖。注入异常后，生成时间序列和对应标签。 | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/lan26b.html) | [PPTX](figures/timercd-synthesis/timercd-synthesis.pptx) · [draw.io](figures/timercd-synthesis/timercd-synthesis.drawio) |
 | [The workflow starts with (I) multi-source data exploration and cross-source linkage discovery, proceeds to (II) ReAct-style hierarchical planning that decomposes the analytical goal into sub-questions, continues with (III) automatic code generation augmented by an iterative self-correction loop, and culminates in (IV) insight synthesis that distills visual evidence and answers into conclusions.](figures/unidata-analysis/reference.png) | 技术路线图，UniDataBench 的分析代理发现跨源联系，把目标分解成子问题，生成并迭代修复代码，最后综合图表证据和答案。 | [ACL 2026 · Fig. 3](https://aclanthology.org/2026.acl-long.1556/) | [PPTX](figures/unidata-analysis/unidata-analysis.pptx) · [draw.io](figures/unidata-analysis/unidata-analysis.drawio) |
+| [The workflow overview of two existing multi-LLM collaboration paradigms (Immediate Routing and Model Cascades) and the proposed Selective Deferred Routing.](figures/sdr-workflow/reference.png) | 技术路线图，三栏比较即时路由、级联调用和选择性延后路由。后者先让本地小模型处理请求，再决定是否交给远端模型。 | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/miao26b.html) | [PPTX](figures/sdr-workflow/sdr-workflow.pptx) · [draw.io](figures/sdr-workflow/sdr-workflow.drawio) |
+| [The architecture of the scoring model.](figures/sdr-scoring/reference.png) | 模型结构图，评分模型从本地小模型第 k 层获取中间表示，经与第 n 层同构的 Transformer 层和多层感知机产生评分。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/miao26b.html) | [PPTX](figures/sdr-scoring/sdr-scoring.pptx) · [draw.io](figures/sdr-scoring/sdr-scoring.drawio) |
+| [Overview of R2R2.](figures/r2r2-overview/reference.png) | 模型结构图，R2R2 对当前状态的潜在表示直接施加方差和冗余约束，并用当前表示和动作预测下一步表示。自预测损失比较预测值和停止梯度的目标。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/song26j.html) | [PPTX](figures/r2r2-overview/r2r2-overview.pptx) · [draw.io](figures/r2r2-overview/r2r2-overview.drawio) |
+| [SimbaV2-SPL.](figures/r2r2-simba/reference.png) | 模型结构图，SimbaV2-SPL 将编码器与预测器加入强化学习主干，在 Actor 和 Critic 入口分别投影输入。两组网络分别对应自预测学习和强化学习。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/song26j.html) | [PPTX](figures/r2r2-simba/r2r2-simba.pptx) · [draw.io](figures/r2r2-simba/r2r2-simba.drawio) |
+| [Overall architecture of ZEUS.](figures/zeus-architecture/reference.png) | 模型结构图，ZEUS 把插补、预测、异常检测与分类统一为时间词元序列，用多尺度 Transformer 处理。分位数头给出概率输出，分类分支汇聚多尺度表示。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/fu26n.html) | [PPTX](figures/zeus-architecture/zeus-architecture.pptx) · [draw.io](figures/zeus-architecture/zeus-architecture.drawio) |
+| [The MOTM pipeline.](figures/zeus-masking/reference.png) | 技术路线图，MOTM 先抽取掩码比例，再选时间范围，最后按可用路径确定掩码策略，以涵盖外推、插值和局部及全局表征。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/fu26n.html) | [PPTX](figures/zeus-masking/zeus-masking.pptx) · [draw.io](figures/zeus-masking/zeus-masking.drawio) |
+| [Flow Matching VLA architecture.](figures/reflex-flow/reference.png) | 模型结构图，该图说明常规流匹配视觉语言动作模型的缓存限制。主干上下文与去噪时刻无关，动作专家的表示随时间步变化，跨步复用受限。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/guo26l.html) | [PPTX](figures/reflex-flow/reflex-flow.pptx) · [draw.io](figures/reflex-flow/reflex-flow.drawio) |
+| [The Reflex System Architecture.](figures/reflex-stream/reference.png) | 模型结构图，Reflex 将视觉编码与策略生成分成两条异步流，环形缓存按静态指令、滑动视觉历史和每周期重置的流状态分区。策略端预测未来状态并迭代去噪生成动作块。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/guo26l.html) | [PPTX](figures/reflex-stream/reflex-stream.pptx) · [draw.io](figures/reflex-stream/reflex-stream.drawio) |
+| [Certification workflow.](figures/nnbc-certification/reference.png) | 技术路线图，将模型鲁棒性转为安全验证问题。上路训练神经网络屏障证书，下路用独立数据检验证书。逐步近似到场景凸问题后，按可行性及候选半径决定输出或重试。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/taheri26b.html) | [PPTX](figures/nnbc-certification/nnbc-certification.pptx) · [draw.io](figures/nnbc-certification/nnbc-certification.drawio) |
+| [Architecture of our action-based latent action model.](figures/latent-encoding/reference.png) | 模型结构图，动作序列经过频率变换和时域卷积提取动态特征，编码后离散为潜在动作词元。图中同时标出随机掩码、向量量化约束与重建。 | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-encoding/latent-encoding.pptx) · [draw.io](figures/latent-encoding/latent-encoding.drawio) |
+| [Architectural instantiations of the Baseline and four VLM supervision strategies.](figures/latent-supervision/reference.png) | 模型结构图，在共享的视觉语言动作基线上比较四种监督方式。前三种利用图像推断潜在动作，最后一种用动作序列生成监督词元。 | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-supervision/latent-supervision.pptx) · [draw.io](figures/latent-supervision/latent-supervision.drawio) |
+| [The automated synthesis pipeline for video-to-video editing.](figures/liveditor-synthesis/reference.png) | 技术路线图，LIVEditor-14B 从源视频和编辑任务生成图像指令、目标帧和目标视频，再整理视频对与指令，经变分自编码器得到训练表示。 | [ICML 2026 · Fig. 11](https://proceedings.mlr.press/v306/shao26k.html) | [PPTX](figures/liveditor-synthesis/liveditor-synthesis.pptx) · [draw.io](figures/liveditor-synthesis/liveditor-synthesis.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
