@@ -64358,5 +64358,264 @@ window.FIGURES = [
     "caption_title": "Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.",
     "page_link": "index.html#heterospec-tree",
     "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "annotation-rounds",
+    "name": "Overview of the annotation pipeline.",
+    "title": "Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights",
+    "year": 2026,
+    "authors": "Wenbo Chen, Veena Padmanabhan, Tootiya Giyahchi, Elaine Wong, Leman Akoglu",
+    "edition": "ACL 2026 · Long Papers, pp. 14912–14931",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.680/",
+    "pdf": "https://aclanthology.org/2026.acl-long.680.pdf",
+    "page": 6,
+    "section": "PDF p. 6, Fig. 2",
+    "figure": "2",
+    "type": "技术路线图",
+    "layout": "按左右两轮顺序查看标注规则，再读汇合后的投票与二分类。",
+    "function": "句子标注分为两轮，第一轮按一致性从 2 名标注者逐步增加到 4 名和 6 名，第二轮过滤标注者后固定为每例 3 人。多数投票结果用于回答级忠实性判定。",
+    "transfer": "适合展示分歧升级机制和多种采集方案的共同判定规则。",
+    "keywords": [
+      "幻觉检测",
+      "标注流程",
+      "Dawid-Skene",
+      "多数表决"
+    ],
+    "changes": "按出版页 14917 图 2 排除表格。重建两轮标注、分歧判断、投票和最终忠实性判定，使用直角连线。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 67,
+      "texts": 27,
+      "drawio_edges": 13,
+      "ppt_attached": 13,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/annotation-rounds/thumb.png",
+      "reference": "figures/annotation-rounds/reference.png",
+      "ppt": "figures/annotation-rounds/ppt.png",
+      "drawing": "figures/annotation-rounds/drawio.png",
+      "pptx": "figures/annotation-rounds/annotation-rounds.pptx",
+      "drawio": "figures/annotation-rounds/annotation-rounds.drawio"
+    },
+    "palette": {
+      "name": "蓝色逐级增员、绿色过滤、橙红固定人数、灰色判断、蓝紫聚合、红绿判定",
+      "roles": [
+        {
+          "hex": "#EFEFEF",
+          "role": "轮次背景"
+        },
+        {
+          "hex": "#ACCAEE",
+          "role": "递增标注"
+        },
+        {
+          "hex": "#9396A7",
+          "role": "判定和分流"
+        },
+        {
+          "hex": "#9CD4BB",
+          "role": "质量过滤"
+        },
+        {
+          "hex": "#F59F86",
+          "role": "固定人数标注"
+        },
+        {
+          "hex": "#A5B6E2",
+          "role": "多数表决"
+        },
+        {
+          "hex": "#E2807E",
+          "role": "不忠实"
+        },
+        {
+          "hex": "#97BF81",
+          "role": "忠实"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 24.603
+        },
+        {
+          "hex": "#EFEFEF",
+          "pct": 12.16
+        },
+        {
+          "hex": "#FEFEFE",
+          "pct": 6.182
+        },
+        {
+          "hex": "#EEEEEE",
+          "pct": 3.585
+        },
+        {
+          "hex": "#A5B6E2",
+          "pct": 2.251
+        },
+        {
+          "hex": "#A6B7E3",
+          "pct": 2.041
+        },
+        {
+          "hex": "#F0EEEF",
+          "pct": 1.686
+        },
+        {
+          "hex": "#EFEEEE",
+          "pct": 1.174
+        },
+        {
+          "hex": "#EFEFEE",
+          "pct": 1.156
+        },
+        {
+          "hex": "#F0EFEF",
+          "pct": 1.026
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overview of the annotation pipeline.",
+    "page_link": "index.html#annotation-rounds",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
+  },
+  {
+    "id": "lgsa-geometry",
+    "name": "Overall architecture of the proposed LGSA.",
+    "title": "LGSA: Label Geometry Structuring and Aligning for Hierarchical Text Classification",
+    "year": 2026,
+    "authors": "Shuai Zhang, Weibo Xu, Jiahao Nie, Kecheng Huang",
+    "edition": "ACL 2026 · Long Papers, pp. 28654–28665",
+    "venue": "ACL",
+    "url": "https://aclanthology.org/2026.acl-long.1322/",
+    "pdf": "https://aclanthology.org/2026.acl-long.1322.pdf",
+    "page": 4,
+    "section": "PDF p. 4, Fig. 2",
+    "figure": "2",
+    "type": "模型结构图",
+    "layout": "上部从标签层级和嵌入读到原型，下部从四种损失追踪正则化与提示序列。",
+    "function": "LGSA 构造层级标签的几何原型，用四种约束对齐学习表示，并把原型引入层级提示调优。",
+    "transfer": "可把结构先验、训练约束和编码器分区展示，分别说明初始化和正则化。",
+    "keywords": [
+      "LGSA",
+      "层级文本分类",
+      "标签几何",
+      "正交化",
+      "提示调优"
+    ],
+    "changes": "按出版页 28657 图 2 重建标记、矩阵和几何示意。保留原图 Label 3、父子与同级下标、损失组合、三处 Mask 及 V 标记。弧线、集合和角度按原图近似。补充出处与许可。",
+    "license": "CC BY 4.0",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/",
+    "license_evidence": "https://aclanthology.org/faq/copyright/",
+    "objects": {
+      "nodes": 522,
+      "texts": 127,
+      "drawio_edges": 32,
+      "ppt_attached": 32,
+      "ppt_free": 0,
+      "images": 0
+    },
+    "files": {
+      "thumb": "figures/lgsa-geometry/thumb.png",
+      "reference": "figures/lgsa-geometry/reference.png",
+      "ppt": "figures/lgsa-geometry/ppt.png",
+      "drawing": "figures/lgsa-geometry/drawio.png",
+      "pptx": "figures/lgsa-geometry/lgsa-geometry.pptx",
+      "drawio": "figures/lgsa-geometry/lgsa-geometry.drawio"
+    },
+    "palette": {
+      "name": "金橙绿层级标签、浅绿几何构造、淡蓝约束、浅紫编码器、深蓝提示线",
+      "roles": [
+        {
+          "hex": "#ECF3FD",
+          "role": "几何对齐损失"
+        },
+        {
+          "hex": "#EBF4E5",
+          "role": "原型构造"
+        },
+        {
+          "hex": "#EAE2EF",
+          "role": "BERT"
+        },
+        {
+          "hex": "#F4F4F4",
+          "role": "几何球面"
+        },
+        {
+          "hex": "#BE9000",
+          "role": "高层标签"
+        },
+        {
+          "hex": "#F4B083",
+          "role": "中层标签"
+        },
+        {
+          "hex": "#A9D18E",
+          "role": "叶节点"
+        },
+        {
+          "hex": "#2E5496",
+          "role": "提示路径"
+        },
+        {
+          "hex": "#F8CECC",
+          "role": "中间提示"
+        }
+      ],
+      "top_pixels": [
+        {
+          "hex": "#FFFFFF",
+          "pct": 49.794
+        },
+        {
+          "hex": "#ECF3FD",
+          "pct": 16.651
+        },
+        {
+          "hex": "#EBF4E5",
+          "pct": 10.784
+        },
+        {
+          "hex": "#EAE2EF",
+          "pct": 4.719
+        },
+        {
+          "hex": "#F4F4F4",
+          "pct": 4.31
+        },
+        {
+          "hex": "#000000",
+          "pct": 2.71
+        },
+        {
+          "hex": "#E6EFFD",
+          "pct": 0.886
+        },
+        {
+          "hex": "#BE9000",
+          "pct": 0.4
+        },
+        {
+          "hex": "#F4B083",
+          "pct": 0.388
+        },
+        {
+          "hex": "#E7EFFD",
+          "pct": 0.312
+        }
+      ],
+      "measurement": "按完整原图（含白底）统计像素最多的十个精确 RGB 值。角色色按两份可编辑文件核对。"
+    },
+    "caption_title": "Overall architecture of the proposed LGSA.",
+    "page_link": "index.html#lgsa-geometry",
+    "copyright": "© 2026 Association for Computational Linguistics (ACL)"
   }
 ];

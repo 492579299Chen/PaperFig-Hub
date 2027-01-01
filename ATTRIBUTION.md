@@ -5366,3 +5366,23 @@ Siran Liu, Yang Ye, Qianchao Zhu, Zane Cao, Yongchao He，《HeteroSpec: Leverag
 
 **重绘改动**　按出版页 12934 图 2 重建概率树和对照流程，核正图注中的圈号与空格。两端用斜体 P 和 B 表示原花体字母，避免缺字，保留星号与下标。补充出处与许可。
 
+## Overview of the annotation pipeline.
+
+Wenbo Chen, Veena Padmanabhan, Tootiya Giyahchi, Elaine Wong, Leman Akoglu，《Rethinking Evaluation for LLM Hallucination Detection: A Desiderata, A New RAG-based Benchmark, New Insights》。ACL 2026 · Long Papers, pp. 14912–14931，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.680/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#annotation-rounds) · [本地图条目](index.html#annotation-rounds) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 14917 图 2 排除表格。重建两轮标注、分歧判断、投票和最终忠实性判定，使用直角连线。补充出处与许可。
+
+## Overall architecture of the proposed LGSA.
+
+Shuai Zhang, Weibo Xu, Jiahao Nie, Kecheng Huang，《LGSA: Label Geometry Structuring and Aligning for Hierarchical Text Classification》。ACL 2026 · Long Papers, pp. 28654–28665，Fig. 2。
+
+© 2026 Association for Computational Linguistics (ACL)
+
+[论文](https://aclanthology.org/2026.acl-long.1322/) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#lgsa-geometry) · [本地图条目](index.html#lgsa-geometry) · [许可依据](https://aclanthology.org/faq/copyright/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按出版页 28657 图 2 重建标记、矩阵和几何示意。保留原图 Label 3、父子与同级下标、损失组合、三处 Mask 及 V 标记。弧线、集合和角度按原图近似。补充出处与许可。
+

@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->534 diagrams · 468 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->536 diagrams · 470 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**534 diagrams from 468 papers.** Select a caption to view the original figure.
+**536 diagrams from 470 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -644,6 +644,8 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [An overview of the LinkSyn pipeline.](figures/linksyn-pipeline/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1036/) | [PPTX](figures/linksyn-pipeline/linksyn-pipeline.pptx) · [draw.io](figures/linksyn-pipeline/linksyn-pipeline.drawio) |
 | [DREAM-S framework overview.](figures/dreams-draft/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2177/) | [PPTX](figures/dreams-draft/dreams-draft.pptx) · [draw.io](figures/dreams-draft/dreams-draft.drawio) |
 | [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
+| [Overview of the annotation pipeline.](figures/annotation-rounds/reference.png) | Technical workflow | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.680/) | [PPTX](figures/annotation-rounds/annotation-rounds.pptx) · [draw.io](figures/annotation-rounds/annotation-rounds.drawio) |
+| [Overall architecture of the proposed LGSA.](figures/lgsa-geometry/reference.png) | Model architecture | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1322/) | [PPTX](figures/lgsa-geometry/lgsa-geometry.pptx) · [draw.io](figures/lgsa-geometry/lgsa-geometry.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

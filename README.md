@@ -15,7 +15,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="观看英文项目介绍 · 1 分 16 秒"></a>
 
-<!-- paperfig:stats -->534 张机制图 · 468 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
+<!-- paperfig:stats -->536 张机制图 · 470 篇论文 · 6 套模板 · 20 件素材<!-- /paperfig:stats -->
 
 [机制图库](https://492579299chen.github.io/PaperFig-Hub/#library) · [配色中心](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [通用模板中心](https://492579299chen.github.io/PaperFig-Hub/#templates) · [素材中心](https://492579299chen.github.io/PaperFig-Hub/#components) · [下载重绘 Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -107,7 +107,7 @@
 ## 图型与双格式下载
 
 <!-- paperfig:catalog -->
-已收录 **468 篇论文中的 534 张机制图**。点击图注标题可核对论文原图。
+已收录 **470 篇论文中的 536 张机制图**。点击图注标题可核对论文原图。
 
 | 原图注标题 | 图型与用途 | 论文 | 可编辑文件 |
 | --- | --- | --- | --- |
@@ -645,6 +645,8 @@
 | [An overview of the LinkSyn pipeline.](figures/linksyn-pipeline/reference.png) | 技术路线图，LinkSyn 从种子问答建立知识点共现图，按覆盖度和流行度采样路径，再控制难度、学科和问答合成。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1036/) | [PPTX](figures/linksyn-pipeline/linksyn-pipeline.pptx) · [draw.io](figures/linksyn-pipeline/linksyn-pipeline.drawio) |
 | [DREAM-S framework overview.](figures/dreams-draft/reference.png) | 模型结构图，DREAM-S 先训练超网并抽样子网，以三种损失指导草稿模型，再搜索注意力头、词元和目标特征注入配置用于推测解码。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.2177/) | [PPTX](figures/dreams-draft/dreams-draft.pptx) · [draw.io](figures/dreams-draft/dreams-draft.drawio) |
 | [Illustration of the HeteroSpec framework, where ②, ③, and ④ represent our three unique modules.](figures/heterospec-tree/reference.png) | 技术路线图，HeteroSpec 用草稿树示例说明如何根据上下文差异分配分支、裁剪候选并动态扩展路径。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.589/) | [PPTX](figures/heterospec-tree/heterospec-tree.pptx) · [draw.io](figures/heterospec-tree/heterospec-tree.drawio) |
+| [Overview of the annotation pipeline.](figures/annotation-rounds/reference.png) | 技术路线图，句子标注分为两轮，第一轮按一致性从 2 名标注者逐步增加到 4 名和 6 名，第二轮过滤标注者后固定为每例 3 人。多数投票结果用于回答级忠实性判定。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.680/) | [PPTX](figures/annotation-rounds/annotation-rounds.pptx) · [draw.io](figures/annotation-rounds/annotation-rounds.drawio) |
+| [Overall architecture of the proposed LGSA.](figures/lgsa-geometry/reference.png) | 模型结构图，LGSA 构造层级标签的几何原型，用四种约束对齐学习表示，并把原型引入层级提示调优。 | [ACL 2026 · Fig. 2](https://aclanthology.org/2026.acl-long.1322/) | [PPTX](figures/lgsa-geometry/lgsa-geometry.pptx) · [draw.io](figures/lgsa-geometry/lgsa-geometry.drawio) |
 <!-- /paperfig:catalog -->
 
 ## 从原图看配色
