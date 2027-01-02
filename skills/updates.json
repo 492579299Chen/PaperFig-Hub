@@ -6,7 +6,7 @@
     "bytes": 104842080,
     "sha256": "6e2153a5b09ff25ebe175f076dbe258c3c331ccedf924b0026243651c856d928"
   },
-  "total": 633,
+  "total": 653,
   "updates": [
     {
       "file": "updates/0001.zip",
@@ -591,6 +591,34 @@
         "liveditor-synthesis"
       ],
       "total": 633
+    },
+    {
+      "file": "updates/0025.zip",
+      "bytes": 20907880,
+      "sha256": "4256b1dfbed76be14a568f3e249534f5b388757512eda4708180d82279bb5d2d",
+      "ids": [
+        "rational-transductor",
+        "virtual-tensorization",
+        "stride-transcripts",
+        "gloom-pipeline",
+        "length-scoring",
+        "length-scheduler",
+        "jacobi-training",
+        "ct-llm",
+        "langforce-branches",
+        "neural-dual",
+        "batch-denoising",
+        "flowstate-parallel",
+        "difa-alignment",
+        "resmlp-denoiser",
+        "pic-observation",
+        "multigrid-encoder",
+        "ffcc-pipeline",
+        "tcc-transport",
+        "spt-inference",
+        "deepha-memory"
+      ],
+      "total": 653
     }
   ]
 }

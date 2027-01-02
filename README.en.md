@@ -17,7 +17,7 @@
 
 <a href="https://492579299chen.github.io/PaperFig-Hub/"><img src="assets/explore.svg" width="280" alt="Explore PaperFig Hub ↗"></a> <a href="https://492579299chen.github.io/PaperFig-Hub/#video"><img src="video/watch.svg" width="253" alt="Watch the English project film · 1:16"></a>
 
-<!-- paperfig:stats -->633 diagrams · 542 papers · 6 templates · 20 components<!-- /paperfig:stats -->
+<!-- paperfig:stats -->653 diagrams · 559 papers · 6 templates · 20 components<!-- /paperfig:stats -->
 
 [Gallery](https://492579299chen.github.io/PaperFig-Hub/#library) · [Palettes](https://492579299chen.github.io/PaperFig-Hub/#palettes) · [Templates](https://492579299chen.github.io/PaperFig-Hub/#templates) · [Components](https://492579299chen.github.io/PaperFig-Hub/#components) · [Download Skill ↓](https://492579299chen.github.io/PaperFig-Hub/skills/downloads.html)
 
@@ -106,7 +106,7 @@ Export a preview from each editor to check typography, formulas, inset photos an
 ## Editable downloads
 
 <!-- paperfig:catalog -->
-**633 diagrams from 542 papers.** Select a caption to view the original figure.
+**653 diagrams from 559 papers.** Select a caption to view the original figure.
 
 | Original caption title | Purpose or type | Paper | Files |
 | --- | --- | --- | --- |
@@ -743,6 +743,26 @@ Export a preview from each editor to check typography, formulas, inset photos an
 | [Architecture of our action-based latent action model.](figures/latent-encoding/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-encoding/latent-encoding.pptx) · [draw.io](figures/latent-encoding/latent-encoding.drawio) |
 | [Architectural instantiations of the Baseline and four VLM supervision strategies.](figures/latent-supervision/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lin26s.html) | [PPTX](figures/latent-supervision/latent-supervision.pptx) · [draw.io](figures/latent-supervision/latent-supervision.drawio) |
 | [The automated synthesis pipeline for video-to-video editing.](figures/liveditor-synthesis/reference.png) | Technical workflow | [ICML 2026 · Fig. 11](https://proceedings.mlr.press/v306/shao26k.html) | [PPTX](figures/liveditor-synthesis/liveditor-synthesis.pptx) · [draw.io](figures/liveditor-synthesis/liveditor-synthesis.drawio) |
+| [The Rational Transductor Architecture.](figures/rational-transductor/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/mohri26a.html) | [PPTX](figures/rational-transductor/rational-transductor.pptx) · [draw.io](figures/rational-transductor/rational-transductor.drawio) |
+| [Virtual Tensorization.](figures/virtual-tensorization/reference.png) | Model architecture | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/mohri26a.html) | [PPTX](figures/virtual-tensorization/virtual-tensorization.pptx) · [draw.io](figures/virtual-tensorization/virtual-tensorization.drawio) |
+| [STRIDE synthetic transcript generation pipeline.](figures/stride-transcripts/reference.png) | Technical workflow | [ICML 2026 · Fig. 8](https://proceedings.mlr.press/v306/storf26a.html) | [PPTX](figures/stride-transcripts/stride-transcripts.pptx) · [draw.io](figures/stride-transcripts/stride-transcripts.drawio) |
+| [Overview of the Gloom Pipeline.](figures/gloom-pipeline/reference.png) | Technical workflow | [ICML 2026 · Fig. 9](https://proceedings.mlr.press/v306/storf26a.html) | [PPTX](figures/gloom-pipeline/gloom-pipeline.pptx) · [draw.io](figures/gloom-pipeline/gloom-pipeline.drawio) |
+| [Overview of the overall scoring pipeline.](figures/length-scoring/reference.png) | Model architecture | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/zheng26ae.html) | [PPTX](figures/length-scoring/length-scoring.pptx) · [draw.io](figures/length-scoring/length-scoring.drawio) |
+| [Scheduling workflow for new requests.](figures/length-scheduler/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/zheng26ae.html) | [PPTX](figures/length-scheduler/length-scheduler.pptx) · [draw.io](figures/length-scheduler/length-scheduler.drawio) |
+| [Parallel training procedure of our method via Jacobi iteration.](figures/jacobi-training/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/zeng26l.html) | [PPTX](figures/jacobi-training/jacobi-training.pptx) · [draw.io](figures/jacobi-training/jacobi-training.drawio) |
+| [Overall Markov decision process (MDP) framework of CT-LLM, where a decision aₜ (which token to output) is made at each discrete time step t ∈ {0, 1, . . . , T − 1}.](figures/ct-llm/reference.png) | Model architecture | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/jia26h.html) | [PPTX](figures/ct-llm/ct-llm.pptx) · [draw.io](figures/ct-llm/ct-llm.drawio) |
+| [The framework of LangForce.](figures/langforce-branches/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/lian26d.html) | [PPTX](figures/langforce-branches/langforce-branches.pptx) · [draw.io](figures/langforce-branches/langforce-branches.drawio) |
+| [Pipeline for Neural Dual Warm-Starts.](figures/neural-dual/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yavlovich26a.html) | [PPTX](figures/neural-dual/neural-dual.pptx) · [draw.io](figures/neural-dual/neural-dual.drawio) |
+| [The differences between original denoising and batch denoising:](figures/batch-denoising/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/fang26z.html) | [PPTX](figures/batch-denoising/batch-denoising.pptx) · [draw.io](figures/batch-denoising/batch-denoising.drawio) |
+| [Schematic illustration of our parallel prediction training scheme.](figures/flowstate-parallel/reference.png) | Technical workflow | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/graf26a.html) | [PPTX](figures/flowstate-parallel/flowstate-parallel.pptx) · [draw.io](figures/flowstate-parallel/flowstate-parallel.drawio) |
+| [DiFA Mechanism of Inference-Time Forward-Process Alignment.](figures/difa-alignment/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/li26iv.html) | [PPTX](figures/difa-alignment/difa-alignment.pptx) · [draw.io](figures/difa-alignment/difa-alignment.drawio) |
+| [Denoiser parameterization and backbone architecture.](figures/resmlp-denoiser/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/hirth26a.html) | [PPTX](figures/resmlp-denoiser/resmlp-denoiser.pptx) · [draw.io](figures/resmlp-denoiser/resmlp-denoiser.drawio) |
+| [Illustration of the PIC data generation process for M = (4, 7) and E = (0, 1, 0).](figures/pic-observation/reference.png) | Technical workflow | [ICML 2026 · Fig. 1](https://proceedings.mlr.press/v306/yanagisawa26a.html) | [PPTX](figures/pic-observation/pic-observation.pptx) · [draw.io](figures/pic-observation/pic-observation.drawio) |
+| [Compact multigrid encoder-processor-decoder architecture with physics-informed sampling.](figures/multigrid-encoder/reference.png) | Model architecture | [ICML 2026 · Fig. 3](https://proceedings.mlr.press/v306/bazzi26a.html) | [PPTX](figures/multigrid-encoder/multigrid-encoder.pptx) · [draw.io](figures/multigrid-encoder/multigrid-encoder.drawio) |
+| [FFCC facilitates generation of fast approximations of activation functions for use at inference time on embedded devices through a simple pipeline consisting of small individual pattern rewrites and a constant-tuning phase.](figures/ffcc-pipeline/reference.png) | Technical workflow | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/lydike26a.html) | [PPTX](figures/ffcc-pipeline/ffcc-pipeline.pptx) · [draw.io](figures/ffcc-pipeline/ffcc-pipeline.drawio) |
+| [Workflow of Transported Conformal Calibration (TCC).](figures/tcc-transport/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/doula26a.html) | [PPTX](figures/tcc-transport/tcc-transport.pptx) · [draw.io](figures/tcc-transport/tcc-transport.drawio) |
+| [SPT inference procedure.](figures/spt-inference/reference.png) | Technical workflow | [ICML 2026 · Fig. 2](https://proceedings.mlr.press/v306/dietz26a.html) | [PPTX](figures/spt-inference/spt-inference.pptx) · [draw.io](figures/spt-inference/spt-inference.drawio) |
+| [Illustration of the DeepHA inference process with the efficient hierarchical memory mechanism.](figures/deepha-memory/reference.png) | Module interaction | [ICML 2026 · Fig. 4](https://proceedings.mlr.press/v306/wang26dn.html) | [PPTX](figures/deepha-memory/deepha-memory.pptx) · [draw.io](figures/deepha-memory/deepha-memory.drawio) |
 <!-- /paperfig:catalog -->
 
 ## Color palettes

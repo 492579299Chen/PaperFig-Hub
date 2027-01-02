@@ -6356,3 +6356,203 @@ Shitong Shao, Zikai Zhou, Haopeng Li, Yingwei Song, Wenliang Zhong, Lichen Bai, 
 
 **重绘改动**　补回旧稿遗失的四个阶段标题及底色，重画六项编辑任务、五个 VLM 节点、图像和视频两次筛选、缩放采样与编码支路。补充出处与许可。
 
+## The Rational Transductor Architecture.
+
+Mehryar Mohri，《Rational Transductors》。ICML 2026 · PMLR 306, pp. 89841–89876，Fig. 1。
+
+© 2026 Mehryar Mohri
+
+[论文](https://proceedings.mlr.press/v306/mohri26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#rational-transductor) · [本地图条目](index.html#rational-transductor) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除裁剪带入的页眉，恢复三个梯形投影和朝左的注入路径。逐个校准旋转层号、语义向量上下标和并行扫描的复杂度。补充出处与许可。
+
+## Virtual Tensorization.
+
+Mehryar Mohri，《Rational Transductors》。ICML 2026 · PMLR 306, pp. 89841–89876，Fig. 9。
+
+© 2026 Mehryar Mohri
+
+[论文](https://proceedings.mlr.press/v306/mohri26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#virtual-tensorization) · [本地图条目](index.html#virtual-tensorization) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将带波浪号的合并状态移出分叉线，重建左右说明括号和矩阵下括号。分别定位转置符、投影下标与异时刻撇号。补充出处与许可。
+
+## STRIDE synthetic transcript generation pipeline.
+
+Simon Storf, Rich Barton-Cooper, James Peters-Gill, Marius Hobbhahn，《Constitutional Black-Box Monitoring for Scheming in LLM Agents》。ICML 2026 · PMLR 306, pp. 115826–115861，Fig. 8。
+
+© 2026 Simon Storf, Rich Barton-Cooper, James Peters-Gill, Marius Hobbhahn
+
+[论文](https://proceedings.mlr.press/v306/storf26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#stride-transcripts) · [本地图条目](index.html#stride-transcripts) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回第一阶段标题并调整两处标题遮挡，区分 JSON 文件和 JSONL 数据集。重新布置两个判定框的 Yes、No 与反馈连线。补充出处与许可。
+
+## Overview of the Gloom Pipeline.
+
+Simon Storf, Rich Barton-Cooper, James Peters-Gill, Marius Hobbhahn，《Constitutional Black-Box Monitoring for Scheming in LLM Agents》。ICML 2026 · PMLR 306, pp. 115826–115861，Fig. 9。
+
+© 2026 Simon Storf, Rich Barton-Cooper, James Peters-Gill, Marius Hobbhahn
+
+[论文](https://proceedings.mlr.press/v306/storf26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#gloom-pipeline) · [本地图条目](index.html#gloom-pipeline) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除多余横线，调整第二阶段标题和进入智能体的折线。用分段连接线复原双向交互，工具标签避开弧顶。补充出处与许可。
+
+## Overview of the overall scoring pipeline.
+
+Haoyu Zheng, Yongqiang Zhang, Fangcheng Fu, Xiaokai Zhou, Hao Luo, Hongchao Zhu, Yuanyuan Zhu, Hao Wang, Xiao Yan, Jiawei Jiang，《Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions》。ICML 2026 · PMLR 306, pp. 163894–163918，Fig. 2。
+
+© 2026 Haoyu Zheng, Yongqiang Zhang, Fangcheng Fu, Xiaokai Zhou, Hao Luo, Hongchao Zhu, Yuanyuan Zhu, Hao Wang, Xiao Yan, Jiawei Jiang
+
+[论文](https://proceedings.mlr.press/v306/zheng26ae.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#length-scoring) · [本地图条目](index.html#length-scoring) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建词元、编码器九条连线和两个池化分支，恢复参数帽号、期望与波浪号。按原图逐列提取红色分布轮廓，保留为可编辑路径。补充出处与许可。
+
+## Scheduling workflow for new requests.
+
+Haoyu Zheng, Yongqiang Zhang, Fangcheng Fu, Xiaokai Zhou, Hao Luo, Hongchao Zhu, Yuanyuan Zhu, Hao Wang, Xiao Yan, Jiawei Jiang，《Scheduling LLM Inference with Uncertainty-Aware Output Length Predictions》。ICML 2026 · PMLR 306, pp. 163894–163918，Fig. 3。
+
+© 2026 Haoyu Zheng, Yongqiang Zhang, Fangcheng Fu, Xiaokai Zhou, Hao Luo, Hongchao Zhu, Yuanyuan Zhu, Hao Wang, Xiao Yan, Jiawei Jiang
+
+[论文](https://proceedings.mlr.press/v306/zheng26ae.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#length-scheduler) · [本地图条目](index.html#length-scheduler) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将编号与箭头分开，恢复堆的八个节点、顶部选中框及重排环箭头。运行批次保留一个空位接收新请求。补充出处与许可。
+
+## Parallel training procedure of our method via Jacobi iteration.
+
+Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, Zitong Wang, Ziwei He, Xinbing Wang, Zhouhan Lin，《PonderLM-2: Pretraining LLM with Latent Thoughts in Continuous Space》。ICML 2026 · PMLR 306, pp. 153459–153482，Fig. 3。
+
+© 2026 Boyi Zeng, He Li, Shixiang Song, Yixuan Wang, Zitong Wang, Ziwei He, Xinbing Wang, Zhouhan Lin
+
+[论文](https://proceedings.mlr.press/v306/zeng26l.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#jacobi-training) · [本地图条目](index.html#jacobi-training) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去除误带的相邻图、页眉和正文，重画三层语言模型、实虚边框、六条状态转移弧和损失下标。补充出处与许可。
+
+## Overall Markov decision process (MDP) framework of CT-LLM, where a decision aₜ (which token to output) is made at each discrete time step t ∈ {0, 1, . . . , T − 1}.
+
+Chen Jia，《Text Generation as Continuous Latent Dynamics via Reinforcement Learning》。ICML 2026 · PMLR 306, pp. 51878–51901，Fig. 1。
+
+© 2026 Chen Jia
+
+[论文](https://proceedings.mlr.press/v306/jia26h.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ct-llm) · [本地图条目](index.html#ct-llm) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　按首句补全省略号处误断的标题。恢复希腊字母、动作和状态下标及条件分隔符。根据论文曲线重建可编辑轮廓，移开遮挡峰顶的策略框。补充出处与许可。
+
+## The framework of LangForce.
+
+Shijie Lian, Bin Yu, Xiaopeng Lin, Laurence Tianruo Yang, Zhaolong Shen, Changti Wu, Yuzhuo Miao, Cong Huang, Kai Chen，《LangForce: Bayesian Decomposition of Vision Language Action Models via Latent Action Queries》。ICML 2026 · PMLR 306, pp. 72977–72996，Fig. 3。
+
+© 2026 Shijie Lian, Bin Yu, Xiaopeng Lin, Laurence Tianruo Yang, Zhaolong Shen, Changti Wu, Yuzhuo Miao, Cong Huang, Kai Chen
+
+[论文](https://proceedings.mlr.press/v306/lian26d.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#langforce-branches) · [本地图条目](index.html#langforce-branches) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回式 7 和 LLR 下标，将八个查询小图重建为原生渐变色块。加宽动作专家框，四条虚线路径避开文字。补充出处与许可。
+
+## Pipeline for Neural Dual Warm-Starts.
+
+Ilay Yavlovich, Jad Agbaria, Muhamed Mhamed, Nir Weinberger, Jose Yallouz，《Learning-Augmented Scalable Linear Assignment Problem Optimization via Neural Dual Warm-Starts》。ICML 2026 · PMLR 306, pp. 148116–148138，Fig. 1。
+
+© 2026 Ilay Yavlovich, Jad Agbaria, Muhamed Mhamed, Nir Weinberger, Jose Yallouz
+
+[论文](https://proceedings.mlr.press/v306/yavlovich26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#neural-dual) · [本地图条目](index.html#neural-dual) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除多余页眉线。恢复五个估计帽号及行列下标，校正最优解星号位置。将回退标签与折线分开。补充出处与许可。
+
+## The differences between original denoising and batch denoising:
+
+Sen Fang, Hongbin Zhong, Yalin Feng, Yanxin Zhang, Dimitris N. Metaxas，《StreamFlow: Theory, Algorithm, and Implementation for High-Efficiency Rectified Flow Generation》。ICML 2026 · PMLR 306, pp. 29591–29600，Fig. 1。
+
+© 2026 Sen Fang, Hongbin Zhong, Yalin Feng, Yanxin Zhang, Dimitris N. Metaxas
+
+[论文](https://proceedings.mlr.press/v306/fang26z.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#batch-denoising) · [本地图条目](index.html#batch-denoising) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　排除误带的论文题名、作者和页眉。按原图加粗部分恢复标题，逐格重建斜线底纹、步骤下标、队列省略号和两个 Img 出口。补充出处与许可。
+
+## Schematic illustration of our parallel prediction training scheme.
+
+Lars Graf, Thomas Ortner, Stanisław Woźniak, Angeliki Pantazi，《FlowState: Sampling-Rate-Equivariant Time-Series Forecasting》。ICML 2026 · PMLR 306, pp. 36584–36609，Fig. 3。
+
+© 2026 Lars Graf, Thomas Ortner, Stanisław Woźniak, Angeliki Pantazi
+
+[论文](https://proceedings.mlr.press/v306/graf26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#flowstate-parallel) · [本地图条目](index.html#flowstate-parallel) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建顶部被遗漏的三层范围、九个编码位置和三组预测。补足采集时截断的图注，另设可编辑说明条。补充出处与许可。
+
+## DiFA Mechanism of Inference-Time Forward-Process Alignment.
+
+Shigui Li, Delu Zeng，《DiFA: Inference-Time Forward-Process Alignment for Diffusion Models》。ICML 2026 · PMLR 306, pp. 72134–72156，Fig. 1。
+
+© 2026 Shigui Li, Delu Zeng
+
+[论文](https://proceedings.mlr.press/v306/li26iv.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#difa-alignment) · [本地图条目](index.html#difa-alignment) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补全截断图注，重建带帽预测量、历史注意力回路、共识更新及中央比较符号。补充出处与许可。
+
+## Denoiser parameterization and backbone architecture.
+
+Manuel Hirth, Lukas Koberg, Nasser Jazdi, Enkelejda Kasneci，《Denoising without Diffusion: Fixed-Noise Denoiser Anomaly Detection in Tabular Data》。ICML 2026 · PMLR 306, pp. 43170–43208，Fig. 3。
+
+© 2026 Manuel Hirth, Lukas Koberg, Nasser Jazdi, Enkelejda Kasneci
+
+[论文](https://proceedings.mlr.press/v306/hirth26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#resmlp-denoiser) · [本地图条目](index.html#resmlp-denoiser) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　将原页两幅结构位图重建为可编辑算子、下标、竖排层名和连接线。补充出处与许可。
+
+## Illustration of the PIC data generation process for M = (4, 7) and E = (0, 1, 0).
+
+Hiroki Yanagisawa, Shunta Akiyama，《A Strictly Proper Scoring Rule and a Calibration Metric for Interval-Censored Data Analysis》。ICML 2026 · PMLR 306, pp. 144167–144186，Fig. 1。
+
+© 2026 Hiroki Yanagisawa, Shunta Akiyama
+
+[论文](https://proceedings.mlr.press/v306/yanagisawa26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#pic-observation) · [本地图条目](index.html#pic-observation) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回上方示例及时间轴，恢复三条轴线的分段、上下标、波浪号与两条观察路径。补充出处与许可。
+
+## Compact multigrid encoder-processor-decoder architecture with physics-informed sampling.
+
+Amir Bazzi, Ramy Nemer, José Alves, Elie Hachem，《Physics-Informed Coarsening for Multigrid Graph Neural Surrogates》。ICML 2026 · PMLR 306, pp. 7179–7194，Fig. 3。
+
+© 2026 Amir Bazzi, Ramy Nemer, José Alves, Elie Hachem
+
+[论文](https://proceedings.mlr.press/v306/bazzi26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#multigrid-encoder) · [本地图条目](index.html#multigrid-encoder) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　重建三组 GN、上下采样、两条打分采样曲线和各级图变量的波浪号。补充出处与许可。
+
+## FFCC facilitates generation of fast approximations of activation functions for use at inference time on embedded devices through a simple pipeline consisting of small individual pattern rewrites and a constant-tuning phase.
+
+Anton Lydike, Jun Bi, Jackson Woodruff，《Faster Activation Functions at the Edge for Post-Training Speedups》。ICML 2026 · PMLR 306, pp. 83738–83750，Fig. 4。
+
+© 2026 Anton Lydike, Jun Bi, Jackson Woodruff
+
+[论文](https://proceedings.mlr.press/v306/lydike26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#ffcc-pipeline) · [本地图条目](index.html#ffcc-pipeline) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　复原训练和推理代码、流程回转箭头、ε 和调参后的撇号，避开顶部标题。补充出处与许可。
+
+## Workflow of Transported Conformal Calibration (TCC).
+
+Achref Doula，《Conformal Calibration Transfer》。ICML 2026 · PMLR 306, pp. 26291–26318，Fig. 2。
+
+© 2026 Achref Doula
+
+[论文](https://proceedings.mlr.press/v306/doula26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#tcc-transport) · [本地图条目](index.html#tcc-transport) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　补回运输映射和校准集符号、密度比分母的波浪号及加权分位数帽号，扩大底部留白。补充出处与许可。
+
+## SPT inference procedure.
+
+Florian Dietz, William Wale, Oscar Gilg, Robert McCarthy, Felix Michalak, Gustavo Ewbank Rodrigues Danon, Miguelito De Guzman, Dietrich Klakow，《Split Personality Training: Revealing Latent Knowledge Through Alternate Personalities》。ICML 2026 · PMLR 306, pp. 24778–24793，Fig. 2。
+
+© 2026 Florian Dietz, William Wale, Oscar Gilg, Robert McCarthy, Felix Michalak, Gustavo Ewbank Rodrigues Danon, Miguelito De Guzman, Dietrich Klakow
+
+[论文](https://proceedings.mlr.press/v306/dietz26a.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#spt-inference) · [本地图条目](index.html#spt-inference) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　去掉误收页眉，将整张位图拆成文字、圆角色块和权重范围线，补回 User 和 Intervention 的白字。补充出处与许可。
+
+## Illustration of the DeepHA inference process with the efficient hierarchical memory mechanism.
+
+Zihao Wang, Muyao Li, Kaichen He, Haowei Lin, Xiaojian Ma, Anji Liu, Yitao Liang，《DeepHA: Scaling Action Chains Elicits Deep Hierarchical Agents》。ICML 2026 · PMLR 306, pp. 127672–127689，Fig. 4。
+
+© 2026 Zihao Wang, Muyao Li, Kaichen He, Haowei Lin, Xiaojian Ma, Anji Liu, Yitao Liang
+
+[论文](https://proceedings.mlr.press/v306/wang26dn.html) · [在线图条目](https://492579299chen.github.io/PaperFig-Hub/#deepha-memory) · [本地图条目](index.html#deepha-memory) · [许可依据](https://proceedings.mlr.press/pmlr-license-agreement.pdf) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**重绘改动**　移除误收页眉，重建 256 个原生单元格及行列标签，保留首行与首列指令上标的差异。补充出处与许可。
+
